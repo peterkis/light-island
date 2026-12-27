@@ -42,7 +42,7 @@ cargo clippy --manifest-path workbench/src-tauri/Cargo.toml --all-targets --all-
 用 `scripts/optimization-qa.ps1` 或拆分 QA 的所有权清单启动/停止。核实 EXE 路径与哈希、PID、启动时间、父子进程及监听端口；允许有限 SendInput/采样，不把测试采样加入应用循环。
 
 - 正常启动不开 QA。显式 `--qa-cdp` 仅岛 9223 / 工作台 9224；`--qa-control` 才启用工作台 HTTP 测试接口。二级 WebView 共用 profile 时继承一致浏览器参数。
-- 自动键鼠和桌面画面采样要求当前 Windows 会话已解锁且允许交互。依据[会话状态](https://learn.microsoft.com/en-us/windows/win32/api/wtsapi32/ns-wtsapi32-wtsinfoex_level1_w)与通知状态核对，不尝试解锁。离屏比对可独立执行。
+- 自动键鼠和桌面画面采样要求当前 Windows 会话已解锁且允许交互。依据[会话状态](https://learn.microsoft.com/en-us/windows/win32/api/wtsapi32/ns-wtsapi32-wtsinfoex_level1_w)与通知状态核对，不尝试解锁。离屏比对可独立执行。工作台启动后若需重新聚焦测试窗口，先校验空闲状态、工作台进程归属与实际点击目标。[准备失败和复测](../../evidence/main-baseline-20261227/README.md#主工作树验收)分别保留。通知测试期间禁止通过重新聚焦掩盖焦点问题。
 - 不连接用户既有浏览器 profile、无关调试端点；不为释放 17322/17321/9223/9224 停止未知进程。受占用的旧 EXE 先核实所有权和正常退出路径。
 - 灰色背景框、两侧亮边、空 S0 hover 高亮各是独立案例；灰框先核实是否残留合成 QA 窗口，再验透明根/底板像素；另外核对窗口样式/AA、hover 计算样式/尺寸。再验真实点击穿透、通知前台焦点、SVG viewport/path 一致及阅读清理。
 - 检查完整动效与 reduced 的实际生效信号。rAF/native IPC/实际屏幕连续性分别记录；有限截图不是 DWM 逐帧呈现证明。

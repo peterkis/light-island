@@ -6,7 +6,7 @@
 
 | 任务 | 入口 |
 | --- | --- |
-| 当前桌面基线、合并与清理 | [本地 main 记录](../evidence/main-baseline-20261227/README.md) · [快速开始](../README.md) |
+| 当前桌面基线、合并与清理 | [快速开始](../README.md) · [本地 main 验收](../evidence/main-baseline-20261227/README.md#主工作树验收) · [清理与核验](../evidence/main-baseline-20261227/README.md#清理与核验) |
 | 应用职责、协议、个人状态、阅读失效 | [状态与架构](agents/architecture.md) → [两应用拆分](APP-SPLIT-20261014.md) |
 | 当前 Windows 灵动岛、快捷键、业务窗口 | [混合架构与操作](RUST-HYBRID.md) · [原生岛和动效](RUST-ISLAND.md) · [术语](../GLOSSARY.md) · [ADR 0001](adr/0001-resident-island-on-demand-windows.md) |
 | 动效回归、窗口验证和性能 | [混合版实测](../evidence/rust-hybrid-20261226/README.md) · [四版与业务窗口对照](../evidence/rust-hybrid-20261226/performance/README.md) · [复测命令](../evidence/rust-hybrid-20261226/REPRODUCE.md) · [第 35 轮原生岛](../evidence/rust-island-gpu-20261226/README.md) |
