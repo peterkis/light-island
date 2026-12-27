@@ -1,0 +1,147 @@
+{
+  "before": "run-2026-12-13T02-10-27-990Z",
+  "after": "run-2026-12-13T02-29-55-118Z",
+  "coordinates": "inclusive [x0,y0,x1,y1], original physical pixels, no scaling",
+  "metric": "sum of absolute RGBA byte errors, zero tolerance",
+  "frames": [
+    {
+      "track": "timer",
+      "id": "0061-expand",
+      "sha256": {
+        "reference": "da5b5f5242da90d62bc1b6440b0ecf3c0472671d76c91885f5823fd8de393c54",
+        "run-2026-12-13T02-10-27-990Z": "59084c8fd27a027a8c626d0b1e8db4bba0a180add21a6a1bae348677f3c7466c",
+        "run-2026-12-13T02-29-55-118Z": "59084c8fd27a027a8c626d0b1e8db4bba0a180add21a6a1bae348677f3c7466c"
+      },
+      "regions": [
+        {
+          "name": "timerDigits",
+          "bounds": [
+            [
+              282,
+              45,
+              366,
+              85
+            ]
+          ],
+          "previous": {
+            "pixels": 3485,
+            "changed": 0,
+            "alpha": 0,
+            "rgb": 0,
+            "absoluteError": 0,
+            "maxDelta": 0,
+            "mae": 0
+          },
+          "current": {
+            "pixels": 3485,
+            "changed": 0,
+            "alpha": 0,
+            "rgb": 0,
+            "absoluteError": 0,
+            "maxDelta": 0,
+            "mae": 0
+          },
+          "change": 0,
+          "changePercent": null
+        }
+      ]
+    },
+    {
+      "track": "lab",
+      "id": "0313-read",
+      "sha256": {
+        "reference": "5270e835e77505b514aa6a301faf01d769b8411b2d3810d45339ab2faef2d024",
+        "run-2026-12-13T02-10-27-990Z": "2588e0ddf5223accf3ef82b63cf541dc1b54440993e13f35beb22f5bf96b3a40",
+        "run-2026-12-13T02-29-55-118Z": "2588e0ddf5223accf3ef82b63cf541dc1b54440993e13f35beb22f5bf96b3a40"
+      },
+      "regions": [
+        {
+          "name": "labCardArea",
+          "bounds": [
+            [
+              200,
+              124,
+              567,
+              517
+            ]
+          ],
+          "previous": {
+            "pixels": 144992,
+            "changed": 0,
+            "alpha": 0,
+            "rgb": 0,
+            "absoluteError": 0,
+            "maxDelta": 0,
+            "mae": 0
+          },
+          "current": {
+            "pixels": 144992,
+            "changed": 0,
+            "alpha": 0,
+            "rgb": 0,
+            "absoluteError": 0,
+            "maxDelta": 0,
+            "mae": 0
+          },
+          "change": 0,
+          "changePercent": null
+        },
+        {
+          "name": "labTextRows",
+          "bounds": [
+            [
+              214,
+              136,
+              553,
+              172
+            ],
+            [
+              214,
+              218,
+              553,
+              254
+            ],
+            [
+              214,
+              300,
+              553,
+              336
+            ],
+            [
+              214,
+              407,
+              553,
+              443
+            ],
+            [
+              214,
+              489,
+              553,
+              517
+            ]
+          ],
+          "previous": {
+            "pixels": 60180,
+            "changed": 0,
+            "alpha": 0,
+            "rgb": 0,
+            "absoluteError": 0,
+            "maxDelta": 0,
+            "mae": 0
+          },
+          "current": {
+            "pixels": 60180,
+            "changed": 0,
+            "alpha": 0,
+            "rgb": 0,
+            "absoluteError": 0,
+            "maxDelta": 0,
+            "mae": 0
+          },
+          "change": 0,
+          "changePercent": null
+        }
+      ]
+    }
+  ]
+}

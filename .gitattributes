@@ -20,3 +20,27 @@ evidence/publication-20261014/** -text whitespace=cr-at-eol
 evidence/motion-restore-20261013/**/error-context.md -whitespace
 evidence/uiux-refinement-20261013/**/error-context.md -whitespace
 evidence/app-split-20261013/**/error-context.md -whitespace
+
+# Local captures, frame receipts and candidate patches retain their original bytes.
+evidence/rust-island*/** -text whitespace=cr-at-eol
+evidence/rust-island*20261213/** whitespace=cr-at-eol,-blank-at-eof
+evidence/rust-island-pixel-20261213/entrance/score.py -whitespace
+evidence/rust-island-refine-20261213/ember/shared.py -whitespace
+evidence/rust-hybrid-*/** -text whitespace=cr-at-eol
+evidence/rust-island*/**/*.diff -whitespace
+evidence/rust-island*/**/*.patch -whitespace
+evidence/main-baseline-20261227/** -text whitespace=cr-at-eol
+
+# Keep the verified Rust inputs stable across Windows worktrees.
+native-island/** text=auto eol=lf
+native-island/Cargo.toml text eol=crlf
+native-island/icon.rc text eol=crlf
+business-host/** text=auto eol=lf
+shared/business_wire.rs text eol=lf
+scripts/desktop-app.mjs text eol=lf
+scripts/hybrid-qa/** text eol=lf
+scripts/qa-hybrid.py text eol=lf
+scripts/qa-native-rust.py text eol=lf
+scripts/island_gpu_counters.py text eol=lf
+scripts/rust-parity/** text=auto eol=lf
+src-tauri/src/shadow_raster.rs text eol=lf

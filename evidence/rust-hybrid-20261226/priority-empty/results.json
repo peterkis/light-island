@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\priority\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-renderer=cpu",
+        "--business-idle-ms=2500"
+      ],
+      "preference": "full",
+      "pid": 26956,
+      "created": 1798298575.145119,
+      "parent": 6936,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 7343892,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-renderer=cpu",
+        "--business-idle-ms=2500"
+      ]
+    },
+    {
+      "name": "new control group has no editor, read or session state",
+      "tool": 1,
+      "inputLength": 0,
+      "canUndo": 0,
+      "outputRowsOrLength": 0,
+      "results": 0,
+      "windowSession": 0,
+      "visible": 0
+    },
+    {
+      "name": "new control group has no editor, read or session state",
+      "tool": 2,
+      "inputLength": 0,
+      "canUndo": 0,
+      "outputRowsOrLength": 0,
+      "results": 0,
+      "windowSession": 0,
+      "visible": 0
+    },
+    {
+      "name": "fresh sessions bound once, both input controls empty",
+      "pid": 27388
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-26T23:21:58+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-hybrid-20261226/probes/blank-controls.py",
+    "priority",
+    "priority-empty"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "empty-controls",
+  "businessSHA256": "08349ea643201f737f5cb00b185be8e8740ac85773c3b17ed29a828b464c24eb",
+  "helpers": [
+    {
+      "pid": 27388,
+      "created": 1798298575.3041832,
+      "parent": 26956,
+      "sha256": "08349ea643201f737f5cb00b185be8e8740ac85773c3b17ed29a828b464c24eb",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\priority\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 4.532,
+  "quietWaitSeconds": 56.05,
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 63.97
+}

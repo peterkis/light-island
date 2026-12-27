@@ -1,0 +1,146 @@
+{
+  "status": "CLEANUP_FAILURE",
+  "port": 17323,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "4b96bed2818fea12996b94a77d8dc67070fc6c47634880dc63ef829c782001a4",
+      "flags": [
+        "--qa-native",
+        "--qa-device-loss"
+      ],
+      "preference": "full",
+      "pid": 3252,
+      "created": 1798247562.7065752,
+      "parent": 23368,
+      "initialRenderer": 1,
+      "initialGpuFrames": 1,
+      "children": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e362ed6bb8a77bb4e9f156fe119cee7fa22fe387d0dcc605c8cb47eb15d3d3a2",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 24220,
+      "created": 1798247563.0652664,
+      "parent": 23368,
+      "hwnd": 1639564,
+      "children": [],
+      "listenerPid": 24220,
+      "beforeShutdown": [
+        {
+          "pid": 25100,
+          "create_time": 1798247563.1551266,
+          "ppid": 24220,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 24540,
+          "create_time": 1798247563.1999197,
+          "ppid": 25100,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 4964,
+          "create_time": 1798247563.458966,
+          "ppid": 25100,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 25632,
+          "create_time": 1798247563.460804,
+          "ppid": 25100,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 9144,
+          "create_time": 1798247563.4857352,
+          "ppid": 25100,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 24084,
+          "create_time": 1798247563.5509284,
+          "ppid": 25100,
+          "name": "msedgewebview2.exe"
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "standalone island without workbench"
+    },
+    {
+      "name": "island first, workbench joins"
+    },
+    {
+      "name": "native geometry and chrome",
+      "dpi": 96,
+      "hwnd": 4919146,
+      "rect": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "style": "0x94000000",
+      "exstyle": "0x8200088"
+    }
+  ],
+  "time": "2026-12-26T09:12:42+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-native-rust.py",
+    "--output",
+    "evidence/rust-island-gpu-20261226/runtime-fallback-01",
+    "--port",
+    "17323",
+    "--renderer",
+    "device-loss"
+  ],
+  "scriptSHA256": "ab5066bc79a9fdda361df685a7731b16d8a7d1322603a371aa04e97cfef14c17",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "synthetic screen plate",
+  "renderer": "device-loss",
+  "idlePixelComparison": {
+    "status": "EXACT",
+    "reference": "evidence/app-split-20261013/native-delivery/native-s0-screen.png",
+    "sha256": "90d97712e9673fb6533015e33d5a7019e61f6ed059028e3aac073dfe5876f350",
+    "candidate": "dark-idle.png",
+    "candidateLeft": 114,
+    "totalPixels": 18200,
+    "changedPixels": 0,
+    "changedBounds": null,
+    "maxAbsChannelDelta": 0,
+    "meanAbsChannelDelta": 0.0
+  },
+  "screenFailure": "Island PID changed",
+  "failure": "Island PID changed",
+  "cleanupIssues": [
+    "island process identity changed"
+  ],
+  "remainingApps": [],
+  "remainingListeners": []
+}

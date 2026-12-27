@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>同频 · Windows 灵动岛实测</title>
+<style>
+:root{font:15px/1.7 "Segoe UI","Microsoft YaHei UI",sans-serif;color:#1c3540;background:#f6f8f8;--ink:#142c35;--line:#dbe4e6;--accent:#006f66}
+*{box-sizing:border-box}body{margin:0;font-variant-numeric:tabular-nums}main{max-width:1080px;margin:auto;padding:44px 38px 58px}
+header{display:flex;gap:10px;align-items:center;font-size:13px;font-weight:600;color:var(--accent)}.island{width:45px;height:18px;background:var(--ink);border-radius:5px 5px 18px 18px}
+h1,h2,h3{line-height:1.35;color:var(--ink)}h1{font-size:clamp(25px,4vw,36px);margin:25px 0 9px;letter-spacing:-.04em}h2{font-size:22px;margin:0 0 10px}
+p{color:#536871;margin:6px 0 16px}section{border-top:1px solid #c7d6d8;margin-top:34px;padding-top:25px}
+.ctrl{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-top:20px;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}button,select{font:inherit;font-size:14px;color:var(--ink);padding:6px 13px;border:1px solid var(--line);border-radius:8px;background:white;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}button:hover,select:hover{border-color:#839ea7}
+.graph{margin:16px 0 0;padding:12px 20px;background:white;border:1px solid var(--line);border-radius:13px}
+.line{display:grid;grid-template-columns:142px 1fr 100px;gap:18px;align-items:center;padding:9px 0;font-size:14px}
+.track{display:flex;align-items:center;background:#f0f4f5;border-radius:3px}i{display:block;height:14px;border-radius:3px}.value{text-align:right;font-weight:600}b{font-weight:600}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:14px}
+td,th{padding:10px 12px;border-bottom:1px solid var(--line)}
+tr:last-child td{border:0}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:13px;color:#526976;font-weight:500}
+small{font-size:13px;color:#566d77;display:block;margin-top:13px}.table{overflow-x:auto;padding:6px 0}tr.focus{color:var(--accent);font-weight:600}
+summary{cursor:pointer;color:#0c665e;font-weight:600}details{margin-top:21px}code{font-family:consolas,monospace;overflow-wrap:anywhere;font-size:12px}footer{font-size:13px;color:#566d77;margin:30px 0;border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:660px){main{padding:25px 17px}.line{grid-template-columns:106px 1fr 72px;gap:8px;font-size:12px}.graph{padding:11px}.ctrl{gap:10px}td,th{font-size:12px;padding:8px}button,select{font-size:13px;padding:6px 10px}}
+</style>
+<main>
+<header><div class="island"></div>同频 · 灵动岛　/　Windows x64</header>
+<h1>常驻开销与窗口响应</h1>
+<p id="system"></p>
+<div class="graph" id="keyStats"></div>
+<section>
+<h2>四版共有场景</h2>
+<p>每版独立启动四次。下表取每轮进程树均值的中位数，主岛的业务窗口保持关闭。原版包括 WebView2 子进程。</p>
+<div class="ctrl"><div class="tabs" id="phase"></div><select aria-label="资源指标" id="metric"></select></div>
+<div class="graph" id="common" aria-live="polite"></div><div class="table" id="matrix"></div>
+<small>整机 CPU 百分比按全部逻辑处理器折算。GPU 取同一时刻最忙引擎的区间加权均值。工作集含共享页，不能和私有提交相加。GPU 提交量单列。</small>
+</section>
+<section>
+<h2>快捷键到首个中文字符</h2>
+<p>从发出 Ctrl+Alt+Q 或 Ctrl+Alt+L 起计，等输入框实际收到字符后停止。独立测试助手的硬件和兼容路径，主岛均使用 CPU。</p>
+<div class="ctrl"><div class="tabs" id="tool"></div><select aria-label="延迟指标" id="percentile"><option value="p95">P95</option><option value="median">中位数</option></select></div>
+<div id="latency" aria-live="polite"></div>
+<small>冷启动会新建进程。保温重开前，旧窗口已销毁。助手可准备不含业务内容的新空白绘制目标。第二窗口与同伴共用运行时。切换回已有窗口会保留输入。P95 使用最近秩，小样本容易受调度影响。</small>
+</section>
+<section>
+<h2>业务窗口的完整进程树</h2>
+<div class="ctrl"><div class="tabs" id="backend"></div><select aria-label="业务资源指标" id="resource"></select></div>
+<div class="graph" id="bars"></div><div class="table" id="detail"></div><small id="retire"></small>
+</section>
+<section>
+<h2>启动与画面变化</h2>
+<div class="table" id="motion"></div>
+<small>启动统计首次可见且输入区域有效的空岛。画面变化由独立 DXGI 观察器采集前 500 毫秒，取开合合并后的区间。这里不推算 FPS。合并更新会让部分连续画面不可分辨。</small>
+<details><summary>查看测量范围与文件校验值</summary><p id="coverage"></p><div id="hashes"></div></details>
+</section>
+<footer>本机合成原型 · 此离线页面不连接网络。每种业务压力场景为一次有限采样。显卡内存、桌面合成开销和系统后台负载会波动。结果仅说明所测设备和参数。</footer>
+</main>
+<script>
+const r=%DATA%, m=r.machine;
+const $=id=>document.getElementById(id);
+const entries=Object.entries;
+const modes={original:'原版 WebView2',cpu:'第 35 轮 CPU',gpu:'第 35 轮 GPU',hybrid:'混合版 CPU 常驻'};
+const phases={idle:'空闲',openClose:'展开与收起',countdown:'倒计时'};
+const names={resident:'仅主岛',questionIdle:'问答空闲',stream:'回答输出',reportsIdle:'检索空闲',bothIdle:'双窗口空闲',scrollBoth:'双窗口滚动',warmWithoutWindows:'关窗后保温',afterExit:'宿主退出后'};
+const metrics={private:['私有提交','MiB',2],ws:['工作集','MiB',2],cpuMachine:['整机 CPU','%',3],gpu:['最忙 GPU 引擎','%',3],shared:['GPU 共享内存','MiB',2],gpuCommitted:['GPU 提交量','MiB',2],dedicated:['GPU 专用内存','MiB',2]};
+const hosts={gpu:'GPUI Kit 硬件',cpu:'Win32 兼容'};
+const state={phase:'idle',tool:'both',backend:'gpu'};
+const fmt=(n,k=2)=>n.toFixed(k);
+const graph=(id,lines,key)=>{
+ const peak=Math.max(...lines.map(v=>v[1]),.0001);
+ $(id).innerHTML=lines.map(([title,n,color])=>'<div class="line"><span>'+title+'</span><span class="track"><i style="width:'+100*n/peak+'%;background:'+color+'"></i></span><span class="value">'+fmt(n,metrics[key][2])+' '+metrics[key][1]+'</span></div>').join('');
+};
+function table(id,labels,rows){
+ const cells=(a,type)=>a.map(v=>'<'+type+'>'+v+'</'+type+'>').join('');
+ $(id).innerHTML='<table><thead><tr>'+cells(labels,'th')+'</tr></thead><tbody>'+rows.map(a=>'<tr class="'+(a[0]===modes.hybrid?'focus':'')+'">'+cells(a,'td')+'</tr>').join('')+'</tbody></table>';
+}
+function buttons(id,choices,fn){
+ for(const [key,label] of entries(choices)){
+  const btn=document.createElement('button');btn.textContent=label;
+  btn.setAttribute('aria-pressed',state[id]===key);
+  btn.onclick=()=>{state[id]=key;for(const other of $(id).children)other.setAttribute('aria-pressed',btn===other);fn()};
+  $(id).appendChild(btn);
+ }
+}
+function menu(id,fn){
+ for(const [key,[label,unit]] of entries(metrics))$(id).add(new Option(label+' · '+unit,key));
+ $(id).onchange=fn;
+}
+function common(){
+ const k=$('metric').value,group=entries(modes).map(([key,label])=>[key,label,r.common[key].phases[state.phase]]);
+ graph('common',group.map(([id,title,v],i)=>[title,v[k].median,['#8395a4','#566c88','#8380c2','#087c6d'][i]]),k);
+ table('matrix',['模式','私有 MiB','工作集 MiB','整机 CPU %','GPU %','进程数'],group.map(([id,n,v])=>[n,fmt(v.private.median),fmt(v.ws.median),fmt(v.cpuMachine.median,3),fmt(v.gpu.median,3),v.processes.max]));
+}
+function latency(){
+ const rows=[];
+ for(const [k,name] of entries({cold:'冷启动',warm:'保温重开',sibling:'第二窗口',reuse:'已有窗口'})){
+  const get=b=>r.helper[b].latency[k][state.tool].committedMs;
+  rows.push([name,get('gpu').n,fmt(get('gpu')[$('percentile').value]),fmt(get('cpu')[$('percentile').value])]);
+ }
+ $('latency').className='table';
+ table('latency',['打开方式','每条路径样本','GPUI Kit 毫秒','Win32 毫秒'],rows);
+}
+function resources(){
+ const host=r.helper[state.backend],v=host.phases,k=$('resource').value;
+ graph('bars',entries(names).map(([id,label])=>[label,v[id][k],id==='warmWithoutWindows'?'#ae803f':'#087c6d']),k);
+ table('detail',['状态','进程','秒','私有 MiB','工作集 MiB','整机 CPU %','GPU %'],entries(names).map(([id,n])=>[n,v[id].processes,fmt(v[id].seconds,1),fmt(v[id].private),fmt(v[id].ws),fmt(v[id].cpuMachine,3),fmt(v[id].gpu,3)]));
+ $('retire').textContent='关窗后 '+fmt(host.retiredSeconds)+' 秒观测到助手退出。滚动覆盖约 '+host.scrollRows+' 行。两种列表控件的行距和滚动步长不同。';
+}
+$('system').textContent='Windows '+m.windows+'  ·  '+m.display.join(' × ')+'  ·  '+m.dpi+' DPI  ·  '+m.logical+' 个逻辑处理器  ·  WebView2 '+m.webview;
+$('keyStats').textContent='主岛空闲私有提交 '+fmt(r.common.hybrid.phases.idle.private.median)+' MiB。GPUI Kit 保温重开到首个中文字符，问答 P95 为 '+fmt(r.helper.gpu.latency.warm.ask.committedMs.p95)+' ms，检索 P95 为 '+fmt(r.helper.gpu.latency.warm.reports.committedMs.p95)+' ms。';
+buttons('phase',phases,common);menu('metric',common);common();
+buttons('tool',{both:'两项合并',ask:'AI 问答',reports:'检验报告检索'},latency);$('percentile').onchange=latency;latency();
+buttons('backend',hosts,resources);menu('resource',resources);resources();
+table('motion',['模式','启动中位 ms','首变化中位 ms','间隔 P95 ms','变化数中位','合并更新'],entries(modes).map(([id,n])=>{const v=r.common[id];return[n,fmt(v.bootMs.median),fmt(v.firstVisibleMs.median),fmt(v.intervalsMs.p95),fmt(v.changes.median,1),v.merged]}));
+const c=r.checks;
+$('coverage').textContent=c.tests+' 次启动，'+c.resourceWindows+' 段资源窗口，'+c.resourceSamples+' 个进程树样本，'+c.desktop+' 次桌面观察。外部输入排除 '+c.excluded+' 次。整机 CPU 负载中位数 '+m.ambientCpu.median+'%。';
+for(const [key,value] of entries(r.executables)){const line=document.createElement('div');line.textContent=(modes[key]||'业务宿主')+' SHA-256';const code=document.createElement('code');code.textContent=value;$('hashes').append(line,code)}
+</script>
+</html>

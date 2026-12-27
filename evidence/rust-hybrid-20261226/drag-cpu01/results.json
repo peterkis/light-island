@@ -1,0 +1,123 @@
+{
+  "status": "RED",
+  "port": 17325,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--renderer=cpu"
+      ],
+      "preference": "full",
+      "pid": 30504,
+      "created": 1798293590.9967077,
+      "parent": 16296,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "0cb0352e7ac5a607a07571b740f3ff8616ed2b3c6875ffb5c833285a812f91f2",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 28480,
+      "created": 1798293591.1666837,
+      "parent": 16296,
+      "hwnd": 2102014,
+      "children": [],
+      "listenerPid": 28480,
+      "beforeShutdown": [
+        {
+          "pid": 29560,
+          "create_time": 1798293591.5360162,
+          "ppid": 28480,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 32488,
+          "create_time": 1798293591.6209888,
+          "ppid": 29560,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 25396,
+          "create_time": 1798293592.1512644,
+          "ppid": 29560,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 26520,
+          "create_time": 1798293592.1602924,
+          "ppid": 29560,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 26364,
+          "create_time": 1798293592.2318985,
+          "ppid": 29560,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "pid": 22300,
+          "create_time": 1798293592.4459963,
+          "ppid": 29560,
+          "name": "msedgewebview2.exe"
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [],
+  "time": "2026-12-26T21:59:50+0800",
+  "windows": 26300,
+  "command": [
+    "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\probes\\tether_native.py",
+    "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\drag-cpu01",
+    "--renderer",
+    "cpu"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "bounded synthetic witness",
+  "renderer": "cpu",
+  "liquid": false,
+  "driverSHA256": "e2d6948804dea2b1f29c786b8cbfd75aac56a860b68293fad0c55f11d48e5d6f",
+  "focusFailure": {
+    "reason": "Foreign focus before test",
+    "island": false,
+    "owner": "workbench"
+  },
+  "failure": "Foreign focus before test",
+  "remainingApps": [],
+  "remainingListeners": []
+}

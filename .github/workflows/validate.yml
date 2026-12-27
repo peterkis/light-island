@@ -1,0 +1,56 @@
+name: Frontend and project guidance
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: node --test scripts/rust-parity/compare.test.mjs scripts/rust-parity/scope.test.mjs
+      - name: Generated tokens match the candidate
+        run: git diff --exit-code -- src/clinical/tokens.json src/clinical/tokens.css src/clinical/lab-reader/tokens.json
+  native-island:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: native-island
+    steps:
+      - uses: actions/checkout@v6
+      - run: cargo fmt --check
+      - run: cargo test --all-features --locked
+      - run: cargo clippy --all-targets --all-features --locked -- -D warnings -D clippy::perf
+      - run: cargo build --release --locked
+  business-host:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: business-host
+    env:
+      CARGO_BUILD_JOBS: '1'
+    steps:
+      - uses: actions/checkout@v6
+      - run: cargo fmt --check
+      - run: cargo test --locked
+      - run: cargo clippy --all-targets --locked -- -D warnings -D clippy::perf
+      - run: cargo build --release --locked

@@ -1,0 +1,30 @@
+{
+  "status": "SETUP_FAILURE",
+  "smoke": true,
+  "started": "2026-12-13T06:58:41+0800",
+  "logicalCPUs": 16,
+  "physicalCPUs": 12,
+  "display": [
+    1920,
+    1080
+  ],
+  "windows": 26300,
+  "source": "D:\\worktrees\\7568\\island-protype\\server\\demo-server.mjs",
+  "sourceSHA256": "9011c3b251043f5f4d9156c441059e2b0ebad1256aa20bc307794e098e1f0963",
+  "port": 17331,
+  "probeSHA256": "c3c8d83d9a8ccb3ca733437bcf5809150db5ff4e686b67b9c021f80e8d4bf1a3",
+  "qaSHA256": "6b0b4301617c0efa92ef826c72b4fb691290d276f8b15650608823a70588171f",
+  "trialOrder": [
+    "original",
+    "rust"
+  ],
+  "trials": [],
+  "sourcePid": 6684,
+  "sourceCreated": 1797116321.5800793,
+  "sourceParent": 14544,
+  "failure": "'function' object has no attribute 'client'",
+  "sourceExitCode": 15,
+  "remainingListeners": [],
+  "remainingApps": [],
+  "ended": "2026-12-13T06:58:42+0800"
+}

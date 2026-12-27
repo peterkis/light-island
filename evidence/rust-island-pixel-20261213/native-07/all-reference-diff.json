@@ -1,0 +1,51 @@
+{
+  "scope": "All native-07 rich snapshots. Opaque RGB PrintWindow only.",
+  "reference": "reverse-click.png",
+  "comparisons": [
+    {
+      "file": "click-rich.png",
+      "differentPixels": 1889,
+      "channelMax": 53,
+      "diffBounds": [
+        49,
+        0,
+        439,
+        169
+      ],
+      "absolute": 29017
+    },
+    {
+      "file": "full-rich.png",
+      "differentPixels": 505,
+      "channelMax": 53,
+      "diffBounds": [
+        81,
+        16,
+        410,
+        150
+      ],
+      "absolute": 8044
+    },
+    {
+      "file": "reduced-rich.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0
+    },
+    {
+      "file": "reverse-hover-after.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0
+    },
+    {
+      "file": "reverse-keyboard-after.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0
+    }
+  ]
+}

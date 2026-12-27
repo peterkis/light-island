@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "port": 17323,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "483b26b93b16f2baa6ded25215441440cadc0d9bfeb724b449beaab0aabcea89",
+      "flags": "--qa-native",
+      "pid": 13972,
+      "created": 1797094787.831194,
+      "parent": 14868,
+      "children": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "35d9119b2d85d8c7fcd029838c2a5278f0efbd58c786df0ac25c6b169d35ac70",
+      "flags": "--qa-control",
+      "pid": 2096,
+      "created": 1797094790.318282,
+      "parent": 14868,
+      "hwnd": 14747298,
+      "children": [],
+      "listenerPid": 2096,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "35d9119b2d85d8c7fcd029838c2a5278f0efbd58c786df0ac25c6b169d35ac70",
+      "flags": "--qa-control",
+      "pid": 19280,
+      "created": 1797094820.3988256,
+      "parent": 14868,
+      "hwnd": 22414056,
+      "children": [],
+      "listenerPid": 19280,
+      "exitCode": 15,
+      "shutdown": "forced crash test",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "35d9119b2d85d8c7fcd029838c2a5278f0efbd58c786df0ac25c6b169d35ac70",
+      "flags": "--qa-control",
+      "pid": 4020,
+      "created": 1797094825.440601,
+      "parent": 14868,
+      "hwnd": 10879782,
+      "children": [],
+      "listenerPid": 4020,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "483b26b93b16f2baa6ded25215441440cadc0d9bfeb724b449beaab0aabcea89",
+      "flags": "--qa-native",
+      "pid": 26804,
+      "created": 1797094827.7066572,
+      "parent": 14868,
+      "children": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "35d9119b2d85d8c7fcd029838c2a5278f0efbd58c786df0ac25c6b169d35ac70",
+      "flags": "--qa-control",
+      "pid": 6772,
+      "created": 1797094828.7662652,
+      "parent": 14868,
+      "hwnd": 9373022,
+      "children": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "483b26b93b16f2baa6ded25215441440cadc0d9bfeb724b449beaab0aabcea89",
+      "flags": "--qa-native",
+      "pid": 26380,
+      "created": 1797094832.7877407,
+      "parent": 14868,
+      "children": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "standalone island without workbench"
+    },
+    {
+      "name": "island first, workbench joins"
+    },
+    {
+      "name": "native geometry and chrome",
+      "dpi": 96,
+      "hwnd": 10880680,
+      "rect": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "style": "0x94000000",
+      "exstyle": "0x8080088"
+    },
+    {
+      "name": "light/dark plates, identical empty hover, real click-through",
+      "clicks": [
+        [
+          1090,
+          70
+        ],
+        [
+          1194,
+          105
+        ]
+      ]
+    },
+    {
+      "name": "full transition, finite screen samples and stable HWND",
+      "samples": 9,
+      "applicationReduced": false,
+      "effectiveModeCode": 1
+    },
+    {
+      "name": "reduced transition, finite screen samples and stable HWND",
+      "samples": 11,
+      "applicationReduced": true,
+      "effectiveModeCode": 2
+    },
+    {
+      "name": "notification preserves focus and timer",
+      "scenario": "S03",
+      "foreground": 37749834
+    },
+    {
+      "name": "notification preserves focus and timer",
+      "scenario": "S04",
+      "foreground": 37749834
+    },
+    {
+      "name": "lab and native source reader closed on privacy change, deadline preserved"
+    },
+    {
+      "name": "source reconnect preserves deadline",
+      "crash": false
+    },
+    {
+      "name": "source reconnect preserves deadline",
+      "crash": true
+    },
+    {
+      "name": "standalone workbench after island exit"
+    },
+    {
+      "name": "workbench first, fresh island has no previous timer"
+    },
+    {
+      "name": "occupied port remains with fixture, no preview connection for 2 seconds"
+    },
+    {
+      "name": "incompatible workbench rejected"
+    }
+  ],
+  "time": "2026-12-13T00:59:46+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-native-rust.py",
+    "--output",
+    "evidence/rust-island-20261213/native-01"
+  ],
+  "scriptSHA256": "9cc1540b1ca5c2b8b8bfe9f0d1264d4123a280ddf7f259795f1d3217559c5900",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "fullSamplesMsAndDarkWidthPx": [
+    [
+      115.28,
+      126
+    ],
+    [
+      213.61,
+      218
+    ],
+    [
+      315.09,
+      283
+    ],
+    [
+      411.48,
+      341
+    ],
+    [
+      520.04,
+      373
+    ],
+    [
+      614.78,
+      377
+    ],
+    [
+      733.9,
+      375
+    ],
+    [
+      824.39,
+      374
+    ],
+    [
+      909.26,
+      374
+    ]
+  ],
+  "reducedSamplesMsAndDarkWidthPx": [
+    [
+      108.35,
+      126
+    ],
+    [
+      190.66,
+      374
+    ],
+    [
+      277.65,
+      374
+    ],
+    [
+      374.05,
+      374
+    ],
+    [
+      461.85,
+      374
+    ],
+    [
+      537.07,
+      374
+    ],
+    [
+      615.3,
+      374
+    ],
+    [
+      691.32,
+      374
+    ],
+    [
+      769.9,
+      374
+    ],
+    [
+      849.41,
+      374
+    ],
+    [
+      924.94,
+      374
+    ]
+  ],
+  "remainingApps": [],
+  "remainingListeners": []
+}

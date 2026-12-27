@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "version": "hybrid37",
+  "exe": {
+    "samewave-island.exe": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+    "samewave-business.exe": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+    "samewave-workbench.exe": "0cb0352e7ac5a607a07571b740f3ff8616ed2b3c6875ffb5c833285a812f91f2"
+  },
+  "zip": "609595fd09e4afa2387ec6f68b2040bb02b09599d562954babe3f84a4489509b",
+  "tree": "82879487514cc55cf5b04595856ee7fe540a1fcd8aef205a0bff5dec0c50df69",
+  "businessOnlyChanges": [
+    "business-host/src/native.rs",
+    "business-host/src/software.rs",
+    "business-host/src/software/controls.rs",
+    "business-host/src/ui.rs",
+    "business-host/src/ui/pane.rs",
+    "business-host/src/ui/standby.rs",
+    "dist/desktop/samewave-business.exe"
+  ],
+  "checks": {
+    "gpu-37-ui": {
+      "checks": 6,
+      "launches": 1
+    },
+    "cpu-37-ui": {
+      "checks": 6,
+      "launches": 1
+    },
+    "faults37": {
+      "checks": 20,
+      "launches": 6
+    },
+    "gpu-37-readers": {
+      "checks": 14,
+      "launches": 1,
+      "closeMs": [
+        15.59,
+        34.84
+      ]
+    },
+    "cpu-37-readers": {
+      "checks": 14,
+      "launches": 1,
+      "closeMs": [
+        14.02,
+        46.08
+      ]
+    },
+    "workbench37": {
+      "checks": 4,
+      "launches": 2
+    },
+    "gpu-37-expiry": {
+      "checks": 4,
+      "launches": 1,
+      "observedSeconds": [
+        8.036,
+        60.018
+      ]
+    },
+    "cpu-37-expiry": {
+      "checks": 4,
+      "launches": 1,
+      "observedSeconds": [
+        8.022,
+        60.016
+      ]
+    },
+    "ready-empty-gpu01": {
+      "checks": 4,
+      "launches": 1
+    },
+    "ready-empty-cpu01": {
+      "checks": 5,
+      "launches": 1
+    },
+    "ready-mouse01": {
+      "checks": 5,
+      "launches": 1
+    },
+    "performance37": {
+      "tests": 16,
+      "resourceWindows": 48,
+      "excluded": 1,
+      "hrgn": 96,
+      "desktop": 64,
+      "resourceSamples": 1344
+    },
+    "performance37-repeat": {
+      "tests": 16,
+      "resourceWindows": 48,
+      "excluded": 0,
+      "hrgn": 96,
+      "desktop": 64,
+      "resourceSamples": 1344
+    },
+    "performance": {
+      "tests": 32,
+      "resourceWindows": 96,
+      "excluded": 1,
+      "hrgn": 192,
+      "desktop": 128,
+      "resourceSamples": 2688
+    }
+  },
+  "nativeEvidence": "verification.json",
+  "renderRegression": "PASS",
+  "originalStrictPixelResult": {
+    "classic": "RED",
+    "standard": "RED"
+  },
+  "sourceSHA256": {
+    "hybrid37-delivery.json": "71d8eacfaaf7d48999e63f334f82dcf4879a07c4105085b315a6d942221a3960",
+    "hybrid37-tree.json": "82879487514cc55cf5b04595856ee7fe540a1fcd8aef205a0bff5dec0c50df69",
+    "hybrid36-qa2-tree.json": "b2f76d0c8a61235304639e2358dabaaf58321cdb5ae1f680ec2128d146280087",
+    "verification.json": "a76b193c5884efbb0eae2d5ddedaedeae3131393233235f55323aeb0022e6976",
+    "hybrid37-handshake.json": "f10da44e9e2c9886979d688e750066d2321ddd07460e82c36fbae93a73c465f2",
+    "portable37/results.json": "3f52ef0abea750b597c4e2e1128cd44bbd4919a411c3617816ff06b5ceccf852",
+    "temp/kit-fmt37.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "temp/kit-clippy37.log": "838c98eddc68d2888c607c9aa15455e3f0bde91cea382ab07cfbc0eae7ab789f",
+    "temp/kit-test37.log": "3c0de133c670b649e67a42856e6249a1bed10f2f0b9dbba15a96be8eed33dc1c",
+    "temp/build-assistant37.log": "a4014d16ba5d61c407fdfe574399bcfcd6be14cc8c94a4d392898ae5042c0d74",
+    "temp/island-units05.log": "e12b3038d434f50934fbedfd43358311bf3f05ce07d447a2aabf6926fd166a54",
+    "temp/island-devices05.log": "1ebbebbe20ef7ecacbf11f14fb2ae3d3ccddc0ceaba405f0c8a581ad07870ac6",
+    "temp/island-clippy03.log": "5247316214a8ccb563fd473725903aaadcad2782129680cf6151b0509af9e936",
+    "temp/legacy-test01.log": "055730547cba3bd64e0569e3b21f7fd86f20ca84fc9a1cd75fd0f1c326e41785",
+    "temp/legacy-clippy01.log": "f5576a51fe1a3f605cfed71a4d62260a683750e138afc5d9db1a4c93757ffa9d",
+    "temp/workbench-test01.log": "a255becfc6f362c4325b702fb73a775607a36bcdd43fb5df204770535c7c1604",
+    "temp/workbench-clippy01.log": "93b7e8d0cfdeddd43277f4324780904197be86a5d8e30d98a79e583ac9b6e292",
+    "temp/npm-check02.log": "68d905142d137e290ca3f904ac10a401471f847b1f82e0169868c076aefa69d0",
+    "temp/browser-full01.log": "fdb3cd48de28c643de6fd6f15d52847fee3589d52c1bcec7884528224ba85230",
+    "temp/frames03.log": "d1b66cd04e08afa518dac00038415e34f598070cd03c9aef941b237f5e259c05",
+    "generation-integrity.json": "6982b486a0ee7e82923b8f88a2291a2428898102bc699f9882487d810e9839a2",
+    "native-default02/results.json": "5374d9d20a6ccf83f865c7d576c22ced0265eb646450a372be2e816a2a0bb515",
+    "native-gpu01/results.json": "43410d63cdef3cae160dd1ccdf66e59c67ec3cc1610c98290d5f92de25c49aaa",
+    "drag-cpu02/results.json": "2134cecbcaf1df036b077b6d298fbc539542ffc194cb74092ad5867b6037b1b3",
+    "drag-cpu04/results.json": "6a9d3ec6edb295d3168744578bcca2012e3ef042d8b7a0c64fa4e448510543c7",
+    "drag-gpu02/results.json": "d3cfdc64cc14b0700a62cf36391103f1ac32b2b302d2b1158537ee9332c5ba87",
+    "drag-loss01/results.json": "709344889532caca2829640c7f351e7645466acfd87047522dfe224774ff3d88",
+    "drag-pill01/results.json": "04b2d834c3cebfc303379147facd35f45c039c0a21ef7d7488a8fadebfa99b8b",
+    "paths01/auto/results.json": "e235656c09f7cf084947feea6f3e7bf2ad62b4773d1685b7ea296a95b7551cf3",
+    "paths01/cpu/results.json": "f579fd2ead5c577f3883c516e72bd4b121b83dade7f22acfca70be87ab1cd538",
+    "paths01/liquid/results.json": "8ee9d9aaf6ce9f29ac9da3bab42e943a82b726de6836d9a0f9ecd2449363025a",
+    "paths01/no-device/results.json": "e43450c652b6ba2415e8ec5490e57d705f737c7f0ba6ca29e492d408d356fb6b",
+    "paths01/device-loss/results.json": "8a3b52ae5a7839368c872cdf2dbcb44baa07bf9a8bab58c8dd1220214d96515a",
+    "still01/pairs.json": "5b4d9577c52c9d3b3a4f033378ed01ee872033c092280ae3d1681e54ffec9e1f",
+    "frame-summary.json": "e3baede9d7c517428cde0197e587b3be70907af152d667f09789b9f6cae7b161",
+    "original/residuals.json": "aadf531928536d0a03d5a15a6f036aa8493234795164d74bf2d35a90a110fccf",
+    "portable-classic.json": "aa42fcf85a9727ebcdbcbcd0674b331a0ab8dc9cedf21659a54c00a3505b51b1",
+    "portable-standard.json": "61f42ac531e27586396ee2bfde4258424352934a8697e1400a4c0f908658d73a",
+    "gpu-37-ui/results.json": "7310ae34a9386d2f22cd6408f2e7005b09f704dc4954f5e2ddedb153aed2fbcf",
+    "cpu-37-ui/results.json": "17c620a8a3f0e72a3634f470bb8f1a791eaf013050e94640a8da894bca66b771",
+    "faults37/results.json": "dfc86b096549bbd1db998e074ad1a854e098c1acd75e01104bb41bdd32c2440f",
+    "gpu-37-readers/results.json": "5d3f13da036c6b4d4c5922275946ce003d1f1a8078d2fb10f7837e8f9c204864",
+    "cpu-37-readers/results.json": "288f9de2e3be1b0cd69ac9dc043864ff932c384f2c3276e361ea26e32ae8887c",
+    "workbench37/results.json": "63066b2f16797f1ab60f617a56e5f4d41f4ba7eb1e4339e27d99fb7312e73f70",
+    "gpu-37-expiry/results.json": "50849eae35cb637687bfd0bd35ed10f47b6afc207b4d3372ab5576480b973bad",
+    "cpu-37-expiry/results.json": "045cbefa9a4204ba403d13023a7e4564aafe2b57722de0c05f8e4640978d97f5",
+    "ready-empty-gpu01/results.json": "d2c27c73d5a847a752e15d22857473b7db4790e42f93eb284ec6d699646fe1c4",
+    "ready-empty-cpu01/results.json": "9676dbb2d2078bb3b0439e0610a58adb6b61cd4576935119d1daebc826ca9b30",
+    "ready-mouse01/results.json": "068ef0fe0f710c70c30441be9e154592158772edefb4e5273cb5dee2c8f72ebf",
+    "performance37/summary.json": "02fd76644899de5a8a3b7d9cb7a8ae26b3645c1e9610f4939d619f71967b0606",
+    "performance37/report-check.json": "99370e2b81d08d6ab1f07e08d7aa646490d8a22ad8271dde6ac22580a71eb3c9",
+    "performance37-repeat/summary.json": "4c0e414e53f75330d74441cd56325563d9409057e438a8a46e070a00bf6bab93",
+    "performance37-repeat/report-check.json": "848942c92d26f8762cbab1716c4c65eba6d2e8e4664ab20f651871a35c6884ef",
+    "performance/summary.json": "fa18ded727e660725bc13b66dd8b7e64849d26f4b42a9233d6dccab62f53e039",
+    "performance/report-check.json": "806b1fa99ed897dcf417d905187f018c2815f43faad43291beb83bf3b3e0349c"
+  }
+}

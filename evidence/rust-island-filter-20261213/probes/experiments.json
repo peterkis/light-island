@@ -1,0 +1,501 @@
+{
+  "scope": "Controlled rendering tests only. Coverage counts for the shell refer only to alpha on non-satellite opaque-host frames. See the main comparison for every RGBA pixel.",
+  "control": "run-2026-12-13T01-15-35-589Z",
+  "reference": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+  "prior": {
+    "frames": 2279,
+    "exact": 1222,
+    "visible": 119468302,
+    "changed": 425403,
+    "alpha": 9199,
+    "rgb": 420296,
+    "absoluteError": 2117722,
+    "maxDelta": 255
+  },
+  "stripeProbes": {
+    "chrome": "158.0.8127.109",
+    "cases": 180,
+    "sha256": "efbc6cc0ef0f793ed4fced7cc676aee65aceaf3a08a3e6692205c9ddd6a65ed0"
+  },
+  "stages": [
+    {
+      "tr": "stack",
+      "controlDifferences": [],
+      "scope": "Full replay, measurements of filtered stages.",
+      "cases": [
+        {
+          "name": "ctrl",
+          "sha256": "1a61e4cb8328837957c06b1261f9a1a399e95f4c7f66392a03a9c364dbc893e8",
+          "wide": {
+            "frames": 64,
+            "changed": 45460,
+            "error": 90858
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 71261,
+            "error": 147315
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        },
+        {
+          "name": "rawq",
+          "sha256": "195fcdfc0b35b0f931cc5eed5d898a2d47e90d30042c128fd1c8260cb1a0e735",
+          "wide": {
+            "frames": 64,
+            "changed": 45400,
+            "error": 90776
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 70657,
+            "error": 146625
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        },
+        {
+          "name": "evenq",
+          "sha256": "f950766ebb3b11ba3195112de357d6e560a3270f3f4b5933c307d71b7ac66cf9",
+          "wide": {
+            "frames": 64,
+            "changed": 45244,
+            "error": 90499
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 71689,
+            "error": 148631
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        },
+        {
+          "name": "pair7",
+          "sha256": "9510e7db83daf32be3d392cb655da27e69b8a268dce51f020db15f1f49a56584",
+          "wide": {
+            "frames": 64,
+            "changed": 45646,
+            "error": 91221
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 85324,
+            "error": 174111
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        },
+        {
+          "name": "pair9",
+          "sha256": "fa97f515ce10b8a41f556287050d4116110ae76d3221efa55893cfbf0295d4c6",
+          "wide": {
+            "frames": 64,
+            "changed": 45441,
+            "error": 90843
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 70634,
+            "error": 146808
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        },
+        {
+          "name": "pair",
+          "sha256": "ab252809cc5f834b4ff9b5f219e5f640191cb315fa8c0b1ffa41ec611bfc40d8",
+          "wide": {
+            "frames": 64,
+            "changed": 45345,
+            "error": 90665
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 53878,
+            "error": 116878
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        },
+        {
+          "name": "pairq",
+          "sha256": "49fab73abf302e59cc895f24f54fe04fae157ba18c81eb5c34ee1eba9f8c87e3",
+          "wide": {
+            "frames": 64,
+            "changed": 45244,
+            "error": 90499
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 52409,
+            "error": 114311
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        },
+        {
+          "name": "allq",
+          "sha256": "856cf01014c95f3d5160b8f82681819afa81db81947001fa111887c154e955b3",
+          "wide": {
+            "frames": 64,
+            "changed": 39347,
+            "error": 81072
+          },
+          "medium": {
+            "frames": 36,
+            "changed": 52409,
+            "error": 114311
+          },
+          "small": {
+            "frames": 47,
+            "changed": 38833,
+            "error": 280660
+          }
+        }
+      ]
+    },
+    {
+      "tr": "lab",
+      "controlDifferences": [
+        {
+          "id": "0143-summary",
+          "prior": 297,
+          "probe": 349,
+          "priorError": 319,
+          "probeError": 1338
+        },
+        {
+          "id": "0144-summary",
+          "prior": 291,
+          "probe": 330,
+          "priorError": 313,
+          "probeError": 1196
+        },
+        {
+          "id": "0145-summary",
+          "prior": 384,
+          "probe": 413,
+          "priorError": 464,
+          "probeError": 1130
+        },
+        {
+          "id": "0146-summary",
+          "prior": 719,
+          "probe": 739,
+          "priorError": 1063,
+          "probeError": 1693
+        },
+        {
+          "id": "0147-summary",
+          "prior": 392,
+          "probe": 411,
+          "priorError": 526,
+          "probeError": 1159
+        },
+        {
+          "id": "0148-summary",
+          "prior": 0,
+          "probe": 19,
+          "priorError": 0,
+          "probeError": 637
+        },
+        {
+          "id": "0150-summary",
+          "prior": 1161,
+          "probe": 1165,
+          "priorError": 1697,
+          "probeError": 1803
+        },
+        {
+          "id": "0152-summary",
+          "prior": 185,
+          "probe": 197,
+          "priorError": 302,
+          "probeError": 510
+        },
+        {
+          "id": "0155-summary",
+          "prior": 530,
+          "probe": 846,
+          "priorError": 880,
+          "probeError": 20380
+        },
+        {
+          "id": "0164-summary",
+          "prior": 641,
+          "probe": 957,
+          "priorError": 5449,
+          "probeError": 24881
+        },
+        {
+          "id": "0165-summary",
+          "prior": 739,
+          "probe": 747,
+          "priorError": 3372,
+          "probeError": 3537
+        }
+      ],
+      "scope": "Partial replay starting at event 137. Only compare these versions against their own control.",
+      "cases": [
+        {
+          "name": "ctrl",
+          "sha256": "c319f44df6906dab539723ad8ca28d48575968a18bfae44cba611d3fdd3b9e95",
+          "wide": {
+            "frames": 14,
+            "changed": 15336,
+            "error": 55180
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 24572,
+            "error": 127322
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        },
+        {
+          "name": "rawq",
+          "sha256": "62a368a68d1fefa39171d6effd4fbf0c83a945189375100bd1cef41c6ba206b4",
+          "wide": {
+            "frames": 14,
+            "changed": 15302,
+            "error": 55124
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 24529,
+            "error": 127232
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        },
+        {
+          "name": "evenq",
+          "sha256": "0962bc4bf62b6bc1c279be66d7739282334814fed1821f1454fb821c5e085eed",
+          "wide": {
+            "frames": 14,
+            "changed": 13968,
+            "error": 51490
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 22926,
+            "error": 124221
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        },
+        {
+          "name": "pair7",
+          "sha256": "b0014f02cdb8b0f627e6236496a71e637f8ec63803796149d569068f90046ef2",
+          "wide": {
+            "frames": 14,
+            "changed": 15054,
+            "error": 54219
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 29973,
+            "error": 142290
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        },
+        {
+          "name": "pair9",
+          "sha256": "5bc30694b0e85166ac357abbbd2405e38cad5591ae83206d2850df83ad3cf894",
+          "wide": {
+            "frames": 14,
+            "changed": 15040,
+            "error": 54340
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 24094,
+            "error": 126573
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        },
+        {
+          "name": "pair",
+          "sha256": "f510a0819af2be63c7301d2bf13ad2207dd97fd20740e35701abc49fdc592764",
+          "wide": {
+            "frames": 14,
+            "changed": 14023,
+            "error": 51577
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 19021,
+            "error": 117510
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        },
+        {
+          "name": "pairq",
+          "sha256": "939f6cc82c9995c4c881363005d28891aaeede57c6d255d96416a74f323afc73",
+          "wide": {
+            "frames": 14,
+            "changed": 13968,
+            "error": 51490
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 18466,
+            "error": 116546
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        },
+        {
+          "name": "allq",
+          "sha256": "4c6943ac1000c84fa6a0dc26137fa80d219615e37ac6115f3367d16fccaad8fb",
+          "wide": {
+            "frames": 14,
+            "changed": 12368,
+            "error": 49099
+          },
+          "medium": {
+            "frames": 16,
+            "changed": 18466,
+            "error": 116546
+          },
+          "small": {
+            "frames": 20,
+            "changed": 17339,
+            "error": 108253
+          }
+        }
+      ]
+    }
+  ],
+  "height": [
+    {
+      "track": "stack",
+      "appliedToAll": [
+        {
+          "id": "0067-back",
+          "before": 7980,
+          "after": 219,
+          "absoluteChange": -13901
+        },
+        {
+          "id": "0218-settings",
+          "before": 6882,
+          "after": 2254,
+          "absoluteChange": -9150
+        },
+        {
+          "id": "0219-settings",
+          "before": 15596,
+          "after": 3140,
+          "absoluteChange": -27461
+        }
+      ]
+    },
+    {
+      "track": "lab",
+      "appliedToAll": []
+    },
+    {
+      "track": "dock",
+      "appliedToAll": [
+        {
+          "id": "0057-enlarged",
+          "before": 655,
+          "after": 3901,
+          "absoluteChange": 7005
+        }
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "name": "full",
+      "frames": 2196,
+      "gained": 169,
+      "lost": 6,
+      "changed": -284,
+      "worse": 10
+    },
+    {
+      "name": "rev",
+      "frames": 2196,
+      "gained": 155,
+      "lost": 0,
+      "changed": -273,
+      "worse": 1
+    },
+    {
+      "name": "short",
+      "frames": 2196,
+      "gained": 109,
+      "lost": 0,
+      "changed": -186,
+      "worse": 0
+    },
+    {
+      "name": "slope",
+      "frames": 2196,
+      "gained": 162,
+      "lost": 0,
+      "changed": -281,
+      "worse": 1
+    }
+  ],
+  "coverage": {
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "chrome": "158.0.8127.109",
+    "triangles": 13056,
+    "placements": 6,
+    "roundedDown": 1225,
+    "bytes": 4096,
+    "sha256": "f2130a91abb10b74edf39ebcce0ac8363c73808d6f3a19d416235d9126da41c9"
+  }
+}

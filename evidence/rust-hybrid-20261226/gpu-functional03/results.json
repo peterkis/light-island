@@ -1,0 +1,67 @@
+{
+  "status": "SETUP_FAILURE",
+  "port": 17330,
+  "launches": [],
+  "checks": [],
+  "time": "2026-12-26T21:11:57+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-hybrid.py",
+    "--island-sha",
+    "C3A606DC1693ECF8C3ADF3234DC187A9882266B6B406D0A8C603172D2DCE29E2",
+    "--business-sha",
+    "2C1189A27FB462214EDB1E7B64E9D346B3A16D829354DFCFB57732F4F9EC12C2",
+    "--output",
+    "evidence/rust-hybrid-20261226/gpu-functional03",
+    "--backend",
+    "gpu",
+    "--suite",
+    "functional"
+  ],
+  "scriptSHA256": "b54a5b642355684715172e93f7492de5878e2afa537b5f0619a579db7cd6f8c9",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "b978e6d4910a57fb77b537d9699bc22615b5f7eb807513063e11612703a2e081",
+  "suite": "functional",
+  "businessSHA256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+  "helpers": [],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 0.0,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "e7f185c542a6b25ff170f4414c6b040af8210864ecf54686f131444d75f98df7",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "b978e6d4910a57fb77b537d9699bc22615b5f7eb807513063e11612703a2e081",
+    "scripts\\hybrid-qa\\reader.py": "4e854c42070746cad574d929150273f87c0c2fcf30aa7392937990a7c502b947",
+    "scripts\\compare-island-performance.py": "4ff8d79395f90950a2c3462d0b0b2384f74614d62c9f9731ae26458d799fc122",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "b54a5b642355684715172e93f7492de5878e2afa537b5f0619a579db7cd6f8c9"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "gpu",
+  "quietWaitSeconds": 175.18,
+  "failure": "Cannot establish an owned input target",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\worktrees\\7568\\island-protype\\scripts\\qa-hybrid.py\", line 39, in main\n    p.setup()\n  File \"D:\\worktrees\\7568\\island-protype\\scripts\\hybrid-qa\\desktop.py\", line 134, in setup\n    require(hit(*target)==self.plate and owner(self.plate)==os.getpid() and cursor()==self.last,\n  File \"D:\\worktrees\\7568\\island-protype\\scripts\\qa-native-rust.py\", line 96, in require\n    raise AssertionError(reason)\nAssertionError: Cannot establish an owned input target\n",
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 176.04
+}

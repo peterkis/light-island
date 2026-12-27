@@ -1,0 +1,84 @@
+{
+  "status": "RED",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\prepared\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-renderer=cpu",
+        "--business-idle-ms=2500"
+      ],
+      "preference": "full",
+      "pid": 26356,
+      "created": 1798297653.2737234,
+      "parent": 31748,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE with helper"
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 1251738,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-renderer=cpu",
+        "--business-idle-ms=2500"
+      ]
+    }
+  ],
+  "time": "2026-12-26T23:07:32+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-hybrid-20261226/probes/blank-controls.py",
+    "prepared",
+    "prepared-empty01"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "empty-controls",
+  "businessSHA256": "45d9ec481753b4e05debae408d99d2e054c14bd71fd8b33cdcd104961c7104bc",
+  "helpers": [
+    {
+      "pid": 31556,
+      "created": 1798297653.9722924,
+      "parent": 26356,
+      "sha256": "45d9ec481753b4e05debae408d99d2e054c14bd71fd8b33cdcd104961c7104bc",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\prepared\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 228.375,
+  "quietWaitSeconds": 0.01,
+  "failure": "Wrong control owner",
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 4.73
+}

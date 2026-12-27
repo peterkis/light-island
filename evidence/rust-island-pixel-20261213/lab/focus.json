@@ -1,0 +1,209 @@
+{
+  "metric": "Sum of absolute RGBA byte differences. Compare all pixels, no tolerance.",
+  "candidate": "focus",
+  "images": 592,
+  "binarySHA256": "980e58da6c74cf21cd75792ccf6b16d5c8f7e47e65b5c6864d307b4aed52c212",
+  "sourceSHA256": "cd42bc82a4031ce04990d212dd1777409d4bf0b70d820f88136bcf17eef0c9c1",
+  "timelineSHA256": "b2b1b371867ad14025df42613e5b95dd6a274d0c9189af2096118d6bbc1e19b2",
+  "originalSamplesSHA256": "b5ed8f2330826d50dbb08a48a71c746dc92b778c680895fa67778c794c103003",
+  "stages": {
+    "all": {
+      "frames": 592,
+      "before": 41120878,
+      "after": 25616039,
+      "exact": 28,
+      "worst": [
+        "0225-read",
+        813079,
+        802301
+      ]
+    },
+    "alert": {
+      "frames": 141,
+      "before": 6819870,
+      "after": 2853949,
+      "exact": 0,
+      "worst": [
+        "0025-alert",
+        310327,
+        316970
+      ]
+    },
+    "summary": {
+      "frames": 61,
+      "before": 2564922,
+      "after": 1937571,
+      "exact": 1,
+      "worst": [
+        "0162-summary",
+        313210,
+        637236
+      ]
+    },
+    "read-enter": {
+      "frames": 27,
+      "before": 9714528,
+      "after": 8385254,
+      "exact": 0,
+      "worst": [
+        "0225-read",
+        813079,
+        802301
+      ]
+    },
+    "row-fade": {
+      "frames": 26,
+      "before": 19239284,
+      "after": 9850609,
+      "exact": 0,
+      "worst": [
+        "0235-read",
+        936745,
+        678543
+      ]
+    },
+    "read-still": {
+      "frames": 58,
+      "before": 543464,
+      "after": 543464,
+      "exact": 0,
+      "worst": [
+        "0262-read",
+        10767,
+        10767
+      ]
+    },
+    "mask": {
+      "frames": 3,
+      "before": 42315,
+      "after": 42315,
+      "exact": 0,
+      "worst": [
+        "0324-mask",
+        14105,
+        14105
+      ]
+    },
+    "reveal": {
+      "frames": 11,
+      "before": 85096,
+      "after": 85096,
+      "exact": 0,
+      "worst": [
+        "0327-reveal",
+        7736,
+        7736
+      ]
+    },
+    "burn": {
+      "frames": 70,
+      "before": 1046085,
+      "after": 963382,
+      "exact": 4,
+      "worst": [
+        "0373-burn",
+        26621,
+        25774
+      ]
+    },
+    "done-exit": {
+      "frames": 70,
+      "before": 41235,
+      "after": 30857,
+      "exact": 19,
+      "worst": [
+        "0412-done",
+        14200,
+        12804
+      ]
+    },
+    "done-enter": {
+      "frames": 38,
+      "before": 302086,
+      "after": 69211,
+      "exact": 2,
+      "worst": [
+        "0484-done",
+        8883,
+        8703
+      ]
+    },
+    "collapse": {
+      "frames": 76,
+      "before": 630042,
+      "after": 762380,
+      "exact": 1,
+      "worst": [
+        "0536-collapse",
+        61658,
+        57574
+      ]
+    }
+  },
+  "samples": {
+    "0165-summary": {
+      "before": 407284,
+      "after": 35755
+    },
+    "0224-read": {
+      "before": 1262279,
+      "after": 576845
+    },
+    "0245-read": {
+      "before": 849052,
+      "after": 402225
+    },
+    "0252-read": {
+      "before": 638186,
+      "after": 166225
+    },
+    "0253-read": {
+      "before": 553462,
+      "after": 81501
+    },
+    "0257-read": {
+      "before": 8673,
+      "after": 8673
+    },
+    "0313-read": {
+      "before": 9275,
+      "after": 9275
+    },
+    "0326-mask": {
+      "before": 14105,
+      "after": 14105
+    },
+    "0391-burn": {
+      "before": 20155,
+      "after": 20155
+    },
+    "0407-burn": {
+      "before": 0,
+      "after": 0
+    },
+    "0410-done": {
+      "before": 1600,
+      "after": 614
+    },
+    "0491-done": {
+      "before": 149751,
+      "after": 2477
+    },
+    "0495-done": {
+      "before": 2258,
+      "after": 505
+    },
+    "0505-done": {
+      "before": 5389,
+      "after": 904
+    },
+    "0515-done": {
+      "before": 5389,
+      "after": 904
+    },
+    "0518-collapse": {
+      "before": 11022,
+      "after": 28918
+    }
+  }
+}

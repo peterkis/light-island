@@ -1,0 +1,96 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同频 · 灵动岛动效对照</title>
+<style>
+:root{font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;color:#162535;background:#fafbfc;font-variant-numeric:tabular-nums}*{box-sizing:border-box}body{margin:0}main{max-width:1280px;padding:28px 40px 48px;margin:auto}
+header,.row,.tools,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row{justify-content:space-between}
+header{border-bottom:1px solid #dee3e9;padding-bottom:16px}header b{font-size:15px}header b:before{content:"";display:inline-block;vertical-align:middle;background:#0c1820;width:30px;height:14px;border-radius:0 0 8px 8px;margin-right:10px}
+small,.muted{font-size:13px;color:#576877}h1{font-size:clamp(24px,3vw,36px);margin:24px 0 7px;letter-spacing:-.03em}p{color:#506171;font-size:14px;line-height:1.75;margin:6px 0 20px}
+button,select{font:inherit;font-size:14px;font-weight:600;border:1px solid #ced9e0;border-radius:10px;padding:10px 16px;color:#244258;background:white;cursor:pointer}button:hover,select:hover{border-color:#748b9b}button[aria-pressed=true],#play{background:#193b50;color:#fff;border-color:#193b50}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0ca089;outline-offset:3px}
+nav{gap:8px}#screens{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 16px}
+figure{margin:0;min-width:0}figcaption{display:flex;speak-as:normal;align-items:center;justify-content:space-between;margin:6px 0 10px;font-weight:600;font-size:15px}
+figcaption small{font-weight:400}.view{overflow:hidden;background:linear-gradient(154deg,#dae8ec 5%,#c5dcdf 50%,#bed1e0);border-radius:14px;display:flex;justify-content:center;align-items:flex-start;height:clamp(176px,25vw,270px)}
+.dark .view{background:linear-gradient(154deg,#233441,#1c252e 53%,#111d29)}
+canvas{max-width:100%;height:auto;display:block}#screens[data-scene="0"] .view{height:160px}
+#controls{border:1px solid #d8e1e6;border-radius:14px;padding:16px 20px;background:#fff}#controls label{display:flex;align-items:center;gap:12px;justify-content:space-between}
+input{accent-color:#217e79;width:100%;min-width:60px;margin:10px 0 16px;cursor:pointer}#clock{min-width:120px;text-align:right;font-weight:600}#diff{font-size:13px;color:#395167}#id{color:#516577;font-size:13px;margin-right:4px}
+#detail{margin:18px 0 12px}#detail .view{height:auto;min-height:100px}#detail canvas{width:100%;max-width:682px;image-rendering:pixelated}#detail[hidden]{display:none}
+#detail{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.note{font-size:13px;margin-top:16px;max-width:930px}#play{min-width:84px}button:disabled{opacity:.48;cursor:default}
+@media(max-width:830px){main{padding:18px 16px}button,select{padding:8px 10px}#screens{grid-template-columns:1fr;gap:12px}.view,#screens[data-scene="0"] .view{height:auto;min-height:84px;padding-bottom:12px}#controls{padding:12px}figcaption{font-size:14px}.tools,nav{gap:6px}#detail .view{min-height:auto}#detail figcaption{font-size:12px}#screens{margin-top:12px}}
+</style><main>
+<header><b>同频灵动岛</b><div class="tools"><small>合成演示 · 离线回放</small><button id="theme" aria-pressed="false">深色背景</button></div></header>
+<h1>同一时刻，三种画面</h1>
+<p id="subtitle"></p>
+<nav aria-label="选择动效"></nav>
+<div id="screens">
+<figure><figcaption>原版 <small>Chrome 参考帧</small></figcaption><div class="view"><canvas></canvas></div></figure>
+<figure><figcaption>Rust · GPUI <small>默认样式</small></figcaption><div class="view"><canvas></canvas></div></figure>
+<figure><figcaption>Rust · GPUI <small>液态样式</small></figcaption><div class="view"><canvas></canvas></div></figure>
+</div>
+<section id="controls" aria-label="回放">
+<label><input id="timeline" type="range" min="0" max="1" value="0" aria-label="选择帧"><output id="clock"></output></label>
+<div class="row"><div class="tools">
+<button id="play">播放</button><button id="prev" aria-label="上一帧">上一帧</button><button id="next" aria-label="下一帧">下一帧</button>
+<select id="speed" aria-label="播放速度"><option value="0.125">⅛ 倍速</option><option value="0.25" selected>¼ 倍速</option><option value="0.5">½ 倍速</option><option value="1">原速</option></select>
+</div><div><span id="id"></span><span id="diff"></span></div></div></section>
+<section id="detail"><figure><figcaption>默认样式 · 连接处放大</figcaption><div class="view"><canvas></canvas></div></figure><figure><figcaption>液态样式 · 连接处放大</figcaption><div class="view"><canvas></canvas></div></figure></section>
+<p class="note">画面来自原组件透明采样与 GPUI 呈现前的硬件回读。默认样式同时与 Rust CPU 逐帧核对。差异数按完整 768 × 900 透明画布统计，展示时只裁去留白。液态效果单独展示。实机独立阴影窗口没有叠入回放，播放速度不代表实机帧率。</p>
+</main><script>
+const {bank,chapters}=/*INPUT*/null;
+const $=id=>document.getElementById(id),canvases=[...document.querySelectorAll('canvas')],timeline=$('timeline');
+let frame=0,active=0,tick=0,started=0,base=0,images=[],epoch=0;
+const current=()=>chapters[active];
+function paint(i){
+ frame=Math.max(0,Math.min(i,current().frames.length-1));
+ const row=current().frames[frame];
+ timeline.value=frame;$('clock').textContent=row.now.toFixed(0)+' / '+current().frames.at(-1).now.toFixed(0)+' ms';
+ $('id').textContent=row.id+' · ';$('diff').textContent='默认与原版相差 '+row.diff.toLocaleString('zh-CN')+' 像素';
+ $('prev').disabled=frame===0;$('next').disabled=frame===current().frames.length-1;
+ for(const [col,id] of row.images.entries()){
+  const c=canvases[col],ctx=c.getContext('2d'),img=images[id];
+  ctx.clearRect(0,0,c.width,c.height);
+  if(!img?.naturalWidth)continue;
+  ctx.drawImage(img,0,0);
+  if(!active&&col){
+   const z=canvases[col+2],s=z.getContext('2d');
+   s.clearRect(0,0,z.width,z.height);s.drawImage(img,c.width/2+102,0,z.width,z.height,0,0,z.width,z.height);
+  }
+ }
+}
+function stop(){
+ if(tick)cancelAnimationFrame(tick);
+ tick=0;$('play').textContent=frame===current().frames.length-1?'重播':'播放';
+}
+function step(now){
+ const frames=current().frames;
+ const target=base+(now-started)*Number($('speed').value);
+ let i=frame;while(i<frames.length-1&&frames[i+1].now<=target)i++;
+ if(i!==frame)paint(i);
+ if(i===frames.length-1){stop();return}
+ tick=requestAnimationFrame(step);
+}
+function play(){
+ if(tick){stop();return}
+ if(frame===current().frames.length-1)paint(0);
+ base=current().frames[frame].now;started=performance.now();$('play').textContent='暂停';tick=requestAnimationFrame(step);
+}
+async function choose(i){
+ stop();active=i;const version=++epoch;
+ const scene=current();$('subtitle').textContent=scene.subtitle;$('detail').hidden=i!==0;$('screens').dataset.scene=i;
+ for(const [j,b]of [...document.querySelectorAll('nav button')].entries())b.setAttribute('aria-pressed',String(i===j));
+ timeline.max=scene.frames.length-1;images=[];$('play').disabled=true;
+ for(const [k,canvas]of canvases.entries()){
+  canvas.width=k<3?scene.w:100;canvas.height=k<3?scene.h:44;
+ }
+ const ids=new Set(scene.frames.flatMap(f=>f.images));
+ await Promise.all([...ids].map(n=>{const img=new Image();images[n]=img;img.src='data:image/png;base64,'+bank[n];return img.decode()}));
+ if(version!==epoch)return;
+ paint(i===0?12:Math.min(17,scene.frames.length-1));$('play').disabled=false;
+}
+for(const [i,scene]of chapters.entries()){const b=document.createElement('button');b.textContent=scene.title;b.onclick=()=>choose(i);document.querySelector('nav').append(b)}
+$('prev').onclick=()=>{stop();paint(frame-1)};$('next').onclick=()=>{stop();paint(frame+1)};
+timeline.oninput=()=>{stop();paint(Number(timeline.value))};$('play').onclick=play;
+$('speed').onchange=()=>{if(tick){base=current().frames[frame].now;started=performance.now()}};
+$('theme').onclick=()=>{const dark=document.body.classList.toggle('dark');$('theme').setAttribute('aria-pressed',String(dark));$('theme').textContent=dark?'浅色背景':'深色背景'};
+choose(0);
+</script></html>

@@ -1,0 +1,340 @@
+{
+  "tag": "gpui30",
+  "qaExecutableSHA256": "6a250f0e119573d733d2d291b5ff17c8bbc75a8586328133678240310be51c0e",
+  "referenceSHA256": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+  "classic": {
+    "run": "run-2026-12-26T04-50-24-574Z",
+    "cpu": "run-2026-12-26T04-46-17-331Z",
+    "style": "classic",
+    "matched": 2354,
+    "scope": "RED",
+    "required": {
+      "frames": 2279,
+      "exact": 1639,
+      "visible": 119468288,
+      "changed": 270949,
+      "alpha": 6303,
+      "rgb": 266197,
+      "absoluteError": 1423934,
+      "maxDelta": 255
+    },
+    "differentFraction": 0.002267957501826761,
+    "accepted": {
+      "frames": 75,
+      "exact": 0,
+      "visible": 17386530,
+      "changed": 5205018,
+      "alpha": 797,
+      "rgb": 5205018,
+      "absoluteError": 714576730,
+      "maxDelta": 255
+    },
+    "motion": {
+      "mismatched": 0,
+      "fields": {}
+    },
+    "sizeMismatches": 0,
+    "shellSettled": 577,
+    "shellSettledExact": 573,
+    "tracks": [
+      {
+        "name": "activity",
+        "frames": 529,
+        "exact": 385,
+        "changed": 38532,
+        "visible": 9771141,
+        "settled": 249,
+        "settledExact": 249,
+        "settledResiduals": []
+      },
+      {
+        "name": "reverse",
+        "frames": 156,
+        "exact": 142,
+        "changed": 1890,
+        "visible": 8672892,
+        "settled": 71,
+        "settledExact": 71,
+        "settledResiduals": []
+      },
+      {
+        "name": "lab",
+        "frames": 522,
+        "exact": 343,
+        "changed": 96630,
+        "visible": 42407398,
+        "settled": 115,
+        "settledExact": 111,
+        "settledResiduals": [
+          {
+            "id": "0500-done",
+            "changed": 5,
+            "max": 1
+          },
+          {
+            "id": "0501-done",
+            "changed": 5,
+            "max": 17
+          },
+          {
+            "id": "0502-done",
+            "changed": 7,
+            "max": 19
+          },
+          {
+            "id": "0503-done",
+            "changed": 4,
+            "max": 17
+          }
+        ]
+      },
+      {
+        "name": "timer",
+        "frames": 367,
+        "exact": 314,
+        "changed": 16920,
+        "visible": 8812143,
+        "settled": 49,
+        "settledExact": 49,
+        "settledResiduals": []
+      },
+      {
+        "name": "swipe",
+        "frames": 156,
+        "exact": 78,
+        "changed": 16041,
+        "visible": 3086578,
+        "settled": 17,
+        "settledExact": 17,
+        "settledResiduals": []
+      },
+      {
+        "name": "reduced",
+        "frames": 108,
+        "exact": 108,
+        "changed": 0,
+        "visible": 6022530,
+        "settled": 31,
+        "settledExact": 31,
+        "settledResiduals": []
+      },
+      {
+        "name": "dock",
+        "frames": 200,
+        "exact": 145,
+        "changed": 15613,
+        "visible": 18579661,
+        "settled": 28,
+        "settledExact": 28,
+        "settledResiduals": []
+      },
+      {
+        "name": "stack",
+        "frames": 241,
+        "exact": 124,
+        "changed": 85323,
+        "visible": 22115945,
+        "settled": 17,
+        "settledExact": 17,
+        "settledResiduals": []
+      }
+    ]
+  },
+  "standard": {
+    "run": "run-2026-12-26T04-59-17-869Z",
+    "cpu": "run-2026-12-26T04-55-00-197Z",
+    "style": "standard",
+    "matched": 2354,
+    "scope": "RED",
+    "required": {
+      "frames": 2279,
+      "exact": 1565,
+      "visible": 119569265,
+      "changed": 452103,
+      "alpha": 160335,
+      "rgb": 304828,
+      "absoluteError": 51936363,
+      "maxDelta": 255
+    },
+    "differentFraction": 0.003781097090460496,
+    "accepted": {
+      "frames": 75,
+      "exact": 0,
+      "visible": 17386530,
+      "changed": 5205018,
+      "alpha": 797,
+      "rgb": 5205018,
+      "absoluteError": 714576730,
+      "maxDelta": 255
+    },
+    "motion": {
+      "mismatched": 103,
+      "fields": {
+        "width": 102,
+        "velocityX": 88,
+        "x": 92,
+        "satelliteProgress": 68,
+        "neck": 22,
+        "settled": 51
+      }
+    },
+    "sizeMismatches": 102,
+    "shellSettled": 527,
+    "shellSettledExact": 519,
+    "tracks": [
+      {
+        "name": "activity",
+        "frames": 529,
+        "exact": 326,
+        "changed": 172699,
+        "visible": 9845913,
+        "settled": 199,
+        "settledExact": 199,
+        "settledResiduals": []
+      },
+      {
+        "name": "reverse",
+        "frames": 156,
+        "exact": 142,
+        "changed": 1890,
+        "visible": 8672892,
+        "settled": 71,
+        "settledExact": 71,
+        "settledResiduals": []
+      },
+      {
+        "name": "lab",
+        "frames": 522,
+        "exact": 343,
+        "changed": 96630,
+        "visible": 42407398,
+        "settled": 115,
+        "settledExact": 111,
+        "settledResiduals": [
+          {
+            "id": "0500-done",
+            "changed": 5,
+            "max": 1
+          },
+          {
+            "id": "0501-done",
+            "changed": 5,
+            "max": 17
+          },
+          {
+            "id": "0502-done",
+            "changed": 7,
+            "max": 19
+          },
+          {
+            "id": "0503-done",
+            "changed": 4,
+            "max": 17
+          }
+        ]
+      },
+      {
+        "name": "timer",
+        "frames": 367,
+        "exact": 314,
+        "changed": 16920,
+        "visible": 8812143,
+        "settled": 49,
+        "settledExact": 49,
+        "settledResiduals": []
+      },
+      {
+        "name": "swipe",
+        "frames": 156,
+        "exact": 78,
+        "changed": 16041,
+        "visible": 3086578,
+        "settled": 17,
+        "settledExact": 17,
+        "settledResiduals": []
+      },
+      {
+        "name": "reduced",
+        "frames": 108,
+        "exact": 93,
+        "changed": 46987,
+        "visible": 6048735,
+        "settled": 31,
+        "settledExact": 27,
+        "settledResiduals": [
+          {
+            "id": "0042-split",
+            "changed": 3166,
+            "max": 255
+          },
+          {
+            "id": "0043-split",
+            "changed": 3166,
+            "max": 255
+          },
+          {
+            "id": "0044-split",
+            "changed": 3166,
+            "max": 255
+          },
+          {
+            "id": "0045-split",
+            "changed": 3166,
+            "max": 255
+          }
+        ]
+      },
+      {
+        "name": "dock",
+        "frames": 200,
+        "exact": 145,
+        "changed": 15613,
+        "visible": 18579661,
+        "settled": 28,
+        "settledExact": 28,
+        "settledResiduals": []
+      },
+      {
+        "name": "stack",
+        "frames": 241,
+        "exact": 124,
+        "changed": 85323,
+        "visible": 22115945,
+        "settled": 17,
+        "settledExact": 17,
+        "settledResiduals": []
+      }
+    ]
+  },
+  "abridgement": "Only 75 disposal frames omitted from required. No gesture adjustment. The settled marker concerns the shell only. Child reveals, clocks and text may still advance.",
+  "differingStyleSteps": {
+    "activity/split": {
+      "frames": 41,
+      "first": "0199-split",
+      "classic": 347,
+      "standard": 114292,
+      "last": "0239-split"
+    },
+    "activity/join": {
+      "frames": 41,
+      "first": "0240-join",
+      "classic": 178,
+      "standard": 20380,
+      "last": "0280-join"
+    },
+    "activity/same-size": {
+      "frames": 5,
+      "first": "0281-same-size",
+      "classic": 242,
+      "standard": 262,
+      "last": "0285-same-size"
+    },
+    "reduced/split": {
+      "frames": 15,
+      "first": "0031-split",
+      "classic": 0,
+      "standard": 46987,
+      "last": "0045-split"
+    }
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "status": "PASS",
+  "port": 17323,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "b530aa24e7c6a511b26605e5cba7ab751bbef5bcada9493c109696c376993eb4",
+      "flags": "--qa-native",
+      "preference": "full",
+      "pid": 15004,
+      "created": 1797121187.2876208,
+      "parent": 19176,
+      "children": [],
+      "beforeShutdown": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e362ed6bb8a77bb4e9f156fe119cee7fa22fe387d0dcc605c8cb47eb15d3d3a2",
+      "flags": "--qa-control",
+      "pid": 6148,
+      "created": 1797121187.4076843,
+      "parent": 19176,
+      "hwnd": 1181814,
+      "children": [],
+      "listenerPid": 6148,
+      "beforeShutdown": [
+        {
+          "pid": 11804,
+          "ppid": 6148,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121187.5617287
+        },
+        {
+          "pid": 22904,
+          "ppid": 11804,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121187.61742
+        },
+        {
+          "pid": 23504,
+          "ppid": 11804,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121188.1491542
+        },
+        {
+          "pid": 10752,
+          "ppid": 11804,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121188.1591575
+        },
+        {
+          "pid": 4804,
+          "ppid": 11804,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121188.241835
+        },
+        {
+          "pid": 7680,
+          "ppid": 11804,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121188.406613
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e362ed6bb8a77bb4e9f156fe119cee7fa22fe387d0dcc605c8cb47eb15d3d3a2",
+      "flags": "--qa-control",
+      "pid": 2344,
+      "created": 1797121235.3201616,
+      "parent": 19176,
+      "hwnd": 5244466,
+      "children": [],
+      "listenerPid": 2344,
+      "beforeShutdown": [
+        {
+          "pid": 17276,
+          "ppid": 2344,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121235.535817
+        },
+        {
+          "pid": 8196,
+          "ppid": 17276,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121235.637586
+        },
+        {
+          "pid": 7304,
+          "ppid": 17276,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121235.9474723
+        },
+        {
+          "pid": 2356,
+          "ppid": 17276,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121235.954394
+        },
+        {
+          "pid": 6420,
+          "ppid": 17276,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121236.0178208
+        },
+        {
+          "pid": 2760,
+          "ppid": 17276,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121236.1604104
+        }
+      ],
+      "exitCode": 15,
+      "shutdown": "forced crash test",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e362ed6bb8a77bb4e9f156fe119cee7fa22fe387d0dcc605c8cb47eb15d3d3a2",
+      "flags": "--qa-control",
+      "pid": 22816,
+      "created": 1797121237.7478116,
+      "parent": 19176,
+      "hwnd": 854118,
+      "children": [],
+      "listenerPid": 22816,
+      "beforeShutdown": [
+        {
+          "pid": 19948,
+          "ppid": 22816,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121237.9529185
+        },
+        {
+          "pid": 13088,
+          "ppid": 19948,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121238.0175586
+        },
+        {
+          "pid": 8020,
+          "ppid": 19948,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121238.3526015
+        },
+        {
+          "pid": 11292,
+          "ppid": 19948,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121238.36101
+        },
+        {
+          "pid": 19608,
+          "ppid": 19948,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121238.443535
+        },
+        {
+          "pid": 14572,
+          "ppid": 19948,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121238.6075017
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "b530aa24e7c6a511b26605e5cba7ab751bbef5bcada9493c109696c376993eb4",
+      "flags": "--qa-native",
+      "preference": "reduced",
+      "pid": 17968,
+      "created": 1797121239.5356555,
+      "parent": 19176,
+      "children": [],
+      "beforeShutdown": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e362ed6bb8a77bb4e9f156fe119cee7fa22fe387d0dcc605c8cb47eb15d3d3a2",
+      "flags": "--qa-control",
+      "pid": 18576,
+      "created": 1797121240.773402,
+      "parent": 19176,
+      "hwnd": 2033054,
+      "children": [],
+      "beforeShutdown": [
+        {
+          "pid": 21004,
+          "ppid": 18576,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121240.995775
+        },
+        {
+          "pid": 24064,
+          "ppid": 21004,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121241.0656781
+        },
+        {
+          "pid": 15444,
+          "ppid": 21004,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121241.4628468
+        },
+        {
+          "pid": 19848,
+          "ppid": 21004,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121241.4722092
+        },
+        {
+          "pid": 7312,
+          "ppid": 21004,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121241.5474231
+        },
+        {
+          "pid": 2356,
+          "ppid": 21004,
+          "name": "msedgewebview2.exe",
+          "create_time": 1797121241.7005277
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "b530aa24e7c6a511b26605e5cba7ab751bbef5bcada9493c109696c376993eb4",
+      "flags": "--qa-native",
+      "preference": "full",
+      "pid": 18784,
+      "created": 1797121243.77191,
+      "parent": 19176,
+      "children": [],
+      "beforeShutdown": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "standalone island without workbench"
+    },
+    {
+      "name": "island first, workbench joins"
+    },
+    {
+      "name": "native geometry and chrome",
+      "dpi": 96,
+      "hwnd": 1247226,
+      "rect": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "style": "0x94000000",
+      "exstyle": "0x8080088"
+    },
+    {
+      "name": "owned HWND hover RGB, real click-through",
+      "clicks": [
+        [
+          1090,
+          70
+        ],
+        [
+          1194,
+          105
+        ]
+      ]
+    },
+    {
+      "name": "full transition, finite HRGN samples and stable HWND",
+      "samples": 24,
+      "applicationReduced": false,
+      "effectiveModeCode": 1
+    },
+    {
+      "name": "rapid reverse, pointer and keyboard recenter controls and operate timer"
+    },
+    {
+      "name": "reduced transition, finite HRGN samples and stable HWND",
+      "samples": 27,
+      "applicationReduced": true,
+      "effectiveModeCode": 2
+    },
+    {
+      "name": "Compact Peek returns to prior width",
+      "widths": [
+        278,
+        292,
+        278
+      ]
+    },
+    {
+      "name": "preview-targeted end accepted, desktop deadline unchanged"
+    },
+    {
+      "name": "notification preserves focus and timer",
+      "scenario": "S03",
+      "foreground": 787156
+    },
+    {
+      "name": "notification preserves focus and timer",
+      "scenario": "S04",
+      "foreground": 787156
+    },
+    {
+      "name": "Minimal click and rapid Compact/Rich/Compact preserve HWND and deadline"
+    },
+    {
+      "name": "lab and native source reader closed on privacy change, deadline preserved"
+    },
+    {
+      "name": "read, immediate clear, done and return stages, deadline unchanged"
+    },
+    {
+      "name": "source reconnect preserves deadline",
+      "crash": false
+    },
+    {
+      "name": "source reconnect preserves deadline",
+      "crash": true
+    },
+    {
+      "name": "standalone workbench after island exit"
+    },
+    {
+      "name": "workbench first, fresh island has no previous timer, saved reduced applies"
+    },
+    {
+      "name": "occupied port remains with fixture, no preview connection for 2 seconds"
+    },
+    {
+      "name": "incompatible workbench rejected"
+    }
+  ],
+  "time": "2026-12-13T08:19:47+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-native-rust.py",
+    "--output",
+    "evidence/rust-island-raster-20261213/native-03",
+    "--owned-hwnd",
+    "--port",
+    "17323"
+  ],
+  "scriptSHA256": "86ca83afc083fff26b0dd94e4901060913d5d6f93778d911bbad51775a8b29a8",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources",
+    "desktop RGB",
+    "desktop hover and edge pixels",
+    "displayed transition widths"
+  ],
+  "capture": "PrintWindow + GetWindowRgn",
+  "desktopPixels": "NOT_RUN; PrintWindow loses alpha",
+  "idlePixelComparison": {
+    "status": "NOT_RUN",
+    "reason": "No desktop capture"
+  },
+  "fullSamplesMsAndRegionWidthPx": [
+    [
+      35.75,
+      134
+    ],
+    [
+      67.26,
+      158
+    ],
+    [
+      101.89,
+      180
+    ],
+    [
+      150.58,
+      228
+    ],
+    [
+      201.19,
+      275
+    ],
+    [
+      254.02,
+      328
+    ],
+    [
+      319.85,
+      368
+    ],
+    [
+      369.26,
+      380
+    ],
+    [
+      402.26,
+      384
+    ],
+    [
+      434.64,
+      384
+    ],
+    [
+      467.48,
+      384
+    ],
+    [
+      502.18,
+      384
+    ],
+    [
+      536.03,
+      384
+    ],
+    [
+      569.41,
+      384
+    ],
+    [
+      603.7,
+      382
+    ],
+    [
+      634.57,
+      382
+    ],
+    [
+      667.79,
+      382
+    ],
+    [
+      701.28,
+      382
+    ],
+    [
+      735.41,
+      382
+    ],
+    [
+      769.37,
+      382
+    ],
+    [
+      800.0,
+      382
+    ],
+    [
+      833.69,
+      382
+    ],
+    [
+      866.51,
+      382
+    ],
+    [
+      900.34,
+      382
+    ]
+  ],
+  "reentry": {
+    "mouseIntervalsMs": [
+      249.88,
+      278.91
+    ],
+    "reentryCodes": {
+      "mouse": 3,
+      "hoverBefore": 2,
+      "hover": 3,
+      "keyboardBefore": 2,
+      "keyboard": 3
+    },
+    "samples": {
+      "mouse": {
+        "header": 61,
+        "close": 12,
+        "play": 72
+      },
+      "hoverBefore": {
+        "header": 0,
+        "close": 0,
+        "play": 0
+      },
+      "hover": {
+        "header": 61,
+        "close": 12,
+        "play": 72
+      },
+      "keyboardBefore": {
+        "header": 0,
+        "close": 0,
+        "play": 0
+      },
+      "keyboard": {
+        "header": 61,
+        "close": 12,
+        "play": 72
+      }
+    },
+    "original": {
+      "reference": "evidence\\rust-island-pixel-20261213\\reverse\\real2.json",
+      "sha256": "b57dbf7fecb4edb6b829dc69be987b9cdf9833fe642143181b2da73cf09a8630",
+      "startHit": {
+        "now": 2442.1000000089407,
+        "x": 470,
+        "y": 128
+      },
+      "timerAfterClick": "idle",
+      "offsetDip": 186,
+      "mouseIntervalsMs": [
+        241.0,
+        115.6
+      ]
+    },
+    "timerAfterClicks": "running then paused",
+    "hoverStarted": true,
+    "keyboardStarted": true
+  },
+  "reducedSamplesMsAndRegionWidthPx": [
+    [
+      34.52,
+      134
+    ],
+    [
+      66.31,
+      382
+    ],
+    [
+      99.57,
+      382
+    ],
+    [
+      138.08,
+      382
+    ],
+    [
+      169.49,
+      382
+    ],
+    [
+      200.06,
+      382
+    ],
+    [
+      234.84,
+      382
+    ],
+    [
+      265.48,
+      382
+    ],
+    [
+      299.31,
+      382
+    ],
+    [
+      332.6,
+      382
+    ],
+    [
+      366.71,
+      382
+    ],
+    [
+      400.66,
+      382
+    ],
+    [
+      432.55,
+      382
+    ],
+    [
+      466.51,
+      382
+    ],
+    [
+      499.12,
+      382
+    ],
+    [
+      532.21,
+      382
+    ],
+    [
+      567.98,
+      382
+    ],
+    [
+      598.64,
+      382
+    ],
+    [
+      633.16,
+      382
+    ],
+    [
+      666.59,
+      382
+    ],
+    [
+      698.06,
+      382
+    ],
+    [
+      733.85,
+      382
+    ],
+    [
+      766.68,
+      382
+    ],
+    [
+      798.18,
+      382
+    ],
+    [
+      832.86,
+      382
+    ],
+    [
+      864.91,
+      382
+    ],
+    [
+      899.93,
+      382
+    ]
+  ],
+  "summaryReadyMs": {
+    "extended": 1101,
+    "normal": 1669
+  },
+  "remainingApps": [],
+  "remainingListeners": []
+}

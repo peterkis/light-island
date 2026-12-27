@@ -1,0 +1,95 @@
+--- a/native-island/src/scene.rs
++++ b/native-island/src/scene.rs
+@@ -170,6 +170,7 @@
+         if let Some(s) = visible {
+             c.save();
+             c.clip_path(&paths.body);
++            c.clip(c.snap(Rect::new(0., 0., g.width, g.height)));
+             let body_center = (g.width * 32.).floor() / 64.;
+             c.translate(body_center - f.width / 2. + f.content_offset_x, 0.);
+             let l = f.content;
+--- a/native-island/src/draw.rs
++++ b/native-island/src/draw.rs
+@@ -243,6 +243,9 @@
+     }
+     fn outline(&mut self, path: &Path, width: f64, color: Color) {
+         self.brush(color).outline(path, width);
++    }
++    pub fn coverage_rect(&mut self, r: Rect, color: Color) {
++        self.rounded_fill(self.t.map(r), 0., color);
+     }
+     pub fn rect(&mut self, r: Rect, radius: f64, color: Color) {
+         if r.w <= 0. || r.h <= 0. {
+--- a/native-island/src/content/lab.rs
++++ b/native-island/src/content/lab.rs
+@@ -617,7 +617,7 @@
+         empty_sheet(c, view, z);
+     }
+     if visible.is_none() && s.lab.stage != "done" {
+-        reader_focus(c, view);
++        reader_focus(c, view, f);
+     }
+     button(
+         c,
+@@ -640,7 +640,7 @@
+     );
+ }
+ 
+-fn reader_focus(c: &mut Canvas, view: Rect) {
++fn reader_focus(c: &mut Canvas, view: Rect, f: &Frame) {
+     if !c.ink.keyboard || c.ink.focus.is_some() {
+         return;
+     }
+@@ -650,13 +650,18 @@
+     let inner = c.snap(inset(view, 3.));
+     let lower = inner.y + inner.h;
+     let right = inner.x + inner.w;
++    let offset = if f.content.scale == 1. {
++        f.content.y - c.snap_delta_y(f.content.y)
++    } else {
++        0.
++    };
+     for edge in [
+-        rect(outer.x, outer.y, outer.w, inner.y - outer.y),
+-        rect(outer.x, lower, outer.w, outer.y + outer.h - lower),
+-        rect(outer.x, inner.y, inner.x - outer.x, inner.h),
+-        rect(right, inner.y, outer.x + outer.w - right, inner.h),
++        rect(inner.x, outer.y + offset, inner.w, inner.y - outer.y),
++        rect(inner.x, lower + offset, inner.w, outer.y + outer.h - lower),
++        rect(outer.x, outer.y + offset, inner.x - outer.x, outer.h),
++        rect(right, outer.y + offset, outer.x + outer.w - right, outer.h),
+     ] {
+-        c.rect(edge, 0., WHITE);
++        c.coverage_rect(edge, WHITE);
+     }
+ }
+ 
+@@ -766,7 +771,7 @@
+         let section = |c: &mut Canvas| style.at(c, &heading, area.x + 4., y + 8., area.w - 8.);
+         if let Some((f, _)) = frame {
+             if pending_focus && f.stagger(index).opacity < 1. {
+-                reader_focus(c, view);
++                reader_focus(c, view, f);
+                 pending_focus = false;
+             }
+             stagger_plane(
+@@ -800,7 +805,7 @@
+                     c.feedback.active |= bar.is_some() && t < 1.;
+                     let layer = f.stagger(i);
+                     if pending_focus && layer.opacity < 1. {
+-                        reader_focus(c, view);
++                        reader_focus(c, view, f);
+                         pending_focus = false;
+                     }
+                     if layer.opacity > 0. {
+@@ -824,8 +829,8 @@
+             y += h;
+         }
+     }
+-    if pending_focus {
+-        reader_focus(c, view);
++    if let Some((f, _)) = frame.filter(|_| pending_focus) {
++        reader_focus(c, view, f);
+     }
+     y
+ }

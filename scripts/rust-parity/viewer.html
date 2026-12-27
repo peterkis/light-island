@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同频 · 逐帧对照</title>
+<style>
+  :root{font:14px/1.55 "Segoe UI Variable Text","Microsoft YaHei UI",sans-serif;color:#e8ebef;background:#16181b;color-scheme:dark;font-variant-numeric:tabular-nums}
+  *{box-sizing:border-box}
+  body{max-width:1584px;margin:auto;padding:24px}
+  h1{font-size:24px;letter-spacing:.02em;font-weight:600;margin:0}
+  p{color:#a9b0ba;margin:4px 0 12px}
+  header,nav,.controls,.caption,footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  header,.caption,footer{justify-content:space-between}
+  .counts{font-size:16px;color:#cbd4e0}
+  button,select{font:inherit;cursor:pointer;color:inherit;background:#272b31;border:1px solid #3b4047;border-radius:7px;padding:6px 12px}
+  button:hover,select:hover{background:#343a41}
+  button[aria-pressed=true],#play{background:#a5edc9;color:#152b20;border-color:#a5edc9}
+  nav{padding:12px 0;border-block:1px solid #32373d;margin:12px 0 16px}
+  .controls{margin:12px 0}
+  input{flex:1;min-width:180px;accent-color:#a5edc9}
+  .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:18px}
+  .caption{margin-bottom:6px}
+  .caption span,footer{font-size:13px;color:#b7c2cc}
+  .canvas{overflow:hidden;border-radius:4px;background:repeating-conic-gradient(#d9d9d9 0 25%,#eeeeee 0 50%) 0 0/20px 20px}
+  img{display:block;width:100%}
+  output{font-family:Consolas,monospace;min-width:160px;text-align:right}
+  #metrics{color:#c9d5e4}
+  #diff{width:auto;max-width:100%;margin:12px auto}
+  footer{margin-top:16px;border-top:1px solid #32373d;padding-top:12px}
+  @media(max-width:800px){body{padding:12px}.pair{grid-template-columns:1fr}button,select{padding:5px 8px}}
+</style>
+<header><h1>同频 · 逐帧对照</h1><span id="total" class="counts"></span></header>
+<p id="scope" hidden></p>
+<p>原版 Chrome 组件与本机 Rust 离屏渲染使用同一组合成输入。数据来自完整 768 × 900 透明帧，画面按窗口宽度缩放。独立阴影窗口不参与。</p>
+<nav id="scenes" aria-label="场景"></nav>
+<div class="controls">
+  <button id="play">播放</button><button id="prev" aria-label="上一帧">←</button><button id="next" aria-label="下一帧">→</button>
+  <select id="speed" aria-label="播放速度"><option value=".125">⅛ ×</option><option value=".25" selected>¼ ×</option><option value=".5">½ ×</option><option value="1">1 ×</option></select>
+  <select id="stage" aria-label="动作"></select>
+  <input id="slider" aria-label="帧序号" type="range" min="0" step="1">
+  <output id="time"></output>
+</div>
+<div class="pair">
+  <div><div class="caption"><strong>原版 · Chrome</strong><span id="left"></span></div><div class="canvas"><img id="ref" alt="原版"></div></div>
+  <div><div class="caption"><strong>Rust</strong><span id="right"></span></div><div class="canvas"><img id="rust" alt="Rust"></div></div>
+</div>
+<div class="caption"><strong id="label"></strong><span id="metrics"></span></div>
+<footer>该动作的差异图 · 依次为原版、Rust、差异。青色代表透明度，品红代表 RGB，白色代表两者都有差异。
+  <div><button id="worst">差异最多帧</button> <button id="last">末帧</button></div>
+</footer>
+<img id="diff" alt="并排比较与差异分布">
+<p id="notes"></p>
+<script>
+  const data=/*DATA*/null;
+  const el=id=>document.getElementById(id);
+  const names={timer:'个人计时',activity:'快览与分裂',stack:'列表与设置',lab:'检验阅读',dock:'停靠与字号',reverse:'反向打断',reduced:'减弱动效',swipe:'拖动与撤销'};
+  const actions={
+    idle:'静默',expand:'展开','button-down':'按钮按下','button-up':'按钮回弹',roll:'数字翻页',compact:'紧凑',
+    peek:'悬停微扩',press:'按下',release:'松开',leave:'移出',collapse:'收起',alert:'快览',details:'来源详情',
+    badge:'计数徽标',split:'分裂',join:'融合','same-size':'等尺寸切换',marquee:'跑马灯',rich:'展开态',
+    tray:'活动托盘',back:'返回',failed:'失败反馈',settings:'设置',floating:'悬浮',rim:'描边',enlarged:'字号放大',
+    normal:'字号恢复',reverse:'反向收起',resume:'打断后展开',finished:'计时结束',summary:'摘要',read:'阅读',
+    warning:'倒计时预警',mask:'隐藏',reveal:'重新显示',burn:'焚毁',done:'清除完成',down:'按下',drag:'拖动',
+    return:'归位',again:'再次按下',pull:'横向拖动',dismiss:'滑走',undo:'撤销入口',
+  };
+  const {summary,required,accepted}=data;
+  el('total').textContent='像素完全一致　'+required.exact+' / '+required.frames+' 帧';
+  if(accepted.frames){
+    el('scope').hidden=false;
+    el('scope').textContent='另列焚毁特效 '+accepted.frames+' 帧。含特效时全量一致 '+summary.exact+' / '+summary.frames+' 帧。逐帧数据及差异图保留全部画面。';
+  }
+  let track,step,index=0,handle=0,from=0,at=0,diffMode='worst';
+  function showDiff(){
+    const id=step[diffMode];
+    el('diff').src=track.name+'/'+id+'-comparison.png';
+    for(const key of ['worst','last'])el(key).setAttribute('aria-pressed',String(diffMode===key));
+    el('notes').textContent='差异图帧号 '+id+'　·　QA 程序 SHA256 '+data.sha.slice(0,16)+'…';
+  }
+  function draw(i) {
+    index=Math.max(0,Math.min(track.frames.length-1,i));
+    const f=track.frames[index], name=track.name;
+    el('slider').value=index;
+    el('time').textContent=(index+1)+' / '+track.frames.length+'　'+f.now+' ms';
+    el('ref').src='../'+name+'/reference/'+f.id+'.png';
+    el('rust').src=name+'/'+f.id+'.png';
+    el('left').textContent=f.width+' × '+f.height;
+    el('right').textContent=f.w+' × '+f.h;
+    el('label').textContent=f.id+'　·　'+(f.mode==='full'?'完整动效':'减弱动效');
+    el('metrics').textContent='本帧差异 '+f.changed.toLocaleString()+' 像素　透明度 '+f.alpha+'　RGB '+f.rgb+'　最大通道差 '+f.maxDelta;
+    const current=track.steps.find(s=>s.label===f.id.slice(5));
+    if(current.accepted) el('label').textContent+='　·　允许像素差异，按原版时间轴停留';
+    if(current!==step){step=current;el('stage').value=step.label;showDiff();}
+  }
+  function stop(){cancelAnimationFrame(handle);handle=0;el('play').textContent='播放';}
+  function tick(t){
+    const ms=from+(t-at)*Number(el('speed').value);
+    let i=index;
+    while(i+1<track.frames.length && track.frames[i+1].now<=ms)i++;
+    if(i!==index)draw(i);
+    if(index===track.frames.length-1) stop();
+    else handle=requestAnimationFrame(tick);
+  }
+  function select(t){
+    stop();track=t;
+    document.querySelectorAll('.canvas').forEach(c=>c.style.aspectRatio='768/'+track.height);
+    for(const b of el('scenes').children)b.setAttribute('aria-pressed',String(b.value===t.name));
+    el('stage').replaceChildren(...t.steps.map(s=>new Option(actions[s.label]??s.label,s.label)));
+    el('slider').max=t.frames.length-1;draw(0);
+  }
+  for(const t of data.tracks){
+    const b=document.createElement('button');b.value=t.name;b.textContent=names[t.name];
+    b.onclick=()=>select(t);el('scenes').append(b);
+  }
+  el('play').onclick=()=>{
+    if(handle)return stop();
+    if(index===track.frames.length-1)draw(0);
+    from=track.frames[index].now;at=performance.now();
+    el('play').textContent='暂停';handle=requestAnimationFrame(tick);
+  };
+  el('speed').onchange=stop;
+  el('slider').oninput=e=>{stop();draw(Number(e.target.value));};
+  el('stage').onchange=e=>{stop();draw(track.frames.findIndex(f=>f.id.slice(5)===e.target.value));};
+  el('prev').onclick=()=>{stop();draw(index-1);};
+  el('next').onclick=()=>{stop();draw(index+1);};
+  for(const key of ['worst','last'])el(key).onclick=()=>{
+    stop();diffMode=key;draw(track.frames.findIndex(f=>f.id===step[key]));showDiff();
+  };
+  select(data.tracks.find(t=>t.name==='timer')??data.tracks[0]);
+</script>
+</html>

@@ -1,0 +1,3557 @@
+{
+  "run": "run-2026-12-26T09-27-54-212Z",
+  "prior": "run-2026-12-13T02-29-55-118Z",
+  "raw": "8d554109e2bf3b70e2aae45596acd690db568476c18cfa124ed7d9f942185cbe",
+  "scope": "RED",
+  "required": {
+    "frames": 2279,
+    "exact": 1665,
+    "visible": 119468288,
+    "changed": 178444,
+    "absoluteError": 657198,
+    "alpha": 6274,
+    "rgb": 173699
+  },
+  "priorRequired": {
+    "frames": 2279,
+    "exact": 1273,
+    "visible": 119468302,
+    "changed": 337626,
+    "alpha": 8911,
+    "rgb": 332762,
+    "absoluteError": 1726747,
+    "maxDelta": 255
+  },
+  "accepted": {
+    "frames": 75,
+    "exact": 0,
+    "visible": 17386530,
+    "changed": 5205017,
+    "absoluteError": 714576728,
+    "alpha": 797,
+    "rgb": 5205017
+  },
+  "metric": "Maximum absolute per-channel delta at each unequal pixel. Required frames include those with variation across the three Chrome captures. They remain compared to the first capture.",
+  "stable": {
+    "frames": 2121,
+    "exact": 1547,
+    "visible": 108623466,
+    "changed": 154351,
+    "absoluteError": 577842,
+    "alpha": 5941,
+    "rgb": 149934
+  },
+  "variable": {
+    "frames": 158,
+    "exact": 118,
+    "visible": 10844822,
+    "changed": 24093,
+    "absoluteError": 79356,
+    "alpha": 333,
+    "rgb": 23765
+  },
+  "histogram": {
+    "1": 149188,
+    "2": 11864,
+    "3": 5881,
+    "4": 2785,
+    "5": 1520,
+    "6": 1263,
+    "7": 837,
+    "8": 698,
+    "9": 482,
+    "10": 387,
+    "11": 408,
+    "12": 279,
+    "13": 264,
+    "14": 177,
+    "15": 200,
+    "16": 181,
+    "17": 131,
+    "18": 98,
+    "19": 194,
+    "20": 166,
+    "21": 93,
+    "22": 121,
+    "23": 123,
+    "24": 79,
+    "25": 60,
+    "26": 82,
+    "27": 102,
+    "28": 50,
+    "29": 50,
+    "30": 49,
+    "31": 52,
+    "32": 49,
+    "33": 39,
+    "34": 40,
+    "35": 26,
+    "36": 29,
+    "37": 37,
+    "38": 19,
+    "39": 8,
+    "40": 25,
+    "41": 16,
+    "42": 27,
+    "43": 21,
+    "44": 16,
+    "45": 3,
+    "46": 12,
+    "47": 20,
+    "48": 21,
+    "49": 4,
+    "50": 7,
+    "51": 21,
+    "52": 8,
+    "53": 3,
+    "54": 5,
+    "55": 11,
+    "56": 13,
+    "57": 1,
+    "58": 4,
+    "59": 8,
+    "60": 1,
+    "61": 17,
+    "62": 1,
+    "63": 0,
+    "64": 5,
+    "65": 0,
+    "66": 3,
+    "67": 1,
+    "68": 0,
+    "69": 0,
+    "70": 0,
+    "71": 0,
+    "72": 1,
+    "73": 3,
+    "74": 0,
+    "75": 3,
+    "76": 1,
+    "77": 1,
+    "78": 0,
+    "79": 0,
+    "80": 1,
+    "81": 2,
+    "82": 1,
+    "83": 2,
+    "84": 0,
+    "85": 6,
+    "86": 0,
+    "87": 0,
+    "88": 0,
+    "89": 2,
+    "90": 0,
+    "91": 0,
+    "92": 0,
+    "93": 2,
+    "94": 0,
+    "95": 0,
+    "96": 0,
+    "97": 3,
+    "98": 0,
+    "99": 0,
+    "100": 0,
+    "101": 0,
+    "102": 0,
+    "103": 0,
+    "104": 1,
+    "105": 0,
+    "106": 0,
+    "107": 0,
+    "108": 0,
+    "109": 1,
+    "110": 0,
+    "111": 0,
+    "112": 0,
+    "113": 0,
+    "114": 0,
+    "115": 1,
+    "116": 0,
+    "117": 0,
+    "118": 0,
+    "119": 0,
+    "120": 0,
+    "121": 0,
+    "122": 0,
+    "123": 0,
+    "124": 0,
+    "125": 0,
+    "126": 0,
+    "127": 7,
+    "128": 1,
+    "129": 0,
+    "130": 0,
+    "131": 0,
+    "132": 0,
+    "133": 0,
+    "134": 0,
+    "135": 0,
+    "136": 0,
+    "137": 0,
+    "138": 0,
+    "139": 0,
+    "140": 0,
+    "141": 0,
+    "142": 0,
+    "143": 0,
+    "144": 0,
+    "145": 0,
+    "146": 0,
+    "147": 0,
+    "148": 0,
+    "149": 0,
+    "150": 0,
+    "151": 0,
+    "152": 0,
+    "153": 0,
+    "154": 0,
+    "155": 0,
+    "156": 0,
+    "157": 0,
+    "158": 0,
+    "159": 0,
+    "160": 0,
+    "161": 0,
+    "162": 0,
+    "163": 0,
+    "164": 0,
+    "165": 0,
+    "166": 0,
+    "167": 0,
+    "168": 0,
+    "169": 0,
+    "170": 0,
+    "171": 0,
+    "172": 0,
+    "173": 0,
+    "174": 0,
+    "175": 0,
+    "176": 0,
+    "177": 0,
+    "178": 0,
+    "179": 0,
+    "180": 0,
+    "181": 0,
+    "182": 0,
+    "183": 0,
+    "184": 1,
+    "185": 0,
+    "186": 0,
+    "187": 0,
+    "188": 0,
+    "189": 0,
+    "190": 0,
+    "191": 0,
+    "192": 0,
+    "193": 0,
+    "194": 0,
+    "195": 0,
+    "196": 0,
+    "197": 0,
+    "198": 0,
+    "199": 0,
+    "200": 0,
+    "201": 0,
+    "202": 0,
+    "203": 0,
+    "204": 0,
+    "205": 0,
+    "206": 0,
+    "207": 0,
+    "208": 0,
+    "209": 0,
+    "210": 0,
+    "211": 0,
+    "212": 0,
+    "213": 0,
+    "214": 0,
+    "215": 0,
+    "216": 0,
+    "217": 0,
+    "218": 0,
+    "219": 0,
+    "220": 0,
+    "221": 0,
+    "222": 0,
+    "223": 0,
+    "224": 0,
+    "225": 0,
+    "226": 0,
+    "227": 0,
+    "228": 0,
+    "229": 0,
+    "230": 0,
+    "231": 0,
+    "232": 0,
+    "233": 0,
+    "234": 0,
+    "235": 0,
+    "236": 0,
+    "237": 0,
+    "238": 0,
+    "239": 0,
+    "240": 0,
+    "241": 0,
+    "242": 0,
+    "243": 0,
+    "244": 0,
+    "245": 0,
+    "246": 0,
+    "247": 0,
+    "248": 0,
+    "249": 0,
+    "250": 0,
+    "251": 0,
+    "252": 0,
+    "253": 0,
+    "254": 0,
+    "255": 19
+  },
+  "gains": [
+    {
+      "name": "activity",
+      "id": "0027-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0028-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0029-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0030-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0031-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0032-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0033-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0034-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0035-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0036-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0037-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0039-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0040-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0041-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0042-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0043-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0044-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0045-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0046-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0047-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0048-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0049-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0050-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0051-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0052-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0053-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0054-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0055-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0056-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0057-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0058-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0059-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0060-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0061-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0062-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0088-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0089-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0090-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0091-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0092-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0093-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0094-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0095-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0096-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0097-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0098-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0099-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0100-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0101-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0102-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0103-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0104-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0105-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0106-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0107-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0108-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0109-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0110-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0111-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0112-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0113-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0114-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0115-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0116-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0117-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0118-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0119-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0120-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0121-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0122-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0123-badge",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0140-badge",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0150-badge",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0151-badge",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0152-badge",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0153-badge",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0154-badge",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "activity",
+      "id": "0215-split",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reverse",
+      "id": "0025-resume",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reverse",
+      "id": "0031-resume",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reverse",
+      "id": "0051-resume",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reverse",
+      "id": "0086-finished",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reverse",
+      "id": "0087-finished",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reverse",
+      "id": "0088-finished",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reverse",
+      "id": "0089-finished",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0027-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0028-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0029-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0031-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0032-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0033-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0034-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0035-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0036-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0037-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0039-alert",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0072-peek",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0076-peek",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0084-peek",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0085-peek",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0120-leave",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0123-leave",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0182-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0183-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0184-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0185-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0186-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0187-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0188-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0189-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0190-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0191-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0192-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0193-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0194-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0195-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0196-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0197-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0198-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0199-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0200-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0201-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0202-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0203-read",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0252-read",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0253-read",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0254-read",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0255-read",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0314-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0315-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0316-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0317-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0318-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0319-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0320-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0321-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0322-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0323-warning",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0324-mask",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0325-mask",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0326-mask",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0327-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0328-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0329-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0330-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0331-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0332-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0333-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0334-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0335-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0336-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0337-reveal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0421-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0434-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0490-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0491-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0492-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0493-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0494-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0495-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0496-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0497-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0498-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0499-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0500-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0501-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0502-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0503-done",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "lab",
+      "id": "0519-collapse",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0027-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0028-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0029-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0030-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0031-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0032-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0033-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0034-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0035-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0036-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0037-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0038-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0039-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0040-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0041-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0042-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0043-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0044-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0045-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0046-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0047-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0048-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0049-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0050-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0051-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0052-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0053-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0054-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0055-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0056-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0057-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0058-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0059-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0060-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0061-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0062-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0063-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0064-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0065-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0066-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0067-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0068-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0069-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0070-button-down",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0071-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0072-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0073-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0074-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0075-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0076-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0077-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0078-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0079-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0080-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0081-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0082-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0083-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0084-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0085-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0086-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0087-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0088-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0089-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0090-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0091-button-up",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0125-compact",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0135-compact",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0136-compact",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0137-compact",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0138-compact",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0139-compact",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0190-peek",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0193-peek",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0198-peek",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0227-press",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0235-release",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "timer",
+      "id": "0292-collapse",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "swipe",
+      "id": "0089-undo",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "swipe",
+      "id": "0145-undo",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0004-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0006-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0007-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0008-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0009-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0010-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0011-expand",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0046-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0048-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0049-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0050-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0051-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0052-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0053-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0054-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0055-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0056-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0057-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0058-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0059-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "reduced",
+      "id": "0060-summary",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0005-floating",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0014-floating",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0021-floating",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0022-floating",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0047-rim",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0048-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0074-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0080-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0081-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0082-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0083-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0086-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0087-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0090-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0091-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0092-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0094-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0096-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0097-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0098-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0099-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0101-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0102-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0105-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0106-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0108-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0109-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0110-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0111-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0116-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0117-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0118-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0119-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0120-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0121-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0122-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0123-enlarged",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0124-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0125-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0126-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0127-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0128-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0129-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0130-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0131-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0132-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0133-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0134-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0136-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0137-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0139-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0140-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0141-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0142-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0143-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0144-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0145-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0146-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0147-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0148-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0150-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0151-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0153-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0154-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0155-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0156-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0157-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0158-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0159-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0160-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0161-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0164-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0165-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0166-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0167-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0168-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0169-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0170-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0171-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0172-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0173-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0174-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0175-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0176-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0177-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0178-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0179-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0180-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0181-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0182-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0183-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0184-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0185-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0186-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0187-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0188-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0189-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0190-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0191-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0192-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0193-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0194-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0195-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0196-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0197-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0198-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "dock",
+      "id": "0199-normal",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0074-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0075-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0093-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0097-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0098-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0099-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0135-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0136-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0137-back",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0138-details",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0210-settings",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0236-settings",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0237-settings",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0238-settings",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0239-settings",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    },
+    {
+      "name": "stack",
+      "id": "0240-settings",
+      "changed": 0,
+      "absoluteError": 0,
+      "maxDelta": 0
+    }
+  ],
+  "losses": [],
+  "regressionCounts": {
+    "pixelIncreases": 18,
+    "errorIncreases": 21
+  },
+  "regressions": [
+    {
+      "name": "activity",
+      "id": "0178-badge",
+      "changed": 106,
+      "absoluteError": 108,
+      "maxDelta": 2,
+      "prior": 87,
+      "priorError": 89,
+      "variable": false
+    },
+    {
+      "name": "activity",
+      "id": "0181-badge",
+      "changed": 85,
+      "absoluteError": 107,
+      "maxDelta": 1,
+      "prior": 62,
+      "priorError": 77,
+      "variable": false
+    },
+    {
+      "name": "activity",
+      "id": "0289-same-size",
+      "changed": 41,
+      "absoluteError": 95,
+      "maxDelta": 2,
+      "prior": 37,
+      "priorError": 91,
+      "variable": false
+    },
+    {
+      "name": "activity",
+      "id": "0322-marquee",
+      "changed": 157,
+      "absoluteError": 349,
+      "maxDelta": 1,
+      "prior": 156,
+      "priorError": 349,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0152-summary",
+      "changed": 101,
+      "absoluteError": 117,
+      "maxDelta": 1,
+      "prior": 80,
+      "priorError": 92,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0154-summary",
+      "changed": 506,
+      "absoluteError": 757,
+      "maxDelta": 2,
+      "prior": 507,
+      "priorError": 751,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0156-summary",
+      "changed": 381,
+      "absoluteError": 663,
+      "maxDelta": 3,
+      "prior": 387,
+      "priorError": 659,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0157-summary",
+      "changed": 520,
+      "absoluteError": 1109,
+      "maxDelta": 4,
+      "prior": 498,
+      "priorError": 1181,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0160-summary",
+      "changed": 416,
+      "absoluteError": 1328,
+      "maxDelta": 13,
+      "prior": 397,
+      "priorError": 1285,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0163-summary",
+      "changed": 399,
+      "absoluteError": 2190,
+      "maxDelta": 50,
+      "prior": 393,
+      "priorError": 2022,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0164-summary",
+      "changed": 593,
+      "absoluteError": 5481,
+      "maxDelta": 43,
+      "prior": 641,
+      "priorError": 5449,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0167-summary",
+      "changed": 460,
+      "absoluteError": 2738,
+      "maxDelta": 50,
+      "prior": 496,
+      "priorError": 2707,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0169-summary",
+      "changed": 365,
+      "absoluteError": 4277,
+      "maxDelta": 34,
+      "prior": 431,
+      "priorError": 4215,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0170-summary",
+      "changed": 359,
+      "absoluteError": 1950,
+      "maxDelta": 41,
+      "prior": 370,
+      "priorError": 1911,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0176-summary",
+      "changed": 194,
+      "absoluteError": 758,
+      "maxDelta": 19,
+      "prior": 211,
+      "priorError": 739,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0226-read",
+      "changed": 1109,
+      "absoluteError": 2496,
+      "maxDelta": 37,
+      "prior": 1009,
+      "priorError": 5990,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0237-read",
+      "changed": 1953,
+      "absoluteError": 4055,
+      "maxDelta": 27,
+      "prior": 1804,
+      "priorError": 11554,
+      "variable": true
+    },
+    {
+      "name": "lab",
+      "id": "0247-read",
+      "changed": 694,
+      "absoluteError": 1072,
+      "maxDelta": 3,
+      "prior": 477,
+      "priorError": 5772,
+      "variable": true
+    },
+    {
+      "name": "lab",
+      "id": "0413-done",
+      "changed": 55,
+      "absoluteError": 537,
+      "maxDelta": 31,
+      "prior": 54,
+      "priorError": 536,
+      "variable": false
+    },
+    {
+      "name": "lab",
+      "id": "0416-done",
+      "changed": 45,
+      "absoluteError": 74,
+      "maxDelta": 1,
+      "prior": 14,
+      "priorError": 19,
+      "variable": false
+    },
+    {
+      "name": "timer",
+      "id": "0111-compact",
+      "changed": 494,
+      "absoluteError": 4435,
+      "maxDelta": 9,
+      "prior": 495,
+      "priorError": 4432,
+      "variable": false
+    },
+    {
+      "name": "timer",
+      "id": "0113-compact",
+      "changed": 599,
+      "absoluteError": 2010,
+      "maxDelta": 12,
+      "prior": 600,
+      "priorError": 2008,
+      "variable": false
+    },
+    {
+      "name": "swipe",
+      "id": "0141-undo",
+      "changed": 38,
+      "absoluteError": 114,
+      "maxDelta": 1,
+      "prior": 33,
+      "priorError": 99,
+      "variable": false
+    },
+    {
+      "name": "dock",
+      "id": "0053-enlarged",
+      "changed": 395,
+      "absoluteError": 2133,
+      "maxDelta": 6,
+      "prior": 394,
+      "priorError": 2111,
+      "variable": false
+    },
+    {
+      "name": "dock",
+      "id": "0056-enlarged",
+      "changed": 1528,
+      "absoluteError": 4722,
+      "maxDelta": 73,
+      "prior": 1510,
+      "priorError": 4659,
+      "variable": false
+    },
+    {
+      "name": "dock",
+      "id": "0078-enlarged",
+      "changed": 236,
+      "absoluteError": 587,
+      "maxDelta": 7,
+      "prior": 235,
+      "priorError": 626,
+      "variable": false
+    },
+    {
+      "name": "stack",
+      "id": "0149-details",
+      "changed": 2221,
+      "absoluteError": 4383,
+      "maxDelta": 6,
+      "prior": 2393,
+      "priorError": 4249,
+      "variable": false
+    },
+    {
+      "name": "stack",
+      "id": "0152-details",
+      "changed": 1037,
+      "absoluteError": 2386,
+      "maxDelta": 12,
+      "prior": 950,
+      "priorError": 2845,
+      "variable": false
+    }
+  ],
+  "mostPixels": [
+    {
+      "name": "lab",
+      "id": "0218-read",
+      "changed": 3999,
+      "absoluteError": 10553,
+      "maxDelta": 2
+    },
+    {
+      "name": "stack",
+      "id": "0142-details",
+      "changed": 3444,
+      "absoluteError": 6507,
+      "maxDelta": 4
+    },
+    {
+      "name": "lab",
+      "id": "0221-read",
+      "changed": 3189,
+      "absoluteError": 9253,
+      "maxDelta": 23
+    },
+    {
+      "name": "stack",
+      "id": "0219-settings",
+      "changed": 3103,
+      "absoluteError": 5800,
+      "maxDelta": 2
+    },
+    {
+      "name": "lab",
+      "id": "0215-read",
+      "changed": 2317,
+      "absoluteError": 7829,
+      "maxDelta": 255
+    },
+    {
+      "name": "stack",
+      "id": "0149-details",
+      "changed": 2221,
+      "absoluteError": 4383,
+      "maxDelta": 6
+    },
+    {
+      "name": "lab",
+      "id": "0212-read",
+      "changed": 2163,
+      "absoluteError": 8036,
+      "maxDelta": 24
+    },
+    {
+      "name": "stack",
+      "id": "0218-settings",
+      "changed": 2123,
+      "absoluteError": 3795,
+      "maxDelta": 1
+    },
+    {
+      "name": "lab",
+      "id": "0222-read",
+      "changed": 1964,
+      "absoluteError": 5690,
+      "maxDelta": 2
+    },
+    {
+      "name": "lab",
+      "id": "0237-read",
+      "changed": 1953,
+      "absoluteError": 4055,
+      "maxDelta": 27
+    },
+    {
+      "name": "lab",
+      "id": "0214-read",
+      "changed": 1906,
+      "absoluteError": 9156,
+      "maxDelta": 255
+    },
+    {
+      "name": "stack",
+      "id": "0212-settings",
+      "changed": 1882,
+      "absoluteError": 4097,
+      "maxDelta": 13
+    },
+    {
+      "name": "stack",
+      "id": "0014-tray",
+      "changed": 1826,
+      "absoluteError": 3222,
+      "maxDelta": 8
+    },
+    {
+      "name": "stack",
+      "id": "0222-settings",
+      "changed": 1758,
+      "absoluteError": 5244,
+      "maxDelta": 7
+    },
+    {
+      "name": "lab",
+      "id": "0234-read",
+      "changed": 1711,
+      "absoluteError": 7687,
+      "maxDelta": 8
+    }
+  ],
+  "mostError": [
+    {
+      "name": "lab",
+      "id": "0218-read",
+      "changed": 3999,
+      "absoluteError": 10553,
+      "maxDelta": 2
+    },
+    {
+      "name": "lab",
+      "id": "0221-read",
+      "changed": 3189,
+      "absoluteError": 9253,
+      "maxDelta": 23
+    },
+    {
+      "name": "lab",
+      "id": "0214-read",
+      "changed": 1906,
+      "absoluteError": 9156,
+      "maxDelta": 255
+    },
+    {
+      "name": "lab",
+      "id": "0212-read",
+      "changed": 2163,
+      "absoluteError": 8036,
+      "maxDelta": 24
+    },
+    {
+      "name": "lab",
+      "id": "0215-read",
+      "changed": 2317,
+      "absoluteError": 7829,
+      "maxDelta": 255
+    },
+    {
+      "name": "lab",
+      "id": "0234-read",
+      "changed": 1711,
+      "absoluteError": 7687,
+      "maxDelta": 8
+    },
+    {
+      "name": "lab",
+      "id": "0236-read",
+      "changed": 1467,
+      "absoluteError": 7062,
+      "maxDelta": 38
+    },
+    {
+      "name": "stack",
+      "id": "0142-details",
+      "changed": 3444,
+      "absoluteError": 6507,
+      "maxDelta": 4
+    },
+    {
+      "name": "stack",
+      "id": "0219-settings",
+      "changed": 3103,
+      "absoluteError": 5800,
+      "maxDelta": 2
+    },
+    {
+      "name": "lab",
+      "id": "0213-read",
+      "changed": 1514,
+      "absoluteError": 5797,
+      "maxDelta": 255
+    },
+    {
+      "name": "lab",
+      "id": "0230-read",
+      "changed": 1065,
+      "absoluteError": 5699,
+      "maxDelta": 8
+    },
+    {
+      "name": "lab",
+      "id": "0222-read",
+      "changed": 1964,
+      "absoluteError": 5690,
+      "maxDelta": 2
+    },
+    {
+      "name": "lab",
+      "id": "0164-summary",
+      "changed": 593,
+      "absoluteError": 5481,
+      "maxDelta": 43
+    },
+    {
+      "name": "activity",
+      "id": "0079-details",
+      "changed": 839,
+      "absoluteError": 5317,
+      "maxDelta": 55
+    },
+    {
+      "name": "stack",
+      "id": "0126-back",
+      "changed": 839,
+      "absoluteError": 5317,
+      "maxDelta": 55
+    }
+  ]
+}

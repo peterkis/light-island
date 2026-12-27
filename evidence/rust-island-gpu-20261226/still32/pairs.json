@@ -1,0 +1,672 @@
+{
+  "trials": [
+    {
+      "name": "reported rest 0",
+      "elapsedMs": 1203.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    },
+    {
+      "name": "reported rest 1",
+      "elapsedMs": 1063.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    },
+    {
+      "name": "reported rest 2",
+      "elapsedMs": 1047.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    },
+    {
+      "name": "reported rest 0",
+      "elapsedMs": 1157.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    },
+    {
+      "name": "reported rest 1",
+      "elapsedMs": 1125.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    },
+    {
+      "name": "reported rest 2",
+      "elapsedMs": 1047.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "all": {
+        "changed": 131,
+        "bounds": [
+          20,
+          8,
+          468,
+          211
+        ],
+        "peak": 7,
+        "sum": 190
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 28,
+        "bounds": [
+          20,
+          42,
+          468,
+          211
+        ],
+        "peak": 1,
+        "sum": 28
+      },
+      "first": "cpu-0",
+      "second": "cpu-1"
+    },
+    {
+      "all": {
+        "changed": 158,
+        "bounds": [
+          20,
+          8,
+          468,
+          211
+        ],
+        "peak": 7,
+        "sum": 217
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 48,
+        "bounds": [
+          20,
+          40,
+          468,
+          211
+        ],
+        "peak": 1,
+        "sum": 48
+      },
+      "first": "cpu-0",
+      "second": "cpu-2"
+    },
+    {
+      "all": {
+        "changed": 7547,
+        "bounds": [
+          20,
+          1,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 9335
+      },
+      "inside": {
+        "changed": 0,
+        "bounds": null,
+        "peak": 0,
+        "sum": 0
+      },
+      "outside": {
+        "changed": 6424,
+        "bounds": [
+          20,
+          1,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 7306
+      },
+      "first": "cpu-0",
+      "second": "gpu-0"
+    },
+    {
+      "all": {
+        "changed": 219,
+        "bounds": [
+          27,
+          15,
+          461,
+          209
+        ],
+        "peak": 7,
+        "sum": 290
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 58,
+        "bounds": [
+          27,
+          18,
+          461,
+          209
+        ],
+        "peak": 1,
+        "sum": 58
+      },
+      "first": "cpu-0",
+      "second": "gpu-1"
+    },
+    {
+      "all": {
+        "changed": 7234,
+        "bounds": [
+          20,
+          8,
+          468,
+          211
+        ],
+        "peak": 7,
+        "sum": 9049
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 6222,
+        "bounds": [
+          20,
+          40,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 7098
+      },
+      "first": "cpu-0",
+      "second": "gpu-2"
+    },
+    {
+      "all": {
+        "changed": 27,
+        "bounds": [
+          37,
+          37,
+          451,
+          208
+        ],
+        "peak": 1,
+        "sum": 27
+      },
+      "inside": {
+        "changed": 0,
+        "bounds": null,
+        "peak": 0,
+        "sum": 0
+      },
+      "outside": {
+        "changed": 20,
+        "bounds": [
+          37,
+          40,
+          451,
+          208
+        ],
+        "peak": 1,
+        "sum": 20
+      },
+      "first": "cpu-1",
+      "second": "cpu-2"
+    },
+    {
+      "all": {
+        "changed": 7550,
+        "bounds": [
+          23,
+          1,
+          465,
+          209
+        ],
+        "peak": 7,
+        "sum": 9397
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 6396,
+        "bounds": [
+          23,
+          1,
+          465,
+          209
+        ],
+        "peak": 2,
+        "sum": 7278
+      },
+      "first": "cpu-1",
+      "second": "gpu-0"
+    },
+    {
+      "all": {
+        "changed": 216,
+        "bounds": [
+          20,
+          8,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 228
+      },
+      "inside": {
+        "changed": 0,
+        "bounds": null,
+        "peak": 0,
+        "sum": 0
+      },
+      "outside": {
+        "changed": 86,
+        "bounds": [
+          20,
+          18,
+          468,
+          211
+        ],
+        "peak": 1,
+        "sum": 86
+      },
+      "first": "cpu-1",
+      "second": "gpu-1"
+    },
+    {
+      "all": {
+        "changed": 7103,
+        "bounds": [
+          23,
+          36,
+          465,
+          209
+        ],
+        "peak": 2,
+        "sum": 8859
+      },
+      "inside": {
+        "changed": 0,
+        "bounds": null,
+        "peak": 0,
+        "sum": 0
+      },
+      "outside": {
+        "changed": 6194,
+        "bounds": [
+          23,
+          40,
+          465,
+          209
+        ],
+        "peak": 2,
+        "sum": 7070
+      },
+      "first": "cpu-1",
+      "second": "gpu-2"
+    },
+    {
+      "all": {
+        "changed": 7525,
+        "bounds": [
+          23,
+          1,
+          465,
+          209
+        ],
+        "peak": 7,
+        "sum": 9370
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 6376,
+        "bounds": [
+          23,
+          1,
+          465,
+          209
+        ],
+        "peak": 2,
+        "sum": 7258
+      },
+      "first": "cpu-2",
+      "second": "gpu-0"
+    },
+    {
+      "all": {
+        "changed": 243,
+        "bounds": [
+          20,
+          8,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 255
+      },
+      "inside": {
+        "changed": 0,
+        "bounds": null,
+        "peak": 0,
+        "sum": 0
+      },
+      "outside": {
+        "changed": 106,
+        "bounds": [
+          20,
+          18,
+          468,
+          211
+        ],
+        "peak": 1,
+        "sum": 106
+      },
+      "first": "cpu-2",
+      "second": "gpu-1"
+    },
+    {
+      "all": {
+        "changed": 7076,
+        "bounds": [
+          23,
+          36,
+          465,
+          209
+        ],
+        "peak": 2,
+        "sum": 8832
+      },
+      "inside": {
+        "changed": 0,
+        "bounds": null,
+        "peak": 0,
+        "sum": 0
+      },
+      "outside": {
+        "changed": 6174,
+        "bounds": [
+          23,
+          45,
+          465,
+          209
+        ],
+        "peak": 2,
+        "sum": 7050
+      },
+      "first": "cpu-2",
+      "second": "gpu-2"
+    },
+    {
+      "all": {
+        "changed": 7764,
+        "bounds": [
+          20,
+          1,
+          468,
+          211
+        ],
+        "peak": 7,
+        "sum": 9625
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 6482,
+        "bounds": [
+          20,
+          1,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 7364
+      },
+      "first": "gpu-0",
+      "second": "gpu-1"
+    },
+    {
+      "all": {
+        "changed": 449,
+        "bounds": [
+          24,
+          1,
+          464,
+          209
+        ],
+        "peak": 7,
+        "sum": 538
+      },
+      "inside": {
+        "changed": 30,
+        "bounds": [
+          2,
+          45,
+          27,
+          91
+        ],
+        "peak": 7,
+        "sum": 48
+      },
+      "outside": {
+        "changed": 202,
+        "bounds": [
+          24,
+          1,
+          464,
+          209
+        ],
+        "peak": 2,
+        "sum": 208
+      },
+      "first": "gpu-0",
+      "second": "gpu-2"
+    },
+    {
+      "all": {
+        "changed": 7319,
+        "bounds": [
+          20,
+          8,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 9087
+      },
+      "inside": {
+        "changed": 0,
+        "bounds": null,
+        "peak": 0,
+        "sum": 0
+      },
+      "outside": {
+        "changed": 6280,
+        "bounds": [
+          20,
+          18,
+          468,
+          211
+        ],
+        "peak": 2,
+        "sum": 7156
+      },
+      "first": "gpu-1",
+      "second": "gpu-2"
+    }
+  ],
+  "status": "RED",
+  "driver": "3f59d9c523b96c038b81ac02866647a178292a96cc7cb2681ac72a33aefc0490"
+}

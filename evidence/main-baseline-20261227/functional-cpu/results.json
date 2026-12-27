@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=1600",
+        "--business-renderer=cpu"
+      ],
+      "preference": "full",
+      "pid": 14664,
+      "created": 1798334780.699668,
+      "parent": 30156,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 4135812,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=1600",
+        "--business-renderer=cpu"
+      ]
+    },
+    {
+      "name": "Chinese input, streaming, cancel and new retrieval",
+      "backend": 2,
+      "output": 89,
+      "matches": 1,
+      "cancelledAt": 10
+    },
+    {
+      "name": "focus loss masks details, only explicit input reveals within original budget"
+    },
+    {
+      "name": "catalog search, filter, keyboard, selection, independent read and duplicate wake",
+      "helper": 27840,
+      "ask": 793600,
+      "reports": 859130,
+      "starts": 1
+    },
+    {
+      "name": "warm reopen with empty question and reading sessions"
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-27T09:26:20+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-hybrid.py",
+    "--island-sha",
+    "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+    "--business-sha",
+    "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+    "--backend",
+    "cpu",
+    "--suite",
+    "functional",
+    "--output",
+    "evidence/main-baseline-20261227/functional-cpu"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "functional",
+  "businessSHA256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+  "helpers": [
+    {
+      "pid": 27840,
+      "created": 1798334781.13816,
+      "parent": 14664,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 514.875,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "5c859cd6a89b0dd6a6a2aa2bf461a84021c481def9ef5c793f8651a49f4bc73c",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+    "scripts\\hybrid-qa\\reader.py": "85156d74f80b8bb0017b9463801508abfce2d268a0ce3cbeef2006dd05b27188",
+    "scripts\\compare-island-performance.py": "59249d723d9682111e31813efbf2a37fb90afe620a959884110db273f39c6b13",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "cpu",
+  "quietWaitSeconds": 0.01,
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 7.35
+}

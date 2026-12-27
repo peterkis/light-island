@@ -1,0 +1,118 @@
+{
+  "status": "RED",
+  "port": 17325,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--renderer=cpu"
+      ],
+      "preference": "full",
+      "pid": 8476,
+      "created": 1798294464.1217387,
+      "parent": 27604,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "0cb0352e7ac5a607a07571b740f3ff8616ed2b3c6875ffb5c833285a812f91f2",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 11540,
+      "created": 1798294464.2364228,
+      "parent": 27604,
+      "hwnd": 1317044,
+      "children": [],
+      "listenerPid": 11540,
+      "beforeShutdown": [
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798294464.437821,
+          "pid": 27984,
+          "ppid": 11540
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798294464.4747744,
+          "pid": 20464,
+          "ppid": 27984
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798294464.7399132,
+          "pid": 25324,
+          "ppid": 27984
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798294464.7465444,
+          "pid": 17576,
+          "ppid": 27984
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798294464.7872856,
+          "pid": 31612,
+          "ppid": 27984
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798294464.9346948,
+          "pid": 18380,
+          "ppid": 27984
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [],
+  "time": "2026-12-26T22:14:24+0800",
+  "windows": 26300,
+  "command": [
+    "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\probes\\tether_native.py",
+    "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\drag-cpu03",
+    "--renderer",
+    "cpu"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "bounded synthetic witness",
+  "renderer": "cpu",
+  "liquid": false,
+  "driverSHA256": "6de4af3049266366344db5f5e36b85897edc99a5b9644e814ef2369338122df3",
+  "failure": "Pointer moved by user; input cancelled",
+  "remainingApps": [],
+  "remainingListeners": []
+}

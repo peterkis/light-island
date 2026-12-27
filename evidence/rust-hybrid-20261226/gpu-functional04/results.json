@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "c3a606dc1693ecf8c3adf3234dc187a9882266b6b406d0a8c603172d2dce29e2",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=1600"
+      ],
+      "preference": "full",
+      "pid": 5684,
+      "created": 1798291234.0623167,
+      "parent": 28940,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 330596,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=1600"
+      ]
+    },
+    {
+      "name": "Chinese input, streaming, cancel and new retrieval",
+      "backend": 1,
+      "output": 89,
+      "matches": 1,
+      "cancelledAt": 10
+    },
+    {
+      "name": "focus loss masks details, only explicit input reveals within original budget"
+    },
+    {
+      "name": "catalog search, filter, keyboard, selection, independent read and duplicate wake",
+      "helper": 2288,
+      "ask": 399318,
+      "reports": 5641596,
+      "starts": 1
+    },
+    {
+      "name": "warm reopen with empty question and reading sessions"
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-26T21:20:32+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-hybrid.py",
+    "--island-sha",
+    "C3A606DC1693ECF8C3ADF3234DC187A9882266B6B406D0A8C603172D2DCE29E2",
+    "--business-sha",
+    "2C1189A27FB462214EDB1E7B64E9D346B3A16D829354DFCFB57732F4F9EC12C2",
+    "--output",
+    "evidence/rust-hybrid-20261226/gpu-functional04",
+    "--backend",
+    "gpu",
+    "--suite",
+    "functional"
+  ],
+  "scriptSHA256": "0aec0891c795ac80cb78025e4b397cd417c97da0303d06463362b27a8029f025",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "functional",
+  "businessSHA256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+  "helpers": [
+    {
+      "pid": 2288,
+      "created": 1798291235.5934165,
+      "parent": 5684,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 111.547,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "e7f185c542a6b25ff170f4414c6b040af8210864ecf54686f131444d75f98df7",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+    "scripts\\hybrid-qa\\reader.py": "4e854c42070746cad574d929150273f87c0c2fcf30aa7392937990a7c502b947",
+    "scripts\\compare-island-performance.py": "59249d723d9682111e31813efbf2a37fb90afe620a959884110db273f39c6b13",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "0aec0891c795ac80cb78025e4b397cd417c97da0303d06463362b27a8029f025"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "gpu",
+  "quietWaitSeconds": 0.02,
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 12.25
+}

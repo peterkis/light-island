@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "sha256": "47b968562013adced18270c2daec8d6edd54e6c1be34d4c0528b52d1771bbc88",
+  "errors": [],
+  "external": [],
+  "phases": [
+    {
+      "track": "lab",
+      "stage": "read",
+      "label": "0203-read　·　完整动效",
+      "time": "204 / 592　3152 ms",
+      "metrics": "本帧差异 15 像素　透明度 2　RGB 13　最大通道差 2",
+      "framesLoaded": true
+    },
+    {
+      "track": "lab",
+      "stage": "burn",
+      "label": "0338-burn　·　完整动效　·　允许像素差异，按原版时间轴停留",
+      "time": "339 / 592　5248 ms",
+      "metrics": "本帧差异 30,647 像素　透明度 0　RGB 30647　最大通道差 255",
+      "framesLoaded": true
+    },
+    {
+      "track": "lab",
+      "stage": "done",
+      "label": "0408-done　·　完整动效",
+      "time": "409 / 592　6348 ms",
+      "metrics": "本帧差异 0 像素　透明度 0　RGB 0　最大通道差 0",
+      "framesLoaded": true
+    },
+    {
+      "track": "lab",
+      "stage": "collapse",
+      "label": "0516-collapse　·　完整动效",
+      "time": "517 / 592　8048 ms",
+      "metrics": "本帧差异 0 像素　透明度 0　RGB 0　最大通道差 0",
+      "framesLoaded": true
+    },
+    {
+      "track": "reduced",
+      "stage": "read",
+      "label": "0061-read　·　减弱动效",
+      "time": "62 / 113　896 ms",
+      "metrics": "本帧差异 0 像素　透明度 0　RGB 0　最大通道差 0",
+      "framesLoaded": true
+    },
+    {
+      "track": "reduced",
+      "stage": "burn",
+      "label": "0076-burn　·　减弱动效　·　允许像素差异，按原版时间轴停留",
+      "time": "77 / 113　1120 ms",
+      "metrics": "本帧差异 30,498 像素　透明度 0　RGB 30498　最大通道差 255",
+      "framesLoaded": true
+    },
+    {
+      "track": "reduced",
+      "stage": "done",
+      "label": "0081-done　·　减弱动效",
+      "time": "82 / 113　1170 ms",
+      "metrics": "本帧差异 0 像素　透明度 0　RGB 0　最大通道差 0",
+      "framesLoaded": true
+    },
+    {
+      "track": "reduced",
+      "stage": "collapse",
+      "label": "0097-collapse　·　减弱动效",
+      "time": "98 / 113　1394 ms",
+      "metrics": "本帧差异 0 像素　透明度 0　RGB 0　最大通道差 0",
+      "framesLoaded": true
+    }
+  ],
+  "total": "像素完全一致　1222 / 2279 帧",
+  "summary": "另列焚毁特效 75 帧。含特效时全量一致 1222 / 2354 帧。逐帧数据及差异图保留全部画面。"
+}

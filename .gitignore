@@ -15,7 +15,12 @@ src-tauri/target/
 .horizontal-patch-stage/
 evidence/backups/
 evidence/**/temp/
+# Windows device name. Byte-for-byte tracked copy in main-baseline-20261227.
+/evidence/rust-island-gpu-20261226/tether/com1.json
 playwright-report/
 test-results/
 
 workbench/src-tauri/target/
+
+native-island/target/
+business-host/target/

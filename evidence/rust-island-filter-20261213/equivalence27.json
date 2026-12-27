@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "scope": "Before / after Rust renderer optimization. All eight tracks, including both disposal effects. No change to the separate Chrome vs Rust verdict.",
+  "before": "run-2026-12-13T02-10-27-990Z",
+  "after": "run-2026-12-13T02-29-55-118Z",
+  "control": "0bfde3c4e24d9609785070c19843b70f2466650e4202aa117adfbfe7dfc9cb67",
+  "candidate": "b1017c0d06c71a82dd901bf3473e1d5ce6c0400476795887100803d9e65b2f8d",
+  "total": 2354,
+  "pixels": 1627084800,
+  "details": [
+    {
+      "name": "activity",
+      "frames": 529,
+      "series": "857c6bae868ab20e5c5f681b45bde82e8e5e6a701a1b556208f8bf889163b2fa",
+      "geometry": "d42c8f5dcc53df0be6fb12098fb06582a99789d0bf64499c0a0d583a13c90b18",
+      "pixels": "d8f71f8184ba48e7d4a96329c128d756a3d70af5af60416f3c3a7adcc3c64841"
+    },
+    {
+      "name": "reverse",
+      "frames": 156,
+      "series": "eb32421a2f5de299e1fec9bd332a18bbcbfce9e6444ddbb471b2665d90d308f3",
+      "geometry": "0b462a66e2e8a54ec3830f0d05e446094d353c7bf4635537bd4ab883d900fcee",
+      "pixels": "02c0290a7d8c40264d3f9f7784a97425bbbe0f57fffd31799884c3212b79f020"
+    },
+    {
+      "name": "lab",
+      "frames": 592,
+      "series": "111542674f74c30aee51d21de2797fa90e24c1504d7bdf3ce95e3995c8170faa",
+      "geometry": "8fc579d63bb3a940892c3805b6ae2afc5d1487f798b962e80154da2a10aa34e4",
+      "pixels": "8f9d1ffb5bfd5b02a471d6ecc264a75ebadde463f5ca5a1ba22be51d88458946"
+    },
+    {
+      "name": "timer",
+      "frames": 367,
+      "series": "3136fdb1b55aca672abb2920dafee62b8c92a8bfb3ac9fea217c34e6ffb246c4",
+      "geometry": "498a08be25421a51b97e18507452380e5fc2338a482413b29f863478d67aa8c6",
+      "pixels": "b25f0b07cbf8528024fbff17094a35410796161a9ababca2cbf61794eae7bfc8"
+    },
+    {
+      "name": "swipe",
+      "frames": 156,
+      "series": "5c175db72f82ea487521a339ba1469afc0e856a51802caea756b07a082ef5613",
+      "geometry": "e2ef633b8ef2e6d0303802a99db0b53fe32d9b9b48adfc149c9ed1b37092a023",
+      "pixels": "298307308ec57dc31e577e91d014d41229fbbdca9c897187ee3ef30ec8dfb643"
+    },
+    {
+      "name": "reduced",
+      "frames": 113,
+      "series": "0e1c3260818a4a2f7e7831a5861addeae5a94e095503b0d07722509a5c739b00",
+      "geometry": "26788579af34e62a433833dc2451d75ca5fe638b1f35d0357b577024060a352c",
+      "pixels": "31e248924187204495d7421da3cbacef58e7de095c19f7ff714384f377c9b2d9"
+    },
+    {
+      "name": "dock",
+      "frames": 200,
+      "series": "bdc4572478b2a66f370a991a1824e2bb275f7f10b2eb4261ff5bb70472e28726",
+      "geometry": "199f136746e7d4fa14e87c643afc825baa02f86571e64f7ac0a22498f898bf59",
+      "pixels": "e4c67fd47313a203fddd792964c97bd4bdfbbb88acbe6998ea39eb93174606b7"
+    },
+    {
+      "name": "stack",
+      "frames": 241,
+      "series": "f6f94b93fab3c2c2c15088f42810839e9a159268b10f80ead79e3b328f3ad1b9",
+      "geometry": "646c12db542f855b89c7260bb86e8faa9f12092c3a317ef3dc771aef7bccfcb7",
+      "pixels": "1b11823987d8cfe0e2eda75be8326fca3de2952a39d7fc504a67df6035ccc6af"
+    }
+  ],
+  "filterBenchmark": {
+    "scope": "CPU buffer copy and filter only. Prior development captures of synthetic layers, exactly equal premultiplied outputs checked before timing. Independent of desktop resource measurements.",
+    "harness": "b7b94780cc66b5a1a7d6c95fbcaddbf8fd03e002d0f30836fe2f492097419c73",
+    "times": "10cd51ad85809c372548665127f593742aea1efbffc64375b4b9e6ca86fb85cf",
+    "timings": [
+      {
+        "name": "small",
+        "count": 33,
+        "beforeUs": 2458.3631313131314,
+        "afterUs": 1039.9227272727271,
+        "percentReduction": 57.69857129620823
+      },
+      {
+        "name": "medium",
+        "count": 83,
+        "beforeUs": 2918.710441767069,
+        "afterUs": 1787.572891566265,
+        "percentReduction": 38.754702556790164
+      },
+      {
+        "name": "wide",
+        "count": 41,
+        "beforeUs": 10104.102439024391,
+        "afterUs": 5018.05569105691,
+        "percentReduction": 50.33645272957632
+      }
+    ]
+  }
+}

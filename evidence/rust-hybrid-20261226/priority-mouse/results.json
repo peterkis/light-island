@@ -1,0 +1,87 @@
+{
+  "status": "RED",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\priority\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-renderer=cpu",
+        "--business-idle-ms=650"
+      ],
+      "preference": "full",
+      "pid": 19524,
+      "created": 1798298448.842625,
+      "parent": 28212,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE with helper"
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 921008,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-renderer=cpu",
+        "--business-idle-ms=650"
+      ]
+    },
+    {
+      "name": "click first and second native rows"
+    }
+  ],
+  "time": "2026-12-26T23:19:51+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-hybrid-20261226/probes/compat-mouse.py",
+    "priority",
+    "priority-mouse"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "compat-mouse",
+  "businessSHA256": "08349ea643201f737f5cb00b185be8e8740ac85773c3b17ed29a828b464c24eb",
+  "helpers": [
+    {
+      "pid": 30216,
+      "created": 1798298449.0027597,
+      "parent": 19524,
+      "sha256": "08349ea643201f737f5cb00b185be8e8740ac85773c3b17ed29a828b464c24eb",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\priority\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 4.0,
+  "quietWaitSeconds": 56.07,
+  "failure": "Selection == 21",
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 64.02
+}

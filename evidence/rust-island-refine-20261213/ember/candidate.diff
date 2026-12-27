@@ -1,0 +1,13 @@
+--- a/native-island/src/content/lab.rs
++++ b/native-island/src/content/lab.rs
+@@ -444,7 +444,9 @@
+         let upper = (256 - dx) * a[i] as u32 + dx * b[i] as u32;
+         let lower = (256 - dx) * c[i] as u32 + dx * d[i] as u32;
+         let value = (256 - dy) * upper + dy * lower;
+-        ((value + 32767 + ((value >> 16) & 1)) >> 16) as u8
++        // The compositor resolves exact half-byte texture samples toward
++        // the lower byte on both passes of its 8-bit bilinear filter.
++        ((value + 32767) >> 16) as u8
+     })
+ }
+ 

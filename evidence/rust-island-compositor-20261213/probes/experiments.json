@@ -1,0 +1,529 @@
+{
+  "scope": "Engineering probes only. Selection guided by aggregate errors and geometric semantics. Production never reads reference pixels. See the adjacent release report for all frame regressions.",
+  "capture": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+  "reference": "run-2026-12-13T00-35-35-294Z",
+  "probes": [
+    {
+      "name": "badge25",
+      "sha256": "6c83140ca00b2adf5cc9414188da80dde1a8ad05bb73ab7274bf694809f72888"
+    },
+    {
+      "name": "slot25",
+      "sha256": "2167f6531df36a1b842a5d7d002c0aa5752144e079219eadfd68fb2a9c2ce114"
+    },
+    {
+      "name": "minProbe",
+      "sha256": "feb89f01ccc5f845c20924fa656bf901912c6b658c897741dcf73732661ad1a2"
+    },
+    {
+      "name": "blend25",
+      "sha256": "abc78b401c3076267676446d128761d3b8d5d7ad2c1f3d80dceec852e8b30b78"
+    },
+    {
+      "name": "blend25b",
+      "sha256": "cd9a4dab5a3e47d41849af891105ddc5276ef77cc262e66f86e21adfe3c85127"
+    },
+    {
+      "name": "textProbe",
+      "sha256": "4f74208efccc6012eed52d6ff5ccd7fd16de8c7ce0d320b8a48c34658f379847"
+    },
+    {
+      "name": "layer25",
+      "sha256": "87b6c66ccc97183fe450515a6dbe77b566235feeebef31c813e58cc982fdd927"
+    },
+    {
+      "name": "f25",
+      "sha256": "30b6b338412582201acc16e49ed6f9fc0b89a345fc2e79f40f09115be69100ac"
+    },
+    {
+      "name": "align25",
+      "sha256": "1753ce69f83a3dc3b2496a3e658e715e8f0bc45e1f730399bdf34596cdb79334"
+    },
+    {
+      "name": "detail25",
+      "sha256": "4fb8d453b845866a01d13bd9750d8b5f843cd75a975b919ef10559ec7abdaefc"
+    }
+  ],
+  "diagnostics": [
+    {
+      "name": "activity",
+      "phase": "badge",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "58e0ce8fd04a2a1c1600f091825672cfec89687294fb43c581878cd6411ed9e9",
+          "frames": 76,
+          "first": "0123-badge",
+          "last": "0198-badge",
+          "exact": 40,
+          "changed": 11649,
+          "absolute": 194055
+        },
+        {
+          "probe": "p",
+          "fileSha256": "68857d60515eca65e57cc882a545b0cd57ac5f4076d7593937c4d67c55446ebd",
+          "frames": 76,
+          "first": "0123-badge",
+          "last": "0198-badge",
+          "exact": 42,
+          "changed": 8216,
+          "absolute": 23184
+        },
+        {
+          "probe": "target",
+          "fileSha256": "f7c0bc4df3280949e80b9c95821db5751c189ce2fb5bc287e88f5cfea6bab93c",
+          "frames": 76,
+          "first": "0123-badge",
+          "last": "0198-badge",
+          "exact": 42,
+          "changed": 8216,
+          "absolute": 23184
+        },
+        {
+          "probe": "raster",
+          "fileSha256": "0ca6a9c593fac1fd6a2eb73b726d870c64472bc81d073f42c664eee7b09a5b0f",
+          "frames": 76,
+          "first": "0123-badge",
+          "last": "0198-badge",
+          "exact": 42,
+          "changed": 7817,
+          "absolute": 20430
+        }
+      ]
+    },
+    {
+      "name": "activity",
+      "phase": "split",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "58e0ce8fd04a2a1c1600f091825672cfec89687294fb43c581878cd6411ed9e9",
+          "frames": 41,
+          "first": "0199-split",
+          "last": "0239-split",
+          "exact": 27,
+          "changed": 2879,
+          "absolute": 221473
+        },
+        {
+          "probe": "p",
+          "fileSha256": "68857d60515eca65e57cc882a545b0cd57ac5f4076d7593937c4d67c55446ebd",
+          "frames": 41,
+          "first": "0199-split",
+          "last": "0239-split",
+          "exact": 28,
+          "changed": 409,
+          "absolute": 4745
+        },
+        {
+          "probe": "target",
+          "fileSha256": "f7c0bc4df3280949e80b9c95821db5751c189ce2fb5bc287e88f5cfea6bab93c",
+          "frames": 41,
+          "first": "0199-split",
+          "last": "0239-split",
+          "exact": 28,
+          "changed": 360,
+          "absolute": 2815
+        }
+      ]
+    },
+    {
+      "name": "activity",
+      "phase": "join",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "58e0ce8fd04a2a1c1600f091825672cfec89687294fb43c581878cd6411ed9e9",
+          "frames": 41,
+          "first": "0240-join",
+          "last": "0280-join",
+          "exact": 29,
+          "changed": 695,
+          "absolute": 76195
+        },
+        {
+          "probe": "p",
+          "fileSha256": "68857d60515eca65e57cc882a545b0cd57ac5f4076d7593937c4d67c55446ebd",
+          "frames": 41,
+          "first": "0240-join",
+          "last": "0280-join",
+          "exact": 29,
+          "changed": 273,
+          "absolute": 11145
+        },
+        {
+          "probe": "target",
+          "fileSha256": "f7c0bc4df3280949e80b9c95821db5751c189ce2fb5bc287e88f5cfea6bab93c",
+          "frames": 41,
+          "first": "0240-join",
+          "last": "0280-join",
+          "exact": 29,
+          "changed": 180,
+          "absolute": 5703
+        }
+      ]
+    },
+    {
+      "name": "lab",
+      "phase": "collapse",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "ea027bf55f5b6025385c787aaf475790fa70a433983521b1aa87edb913e70ad2",
+          "frames": 76,
+          "first": "0516-collapse",
+          "last": "0591-collapse",
+          "exact": 37,
+          "changed": 9794,
+          "absolute": 362204
+        },
+        {
+          "probe": "p",
+          "fileSha256": "6caf5c776a8a8b4a29f9281d25918d5f2198313ff66ae1f97f43084a53ef4818",
+          "frames": 76,
+          "first": "0516-collapse",
+          "last": "0591-collapse",
+          "exact": 47,
+          "changed": 4806,
+          "absolute": 48893
+        },
+        {
+          "probe": "target",
+          "fileSha256": "40b7316d01e85f0fb33f4cbdab3c6cad17ac0454c772057f10db8da471a772ec",
+          "frames": 76,
+          "first": "0516-collapse",
+          "last": "0591-collapse",
+          "exact": 47,
+          "changed": 4806,
+          "absolute": 48893
+        },
+        {
+          "probe": "raster",
+          "fileSha256": "fc5adcf274298922fba1f858f8f39461234550cf0ce17f44271e645409fe5515",
+          "frames": 76,
+          "first": "0516-collapse",
+          "last": "0591-collapse",
+          "exact": 47,
+          "changed": 4531,
+          "absolute": 47112
+        }
+      ]
+    },
+    {
+      "name": "lab",
+      "phase": "read",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "ea027bf55f5b6025385c787aaf475790fa70a433983521b1aa87edb913e70ad2",
+          "frames": 111,
+          "first": "0203-read",
+          "last": "0313-read",
+          "exact": 1,
+          "changed": 105612,
+          "absolute": 451696
+        },
+        {
+          "probe": "cgorig",
+          "fileSha256": "11841538acaa62f45fa914adc22ce878f7d2ed4f8d5d77bd3c6cd03d42ab1187",
+          "frames": 111,
+          "first": "0203-read",
+          "last": "0313-read",
+          "exact": 1,
+          "changed": 105971,
+          "absolute": 471821
+        },
+        {
+          "probe": "cgpre",
+          "fileSha256": "789b7d5064d4e36c28ec13617a79bc4712121d4e620e2f66a8771911a8968656",
+          "frames": 111,
+          "first": "0203-read",
+          "last": "0313-read",
+          "exact": 1,
+          "changed": 101779,
+          "absolute": 466134
+        },
+        {
+          "probe": "cgsrc",
+          "fileSha256": "d315e51e17247da66ea88c68f3c6a44ce7750255e16af53ed6f32a8e507942ea",
+          "frames": 111,
+          "first": "0203-read",
+          "last": "0313-read",
+          "exact": 1,
+          "changed": 76465,
+          "absolute": 416849
+        },
+        {
+          "probe": "cgboth",
+          "fileSha256": "60d165be41565901f8cbd0d0c50317595f470d38441eccd564a80bd9f84ee46a",
+          "frames": 111,
+          "first": "0203-read",
+          "last": "0313-read",
+          "exact": 1,
+          "changed": 72273,
+          "absolute": 411162
+        },
+        {
+          "probe": "target",
+          "fileSha256": "40b7316d01e85f0fb33f4cbdab3c6cad17ac0454c772057f10db8da471a772ec",
+          "frames": 111,
+          "first": "0203-read",
+          "last": "0313-read",
+          "exact": 55,
+          "changed": 68939,
+          "absolute": 387747
+        }
+      ]
+    },
+    {
+      "name": "lab",
+      "phase": "read",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "ea027bf55f5b6025385c787aaf475790fa70a433983521b1aa87edb913e70ad2",
+          "frames": 1,
+          "first": "0313-read",
+          "last": "0313-read",
+          "exact": 0,
+          "changed": 177,
+          "absolute": 267
+        },
+        {
+          "probe": "alphaorig",
+          "fileSha256": "d30df0c029df478399d58ecdd0d9955e47326012d09219eac3d53f0858e8dc9c",
+          "frames": 1,
+          "first": "0313-read",
+          "last": "0313-read",
+          "exact": 0,
+          "changed": 177,
+          "absolute": 267
+        },
+        {
+          "probe": "alphaboth",
+          "fileSha256": "a03c3e5290e1f4711decd4dd0ec579ef6c70007e8df7360620bba4713f0c04ac",
+          "frames": 1,
+          "first": "0313-read",
+          "last": "0313-read",
+          "exact": 0,
+          "changed": 41,
+          "absolute": 43
+        },
+        {
+          "probe": "alphafloat",
+          "fileSha256": "2967aac6f4453a65164a19e29dac124b5ccb5047ae986d618dc97cafba51f623",
+          "frames": 1,
+          "first": "0313-read",
+          "last": "0313-read",
+          "exact": 0,
+          "changed": 9,
+          "absolute": 11
+        },
+        {
+          "probe": "txprecise",
+          "fileSha256": "c09355269f74ef5fac1000c1b9e929b3980642d2b3e5ba5d739464ade0187f99",
+          "frames": 1,
+          "first": "0313-read",
+          "last": "0313-read",
+          "exact": 0,
+          "changed": 1,
+          "absolute": 3
+        },
+        {
+          "probe": "target",
+          "fileSha256": "40b7316d01e85f0fb33f4cbdab3c6cad17ac0454c772057f10db8da471a772ec",
+          "frames": 1,
+          "first": "0313-read",
+          "last": "0313-read",
+          "exact": 1,
+          "changed": 0,
+          "absolute": 0
+        }
+      ]
+    },
+    {
+      "name": "dock",
+      "phase": "enlarged",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "b3220d7a259e2b150904c1a5646eea57a89ccc66115044ddda7802210ca7513d",
+          "frames": 76,
+          "first": "0048-enlarged",
+          "last": "0123-enlarged",
+          "exact": 0,
+          "changed": 33628,
+          "absolute": 472321
+        },
+        {
+          "probe": "target",
+          "fileSha256": "d77c727be58fbc7c94fd838565f88f146f4e50b79e00ed085d24815419ea4de7",
+          "frames": 76,
+          "first": "0048-enlarged",
+          "last": "0123-enlarged",
+          "exact": 0,
+          "changed": 33623,
+          "absolute": 472303
+        },
+        {
+          "probe": "raster",
+          "fileSha256": "99eebbda647a40942fe3af722f6585c5473e44000c84dbacb12090e8f3af2dbd",
+          "frames": 76,
+          "first": "0048-enlarged",
+          "last": "0123-enlarged",
+          "exact": 0,
+          "changed": 32037,
+          "absolute": 439277
+        },
+        {
+          "probe": "alignlocal",
+          "fileSha256": "34fb85cf2d185bb808d0baf1d37f3a48326818abf9561e319290112b87e6197b",
+          "frames": 76,
+          "first": "0048-enlarged",
+          "last": "0123-enlarged",
+          "exact": 0,
+          "changed": 27179,
+          "absolute": 218760
+        },
+        {
+          "probe": "aligndevice",
+          "fileSha256": "a47f8b3279a4d8163763c77a7c00a584a9655af655adf441039ec531e0b64bc6",
+          "frames": 76,
+          "first": "0048-enlarged",
+          "last": "0123-enlarged",
+          "exact": 0,
+          "changed": 41551,
+          "absolute": 587318
+        }
+      ]
+    },
+    {
+      "name": "stack",
+      "phase": "tray",
+      "stages": [
+        {
+          "probe": "target",
+          "fileSha256": "7c69af523a123b79867aab39df469fe64d6231238051b7eb9796ea5dd1f0ff6a",
+          "frames": 61,
+          "first": "0001-tray",
+          "last": "0061-tray",
+          "exact": 35,
+          "changed": 66109,
+          "absolute": 247438
+        },
+        {
+          "probe": "scr10000",
+          "fileSha256": "ada9324f62196e24d588aaa25088c36b9c15ab65480deecd3d2eb1c0e1d5ddcc",
+          "frames": 61,
+          "first": "0001-tray",
+          "last": "0061-tray",
+          "exact": 35,
+          "changed": 58061,
+          "absolute": 185629
+        },
+        {
+          "probe": "flq4",
+          "fileSha256": "479c2c71e159cccee3a6e6389d22bb07576690493555085f6e9546dc9740feda",
+          "frames": 61,
+          "first": "0001-tray",
+          "last": "0061-tray",
+          "exact": 35,
+          "changed": 88598,
+          "absolute": 289501
+        },
+        {
+          "probe": "raster",
+          "fileSha256": "0066e0886291ab9ceab376639fefe6798dceb3efabaca00a0d39c666fde905d4",
+          "frames": 61,
+          "first": "0001-tray",
+          "last": "0061-tray",
+          "exact": 35,
+          "changed": 43540,
+          "absolute": 154739
+        }
+      ]
+    },
+    {
+      "name": "stack",
+      "phase": "details",
+      "stages": [
+        {
+          "probe": "target",
+          "fileSha256": "7c69af523a123b79867aab39df469fe64d6231238051b7eb9796ea5dd1f0ff6a",
+          "frames": 61,
+          "first": "0138-details",
+          "last": "0198-details",
+          "exact": 1,
+          "changed": 63372,
+          "absolute": 251977
+        },
+        {
+          "probe": "scr10000",
+          "fileSha256": "ada9324f62196e24d588aaa25088c36b9c15ab65480deecd3d2eb1c0e1d5ddcc",
+          "frames": 61,
+          "first": "0138-details",
+          "last": "0198-details",
+          "exact": 1,
+          "changed": 55101,
+          "absolute": 211945
+        },
+        {
+          "probe": "raster",
+          "fileSha256": "0066e0886291ab9ceab376639fefe6798dceb3efabaca00a0d39c666fde905d4",
+          "frames": 61,
+          "first": "0138-details",
+          "last": "0198-details",
+          "exact": 1,
+          "changed": 37082,
+          "absolute": 179164
+        },
+        {
+          "probe": "fd",
+          "fileSha256": "15e09697ede89bd045a36064318b1f69db4d9b45b270e7209876dd5f5d402534",
+          "frames": 61,
+          "first": "0138-details",
+          "last": "0198-details",
+          "exact": 23,
+          "changed": 36014,
+          "absolute": 157610
+        }
+      ]
+    },
+    {
+      "name": "stack",
+      "phase": "failed",
+      "stages": [
+        {
+          "probe": "v24",
+          "fileSha256": "18942fb500a15647bf8c134c922148e4900ab7a36f9108f9684aa2f7d52618f9",
+          "frames": 11,
+          "first": "0199-failed",
+          "last": "0209-failed",
+          "exact": 0,
+          "changed": 33,
+          "absolute": 561
+        },
+        {
+          "probe": "raster",
+          "fileSha256": "0066e0886291ab9ceab376639fefe6798dceb3efabaca00a0d39c666fde905d4",
+          "frames": 11,
+          "first": "0199-failed",
+          "last": "0209-failed",
+          "exact": 0,
+          "changed": 33,
+          "absolute": 561
+        },
+        {
+          "probe": "fd",
+          "fileSha256": "15e09697ede89bd045a36064318b1f69db4d9b45b270e7209876dd5f5d402534",
+          "frames": 11,
+          "first": "0199-failed",
+          "last": "0209-failed",
+          "exact": 11,
+          "changed": 0,
+          "absolute": 0
+        }
+      ]
+    }
+  ]
+}

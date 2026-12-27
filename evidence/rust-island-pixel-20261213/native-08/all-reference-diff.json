@@ -1,0 +1,88 @@
+{
+  "scope": "Native-08 RGB only. PrintWindow; no desktop, alpha, or DWM capture.",
+  "exe": "ba49ea5fdc3f25d4341b1009545bdf63e11b93e1a6e4a840a1e9554f1acc3e3c",
+  "reference": "reverse-click.png",
+  "referenceRGB": "aa4d3c58a7c76ac60b01786083518386635bf2e36e98342ed08d499eee0bd752",
+  "dimensions": [
+    488,
+    215
+  ],
+  "comparisons": [
+    {
+      "file": "click-rich.png",
+      "differentPixels": 1382,
+      "channelMax": 16,
+      "diffBounds": [
+        49,
+        0,
+        439,
+        169
+      ],
+      "absolute": 21000,
+      "rgbSha256": "53c05c4d814dc22cf524019fa685494f5a8d86cdf08b4203de6731f31606f17a"
+    },
+    {
+      "file": "full-rich.png",
+      "differentPixels": 124,
+      "channelMax": 53,
+      "diffBounds": [
+        162,
+        53,
+        179,
+        77
+      ],
+      "absolute": 6573,
+      "rgbSha256": "4227ee6deaef38efe1d26b8b83b1464a626070f9463cdec30342563c30a39987"
+    },
+    {
+      "file": "reduced-rich.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0,
+      "rgbSha256": "aa4d3c58a7c76ac60b01786083518386635bf2e36e98342ed08d499eee0bd752"
+    },
+    {
+      "file": "reverse-hover-after.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0,
+      "rgbSha256": "aa4d3c58a7c76ac60b01786083518386635bf2e36e98342ed08d499eee0bd752"
+    },
+    {
+      "file": "reverse-keyboard-after.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0,
+      "rgbSha256": "aa4d3c58a7c76ac60b01786083518386635bf2e36e98342ed08d499eee0bd752"
+    },
+    {
+      "file": "reverse-hover-before.png",
+      "differentPixels": 8619,
+      "channelMax": 255,
+      "diffBounds": [
+        80,
+        16,
+        410,
+        150
+      ],
+      "absolute": 2531115,
+      "rgbSha256": "02711f02c14aac7ce3238c3ec6349451e31c730af63ece9524899dece0884087"
+    },
+    {
+      "file": "reverse-keyboard-before.png",
+      "differentPixels": 8619,
+      "channelMax": 255,
+      "diffBounds": [
+        80,
+        16,
+        410,
+        150
+      ],
+      "absolute": 2531115,
+      "rgbSha256": "02711f02c14aac7ce3238c3ec6349451e31c730af63ece9524899dece0884087"
+    }
+  ]
+}

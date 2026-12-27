@@ -1,0 +1,209 @@
+{
+  "metric": "Sum of absolute RGBA byte differences. Compare all pixels, no tolerance.",
+  "candidate": "snaptext",
+  "images": 592,
+  "binarySHA256": "8918ee01764cd683710d8b7a181bdde19d13a6cf6f340040bd3ef6ede03868d3",
+  "sourceSHA256": "b2200bc0872d713e90de66378ef271daadadee25143bd0024183bea0c60d82dc",
+  "timelineSHA256": "b2b1b371867ad14025df42613e5b95dd6a274d0c9189af2096118d6bbc1e19b2",
+  "originalSamplesSHA256": "b5ed8f2330826d50dbb08a48a71c746dc92b778c680895fa67778c794c103003",
+  "stages": {
+    "all": {
+      "frames": 592,
+      "before": 41120878,
+      "after": 12594965,
+      "exact": 28,
+      "worst": [
+        "0218-read",
+        699348,
+        576055
+      ]
+    },
+    "alert": {
+      "frames": 141,
+      "before": 6819870,
+      "after": 1154386,
+      "exact": 0,
+      "worst": [
+        "0004-alert",
+        848552,
+        134933
+      ]
+    },
+    "summary": {
+      "frames": 61,
+      "before": 2564922,
+      "after": 746685,
+      "exact": 1,
+      "worst": [
+        "0164-summary",
+        249787,
+        53105
+      ]
+    },
+    "read-enter": {
+      "frames": 27,
+      "before": 9714528,
+      "after": 5448160,
+      "exact": 0,
+      "worst": [
+        "0218-read",
+        699348,
+        576055
+      ]
+    },
+    "row-fade": {
+      "frames": 26,
+      "before": 19239284,
+      "after": 2832618,
+      "exact": 0,
+      "worst": [
+        "0233-read",
+        716451,
+        241871
+      ]
+    },
+    "read-still": {
+      "frames": 58,
+      "before": 543464,
+      "after": 542652,
+      "exact": 0,
+      "worst": [
+        "0262-read",
+        10767,
+        10753
+      ]
+    },
+    "mask": {
+      "frames": 3,
+      "before": 42315,
+      "after": 42315,
+      "exact": 0,
+      "worst": [
+        "0324-mask",
+        14105,
+        14105
+      ]
+    },
+    "reveal": {
+      "frames": 11,
+      "before": 85096,
+      "after": 84942,
+      "exact": 0,
+      "worst": [
+        "0327-reveal",
+        7736,
+        7722
+      ]
+    },
+    "burn": {
+      "frames": 70,
+      "before": 1046085,
+      "after": 962666,
+      "exact": 4,
+      "worst": [
+        "0373-burn",
+        26621,
+        25760
+      ]
+    },
+    "done-exit": {
+      "frames": 70,
+      "before": 41235,
+      "after": 19937,
+      "exact": 19,
+      "worst": [
+        "0412-done",
+        14200,
+        9254
+      ]
+    },
+    "done-enter": {
+      "frames": 38,
+      "before": 302086,
+      "after": 49913,
+      "exact": 2,
+      "worst": [
+        "0482-done",
+        6804,
+        6774
+      ]
+    },
+    "collapse": {
+      "frames": 76,
+      "before": 630042,
+      "after": 618880,
+      "exact": 1,
+      "worst": [
+        "0536-collapse",
+        61658,
+        61708
+      ]
+    }
+  },
+  "samples": {
+    "0165-summary": {
+      "before": 407284,
+      "after": 35755
+    },
+    "0224-read": {
+      "before": 1262279,
+      "after": 222308
+    },
+    "0245-read": {
+      "before": 849052,
+      "after": 88428
+    },
+    "0252-read": {
+      "before": 638186,
+      "after": 17656
+    },
+    "0253-read": {
+      "before": 553462,
+      "after": 14504
+    },
+    "0257-read": {
+      "before": 8673,
+      "after": 8659
+    },
+    "0313-read": {
+      "before": 9275,
+      "after": 9261
+    },
+    "0326-mask": {
+      "before": 14105,
+      "after": 14105
+    },
+    "0391-burn": {
+      "before": 20155,
+      "after": 20149
+    },
+    "0407-burn": {
+      "before": 0,
+      "after": 0
+    },
+    "0410-done": {
+      "before": 1600,
+      "after": 614
+    },
+    "0491-done": {
+      "before": 149751,
+      "after": 637
+    },
+    "0495-done": {
+      "before": 2258,
+      "after": 505
+    },
+    "0505-done": {
+      "before": 5389,
+      "after": 904
+    },
+    "0515-done": {
+      "before": 5389,
+      "after": 904
+    },
+    "0518-collapse": {
+      "before": 11022,
+      "after": 12712
+    }
+  }
+}

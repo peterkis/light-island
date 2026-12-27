@@ -1,0 +1,1109 @@
+{
+  "date": "2026-12-13",
+  "status": "PARTIAL",
+  "commit": "685f09aa1b38f182c466334b336433b8598eb067",
+  "branch": "codex/rust-island",
+  "tree": "D:\\worktrees\\7568\\island-protype",
+  "workingTree": "uncommitted",
+  "signed": false,
+  "environment": {
+    "windows": 26300,
+    "physical": [
+      1920,
+      1080
+    ],
+    "dpi": 96,
+    "refreshHz": 60,
+    "node": "v24.18.0",
+    "rust": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+    "chrome": "158.0.8127.109"
+  },
+  "sourceFiles": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "ceebc7cf97316bf0fdd729289ee48b383eb50d868ab6999b0ea631e11f138ee3",
+      "bytes": 1295
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5917beed2b62bc3016a0a057b4d4bfb4cae80fb8857a2907e2c25060da5b9d32",
+      "bytes": 353
+    },
+    {
+      "path": "README.md",
+      "sha256": "02b9675b57ac29a5330e00b58e853a9d88035fcb5eb854812a834557701c6fd7",
+      "bytes": 12140
+    },
+    {
+      "path": "docs/RUST-ISLAND.md",
+      "sha256": "04ec2453f13f5da50994bd2136b2952b0dc7f01855b5ada35766f3b131246c36",
+      "bytes": 14509
+    },
+    {
+      "path": "docs/agents/architecture.md",
+      "sha256": "924905defd8becff748a8a2ce6565687f9d3af3a0101337b595387f45aec0057",
+      "bytes": 4801
+    },
+    {
+      "path": "docs/agents/ui-native.md",
+      "sha256": "ba14123fbc64a98d819ae0f31c4db0f53a59788b1b8a9904e1e0df95876f4bb6",
+      "bytes": 5781
+    },
+    {
+      "path": "docs/agents/validation.md",
+      "sha256": "6aa739df6d99f2f9a9939bc7f3e7190a6a311619802f589579325ba9398d9b53",
+      "bytes": 5801
+    },
+    {
+      "path": "native-island/Cargo.lock",
+      "sha256": "d970d1b7ce706978da6c9f472fdfd1c809c4e013b7659dbb1aa1d7295947b0dc",
+      "bytes": 27331
+    },
+    {
+      "path": "native-island/Cargo.toml",
+      "sha256": "c63db544d622ff339465daaca654e6a4cf17cf64a687256968884ec2d5d27fce",
+      "bytes": 1193
+    },
+    {
+      "path": "native-island/LUCIDE-LICENSE",
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+      "bytes": 880
+    },
+    {
+      "path": "native-island/assets/countdown-ring-36.png",
+      "sha256": "286f458885e7731945465497fb5461101289d3b4a464e03606a788f3718fc2f5",
+      "bytes": 1127
+    },
+    {
+      "path": "native-island/assets/lucide.json",
+      "sha256": "abf7923859040ff235dc229c20e37a35c5744fc6cf7040114126e6753935a313",
+      "bytes": 18760
+    },
+    {
+      "path": "native-island/assets/lucide.png",
+      "sha256": "9ca76284e47bf9af039b58ebd25bc22597f76e87b4b0706bce54f8cd038c10dd",
+      "bytes": 195948
+    },
+    {
+      "path": "native-island/assets/source-marks.json",
+      "sha256": "0af9ef326a0df7f94bbd8899673fe02bc49e6890f1a7d23f0112ef81c0b81774",
+      "bytes": 7704
+    },
+    {
+      "path": "native-island/assets/source-marks.png",
+      "sha256": "e5fce6e01c2ed416e12d7b0093cf9436addb48affeb3073dfc8bda3f7082c734",
+      "bytes": 140320
+    },
+    {
+      "path": "native-island/assets/timer-ring-24.png",
+      "sha256": "037480893f2cb0fd437315a96f6028cdbf279026595317f40cb25ad8886abae8",
+      "bytes": 961
+    },
+    {
+      "path": "native-island/assets/timer-ring-52.png",
+      "sha256": "e4650ff76831bd6bbbf36f232625205448d76f3f834295a48d773d09dbff8ec3",
+      "bytes": 2244
+    },
+    {
+      "path": "native-island/build.rs",
+      "sha256": "db799f6366e93a464103ff11db8e0ea37928ba576630d191d28fd72450fa9a5c",
+      "bytes": 192
+    },
+    {
+      "path": "native-island/icon.rc",
+      "sha256": "ae029128d2801e29dba532f658d897c293233c1aebf0786c00747368797683aa",
+      "bytes": 38
+    },
+    {
+      "path": "native-island/src/blur.rs",
+      "sha256": "b11569afe43913ec837c467afca71f55b045f88e59ec2a3c5785edea1df309c8",
+      "bytes": 12042
+    },
+    {
+      "path": "native-island/src/content.rs",
+      "sha256": "defe890cf45cd2c214d8174e4b0211ea9534ae4a903ae4810fe4c347b22a46f2",
+      "bytes": 19185
+    },
+    {
+      "path": "native-island/src/content/feedback.rs",
+      "sha256": "0aee4d47ef56ec42fa0e29baf12818f67c15cf6e10ee77a2edff01d0872ff167",
+      "bytes": 19881
+    },
+    {
+      "path": "native-island/src/content/island.rs",
+      "sha256": "278692b2266cd0814899d436d16e13ed7a7dd07888b418b10b5b01ea6ac0111d",
+      "bytes": 13563
+    },
+    {
+      "path": "native-island/src/content/lab.rs",
+      "sha256": "8d1171ea5c80e3f6b90b25b8fd5be2f9628ebf1acd77002c765e7309b21fbe1a",
+      "bytes": 37657
+    },
+    {
+      "path": "native-island/src/content/panels.rs",
+      "sha256": "f134f1986800c2d417d62aca63f6d592e2d932e20112471ddb4fe2f7e24140fb",
+      "bytes": 14595
+    },
+    {
+      "path": "native-island/src/content/source.rs",
+      "sha256": "cdbb8f256e80c02c6a72e7b3894d81b4253a24ff4bc39f1d718aaf595cda05c8",
+      "bytes": 5346
+    },
+    {
+      "path": "native-island/src/draw.rs",
+      "sha256": "a20a82ad11d1d212cc2ba71e01bea5c311aeb28e31d9ddf420ac46be8d7d21ad",
+      "bytes": 51344
+    },
+    {
+      "path": "native-island/src/icon_atlas.rs",
+      "sha256": "1fd02d6309039b5bd982567ecee716ac7141bb456e6f39a2d3c6783bebba503a",
+      "bytes": 5935
+    },
+    {
+      "path": "native-island/src/icons.json",
+      "sha256": "5484185fdbd8340d86d42ff2b8673001925f1f410a374d7ab7044e800bf96677",
+      "bytes": 4450
+    },
+    {
+      "path": "native-island/src/input.rs",
+      "sha256": "12518520b9c38e0fa22fa861d390a5946b2b7be4a9cd416f23e566e9c4962ce2",
+      "bytes": 15143
+    },
+    {
+      "path": "native-island/src/main.rs",
+      "sha256": "0d02e4fd2243a71bca0ddf7511a078b7742da6e1418a1c9a0b4126f829ea3f7f",
+      "bytes": 11454
+    },
+    {
+      "path": "native-island/src/motion.rs",
+      "sha256": "a7bbb50e40e8de3d4e1fc6961191ea4c4d3370eed1495a5eca197aa545484a1d",
+      "bytes": 19056
+    },
+    {
+      "path": "native-island/src/motion/easing.rs",
+      "sha256": "75d5c31c568b8469e1f05f5e3798095531db2bd89b4e6f9b41a65942b658b719",
+      "bytes": 3701
+    },
+    {
+      "path": "native-island/src/motion/geometry.rs",
+      "sha256": "3e32f3bb19df913db86d121b2830637c3c5a3d858079eeb0fdefd25872f8a53e",
+      "bytes": 10589
+    },
+    {
+      "path": "native-island/src/motion/tests.rs",
+      "sha256": "bfaa4162df766d371c1789d045a0ddb9dfdaddbae1dbe8af56afe1c675e35846",
+      "bytes": 11609
+    },
+    {
+      "path": "native-island/src/network.rs",
+      "sha256": "e41fec3ee3ea8baf71de7320964a921acbc06ff230c6834cacdf501ae6262f3f",
+      "bytes": 14769
+    },
+    {
+      "path": "native-island/src/network/tests.rs",
+      "sha256": "f446cb5552e6565bd9dee310a04900722a6a36c6cd9738caf1aae74d1448d1c7",
+      "bytes": 9109
+    },
+    {
+      "path": "native-island/src/parity.rs",
+      "sha256": "dc8d0cd2b6ac0a264c9aa6685ab18bdd736bd9c1766c3c764cdbaf6b766465a3",
+      "bytes": 3683
+    },
+    {
+      "path": "native-island/src/reader_window.rs",
+      "sha256": "2de24a9cb5d9ab2d198d2275b12b8b6b960bf4a85773a69a17e9cffc80b0874c",
+      "bytes": 15817
+    },
+    {
+      "path": "native-island/src/scene.rs",
+      "sha256": "8f26cc304d7310cad0c0f2512dac00752f0e391d04705eedd002cabec39e650c",
+      "bytes": 17288
+    },
+    {
+      "path": "native-island/src/silhouette.rs",
+      "sha256": "323086d419bee33b0fdd8337c069e32e944e4af1854c95a302f958b3d5dd3d39",
+      "bytes": 39196
+    },
+    {
+      "path": "native-island/src/state.rs",
+      "sha256": "e6c9892a876b33447c351b0c8553a0985c437631f835b694787eb123bbc5bfba",
+      "bytes": 21391
+    },
+    {
+      "path": "native-island/src/state/contract.rs",
+      "sha256": "ea342dde66113d71bdce21c03c028173dd62218469ab12e03db69c8b8c20aaf5",
+      "bytes": 7164
+    },
+    {
+      "path": "native-island/src/state/events.rs",
+      "sha256": "2356e07f0cc8754c259ddb3a1a9103a9452012add24e5b3f9e68e7861605a6f7",
+      "bytes": 12103
+    },
+    {
+      "path": "native-island/src/state/fixture.rs",
+      "sha256": "29eec081a40669b95fc4a94285d6ec822869dd0106f2b1c890e74569abeb8992",
+      "bytes": 4249
+    },
+    {
+      "path": "native-island/src/state/reader.rs",
+      "sha256": "b01ac997d3c4d968e5bbbd4c11b87d424db989485c0c9a354e5e84913ab8b837",
+      "bytes": 17507
+    },
+    {
+      "path": "native-island/src/state/tests.rs",
+      "sha256": "abb6d3668a7076d69acb6dad02198ad4efeaf5a5c2b5eae5b66b6b2dd4c2be5b",
+      "bytes": 13241
+    },
+    {
+      "path": "native-island/src/strokes.rs",
+      "sha256": "17edaf071eef93ad196ccc777898dee11ab53bf08a1f69553cad945ab4194a2a",
+      "bytes": 24160
+    },
+    {
+      "path": "native-island/src/strokes/arc_length.rs",
+      "sha256": "0075f5fc56fd662d6514bf18d08e8d39063ff720663d231fe8ee78b7d7217bfc",
+      "bytes": 4197
+    },
+    {
+      "path": "native-island/src/typeface.rs",
+      "sha256": "02610132589008882dad9c04fad13b74d416d2d52b41884af354124d54f916c7",
+      "bytes": 12601
+    },
+    {
+      "path": "native-island/src/typeface/glyphs.rs",
+      "sha256": "c4a93c28cf51056631a8c5bfa1def1042264752512465bdba5c76a1081910633",
+      "bytes": 8721
+    },
+    {
+      "path": "native-island/src/window.rs",
+      "sha256": "cc88c58c46e7af5c5f1411dcba8855fa9b0dafeec127fd707c0115e2a7dfb842",
+      "bytes": 19180
+    },
+    {
+      "path": "native-island/src/window/desktop.rs",
+      "sha256": "c5ca1e7d53e44f8b969d8e3c3ef16a734156e1454181aebcb2dc80955cf2786f",
+      "bytes": 10058
+    },
+    {
+      "path": "native-island/src/window/surface.rs",
+      "sha256": "87de19162be292a86128188d9fbb6502e3287575f9eb78e93e1d263abcb78915",
+      "bytes": 19532
+    },
+    {
+      "path": "package.json",
+      "sha256": "c81ef9d6b95a096a912e4309d609e7d16ef8047b162a0f0e6b9e44f47b4c841f",
+      "bytes": 2740
+    },
+    {
+      "path": "scripts/README.md",
+      "sha256": "a2ebb21ffa4e0ed873209b67d44661544a5717c86078e79d95c2d909fe7d1afb",
+      "bytes": 2712
+    },
+    {
+      "path": "scripts/compare-island-performance.py",
+      "sha256": "dc62d8ac0f226f3a4f2133aca2b7ed337ef14f532aecfee3a981b2aa39f29bf3",
+      "bytes": 22241
+    },
+    {
+      "path": "scripts/desktop-app.mjs",
+      "sha256": "b77ebb8af3771c25f350f986d257c2d76f58bb5307e641cf3bbe767198ff28e5",
+      "bytes": 1435
+    },
+    {
+      "path": "scripts/generate-native-icons.mjs",
+      "sha256": "9cbcfc43f59088e5a553487afb34797e6a209c56d67fbe13b10295c35c698078",
+      "bytes": 7106
+    },
+    {
+      "path": "scripts/qa-native-rust.py",
+      "sha256": "86ca83afc083fff26b0dd94e4901060913d5d6f93778d911bbad51775a8b29a8",
+      "bytes": 43012
+    },
+    {
+      "path": "scripts/rust-parity.mjs",
+      "sha256": "d8db6a37adb87c43a17a1b607d6ab4db4f4ab857cb09df14fc1fec06ada57a7e",
+      "bytes": 1674
+    },
+    {
+      "path": "scripts/rust-parity/capture.mjs",
+      "sha256": "6fa144c9a2303b0a72bb0c858dc32a3902d1089fb02f2ab68377b6efbc7314f4",
+      "bytes": 6799
+    },
+    {
+      "path": "scripts/rust-parity/compare.mjs",
+      "sha256": "32bcdcbca96115f185f4cc041dc78530f9ba0f2f18fa7d2c58cc58b9ed0f5dc5",
+      "bytes": 9373
+    },
+    {
+      "path": "scripts/rust-parity/compare.test.mjs",
+      "sha256": "dff7209ee03b2b108c0a36d1d5083621cfec40e5e506ff705ca9dc69bc5979b0",
+      "bytes": 729
+    },
+    {
+      "path": "scripts/rust-parity/index.html",
+      "sha256": "0d9479555eed8bd30613042c78159369fc5058138a46c45b70b5f238e1bfdd3f",
+      "bytes": 193
+    },
+    {
+      "path": "scripts/rust-parity/page.mjs",
+      "sha256": "374b52baf80f15105d1326443980b71719c41ec6a997192f5c781b07048d7492",
+      "bytes": 7151
+    },
+    {
+      "path": "scripts/rust-parity/portable.mjs",
+      "sha256": "64ea869e878bf4c5042309a7db24c20aca87729edc1baede59982771271964e1",
+      "bytes": 1966
+    },
+    {
+      "path": "scripts/rust-parity/review.mjs",
+      "sha256": "fc08c0de4a82e954e40838f47307e9de7b96e5fc6d071f28d81b00d320b9cf72",
+      "bytes": 5657
+    },
+    {
+      "path": "scripts/rust-parity/scope.mjs",
+      "sha256": "84b3f3e297ff474de74031a86f2c1e6f62774c8da09e79b31a5db813089b6577",
+      "bytes": 2404
+    },
+    {
+      "path": "scripts/rust-parity/scope.test.mjs",
+      "sha256": "59ca9805684e33a6caab67be0336c0cab0e97807f5a2df5a535eb6a684afcf5b",
+      "bytes": 1921
+    },
+    {
+      "path": "scripts/rust-parity/tracks.mjs",
+      "sha256": "c3f2f847f971fd2b82aa90a09d31e2fe0af1ae70056f32fe7a648948f1de1b2f",
+      "bytes": 4439
+    },
+    {
+      "path": "scripts/rust-parity/verify-portable.mjs",
+      "sha256": "9a19e6fef169b1bcbfd013b14c8ca295637c02b7dc2c39a153a4a6974afea411",
+      "bytes": 3096
+    },
+    {
+      "path": "scripts/rust-parity/viewer.html",
+      "sha256": "f863cd0d821d5eb04167c8ab21368d2d6ab12c45f5cf65c0acd04ea69da1a75b",
+      "bytes": 7962
+    },
+    {
+      "path": "scripts/rust-parity/viewer.mjs",
+      "sha256": "84ece50cce293cd907ab3ada3fe63c3851b4c415f080e6d173879ef7e4f1ff90",
+      "bytes": 1747
+    },
+    {
+      "path": "scripts/rust-performance-reference.rs",
+      "sha256": "3088875cf05b9aaeace766e91ad679609f61ca4f29b7a0286f5dd9ba3ea35cf9",
+      "bytes": 3942
+    },
+    {
+      "path": "scripts/start-prototype.ps1",
+      "sha256": "b7096715a140cd35a4b01e48889138104493a1ffe79f396f5c8734fb54cbb94c",
+      "bytes": 1275
+    },
+    {
+      "path": "src-tauri/icons/32x32.png",
+      "sha256": "41e0dc59c15ea95ee21c70b728d717aaa3f429a073b523bb805ae8794f5c99db",
+      "bytes": 1451
+    },
+    {
+      "path": "src-tauri/icons/icon.ico",
+      "sha256": "6efbbb09fc854cc835c7bb7f3d946fbf0f162158ad5979350cfb1be0eb3637da",
+      "bytes": 15496
+    },
+    {
+      "path": "src-tauri/src/clinical_region.rs",
+      "sha256": "4ee424d035fe5f72f509d60b850e793d944cdcd3cdd2be6586ca18bd6f41e457",
+      "bytes": 5185
+    },
+    {
+      "path": "src-tauri/src/platform_motion.rs",
+      "sha256": "fd0bb85ef83364de896a2667e163e0ad797ff6d68c096be6071b0a5a1f4ebfe0",
+      "bytes": 1520
+    },
+    {
+      "path": "src-tauri/src/shadow_raster.rs",
+      "sha256": "84f8f21ddfdcf35dea6f8fb7e2423bc1a545f6184c3fc40ae0bea8786a079f58",
+      "bytes": 6967
+    },
+    {
+      "path": "tests/motion-interruption-cleanup.spec.ts",
+      "sha256": "0613877f9ed0ac93a52ce4b065f5d7a1ed1a8f90236014c1c6d9fec7d026d3ad",
+      "bytes": 3346
+    },
+    {
+      "path": "tests/native-reader-failure.spec.ts",
+      "sha256": "07a8e5a71c78c031ec80f420217a8fccce4d1762a7edc20855a0c78334cead9a",
+      "bytes": 5299
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "e45579440f3e701803d87b3c54e62b18b9fd7d8de839c35607956e30f77b8d83",
+      "bytes": 980
+    },
+    {
+      "path": "workbench/src-tauri/src/lib.rs",
+      "sha256": "c1e00be6e78b11404d0dd026d2b52d1f8df0a9641c1af69375ca7bc8766cd663",
+      "bytes": 6959
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "dist/samewave-island-v24/samewave-island.exe",
+      "sha256": "824350563a651b1828e29c0338350ccd19dfde886b2a394027e68a28ed6894c5",
+      "bytes": 2215424
+    },
+    {
+      "path": "dist/samewave-island-v24-windows-x64.zip",
+      "sha256": "f7d76012ccd80f5c99c8b5fbf0c3d81381d46e4cc14b04b87facfa45f44af189",
+      "bytes": 1249627
+    },
+    {
+      "path": "dist/samewave-island-comparison-v24.html",
+      "sha256": "6060b37d02981ae56aa3e1128b3b31f023b56e549aaee9dddba975503f1a2ab5",
+      "bytes": 124500957
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/performance/analyze.mjs",
+      "sha256": "8708361b48a5215a0aa2217410160ebd23aed2aad48d37947d8768e4fa13787b",
+      "bytes": 7914
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/performance/dashboard.html",
+      "sha256": "f601b41711ea12730cfc5ebc040a6f84ad73e66a03e0e38ab66c41f7c28ebf3c",
+      "bytes": 9987
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/performance/paired-04/results.json",
+      "sha256": "df631cccfd0ebf1bdd9a0f12fabd64dab3d653c4e556c3628a3db79977a8766f",
+      "bytes": 1328665
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/performance/paired-04/summary.json",
+      "sha256": "c5f7fc0f8998d6d648a62f860242104e2c54f51570a9c742d0240801bb070ff8",
+      "bytes": 80688
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/performance/paired-04/comparison.html",
+      "sha256": "037a1d00b9431818181bc08a5276450bcf4c886c02fa60e942269cdc88d0dfe5",
+      "bytes": 46655
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/progression24.json",
+      "sha256": "fd78abbe5c31a7f6f286505e8482d966dcde973193934947ea5efddd284cd99a",
+      "bytes": 36235
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/clearing-regression.json",
+      "sha256": "daf2f6500dd137d5adfdc0dedf508393a444b822afaed492e497950b83aedfe1",
+      "bytes": 2110
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/accuracy.mjs",
+      "sha256": "edbc8a66c1953ce139619ed856979a4fc4e535cb56e0b8c3f5eba67842a0274e",
+      "bytes": 4677
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-accuracy.json",
+      "sha256": "1cc9d811f3de2e3462e450887c898a6a2eab57d31824fcac272cf39d24dd955b",
+      "bytes": 15462
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/repeat.mjs",
+      "sha256": "6bf2850ef04e32eec82421172f4a76cc90abbe62839a118c0958455952046c18",
+      "bytes": 4843
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/repeat/summary.json",
+      "sha256": "50f27561f3e66bb7a0c6d806d8ad28be1388b202c58bdce51686b4ea90e49295",
+      "bytes": 70184
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/replica/summary.json",
+      "sha256": "14f7cb36c0f4006444909904e211c90e270e216b9c846956eb8859e7b109d8d9",
+      "bytes": 91280
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/replica/README.md",
+      "sha256": "9912057ec2b1d7b79daea932a97a285b897136543060020cb92c9f29573d34bf",
+      "bytes": 2262
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/e2e23/playwright-results.json",
+      "sha256": "a0d20197a90dfbfeef3aeedef2889885f72f72b32b0144c7be9707f7b2e68031",
+      "bytes": 4434
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/viewer-scope24.json",
+      "sha256": "b3dd88e02501952b56b9f2666b44a13a1d4d6f619bf8b59df08c9e233a18ab6f",
+      "bytes": 2534
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/check-scope-viewer.mjs",
+      "sha256": "18ce85ca3e5b3539d0a5b90bd861092e40ef388dc28de177655c8c20d8b8fd90",
+      "bytes": 2200
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-scope.json",
+      "sha256": "482b8a5fe1c6e71f65bd61a7ad0cc83d00ee1fb65a11d1738444ef7ee446375c",
+      "bytes": 4988
+    },
+    {
+      "path": "dist/samewave-island-motion-v24.mp4",
+      "sha256": "30ecd74719ab6eb7cab21115dd5aa37ec7fadaf7c10bcd5448297d85d20d94a4",
+      "bytes": 1929196
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/movie24/movie.json",
+      "sha256": "48f7754f1599bac1e3bdda60e8fa3ee12403bb653a1a913de01246839fa4123f",
+      "bytes": 8402
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/movie24/compose.py",
+      "sha256": "22893d8c221e9a370dc311f14dc6ebeba3a65b6a61f4eb1176c7fa001d6acd9b",
+      "bytes": 13500
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/temp/qa24.exe",
+      "sha256": "c06b7ee78eb8f1cafb7046d86d5892144f065506f5ba71cf644a6185309db17f",
+      "bytes": 2312704
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/capture.json",
+      "sha256": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+      "bytes": 18440
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z.json",
+      "sha256": "f35112ba6bf7a431c3ac023f482b59534b656bff52fed5400d38bd0d75b58fd3",
+      "bytes": 34325
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-exact.json",
+      "sha256": "ed1fb647cdd1906fc47ca3295c86afc82ace27b75e90087e0961b25c8fa4a390",
+      "bytes": 1610
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-histogram.json",
+      "sha256": "9b4ea0cfe43dbef4d36d34dbad6ae6fd72c59cd908e67ee0ab12176e353e5eea",
+      "bytes": 101367
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-motion.json",
+      "sha256": "945017682f1728d97750370350593654ceab578efe3a5c498ddcfa5389f37108",
+      "bytes": 3626
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-roll.json",
+      "sha256": "5cd12b7c06c81bbf452826118e715a33db49bc660394afce7602e88f4a20a878",
+      "bytes": 17858
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-viewer.json",
+      "sha256": "9bc8901ba44682f6c17f51f0a34564bdc1f88caafb9d3104837fb0b2616e0edd",
+      "bytes": 1555
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/parity/run-2026-12-13T00-35-35-294Z-comparison.png",
+      "sha256": "39621ab7848a52828dfdfca0402cb02bb5ee1d784fe0753fdd90064a221917bc",
+      "bytes": 69611
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/portable24-strict.json",
+      "sha256": "a9da81ce1c31fb8902485d38c6bdf010fbcac110aab6fb1c2f6e5717278b12d2",
+      "bytes": 1390
+    },
+    {
+      "path": "evidence/rust-island-pixel-20261213/histogram.mjs",
+      "sha256": "5e67c5f73b904816f0b22618ea5580d96d69e5ba6ab93a012c4c424f440020ab",
+      "bytes": 6579
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/standalone.py",
+      "sha256": "6a590694bc7efa4cef6f714607dda917a43b688e6598db9a3505d1c8acf6f9b2",
+      "bytes": 8724
+    }
+  ],
+  "scoped": {
+    "status": "RED",
+    "required": {
+      "frames": 2279,
+      "exact": 1096,
+      "visible": 119468307,
+      "changed": 566387,
+      "alpha": 9282,
+      "rgb": 561297,
+      "absoluteError": 3602145,
+      "maxDelta": 255
+    },
+    "accepted": {
+      "frames": 75,
+      "exact": 0,
+      "visible": 17386530,
+      "changed": 5205842,
+      "alpha": 797,
+      "rgb": 5205842,
+      "absoluteError": 714579822,
+      "maxDelta": 255
+    },
+    "exceptions": [
+      {
+        "name": "lab",
+        "step": "burn",
+        "frames": 70,
+        "last": "0407-burn"
+      },
+      {
+        "name": "reduced",
+        "step": "burn",
+        "frames": 5,
+        "last": "0080-burn"
+      }
+    ],
+    "vsVersion22": {
+      "previous": {
+        "frames": 2279,
+        "exact": 1094,
+        "visible": 119468307,
+        "changed": 836860,
+        "alpha": 9281,
+        "rgb": 831777,
+        "absoluteError": 6526250,
+        "maxDelta": 255
+      },
+      "exactGains": 2,
+      "exactLosses": 0,
+      "pixelIncreases": 26,
+      "errorIncreases": 22
+    },
+    "deltaOne": 449410,
+    "stable": {
+      "frames": 2121,
+      "exact": 1049,
+      "visible": 108623485,
+      "changed": 490741,
+      "absoluteError": 3180838,
+      "alpha": 8888,
+      "rgb": 486039
+    },
+    "variable": {
+      "frames": 158,
+      "exact": 47,
+      "visible": 10844822,
+      "changed": 75646,
+      "absoluteError": 421307,
+      "alpha": 394,
+      "rgb": 75258
+    }
+  },
+  "preview": {
+    "frames": "2194",
+    "seconds": "36.566667",
+    "fps": "60/1",
+    "lossy": true
+  },
+  "archive": {
+    "contents": [
+      "samewave-island.exe",
+      "LUCIDE-LICENSE.txt",
+      "使用说明.txt"
+    ],
+    "memberHashesCompared": true
+  },
+  "checks": [
+    {
+      "command": "npm run check",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/temp/npm-check24.log",
+      "sha256": "f3f238e5a316e2d47286ab9d912ea24d36239cd136cda1de9ddaafb108aa7f83",
+      "bytes": 5994
+    },
+    {
+      "command": "npm run test:e2e -- tests/motion-interruption-cleanup.spec.ts tests/native-reader-failure.spec.ts",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/temp/e2e23.log",
+      "sha256": "3c15e63f8d1cf4ebbb44794b726215edd74435cdabfecf5e9212c4fd43233298",
+      "bytes": 1227,
+      "previous": "v23, unchanged browser component"
+    },
+    {
+      "command": "uv run --offline scripts/compare-island-performance.py --reference \"evidence/rust-island-alignment-20261213/performance/temp/original/samewave-island.exe\" --candidate dist/samewave-island-v24/samewave-island.exe --candidate-sha 824350563A651B1828E29C0338350CCD19DFDE886B2A394027E68A28ED6894C5 --output evidence/rust-island-raster-20261213/performance/paired-04",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/performance/paired-04/results.json",
+      "sha256": "df631cccfd0ebf1bdd9a0f12fabd64dab3d653c4e556c3628a3db79977a8766f",
+      "bytes": 1328665
+    },
+    {
+      "command": "cargo test --manifest-path native-island/Cargo.toml --release --all-features --locked",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/temp/test24.log",
+      "sha256": "15a2b58c595867891a81bcc3f77293885f3a2d868a162d1c8b1f878f469b0c55",
+      "bytes": 11253
+    },
+    {
+      "command": "cargo clippy --manifest-path native-island/Cargo.toml --all-features --all-targets --locked -- -D warnings -D clippy::perf",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/temp/clippy24.log",
+      "sha256": "0375fd6ccb04182f11bac1d6f084cd7656ffd20ef5565bca9ba9cf101a6e42ff",
+      "bytes": 147
+    },
+    {
+      "command": "npm run desktop:build:island",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/temp/release24.log",
+      "sha256": "175f2b03e21369dd9c899365409e3b2a3f0d331a6e5d0a326ddccbf66270ea47",
+      "bytes": 255
+    },
+    {
+      "command": "cargo build --locked --release --features qa --manifest-path native-island/Cargo.toml",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/temp/qa24.log",
+      "sha256": "48979e290f12621ba1071988a5f2fe08823a7d9ad76cc77cb06f55ec497eb215",
+      "bytes": 150
+    },
+    {
+      "command": "node scripts/rust-parity.mjs compare evidence/rust-island-raster-20261213/parity/ evidence/rust-island-raster-20261213/temp/qa24.exe",
+      "exit": 1,
+      "path": "evidence/rust-island-raster-20261213/temp/pixels24.log",
+      "sha256": "85ef13424538e388883e7ea1847e9bf8d2e0551798b3379db77e2a9baefa43b2",
+      "bytes": 2348
+    },
+    {
+      "command": "node --test scripts/rust-parity/compare.test.mjs scripts/rust-parity/scope.test.mjs",
+      "exit": 0,
+      "path": "evidence/rust-island-raster-20261213/temp/compare24.log",
+      "sha256": "142fef82e32bcd1d3e962559fad954353b47cda778043d0e2848fd283917be5a",
+      "bytes": 444
+    },
+    {
+      "command": "node scripts/rust-parity.mjs scope evidence/rust-island-raster-20261213/parity/ run-2026-12-13T00-35-35-294Z",
+      "exit": 1,
+      "path": "evidence/rust-island-raster-20261213/temp/scope24.log",
+      "sha256": "7efc36f0a2d35b10c9562cdd170ca0104af1862ad53f84209ff760a2b92839f0",
+      "bytes": 416
+    },
+    {
+      "command": "cargo fmt --check --manifest-path native-island/Cargo.toml",
+      "exit": 0
+    },
+    {
+      "command": "node scripts/rust-parity/verify-portable.mjs dist/samewave-island-comparison-v24.html evidence/rust-island-raster-20261213/portable24-strict.json",
+      "exit": 0
+    },
+    {
+      "command": "node evidence/rust-island-pixel-20261213/histogram.mjs evidence/rust-island-raster-20261213/parity/ run-2026-12-13T00-35-35-294Z",
+      "exit": 0
+    },
+    {
+      "command": "uv run --offline scripts/qa-native-rust.py --output evidence/rust-island-raster-20261213/native-04 --owned-hwnd --port 17323",
+      "exit": 0
+    },
+    {
+      "command": "uv run --offline evidence/rust-island-raster-20261213/standalone.py 04 824350563a651b1828e29c0338350ccd19dfde886b2a394027e68a28ed6894c5 --foreground-launcher",
+      "exit": 0
+    },
+    {
+      "command": "node evidence/rust-island-raster-20261213/accuracy.mjs run-2026-12-13T00-35-35-294Z",
+      "exit": 0
+    },
+    {
+      "command": "node evidence/rust-island-raster-20261213/check-scope-viewer.mjs dist/samewave-island-comparison-v24.html evidence/rust-island-raster-20261213/viewer-scope24.json",
+      "exit": 0
+    }
+  ],
+  "retries": [
+    {
+      "path": "evidence/rust-island-raster-20261213/native-01/results.json",
+      "sha256": "9e5a2f52fab4a2eb11595f53b740b81c187981f1b91e04b9de2e2781a9b4e576",
+      "bytes": 13860,
+      "status": "PASS",
+      "error": null,
+      "build": "947c4de21b559832f27e8287145f748d9a141f4c54426f2f557cb62d72253fc0",
+      "checks": 20
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/native-02/results.json",
+      "sha256": "53d50c8e2761a1fd2d94fcf9edf06c4ef0daf9116610826b28851ec0448dc23a",
+      "bytes": 14199,
+      "status": "PASS",
+      "error": null,
+      "build": "db1a30409a9c7f78e529f1bf259003200118898073de44b0ef250a4a1477eab7",
+      "checks": 20
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/native-03/results.json",
+      "sha256": "4d11ea24257ad5c245a1d99b18736d7d6a19b8fe3142bab1bc2cd8623ea7a00e",
+      "bytes": 14209,
+      "status": "PASS",
+      "error": null,
+      "build": "b530aa24e7c6a511b26605e5cba7ab751bbef5bcada9493c109696c376993eb4",
+      "checks": 20
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/native-04/results.json",
+      "sha256": "866b5f25f40e25b4dc9dc9adfef202a0377de6be591f664b6c7882a561746c50",
+      "bytes": 14167,
+      "status": "PASS",
+      "error": null,
+      "build": "824350563a651b1828e29c0338350ccd19dfde886b2a394027e68a28ed6894c5",
+      "checks": 20
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/standalone-01/results.json",
+      "sha256": "57800c6377df617f8c196c052135faccdf22aae965e613ed98e5b48dd42f02d1",
+      "bytes": 939,
+      "status": "PASS",
+      "error": null,
+      "build": "947c4de21b559832f27e8287145f748d9a141f4c54426f2f557cb62d72253fc0"
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/standalone-02/results.json",
+      "sha256": "f04c08a7ed88ddf2c39b828a3ef4d1a55d45c7180508e98deee720e3f4c1f1de",
+      "bytes": 937,
+      "status": "PASS",
+      "error": null,
+      "build": "db1a30409a9c7f78e529f1bf259003200118898073de44b0ef250a4a1477eab7"
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/standalone-03/results.json",
+      "sha256": "380541f489811bec33bd85f0f5bd2effa3555cb0ca5c1767c60272f93c555947",
+      "bytes": 938,
+      "status": "PASS",
+      "error": null,
+      "build": "b530aa24e7c6a511b26605e5cba7ab751bbef5bcada9493c109696c376993eb4"
+    },
+    {
+      "path": "evidence/rust-island-raster-20261213/standalone-04/results.json",
+      "sha256": "bd649273a162293b858c62f6bf2023a48ea0662d43f26ae254bd8f94e6b019ee",
+      "bytes": 940,
+      "status": "PASS",
+      "error": null,
+      "build": "824350563a651b1828e29c0338350ccd19dfde886b2a394027e68a28ed6894c5"
+    }
+  ],
+  "previousChecks": [
+    {
+      "command": "npm run check",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/check-final.log",
+      "sha256": "1c6bcefb1ab31419b21eade47fddc71e84eff7f7dc1b0b150973bdd87b9b78eb"
+    },
+    {
+      "command": "npm run test:e2e",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/e2e5.log",
+      "sha256": "36ba42388f0f0445aebc42a30de49fdc76594114bac9b4b59f26056d35e6347d"
+    },
+    {
+      "command": "cargo test --lib --locked --manifest-path src-tauri/Cargo.toml",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/original-test.log",
+      "sha256": "1a1b594f131e93f0d133386011ea4a62b9708718b60c76b7f772b987f4ca5848"
+    },
+    {
+      "command": "cargo clippy --locked --all-features --all-targets --manifest-path src-tauri/Cargo.toml -- -D warnings -D clippy::perf",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/original-clippy.log",
+      "sha256": "3a595b919f90b2ce3ac6b188e3ed3581759f6227c4f72e8bb6bbe3bcacbf69c0"
+    },
+    {
+      "command": "cargo test --lib --locked --manifest-path workbench/src-tauri/Cargo.toml",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/workbench-test.log",
+      "sha256": "fc19c01f6b1fb27ffee4c07ad6cbbbb121540cfa367f826092302b8762c9a78f"
+    },
+    {
+      "command": "cargo clippy --locked --all-features --all-targets --manifest-path workbench/src-tauri/Cargo.toml -- -D warnings -D clippy::perf",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/workbench-clippy.log",
+      "sha256": "ecb7f3122ee25c1a240a241e10308f62ed8154eef76ad29e6b8cb54996e84ed0"
+    }
+  ],
+  "reference": {
+    "scope": "Original ClinicalIsland in offline Chrome, synthetic inputs, fixed virtual time. Rust scene rendered by the independent QA binary with the same presentation code as the desktop. Shadow HWND excluded.",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "scale": 1,
+    "prior": {
+      "frames": 2354,
+      "exact": 168,
+      "changed": 8873785,
+      "alpha": 25336,
+      "rgb": 8859830,
+      "visible": 136858146,
+      "maxDelta": 255,
+      "absoluteError": 656227268,
+      "sizeMismatches": 0,
+      "maxWidthError": 0,
+      "maxHeightError": 0,
+      "motionMismatches": {}
+    },
+    "priorRun": "run-2026-12-12T17-45-22-858Z",
+    "latestRun": "run-2026-12-13T00-35-35-294Z",
+    "baseline": "The reference is the unchanged initial capture. Only pixels in lab/burn and reduced/burn are waived. Browser repeats are diagnostic."
+  },
+  "motion": {
+    "frames": 2354,
+    "mismatched": 0,
+    "fields": [
+      "width",
+      "height",
+      "velocityX",
+      "velocityY",
+      "x",
+      "top",
+      "opacity",
+      "scale",
+      "y",
+      "blur",
+      "hostOpacity",
+      "satelliteProgress",
+      "neck",
+      "surface",
+      "settled",
+      "reduced"
+    ],
+    "precision": "Numeric properties compared to 4 decimal places, x and top within 0.00005 DIP due to DOMRect float32. Other properties exact."
+  },
+  "pixelStatus": "RED",
+  "rgba": {
+    "frames": 2354,
+    "exact": 1096,
+    "changed": 5772229,
+    "alpha": 10079,
+    "rgb": 5767139,
+    "visible": 136854837,
+    "maxDelta": 255,
+    "absoluteError": 718181967,
+    "sizeMismatches": 0,
+    "maxWidthError": 0,
+    "maxHeightError": 0,
+    "motionMismatches": {}
+  },
+  "tracks": [
+    {
+      "name": "activity",
+      "frames": 529,
+      "changed": 70487,
+      "visible": 9771146,
+      "exact": 303,
+      "alpha": 827,
+      "absoluteError": 830495
+    },
+    {
+      "name": "reverse",
+      "frames": 156,
+      "changed": 2523,
+      "visible": 8672892,
+      "exact": 126,
+      "alpha": 129,
+      "absoluteError": 30169
+    },
+    {
+      "name": "lab",
+      "frames": 592,
+      "changed": 5223358,
+      "visible": 58634828,
+      "exact": 203,
+      "alpha": 4586,
+      "absoluteError": 684618290
+    },
+    {
+      "name": "timer",
+      "frames": 367,
+      "changed": 35337,
+      "visible": 8812143,
+      "exact": 232,
+      "alpha": 186,
+      "absoluteError": 257738
+    },
+    {
+      "name": "swipe",
+      "frames": 156,
+      "changed": 21000,
+      "visible": 3086578,
+      "exact": 66,
+      "alpha": 784,
+      "absoluteError": 141302
+    },
+    {
+      "name": "reduced",
+      "frames": 113,
+      "changed": 154741,
+      "visible": 7181630,
+      "exact": 73,
+      "alpha": 0,
+      "absoluteError": 30999369
+    },
+    {
+      "name": "dock",
+      "frames": 200,
+      "changed": 35729,
+      "visible": 18579675,
+      "exact": 38,
+      "alpha": 2780,
+      "absoluteError": 479099
+    },
+    {
+      "name": "stack",
+      "frames": 241,
+      "changed": 229054,
+      "visible": 22115945,
+      "exact": 55,
+      "alpha": 787,
+      "absoluteError": 825505
+    }
+  ],
+  "distribution": {
+    "singleStep": 491455,
+    "alphaExactFrames": 1855,
+    "transparent": 1,
+    "blackOnly": 352,
+    "visibleColor": 743,
+    "distinctExactPngs": 485,
+    "worst": {
+      "name": "lab",
+      "id": "0399-burn",
+      "changed": 166474
+    }
+  },
+  "reducedBurn": {
+    "included": true,
+    "frames": 5,
+    "changed": 152575,
+    "absoluteError": 30996195
+  },
+  "timerRoll": {
+    "frames": 16,
+    "absoluteError": 0,
+    "region": [
+      [
+        282,
+        45,
+        366,
+        85
+      ]
+    ]
+  },
+  "native": {
+    "checks": 20,
+    "capture": "PrintWindow + GetWindowRgn",
+    "desktopPixels": "NOT_RUN; PrintWindow loses alpha",
+    "standalone": "PASS",
+    "standaloneModules": 52,
+    "workbenchIncluded": false
+  },
+  "notRun": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources",
+    "desktop RGB",
+    "desktop hover and edge pixels",
+    "displayed transition widths",
+    "Windows 10",
+    "remote CI",
+    "installation or signing"
+  ]
+}

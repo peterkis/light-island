@@ -1,0 +1,6065 @@
+{
+  "driver": "59249d723d9682111e31813efbf2a37fb90afe620a959884110db273f39c6b13",
+  "wrapper": "43648367c2dcb6716b6da3f5eb63ae8949d77f7c4e32af19fc9cbaf9616b7fdc",
+  "rule": "First attempt with unchanged Windows last-input marker and cursor at each scheduled position. Any numerical or setup failure without input aborts. No changes to acceptance checks. Any failed cleanup aborts.",
+  "accepted": [
+    "original",
+    "cpu",
+    "hybrid",
+    "gpu",
+    "cpu",
+    "gpu",
+    "original",
+    "hybrid",
+    "gpu",
+    "hybrid",
+    "cpu",
+    "original",
+    "hybrid",
+    "original",
+    "gpu",
+    "cpu"
+  ],
+  "attempts": [
+    {
+      "slot": 1,
+      "index": 1,
+      "mode": "original",
+      "directory": "01-original-attempt-01",
+      "started": "2026-12-26T22:22:27+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:23:11+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 2,
+      "index": 2,
+      "mode": "cpu",
+      "directory": "02-cpu-attempt-02",
+      "started": "2026-12-26T22:23:12+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:23:50+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 3,
+      "index": 3,
+      "mode": "hybrid",
+      "directory": "03-hybrid-attempt-03",
+      "started": "2026-12-26T22:23:51+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:24:30+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 4,
+      "index": 4,
+      "mode": "gpu",
+      "directory": "04-gpu-attempt-04",
+      "started": "2026-12-26T22:24:31+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:25:10+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 5,
+      "index": 5,
+      "mode": "cpu",
+      "directory": "05-cpu-attempt-05",
+      "started": "2026-12-26T22:25:11+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:25:52+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 6,
+      "index": 6,
+      "mode": "gpu",
+      "directory": "06-gpu-attempt-06",
+      "started": "2026-12-26T22:25:53+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:26:32+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 7,
+      "index": 7,
+      "mode": "original",
+      "directory": "07-original-attempt-07",
+      "started": "2026-12-26T22:26:33+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:27:18+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 8,
+      "index": 8,
+      "mode": "hybrid",
+      "directory": "08-hybrid-attempt-08",
+      "started": "2026-12-26T22:27:18+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:27:58+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 9,
+      "index": 9,
+      "mode": "gpu",
+      "directory": "09-gpu-attempt-09",
+      "started": "2026-12-26T22:27:59+0800",
+      "waitForQuiet": false,
+      "decision": "excluded-input",
+      "ended": "2026-12-26T22:28:37+0800",
+      "inputChanged": true,
+      "pointerChanged": true,
+      "privateDesktop": false,
+      "original": {
+        "index": 9,
+        "client": "gpu",
+        "gpuCounters": true,
+        "observerSHA256": "4b7240ed9f5571947d1323be08018390934d12eadf3df6cf7680b27e9ad9c884",
+        "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\previous\\dist\\desktop\\samewave-island.exe",
+        "sha256": "19056d2a049a3c65c8424ec4e6d9ba3e3e8f883cd897c6435ce9eb5c1380293f",
+        "flag": "--qa-native",
+        "started": "2026-12-26T22:27:59+0800",
+        "cursorBefore": [
+          608,
+          715
+        ],
+        "status": "PASS",
+        "flags": [
+          "--qa-native",
+          "--renderer=gpu"
+        ],
+        "pid": 32316,
+        "parent": 28680,
+        "created": 1798295279.403884,
+        "firstRegionMs": 183.534,
+        "hwnd": 1248568,
+        "canvas": [
+          608,
+          0,
+          1312,
+          622
+        ],
+        "dpi": 96,
+        "renderer": 1,
+        "motion": {
+          "mode": "full",
+          "preference": "full",
+          "online": "online",
+          "surface": "idle",
+          "diagnostics": {
+            "Motion": 1,
+            "Online": 1
+          }
+        },
+        "initialProcesses": {
+          "32316:1798295279.403884": {
+            "pid": 32316,
+            "ppid": 28680,
+            "name": "samewave-island.exe",
+            "created": 1798295279.403884,
+            "cpu": 0.203125,
+            "ws": 59998208,
+            "private": 58273792
+          }
+        },
+        "phases": {
+          "idle": {
+            "seconds": 6.0,
+            "samples": [
+              {
+                "ms": 8.181,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 258.931,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 507.73,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 759.153,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1008.081,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1265.395,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1515.775,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1765.775,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2013.575,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2260.544,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 59998208,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2511.024,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60002304,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2758.903,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60002304,
+                    "private": 58273792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3008.952,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60035072,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3260.193,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60035072,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3510.422,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3759.263,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4008.884,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4257.09,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4507.391,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4757.331,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5007.923,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5258.651,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5509.438,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5758.851,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 6008.052,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              }
+            ],
+            "churn": false,
+            "maxProcesses": 1,
+            "metrics": {
+              "tree": {
+                "cpuSeconds": 0.0,
+                "cpuOneCorePct": 0.0,
+                "cpuMachinePct": 0.0,
+                "privateMiB": {
+                  "n": 25,
+                  "mean": 55.59,
+                  "median": 55.605,
+                  "p95": 55.605,
+                  "min": 55.574,
+                  "max": 55.605
+                },
+                "workingSetMiB": {
+                  "n": 25,
+                  "mean": 57.239,
+                  "median": 57.254,
+                  "p95": 57.258,
+                  "min": 57.219,
+                  "max": 57.258
+                }
+              },
+              "host": {
+                "cpuSeconds": 0.0,
+                "cpuOneCorePct": 0.0,
+                "cpuMachinePct": 0.0,
+                "privateMiB": {
+                  "n": 25,
+                  "mean": 55.59,
+                  "median": 55.605,
+                  "p95": 55.605,
+                  "min": 55.574,
+                  "max": 55.605
+                },
+                "workingSetMiB": {
+                  "n": 25,
+                  "mean": 57.239,
+                  "median": 57.254,
+                  "p95": 57.258,
+                  "min": 57.219,
+                  "max": 57.258
+                }
+              },
+              "webview": {
+                "cpuSeconds": 0.0,
+                "cpuOneCorePct": 0.0,
+                "cpuMachinePct": 0.0,
+                "privateMiB": {
+                  "n": 25,
+                  "mean": 0.0,
+                  "median": 0.0,
+                  "p95": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "workingSetMiB": {
+                  "n": 25,
+                  "mean": 0.0,
+                  "median": 0.0,
+                  "p95": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              }
+            },
+            "gpu": {
+              "busiestEnginePct": 0.0,
+              "samplesWithEngines": 24,
+              "samplesWithMemory": 24,
+              "committedMiB": {
+                "n": 24,
+                "mean": 22.836,
+                "median": 22.836,
+                "p95": 22.836,
+                "min": 22.836,
+                "max": 22.836
+              },
+              "dedicatedMiB": {
+                "n": 24,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "sharedMiB": {
+                "n": 24,
+                "mean": 20.699,
+                "median": 20.699,
+                "p95": 20.699,
+                "min": 20.699,
+                "max": 20.699
+              }
+            }
+          },
+          "openClose": {
+            "seconds": 8.101,
+            "samples": [
+              {
+                "ms": 6.959,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.203125,
+                    "ws": 60039168,
+                    "private": 58306560
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 20.69921875,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 22.8359375,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 262.845,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.34375,
+                    "ws": 74932224,
+                    "private": 71077888
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3828125,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.55078125,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 5.212961857665355,
+                  "engineTotalsPct": {
+                    "3D": 5.212961857665355,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 515.056,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.59375,
+                    "ws": 75579392,
+                    "private": 70422528
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3984375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.56640625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 5.308786504790712,
+                  "engineTotalsPct": {
+                    "3D": 5.308786504790712,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 761.932,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.734375,
+                    "ws": 75591680,
+                    "private": 70430720
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3984375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.56640625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.0776990890652964,
+                  "engineTotalsPct": {
+                    "3D": 3.0776990890652964,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1021.693,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.828125,
+                    "ws": 76296192,
+                    "private": 71139328
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3984375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.56640625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.892568979249472,
+                  "engineTotalsPct": {
+                    "3D": 2.892568979249472,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1269.148,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 0.875,
+                    "ws": 75911168,
+                    "private": 70434816
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3984375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.56640625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 1.6622896302459216,
+                  "engineTotalsPct": {
+                    "3D": 1.6622896302459216,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1514.182,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.015625,
+                    "ws": 76185600,
+                    "private": 72187904
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3984375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.56640625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 4.284746884908251,
+                  "engineTotalsPct": {
+                    "3D": 4.284746884908251,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1761.047,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.1875,
+                    "ws": 76013568,
+                    "private": 72179712
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3984375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.56640625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.5832217845337366,
+                  "engineTotalsPct": {
+                    "3D": 2.5832217845337366,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2008.815,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.234375,
+                    "ws": 75915264,
+                    "private": 70426624
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.3984375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.56640625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.6434084328573775,
+                  "engineTotalsPct": {
+                    "3D": 2.6434084328573775,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2259.856,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.25,
+                    "ws": 76455936,
+                    "private": 71000064
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.40625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.57421875,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.970762829315355,
+                  "engineTotalsPct": {
+                    "3D": 2.970762829315355,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2519.418,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.265625,
+                    "ws": 76521472,
+                    "private": 71020544
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.40625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.57421875,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.3095587974520564,
+                  "engineTotalsPct": {
+                    "3D": 3.3095587974520564,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2762.393,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.296875,
+                    "ws": 76791808,
+                    "private": 72900608
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.40625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 28.57421875,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 1.3340856496485967,
+                  "engineTotalsPct": {
+                    "3D": 1.3340856496485967,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3012.909,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.53125,
+                    "ws": 77438976,
+                    "private": 73916416
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.015625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 5.2397248113095,
+                  "engineTotalsPct": {
+                    "3D": 5.2397248113095,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3262.581,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.765625,
+                    "ws": 76664832,
+                    "private": 71565312
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.558547824441116,
+                  "engineTotalsPct": {
+                    "3D": 3.558547824441116,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3510.384,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.875,
+                    "ws": 76587008,
+                    "private": 71479296
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.823502638954727,
+                  "engineTotalsPct": {
+                    "3D": 2.823502638954727,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3758.319,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.921875,
+                    "ws": 75988992,
+                    "private": 70344704
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.8754024597580656,
+                  "engineTotalsPct": {
+                    "3D": 2.8754024597580656,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4007.565,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 1.9375,
+                    "ws": 75988992,
+                    "private": 70344704
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 1.3343297444825142,
+                  "engineTotalsPct": {
+                    "3D": 1.3343297444825142,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4257.482,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.03125,
+                    "ws": 76214272,
+                    "private": 72097792
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 4.216289851672116,
+                  "engineTotalsPct": {
+                    "3D": 4.216289851672116,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4514.666,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.125,
+                    "ws": 75984896,
+                    "private": 70340608
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.6608144101267905,
+                  "engineTotalsPct": {
+                    "3D": 2.6608144101267905,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4758.828,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.15625,
+                    "ws": 75984896,
+                    "private": 70340608
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.5767368312159173,
+                  "engineTotalsPct": {
+                    "3D": 2.5767368312159173,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5013.164,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.1875,
+                    "ws": 76632064,
+                    "private": 71012352
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.84765625,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0390625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.388443846455514,
+                  "engineTotalsPct": {
+                    "3D": 3.388443846455514,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5256.789,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.21875,
+                    "ws": 76652544,
+                    "private": 71012352
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.45662872013715,
+                  "engineTotalsPct": {
+                    "3D": 3.45662872013715,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5508.335,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.21875,
+                    "ws": 76652544,
+                    "private": 71012352
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.9985988965069286,
+                  "engineTotalsPct": {
+                    "3D": 0.9985988965069286,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5757.376,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.375,
+                    "ws": 76042240,
+                    "private": 70393856
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 5.704253523805473,
+                  "engineTotalsPct": {
+                    "3D": 5.704253523805473,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 6009.653,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.484375,
+                    "ws": 76668928,
+                    "private": 71593984
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.13384490711585,
+                  "engineTotalsPct": {
+                    "3D": 3.13384490711585,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 6258.252,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.5625,
+                    "ws": 76042240,
+                    "private": 70393856
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.8841640388225374,
+                  "engineTotalsPct": {
+                    "3D": 2.8841640388225374,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 6507.73,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.609375,
+                    "ws": 75694080,
+                    "private": 69947392
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.18108130144991,
+                  "engineTotalsPct": {
+                    "3D": 3.18108130144991,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 6759.585,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.609375,
+                    "ws": 75694080,
+                    "private": 69947392
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.41178561570250394,
+                  "engineTotalsPct": {
+                    "3D": 0.41178561570250394,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 7007.385,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.734375,
+                    "ws": 75689984,
+                    "private": 69943296
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 3.9604336674461553,
+                  "engineTotalsPct": {
+                    "3D": 3.9604336674461553,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 7258.147,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.8125,
+                    "ws": 75689984,
+                    "private": 69943296
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.230232356614575,
+                  "engineTotalsPct": {
+                    "3D": 2.230232356614575,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 7507.666,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.859375,
+                    "ws": 75689984,
+                    "private": 69943296
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.6998482807492308,
+                  "engineTotalsPct": {
+                    "3D": 2.6998482807492308,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 7757.337,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.875,
+                    "ws": 76283904,
+                    "private": 70545408
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.8911338561743984,
+                  "engineTotalsPct": {
+                    "3D": 2.8911338561743984,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 8006.905,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.875,
+                    "ws": 76304384,
+                    "private": 70565888
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.235252241505368,
+                  "engineTotalsPct": {
+                    "3D": 2.235252241505368,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 8108.006,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 2.875,
+                    "ws": 76304384,
+                    "private": 70565888
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 28.87109375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.0625,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              }
+            ],
+            "churn": false,
+            "maxProcesses": 1,
+            "metrics": {
+              "tree": {
+                "cpuSeconds": 2.671875,
+                "cpuOneCorePct": 32.9818,
+                "cpuMachinePct": 2.0614,
+                "privateMiB": {
+                  "n": 34,
+                  "mean": 67.284,
+                  "median": 67.287,
+                  "p95": 69.523,
+                  "min": 55.605,
+                  "max": 70.492
+                },
+                "workingSetMiB": {
+                  "n": 34,
+                  "mean": 72.174,
+                  "median": 72.52,
+                  "p95": 73.234,
+                  "min": 57.258,
+                  "max": 73.852
+                }
+              },
+              "host": {
+                "cpuSeconds": 2.671875,
+                "cpuOneCorePct": 32.9818,
+                "cpuMachinePct": 2.0614,
+                "privateMiB": {
+                  "n": 34,
+                  "mean": 67.284,
+                  "median": 67.287,
+                  "p95": 69.523,
+                  "min": 55.605,
+                  "max": 70.492
+                },
+                "workingSetMiB": {
+                  "n": 34,
+                  "mean": 72.174,
+                  "median": 72.52,
+                  "p95": 73.234,
+                  "min": 57.258,
+                  "max": 73.852
+                }
+              },
+              "webview": {
+                "cpuSeconds": 0.0,
+                "cpuOneCorePct": 0.0,
+                "cpuMachinePct": 0.0,
+                "privateMiB": {
+                  "n": 34,
+                  "mean": 0.0,
+                  "median": 0.0,
+                  "p95": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "workingSetMiB": {
+                  "n": 34,
+                  "mean": 0.0,
+                  "median": 0.0,
+                  "p95": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              }
+            },
+            "gpu": {
+              "busiestEnginePct": 3.018745164094563,
+              "samplesWithEngines": 33,
+              "samplesWithMemory": 33,
+              "committedMiB": {
+                "n": 33,
+                "mean": 28.89,
+                "median": 29.039,
+                "p95": 29.062,
+                "min": 28.551,
+                "max": 29.062
+              },
+              "dedicatedMiB": {
+                "n": 33,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "sharedMiB": {
+                "n": 33,
+                "mean": 28.707,
+                "median": 28.848,
+                "p95": 28.871,
+                "min": 28.383,
+                "max": 28.871
+              }
+            }
+          },
+          "countdown": {
+            "seconds": 6.0,
+            "samples": [
+              {
+                "ms": 6.771,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.578125,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 257.083,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.578125,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.3122947136187634,
+                  "engineTotalsPct": {
+                    "3D": 0.3122947136187634,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 507.291,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.082250872411758,
+                  "engineTotalsPct": {
+                    "3D": 2.082250872411758,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 756.651,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1006.63,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1256.528,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.39517449237308827,
+                  "engineTotalsPct": {
+                    "3D": 0.39517449237308827,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1508.085,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.261159965293565,
+                  "engineTotalsPct": {
+                    "3D": 2.261159965293565,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 1756.974,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2006.955,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77049856,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2256.04,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.3841411674638633,
+                  "engineTotalsPct": {
+                    "3D": 0.3841411674638633,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2506.417,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.1853783162254947,
+                  "engineTotalsPct": {
+                    "3D": 2.1853783162254947,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 2757.285,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3006.356,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3258.073,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.34845836882372744,
+                  "engineTotalsPct": {
+                    "3D": 0.34845836882372744,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3508.581,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.0257939818289765,
+                  "engineTotalsPct": {
+                    "3D": 2.0257939818289765,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 3755.678,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4005.68,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4256.414,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.3137126988448015,
+                  "engineTotalsPct": {
+                    "3D": 0.3137126988448015,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4506.258,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.088622784498902,
+                  "engineTotalsPct": {
+                    "3D": 2.088622784498902,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 4755.778,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5006.175,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5256.83,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.4817149280164161,
+                  "engineTotalsPct": {
+                    "3D": 0.4817149280164161,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5505.869,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 2.01815242814909,
+                  "engineTotalsPct": {
+                    "3D": 2.01815242814909,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 5757.457,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              },
+              {
+                "ms": 6006.447,
+                "processes": {
+                  "32316:1798295279.403884": {
+                    "pid": 32316,
+                    "ppid": 28680,
+                    "name": "samewave-island.exe",
+                    "created": 1798295279.403884,
+                    "cpu": 6.59375,
+                    "ws": 77053952,
+                    "private": 71680000
+                  }
+                },
+                "gpu": {
+                  "engineInstances": 13,
+                  "sharedMiB": 29.30859375,
+                  "sharedInstances": 1,
+                  "dedicatedMiB": 0.0,
+                  "dedicatedInstances": 1,
+                  "committedMiB": 29.5,
+                  "committedInstances": 1,
+                  "busiestEnginePct": 0.0,
+                  "engineTotalsPct": {
+                    "3D": 0.0,
+                    "LegacyOverlay": 0.0,
+                    "unspecified": 0.0,
+                    "VideoDecode": 0.0,
+                    "Copy": 0.0,
+                    "VideoProcessing": 0.0
+                  }
+                }
+              }
+            ],
+            "churn": false,
+            "maxProcesses": 1,
+            "metrics": {
+              "tree": {
+                "cpuSeconds": 0.015625,
+                "cpuOneCorePct": 0.2604,
+                "cpuMachinePct": 0.0163,
+                "privateMiB": {
+                  "n": 25,
+                  "mean": 68.359,
+                  "median": 68.359,
+                  "p95": 68.359,
+                  "min": 68.359,
+                  "max": 68.359
+                },
+                "workingSetMiB": {
+                  "n": 25,
+                  "mean": 73.483,
+                  "median": 73.484,
+                  "p95": 73.484,
+                  "min": 73.48,
+                  "max": 73.484
+                }
+              },
+              "host": {
+                "cpuSeconds": 0.015625,
+                "cpuOneCorePct": 0.2604,
+                "cpuMachinePct": 0.0163,
+                "privateMiB": {
+                  "n": 25,
+                  "mean": 68.359,
+                  "median": 68.359,
+                  "p95": 68.359,
+                  "min": 68.359,
+                  "max": 68.359
+                },
+                "workingSetMiB": {
+                  "n": 25,
+                  "mean": 73.483,
+                  "median": 73.484,
+                  "p95": 73.484,
+                  "min": 73.48,
+                  "max": 73.484
+                }
+              },
+              "webview": {
+                "cpuSeconds": 0.0,
+                "cpuOneCorePct": 0.0,
+                "cpuMachinePct": 0.0,
+                "privateMiB": {
+                  "n": 25,
+                  "mean": 0.0,
+                  "median": 0.0,
+                  "p95": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "workingSetMiB": {
+                  "n": 25,
+                  "mean": 0.0,
+                  "median": 0.0,
+                  "p95": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              }
+            },
+            "gpu": {
+              "busiestEnginePct": 0.6214677034838146,
+              "samplesWithEngines": 24,
+              "samplesWithMemory": 24,
+              "committedMiB": {
+                "n": 24,
+                "mean": 29.5,
+                "median": 29.5,
+                "p95": 29.5,
+                "min": 29.5,
+                "max": 29.5
+              },
+              "dedicatedMiB": {
+                "n": 24,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "sharedMiB": {
+                "n": 24,
+                "mean": 29.309,
+                "median": 29.309,
+                "p95": 29.309,
+                "min": 29.309,
+                "max": 29.309
+              }
+            }
+          }
+        },
+        "commands": [
+          {
+            "expand": true,
+            "before": [
+              142,
+              36,
+              1744131485
+            ],
+            "elapsedMs": 9.16
+          },
+          {
+            "expand": false,
+            "before": [
+              390,
+              172,
+              343116868
+            ],
+            "elapsedMs": 1351.85
+          },
+          {
+            "expand": true,
+            "before": [
+              142,
+              36,
+              1744131485
+            ],
+            "elapsedMs": 2701.78
+          },
+          {
+            "expand": false,
+            "before": [
+              390,
+              172,
+              343116868
+            ],
+            "elapsedMs": 4051.71
+          },
+          {
+            "expand": true,
+            "before": [
+              142,
+              36,
+              1744131485
+            ],
+            "elapsedMs": 5401.93
+          },
+          {
+            "expand": false,
+            "before": [
+              390,
+              172,
+              343116868
+            ],
+            "elapsedMs": 6761.83
+          }
+        ],
+        "traces": [
+          {
+            "direction": "open",
+            "initial": [
+              142,
+              36,
+              1744131485
+            ],
+            "final": [
+              390,
+              172,
+              343116868
+            ],
+            "responseMs": 10.08,
+            "firstChangedMs": 27.469,
+            "lastChangedMs": 682.032,
+            "changes": [
+              [
+                27.469,
+                150,
+                40,
+                2377265838
+              ],
+              [
+                51.534,
+                166,
+                50,
+                208797661
+              ],
+              [
+                61.594,
+                188,
+                63,
+                1637044691
+              ],
+              [
+                79.2,
+                210,
+                76,
+                594441783
+              ],
+              [
+                97.122,
+                234,
+                90,
+                3780383924
+              ],
+              [
+                113.971,
+                260,
+                104,
+                2246682572
+              ],
+              [
+                130.262,
+                280,
+                116,
+                1594351877
+              ],
+              [
+                150.992,
+                300,
+                127,
+                3664836063
+              ],
+              [
+                168.639,
+                318,
+                137,
+                1387005918
+              ],
+              [
+                182.285,
+                334,
+                145,
+                1827015407
+              ],
+              [
+                199.303,
+                346,
+                152,
+                2171776189
+              ],
+              [
+                216.533,
+                358,
+                158,
+                3628783251
+              ],
+              [
+                233.392,
+                366,
+                162,
+                1424904395
+              ],
+              [
+                249.968,
+                374,
+                166,
+                162001777
+              ],
+              [
+                267.557,
+                380,
+                168,
+                3347468141
+              ],
+              [
+                284.212,
+                384,
+                170,
+                3842045977
+              ],
+              [
+                299.569,
+                387,
+                172,
+                360737286
+              ],
+              [
+                317.338,
+                390,
+                173,
+                2503480608
+              ],
+              [
+                334.435,
+                390,
+                173,
+                3037609075
+              ],
+              [
+                348.327,
+                392,
+                174,
+                2528010605
+              ],
+              [
+                368.606,
+                392,
+                174,
+                1681271221
+              ],
+              [
+                382.949,
+                392,
+                174,
+                1296821446
+              ],
+              [
+                397.396,
+                394,
+                174,
+                1009530032
+              ],
+              [
+                400.997,
+                394,
+                174,
+                764959273
+              ],
+              [
+                415.255,
+                392,
+                174,
+                1451083737
+              ],
+              [
+                433.105,
+                392,
+                173,
+                3426781426
+              ],
+              [
+                450.665,
+                392,
+                173,
+                4243936054
+              ],
+              [
+                464.814,
+                392,
+                173,
+                1781459457
+              ],
+              [
+                482.284,
+                392,
+                173,
+                1310915123
+              ],
+              [
+                499.123,
+                392,
+                173,
+                186329071
+              ],
+              [
+                515.882,
+                392,
+                173,
+                4077086082
+              ],
+              [
+                534.177,
+                392,
+                172,
+                1969901499
+              ],
+              [
+                548.838,
+                390,
+                172,
+                2070135909
+              ],
+              [
+                567.094,
+                390,
+                172,
+                3783800765
+              ],
+              [
+                584.909,
+                390,
+                172,
+                3124588709
+              ],
+              [
+                599.376,
+                390,
+                172,
+                2660768296
+              ],
+              [
+                616.417,
+                390,
+                172,
+                2849408164
+              ],
+              [
+                630.578,
+                390,
+                172,
+                484347349
+              ],
+              [
+                647.961,
+                390,
+                172,
+                2279422680
+              ],
+              [
+                664.653,
+                390,
+                172,
+                3840245246
+              ],
+              [
+                682.032,
+                390,
+                172,
+                343116868
+              ]
+            ],
+            "first500msCount": 30,
+            "polls": 382,
+            "misses": 1,
+            "pollMs": {
+              "n": 381,
+              "mean": 3.509,
+              "median": 3.491,
+              "p95": 3.851,
+              "min": 3.081,
+              "max": 5.454
+            },
+            "intervalMs": [
+              24.065,
+              10.06,
+              17.606,
+              17.922,
+              16.849,
+              16.291,
+              20.73,
+              17.647,
+              13.646,
+              17.018,
+              17.23,
+              16.859,
+              16.576,
+              17.589,
+              16.655,
+              15.357,
+              17.769,
+              17.097,
+              13.892,
+              20.279,
+              14.343,
+              14.447,
+              3.601,
+              14.258,
+              17.85,
+              17.56,
+              14.149,
+              17.47,
+              16.839
+            ]
+          },
+          {
+            "direction": "close",
+            "initial": [
+              390,
+              172,
+              343116868
+            ],
+            "final": [
+              142,
+              36,
+              1744131485
+            ],
+            "responseMs": 1.613,
+            "firstChangedMs": 54.348,
+            "lastChangedMs": 637.334,
+            "changes": [
+              [
+                54.348,
+                380,
+                167,
+                3566484214
+              ],
+              [
+                71.516,
+                360,
+                156,
+                1366961301
+              ],
+              [
+                89.111,
+                334,
+                142,
+                2422178479
+              ],
+              [
+                106.247,
+                308,
+                127,
+                2014384574
+              ],
+              [
+                123.68,
+                282,
+                112,
+                2245873516
+              ],
+              [
+                141.197,
+                256,
+                99,
+                735980121
+              ],
+              [
+                154.735,
+                236,
+                87,
+                572190832
+              ],
+              [
+                172.392,
+                216,
+                77,
+                341076456
+              ],
+              [
+                189.687,
+                200,
+                68,
+                2136335220
+              ],
+              [
+                207.525,
+                186,
+                60,
+                897304699
+              ],
+              [
+                224.923,
+                176,
+                55,
+                427837665
+              ],
+              [
+                242.694,
+                168,
+                50,
+                1597426852
+              ],
+              [
+                259.705,
+                160,
+                46,
+                3473466577
+              ],
+              [
+                273.976,
+                156,
+                43,
+                4059274837
+              ],
+              [
+                291.186,
+                152,
+                41,
+                806858043
+              ],
+              [
+                305.252,
+                148,
+                39,
+                2914308590
+              ],
+              [
+                323.242,
+                146,
+                38,
+                1744770116
+              ],
+              [
+                339.869,
+                144,
+                37,
+                474847685
+              ],
+              [
+                356.504,
+                144,
+                37,
+                2900898642
+              ],
+              [
+                373.815,
+                142,
+                36,
+                132535310
+              ],
+              [
+                390.722,
+                142,
+                36,
+                3047603236
+              ],
+              [
+                408.48,
+                142,
+                36,
+                122076411
+              ],
+              [
+                425.785,
+                142,
+                36,
+                464566033
+              ],
+              [
+                442.277,
+                142,
+                36,
+                2516195835
+              ],
+              [
+                505.266,
+                142,
+                36,
+                464566033
+              ],
+              [
+                522.676,
+                142,
+                36,
+                3488720608
+              ],
+              [
+                537.063,
+                142,
+                36,
+                2377236804
+              ],
+              [
+                557.816,
+                142,
+                36,
+                122076411
+              ],
+              [
+                623.584,
+                142,
+                36,
+                1192412143
+              ],
+              [
+                637.334,
+                142,
+                36,
+                1744131485
+              ]
+            ],
+            "first500msCount": 24,
+            "polls": 387,
+            "misses": 0,
+            "pollMs": {
+              "n": 386,
+              "mean": 3.489,
+              "median": 3.486,
+              "p95": 3.846,
+              "min": 3.109,
+              "max": 4.279
+            },
+            "intervalMs": [
+              17.168,
+              17.595,
+              17.136,
+              17.433,
+              17.517,
+              13.538,
+              17.657,
+              17.295,
+              17.838,
+              17.398,
+              17.771,
+              17.011,
+              14.271,
+              17.21,
+              14.066,
+              17.99,
+              16.627,
+              16.635,
+              17.311,
+              16.907,
+              17.758,
+              17.305,
+              16.492
+            ]
+          },
+          {
+            "direction": "open",
+            "initial": [
+              142,
+              36,
+              1744131485
+            ],
+            "final": [
+              390,
+              172,
+              343116868
+            ],
+            "responseMs": 16.953,
+            "firstChangedMs": 35.325,
+            "lastChangedMs": 689.036,
+            "changes": [
+              [
+                35.325,
+                150,
+                41,
+                314913292
+              ],
+              [
+                52.778,
+                166,
+                50,
+                3098454786
+              ],
+              [
+                70.777,
+                188,
+                63,
+                3192191339
+              ],
+              [
+                85.148,
+                210,
+                77,
+                3625789190
+              ],
+              [
+                103.8,
+                234,
+                90,
+                203326606
+              ],
+              [
+                121.039,
+                260,
+                104,
+                224536430
+              ],
+              [
+                139.825,
+                282,
+                117,
+                2824065938
+              ],
+              [
+                156.808,
+                300,
+                128,
+                399591627
+              ],
+              [
+                174.436,
+                318,
+                137,
+                1626279002
+              ],
+              [
+                191.228,
+                334,
+                146,
+                764746069
+              ],
+              [
+                208.712,
+                348,
+                152,
+                2717011738
+              ],
+              [
+                223.24,
+                358,
+                158,
+                3865036477
+              ],
+              [
+                240.713,
+                366,
+                162,
+                83473412
+              ],
+              [
+                253.826,
+                374,
+                166,
+                3755475926
+              ],
+              [
+                275.092,
+                380,
+                168,
+                460891549
+              ],
+              [
+                292.02,
+                384,
+                170,
+                1256970870
+              ],
+              [
+                309.319,
+                388,
+                172,
+                2797371378
+              ],
+              [
+                323.628,
+                390,
+                173,
+                2503480608
+              ],
+              [
+                341.663,
+                390,
+                173,
+                3037609075
+              ],
+              [
+                355.838,
+                392,
+                174,
+                3539850461
+              ],
+              [
+                373.15,
+                392,
+                174,
+                2653457013
+              ],
+              [
+                390.8,
+                392,
+                174,
+                2311515678
+              ],
+              [
+                405.231,
+                394,
+                174,
+                268265704
+              ],
+              [
+                408.806,
+                394,
+                174,
+                508102257
+              ],
+              [
+                423.403,
+                392,
+                174,
+                1451295128
+              ],
+              [
+                440.661,
+                392,
+                173,
+                3426781426
+              ],
+              [
+                453.986,
+                392,
+                173,
+                4243936054
+              ],
+              [
+                475.008,
+                392,
+                173,
+                1980330516
+              ],
+              [
+                488.858,
+                392,
+                173,
+                1310915123
+              ],
+              [
+                506.472,
+                392,
+                173,
+                186329071
+              ],
+              [
+                524.036,
+                392,
+                173,
+                4077086082
+              ],
+              [
+                540.703,
+                392,
+                172,
+                1969901499
+              ],
+              [
+                558.714,
+                390,
+                172,
+                2070135909
+              ],
+              [
+                572.749,
+                390,
+                172,
+                3783800765
+              ],
+              [
+                589.945,
+                390,
+                172,
+                3124588709
+              ],
+              [
+                606.809,
+                390,
+                172,
+                2660768296
+              ],
+              [
+                627.958,
+                390,
+                172,
+                2849408164
+              ],
+              [
+                638.192,
+                390,
+                172,
+                484347349
+              ],
+              [
+                654.491,
+                390,
+                172,
+                2279422680
+              ],
+              [
+                671.479,
+                390,
+                172,
+                3840245246
+              ],
+              [
+                689.036,
+                390,
+                172,
+                343116868
+              ]
+            ],
+            "first500msCount": 29,
+            "polls": 383,
+            "misses": 1,
+            "pollMs": {
+              "n": 382,
+              "mean": 3.485,
+              "median": 3.481,
+              "p95": 3.874,
+              "min": 3.077,
+              "max": 4.96
+            },
+            "intervalMs": [
+              17.453,
+              17.999,
+              14.371,
+              18.652,
+              17.239,
+              18.786,
+              16.983,
+              17.628,
+              16.792,
+              17.484,
+              14.528,
+              17.473,
+              13.113,
+              21.266,
+              16.928,
+              17.299,
+              14.309,
+              18.035,
+              14.175,
+              17.312,
+              17.65,
+              14.431,
+              3.575,
+              14.597,
+              17.258,
+              13.325,
+              21.022,
+              13.85
+            ]
+          },
+          {
+            "direction": "close",
+            "initial": [
+              390,
+              172,
+              343116868
+            ],
+            "final": [
+              142,
+              36,
+              1744131485
+            ],
+            "responseMs": 9.914,
+            "firstChangedMs": 66.449,
+            "lastChangedMs": 648.607,
+            "changes": [
+              [
+                66.449,
+                380,
+                167,
+                290345764
+              ],
+              [
+                84.224,
+                360,
+                155,
+                2776517522
+              ],
+              [
+                101.466,
+                334,
+                141,
+                618050110
+              ],
+              [
+                115.085,
+                306,
+                126,
+                3406904579
+              ],
+              [
+                132.573,
+                280,
+                112,
+                281745031
+              ],
+              [
+                150.012,
+                258,
+                99,
+                3789372262
+              ],
+              [
+                167.376,
+                234,
+                87,
+                1872576489
+              ],
+              [
+                184.753,
+                216,
+                76,
+                2033142245
+              ],
+              [
+                199.154,
+                200,
+                68,
+                1240286729
+              ],
+              [
+                216.871,
+                186,
+                61,
+                2951880330
+              ],
+              [
+                234.433,
+                176,
+                55,
+                1634726630
+              ],
+              [
+                248.466,
+                168,
+                50,
+                2985951266
+              ],
+              [
+                265.105,
+                160,
+                46,
+                3473466577
+              ],
+              [
+                282.913,
+                156,
+                43,
+                632459172
+              ],
+              [
+                300.096,
+                152,
+                41,
+                2990848372
+              ],
+              [
+                314.233,
+                148,
+                39,
+                1771674975
+              ],
+              [
+                331.495,
+                146,
+                38,
+                866348217
+              ],
+              [
+                348.881,
+                144,
+                37,
+                474847685
+              ],
+              [
+                365.385,
+                144,
+                37,
+                2900898642
+              ],
+              [
+                383.53,
+                142,
+                36,
+                132535310
+              ],
+              [
+                397.393,
+                142,
+                36,
+                1744131485
+              ],
+              [
+                414.485,
+                142,
+                36,
+                122076411
+              ],
+              [
+                431.493,
+                142,
+                36,
+                464566033
+              ],
+              [
+                449.273,
+                142,
+                36,
+                2516195835
+              ],
+              [
+                514.385,
+                142,
+                36,
+                464566033
+              ],
+              [
+                531.955,
+                142,
+                36,
+                3488720608
+              ],
+              [
+                549.458,
+                142,
+                36,
+                2377236804
+              ],
+              [
+                563.509,
+                142,
+                36,
+                122076411
+              ],
+              [
+                633.696,
+                142,
+                36,
+                1279452313
+              ],
+              [
+                648.607,
+                142,
+                36,
+                1744131485
+              ]
+            ],
+            "first500msCount": 24,
+            "polls": 386,
+            "misses": 0,
+            "pollMs": {
+              "n": 385,
+              "mean": 3.477,
+              "median": 3.442,
+              "p95": 3.869,
+              "min": 3.086,
+              "max": 5.098
+            },
+            "intervalMs": [
+              17.775,
+              17.242,
+              13.619,
+              17.488,
+              17.439,
+              17.364,
+              17.377,
+              14.401,
+              17.717,
+              17.562,
+              14.033,
+              16.639,
+              17.808,
+              17.183,
+              14.137,
+              17.262,
+              17.386,
+              16.504,
+              18.145,
+              13.863,
+              17.092,
+              17.008,
+              17.78
+            ]
+          },
+          {
+            "direction": "open",
+            "initial": [
+              142,
+              36,
+              1744131485
+            ],
+            "final": [
+              390,
+              172,
+              343116868
+            ],
+            "responseMs": 24.007,
+            "firstChangedMs": 44.984,
+            "lastChangedMs": 696.419,
+            "changes": [
+              [
+                44.984,
+                150,
+                40,
+                2377265838
+              ],
+              [
+                58.827,
+                166,
+                50,
+                1147556202
+              ],
+              [
+                77.039,
+                186,
+                63,
+                1577048189
+              ],
+              [
+                95.061,
+                210,
+                76,
+                3629942571
+              ],
+              [
+                109.184,
+                236,
+                91,
+                3395998979
+              ],
+              [
+                130.054,
+                258,
+                104,
+                3644300738
+              ],
+              [
+                144.845,
+                280,
+                116,
+                2318433430
+              ],
+              [
+                161.96,
+                300,
+                128,
+                2267670999
+              ],
+              [
+                179.334,
+                318,
+                137,
+                2957498829
+              ],
+              [
+                196.647,
+                334,
+                145,
+                3264125822
+              ],
+              [
+                214.648,
+                347,
+                152,
+                104194502
+              ],
+              [
+                231.695,
+                358,
+                158,
+                2781853591
+              ],
+              [
+                249.065,
+                366,
+                162,
+                1424904395
+              ],
+              [
+                266.244,
+                374,
+                166,
+                3755475926
+              ],
+              [
+                279.853,
+                380,
+                168,
+                1733799411
+              ],
+              [
+                296.651,
+                384,
+                170,
+                3444596559
+              ],
+              [
+                313.296,
+                386,
+                172,
+                4174401511
+              ],
+              [
+                330.312,
+                390,
+                173,
+                2503480608
+              ],
+              [
+                347.479,
+                390,
+                173,
+                334001838
+              ],
+              [
+                365.431,
+                392,
+                174,
+                2528010605
+              ],
+              [
+                381.083,
+                392,
+                174,
+                1681271221
+              ],
+              [
+                396.34,
+                393,
+                174,
+                4151199167
+              ],
+              [
+                413.919,
+                394,
+                174,
+                1377216842
+              ],
+              [
+                417.289,
+                394,
+                174,
+                342331338
+              ],
+              [
+                431.474,
+                393,
+                174,
+                1013308178
+              ],
+              [
+                445.084,
+                392,
+                173,
+                3426781426
+              ],
+              [
+                462.384,
+                392,
+                173,
+                40806465
+              ],
+              [
+                479.916,
+                392,
+                173,
+                1128405244
+              ],
+              [
+                494.405,
+                392,
+                173,
+                1310915123
+              ],
+              [
+                511.351,
+                392,
+                173,
+                186329071
+              ],
+              [
+                527.975,
+                392,
+                173,
+                4077086082
+              ],
+              [
+                544.611,
+                392,
+                172,
+                1969901499
+              ],
+              [
+                561.587,
+                390,
+                172,
+                1899588091
+              ],
+              [
+                578.85,
+                390,
+                172,
+                3783800765
+              ],
+              [
+                595.122,
+                390,
+                172,
+                3124588709
+              ],
+              [
+                612.443,
+                390,
+                172,
+                2660768296
+              ],
+              [
+                629.646,
+                390,
+                172,
+                2849408164
+              ],
+              [
+                646.693,
+                390,
+                172,
+                3861059114
+              ],
+              [
+                661.036,
+                390,
+                172,
+                2279422680
+              ],
+              [
+                679.366,
+                390,
+                172,
+                3840245246
+              ],
+              [
+                696.419,
+                390,
+                172,
+                343116868
+              ]
+            ],
+            "first500msCount": 29,
+            "polls": 381,
+            "misses": 0,
+            "pollMs": {
+              "n": 380,
+              "mean": 3.483,
+              "median": 3.449,
+              "p95": 3.821,
+              "min": 3.097,
+              "max": 4.618
+            },
+            "intervalMs": [
+              13.843,
+              18.212,
+              18.022,
+              14.123,
+              20.87,
+              14.791,
+              17.115,
+              17.374,
+              17.313,
+              18.001,
+              17.047,
+              17.37,
+              17.179,
+              13.609,
+              16.798,
+              16.645,
+              17.016,
+              17.167,
+              17.952,
+              15.652,
+              15.257,
+              17.579,
+              3.37,
+              14.185,
+              13.61,
+              17.3,
+              17.532,
+              14.489
+            ]
+          },
+          {
+            "direction": "close",
+            "initial": [
+              390,
+              172,
+              343116868
+            ],
+            "final": [
+              142,
+              36,
+              1744131485
+            ],
+            "responseMs": 15.647,
+            "firstChangedMs": 71.87,
+            "lastChangedMs": 655.046,
+            "changes": [
+              [
+                71.87,
+                380,
+                167,
+                480208456
+              ],
+              [
+                89.136,
+                360,
+                156,
+                3725137306
+              ],
+              [
+                106.312,
+                336,
+                142,
+                528595527
+              ],
+              [
+                123.981,
+                308,
+                127,
+                759161711
+              ],
+              [
+                138.076,
+                282,
+                113,
+                818619198
+              ],
+              [
+                155.212,
+                256,
+                99,
+                1461591167
+              ],
+              [
+                169.145,
+                236,
+                87,
+                2636677531
+              ],
+              [
+                185.996,
+                216,
+                77,
+                2773485827
+              ],
+              [
+                202.877,
+                200,
+                68,
+                2136335220
+              ],
+              [
+                220.064,
+                188,
+                61,
+                868715098
+              ],
+              [
+                237.972,
+                176,
+                55,
+                548536545
+              ],
+              [
+                251.841,
+                168,
+                50,
+                4093093217
+              ],
+              [
+                268.725,
+                160,
+                46,
+                1757073539
+              ],
+              [
+                286.312,
+                156,
+                43,
+                4059274837
+              ],
+              [
+                306.908,
+                152,
+                41,
+                806858043
+              ],
+              [
+                321.503,
+                148,
+                39,
+                2914308590
+              ],
+              [
+                336.529,
+                146,
+                38,
+                2526661798
+              ],
+              [
+                354.036,
+                144,
+                37,
+                877975050
+              ],
+              [
+                371.229,
+                144,
+                37,
+                2900898642
+              ],
+              [
+                389.594,
+                142,
+                36,
+                2739653766
+              ],
+              [
+                403.884,
+                142,
+                36,
+                303335542
+              ],
+              [
+                420.863,
+                142,
+                36,
+                122076411
+              ],
+              [
+                437.984,
+                142,
+                36,
+                464566033
+              ],
+              [
+                452.352,
+                142,
+                36,
+                2516195835
+              ],
+              [
+                518.407,
+                142,
+                36,
+                464566033
+              ],
+              [
+                534.86,
+                142,
+                36,
+                3488720608
+              ],
+              [
+                552.809,
+                142,
+                36,
+                2377236804
+              ],
+              [
+                570.326,
+                142,
+                36,
+                122076411
+              ],
+              [
+                637.611,
+                142,
+                36,
+                1279452313
+              ],
+              [
+                655.046,
+                142,
+                36,
+                1744131485
+              ]
+            ],
+            "first500msCount": 24,
+            "polls": 382,
+            "misses": 0,
+            "pollMs": {
+              "n": 381,
+              "mean": 3.495,
+              "median": 3.454,
+              "p95": 3.859,
+              "min": 3.138,
+              "max": 4.84
+            },
+            "intervalMs": [
+              17.266,
+              17.176,
+              17.669,
+              14.095,
+              17.136,
+              13.933,
+              16.851,
+              16.881,
+              17.187,
+              17.908,
+              13.869,
+              16.884,
+              17.587,
+              20.596,
+              14.595,
+              15.026,
+              17.507,
+              17.193,
+              18.365,
+              14.29,
+              16.979,
+              17.121,
+              14.368
+            ]
+          }
+        ],
+        "desktop": [
+          {
+            "initial": 126,
+            "final": 374,
+            "dpi": 96,
+            "desktopUpdates": 78,
+            "mergedUpdates": 0,
+            "changesUsWidthAccumulated": [
+              [
+                59810,
+                133,
+                1
+              ],
+              [
+                77375,
+                149,
+                1
+              ],
+              [
+                93800,
+                170,
+                1
+              ],
+              [
+                109955,
+                194,
+                1
+              ],
+              [
+                125740,
+                219,
+                1
+              ],
+              [
+                142734,
+                242,
+                1
+              ],
+              [
+                159549,
+                265,
+                1
+              ],
+              [
+                176921,
+                284,
+                1
+              ],
+              [
+                193104,
+                284,
+                1
+              ],
+              [
+                210708,
+                303,
+                1
+              ],
+              [
+                225815,
+                318,
+                1
+              ],
+              [
+                243358,
+                331,
+                1
+              ],
+              [
+                259055,
+                351,
+                1
+              ],
+              [
+                275115,
+                351,
+                1
+              ],
+              [
+                293009,
+                363,
+                1
+              ],
+              [
+                310233,
+                363,
+                1
+              ],
+              [
+                327584,
+                368,
+                1
+              ],
+              [
+                343265,
+                371,
+                1
+              ],
+              [
+                358820,
+                375,
+                1
+              ],
+              [
+                375587,
+                375,
+                1
+              ],
+              [
+                393369,
+                376,
+                1
+              ],
+              [
+                410214,
+                376,
+                1
+              ],
+              [
+                425595,
+                377,
+                1
+              ],
+              [
+                442358,
+                377,
+                1
+              ],
+              [
+                459254,
+                377,
+                1
+              ],
+              [
+                474782,
+                377,
+                1
+              ],
+              [
+                493337,
+                376,
+                1
+              ],
+              [
+                509951,
+                376,
+                1
+              ],
+              [
+                525617,
+                376,
+                1
+              ],
+              [
+                541411,
+                375,
+                1
+              ],
+              [
+                559833,
+                375,
+                1
+              ],
+              [
+                576672,
+                375,
+                1
+              ],
+              [
+                594960,
+                375,
+                1
+              ],
+              [
+                609878,
+                375,
+                1
+              ],
+              [
+                627415,
+                374,
+                1
+              ],
+              [
+                642135,
+                374,
+                1
+              ],
+              [
+                657864,
+                374,
+                1
+              ],
+              [
+                675745,
+                374,
+                1
+              ],
+              [
+                692300,
+                374,
+                1
+              ],
+              [
+                708959,
+                374,
+                1
+              ],
+              [
+                725071,
+                374,
+                1
+              ],
+              [
+                743663,
+                374,
+                1
+              ],
+              [
+                758671,
+                374,
+                1
+              ],
+              [
+                775434,
+                374,
+                1
+              ],
+              [
+                792827,
+                374,
+                1
+              ],
+              [
+                875700,
+                374,
+                1
+              ],
+              [
+                942938,
+                374,
+                1
+              ],
+              [
+                1144159,
+                374,
+                1
+              ],
+              [
+                1159742,
+                374,
+                1
+              ]
+            ],
+            "qpc": 1089730848205,
+            "frequency": 10000000,
+            "direction": "open",
+            "handoffMs": 0.1276,
+            "first500msCount": 27,
+            "firstChangedMs": 59.6824,
+            "intervalMs": [
+              17.564999999999998,
+              16.424999999999997,
+              16.155,
+              15.784999999999997,
+              16.994000000000014,
+              16.814999999999998,
+              17.371999999999986,
+              16.18300000000002,
+              17.603999999999985,
+              15.107,
+              17.543000000000006,
+              15.697000000000031,
+              16.060000000000002,
+              17.894000000000005,
+              17.22399999999999,
+              17.351,
+              15.680999999999983,
+              15.555000000000007,
+              16.766999999999996,
+              17.78200000000004,
+              16.84499999999997,
+              15.381000000000029,
+              16.762999999999977,
+              16.896000000000015,
+              15.527999999999963,
+              18.555000000000007
+            ]
+          },
+          {
+            "initial": 374,
+            "final": 126,
+            "dpi": 96,
+            "desktopUpdates": 77,
+            "mergedUpdates": 0,
+            "changesUsWidthAccumulated": [
+              [
+                27866,
+                374,
+                1
+              ],
+              [
+                43634,
+                374,
+                1
+              ],
+              [
+                60459,
+                374,
+                1
+              ],
+              [
+                78062,
+                364,
+                1
+              ],
+              [
+                94600,
+                344,
+                1
+              ],
+              [
+                110581,
+                318,
+                1
+              ],
+              [
+                128181,
+                292,
+                1
+              ],
+              [
+                144753,
+                265,
+                1
+              ],
+              [
+                161776,
+                241,
+                1
+              ],
+              [
+                178911,
+                218,
+                1
+              ],
+              [
+                194644,
+                200,
+                1
+              ],
+              [
+                211168,
+                183,
+                1
+              ],
+              [
+                228445,
+                171,
+                1
+              ],
+              [
+                244520,
+                160,
+                1
+              ],
+              [
+                260993,
+                151,
+                1
+              ],
+              [
+                277431,
+                145,
+                1
+              ],
+              [
+                294873,
+                139,
+                1
+              ],
+              [
+                310041,
+                135,
+                1
+              ],
+              [
+                327073,
+                132,
+                1
+              ],
+              [
+                343454,
+                130,
+                1
+              ],
+              [
+                360096,
+                128,
+                1
+              ],
+              [
+                377022,
+                127,
+                1
+              ],
+              [
+                394529,
+                127,
+                1
+              ],
+              [
+                410116,
+                126,
+                1
+              ],
+              [
+                426638,
+                126,
+                1
+              ],
+              [
+                443695,
+                125,
+                1
+              ],
+              [
+                461649,
+                125,
+                1
+              ],
+              [
+                476148,
+                125,
+                1
+              ],
+              [
+                493601,
+                125,
+                1
+              ],
+              [
+                509369,
+                125,
+                1
+              ],
+              [
+                528389,
+                125,
+                1
+              ],
+              [
+                542810,
+                126,
+                1
+              ],
+              [
+                561254,
+                126,
+                1
+              ],
+              [
+                576101,
+                126,
+                1
+              ],
+              [
+                593219,
+                126,
+                1
+              ],
+              [
+                625840,
+                126,
+                1
+              ],
+              [
+                644117,
+                126,
+                1
+              ],
+              [
+                659999,
+                126,
+                1
+              ],
+              [
+                679259,
+                126,
+                1
+              ],
+              [
+                727142,
+                126,
+                1
+              ]
+            ],
+            "qpc": 1089746665461,
+            "frequency": 10000000,
+            "direction": "close",
+            "handoffMs": 0.1618,
+            "first500msCount": 29,
+            "firstChangedMs": 27.7042,
+            "intervalMs": [
+              15.768,
+              16.825000000000003,
+              17.602999999999994,
+              16.537999999999997,
+              15.981000000000009,
+              17.60000000000001,
+              16.571999999999974,
+              17.023000000000025,
+              17.13499999999999,
+              15.733000000000004,
+              16.524,
+              17.276999999999987,
+              16.075000000000017,
+              16.472999999999956,
+              16.437999999999988,
+              17.442000000000007,
+              15.168000000000006,
+              17.031999999999982,
+              16.38100000000003,
+              16.641999999999996,
+              16.925999999999988,
+              17.507000000000005,
+              15.586999999999989,
+              16.52199999999999,
+              17.057000000000016,
+              17.954000000000008,
+              14.499000000000024,
+              17.452999999999975
+            ]
+          },
+          {
+            "initial": 126,
+            "final": 374,
+            "dpi": 96,
+            "desktopUpdates": 74,
+            "mergedUpdates": 0,
+            "changesUsWidthAccumulated": [
+              [
+                62719,
+                133,
+                1
+              ],
+              [
+                80318,
+                149,
+                1
+              ],
+              [
+                96765,
+                171,
+                1
+              ],
+              [
+                113981,
+                194,
+                1
+              ],
+              [
+                130832,
+                219,
+                1
+              ],
+              [
+                147684,
+                242,
+                1
+              ],
+              [
+                163582,
+                265,
+                1
+              ],
+              [
+                180860,
+                285,
+                1
+              ],
+              [
+                196618,
+                303,
+                1
+              ],
+              [
+                211992,
+                321,
+                1
+              ],
+              [
+                230878,
+                331,
+                1
+              ],
+              [
+                247478,
+                342,
+                1
+              ],
+              [
+                263481,
+                351,
+                1
+              ],
+              [
+                280032,
+                358,
+                1
+              ],
+              [
+                296891,
+                363,
+                1
+              ],
+              [
+                313433,
+                367,
+                1
+              ],
+              [
+                331472,
+                371,
+                1
+              ],
+              [
+                348283,
+                373,
+                1
+              ],
+              [
+                364097,
+                375,
+                1
+              ],
+              [
+                381563,
+                376,
+                1
+              ],
+              [
+                396956,
+                376,
+                1
+              ],
+              [
+                411761,
+                377,
+                1
+              ],
+              [
+                428663,
+                377,
+                1
+              ],
+              [
+                445630,
+                377,
+                1
+              ],
+              [
+                465383,
+                377,
+                1
+              ],
+              [
+                480603,
+                376,
+                1
+              ],
+              [
+                495549,
+                376,
+                1
+              ],
+              [
+                512398,
+                376,
+                1
+              ],
+              [
+                529392,
+                376,
+                1
+              ],
+              [
+                548131,
+                375,
+                1
+              ],
+              [
+                565940,
+                375,
+                1
+              ],
+              [
+                579914,
+                375,
+                1
+              ],
+              [
+                596601,
+                375,
+                1
+              ],
+              [
+                612404,
+                374,
+                1
+              ],
+              [
+                632925,
+                374,
+                1
+              ],
+              [
+                648602,
+                374,
+                1
+              ],
+              [
+                666735,
+                374,
+                1
+              ],
+              [
+                681594,
+                374,
+                1
+              ],
+              [
+                697699,
+                374,
+                1
+              ],
+              [
+                713371,
+                374,
+                1
+              ],
+              [
+                731148,
+                374,
+                1
+              ],
+              [
+                745992,
+                374,
+                1
+              ],
+              [
+                764214,
+                374,
+                1
+              ],
+              [
+                798013,
+                374,
+                1
+              ],
+              [
+                814242,
+                374,
+                1
+              ],
+              [
+                845536,
+                374,
+                1
+              ],
+              [
+                862664,
+                374,
+                1
+              ],
+              [
+                947125,
+                374,
+                1
+              ],
+              [
+                997331,
+                374,
+                1
+              ],
+              [
+                1062918,
+                374,
+                1
+              ],
+              [
+                1131091,
+                374,
+                1
+              ],
+              [
+                1148136,
+                374,
+                1
+              ]
+            ],
+            "qpc": 1089762969605,
+            "frequency": 10000000,
+            "direction": "open",
+            "handoffMs": 0.1398,
+            "first500msCount": 27,
+            "firstChangedMs": 62.5792,
+            "intervalMs": [
+              17.599000000000004,
+              16.447000000000003,
+              17.215999999999994,
+              16.850999999999985,
+              16.852000000000004,
+              15.897999999999996,
+              17.27800000000002,
+              15.757999999999981,
+              15.373999999999995,
+              18.885999999999996,
+              16.600000000000023,
+              16.003000000000014,
+              16.550999999999988,
+              16.859000000000037,
+              16.541999999999973,
+              18.038999999999987,
+              16.811000000000035,
+              15.813999999999965,
+              17.466000000000008,
+              15.393000000000029,
+              14.805000000000007,
+              16.901999999999987,
+              16.966999999999985,
+              19.752999999999986,
+              15.220000000000027,
+              14.94599999999997
+            ]
+          },
+          {
+            "initial": 374,
+            "final": 126,
+            "dpi": 96,
+            "desktopUpdates": 77,
+            "mergedUpdates": 0,
+            "changesUsWidthAccumulated": [
+              [
+                29029,
+                374,
+                1
+              ],
+              [
+                44708,
+                374,
+                1
+              ],
+              [
+                60575,
+                374,
+                1
+              ],
+              [
+                78412,
+                364,
+                1
+              ],
+              [
+                94974,
+                344,
+                1
+              ],
+              [
+                112387,
+                319,
+                1
+              ],
+              [
+                129119,
+                292,
+                1
+              ],
+              [
+                146079,
+                265,
+                1
+              ],
+              [
+                162060,
+                240,
+                1
+              ],
+              [
+                178519,
+                219,
+                1
+              ],
+              [
+                195755,
+                200,
+                1
+              ],
+              [
+                212269,
+                184,
+                1
+              ],
+              [
+                229049,
+                171,
+                1
+              ],
+              [
+                245257,
+                160,
+                1
+              ],
+              [
+                261937,
+                151,
+                1
+              ],
+              [
+                279412,
+                145,
+                1
+              ],
+              [
+                295657,
+                139,
+                1
+              ],
+              [
+                312276,
+                135,
+                1
+              ],
+              [
+                327890,
+                132,
+                1
+              ],
+              [
+                345240,
+                130,
+                1
+              ],
+              [
+                360890,
+                128,
+                1
+              ],
+              [
+                376937,
+                127,
+                1
+              ],
+              [
+                393338,
+                127,
+                1
+              ],
+              [
+                410493,
+                126,
+                1
+              ],
+              [
+                426955,
+                126,
+                1
+              ],
+              [
+                444289,
+                126,
+                1
+              ],
+              [
+                460345,
+                125,
+                1
+              ],
+              [
+                493367,
+                125,
+                1
+              ],
+              [
+                510377,
+                125,
+                1
+              ],
+              [
+                526917,
+                125,
+                1
+              ],
+              [
+                543818,
+                126,
+                1
+              ],
+              [
+                559920,
+                126,
+                1
+              ],
+              [
+                576844,
+                126,
+                1
+              ],
+              [
+                593211,
+                126,
+                1
+              ],
+              [
+                627360,
+                126,
+                1
+              ],
+              [
+                644702,
+                126,
+                1
+              ],
+              [
+                660231,
+                126,
+                1
+              ],
+              [
+                677211,
+                126,
+                1
+              ],
+              [
+                727299,
+                126,
+                1
+              ]
+            ],
+            "qpc": 1089779147030,
+            "frequency": 10000000,
+            "direction": "close",
+            "handoffMs": 0.1653,
+            "first500msCount": 28,
+            "firstChangedMs": 28.8637,
+            "intervalMs": [
+              15.678999999999995,
+              15.867000000000004,
+              17.837000000000003,
+              16.561999999999998,
+              17.412999999999997,
+              16.732,
+              16.960000000000008,
+              15.980999999999995,
+              16.459000000000003,
+              17.23599999999999,
+              16.51400000000001,
+              16.78,
+              16.208,
+              16.680000000000007,
+              17.474999999999966,
+              16.245000000000005,
+              16.619000000000028,
+              15.613999999999976,
+              17.350000000000023,
+              15.649999999999977,
+              16.047000000000025,
+              16.40100000000001,
+              17.154999999999973,
+              16.46199999999999,
+              17.334000000000003,
+              16.05600000000004,
+              33.02199999999999
+            ]
+          }
+        ],
+        "compact": [
+          286,
+          40,
+          461571032
+        ],
+        "presented": 1257,
+        "gpuiBodies": 1257,
+        "filtered": 296,
+        "cursorAfter": [
+          468,
+          616
+        ],
+        "preExitPids": [],
+        "exitCode": 0,
+        "shutdown": "WM_CLOSE",
+        "survivors": [],
+        "remainingApps": [],
+        "remainingDebug": [],
+        "profileDirsAfterExit": 0,
+        "cleanupPassed": true
+      }
+    },
+    {
+      "slot": 10,
+      "index": 9,
+      "mode": "gpu",
+      "directory": "09-gpu-attempt-10",
+      "started": "2026-12-26T22:39:16+0800",
+      "waitForQuiet": true,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:39:55+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 11,
+      "index": 10,
+      "mode": "hybrid",
+      "directory": "10-hybrid-attempt-11",
+      "started": "2026-12-26T22:39:55+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:40:34+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 12,
+      "index": 11,
+      "mode": "cpu",
+      "directory": "11-cpu-attempt-12",
+      "started": "2026-12-26T22:40:35+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:41:13+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 13,
+      "index": 12,
+      "mode": "original",
+      "directory": "12-original-attempt-13",
+      "started": "2026-12-26T22:41:14+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:41:58+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 14,
+      "index": 13,
+      "mode": "hybrid",
+      "directory": "13-hybrid-attempt-14",
+      "started": "2026-12-26T22:41:59+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:42:38+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 15,
+      "index": 14,
+      "mode": "original",
+      "directory": "14-original-attempt-15",
+      "started": "2026-12-26T22:42:38+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:43:22+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 16,
+      "index": 15,
+      "mode": "gpu",
+      "directory": "15-gpu-attempt-16",
+      "started": "2026-12-26T22:43:24+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:44:02+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    },
+    {
+      "slot": 17,
+      "index": 16,
+      "mode": "cpu",
+      "directory": "16-cpu-attempt-17",
+      "started": "2026-12-26T22:44:03+0800",
+      "waitForQuiet": false,
+      "decision": "accepted",
+      "ended": "2026-12-26T22:44:42+0800",
+      "inputChanged": false,
+      "pointerChanged": false,
+      "privateDesktop": false
+    }
+  ]
+}

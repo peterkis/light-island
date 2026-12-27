@@ -74,29 +74,42 @@ pub(crate) fn render(pixels: &mut [u32], spec: &ShadowSpec) -> Result<(), &'stat
     };
     for y in 0..bottom {
         let row = &mut pixels[y * bw..(y + 1) * bw];
-        for x in start..stop {
-            let d1 = distance(
-                x as f64 + 0.5 - cx,
-                y as f64 + 0.5 - (spec.top + 12.0) * scale - hh,
-                hw - 4.0 * scale,
-                hh - 4.0 * scale,
-                (radius - 4.0 * scale).max(0.0),
-            );
-            let d2 = distance(
-                x as f64 + 0.5 - cx,
-                y as f64 + 0.5 - (spec.top + 2.0) * scale - hh,
-                hw,
-                hh,
-                radius,
-            );
+        // For a rounded rectangle the signed distance is constant across
+        // the middle of each scanline whenever the top or bottom edge
+        // is closer than the sides. Intersect both independent flat spans.
+        let dy1 = y as f64 + 0.5 - (spec.top + 12.0) * scale - hh;
+        let dy2 = y as f64 + 0.5 - (spec.top + 2.0) * scale - hh;
+        let radius1 = (radius - 4.0 * scale).max(0.0);
+        let wide = hw - 4.0 * scale;
+        let high = hh - 4.0 * scale;
+        let flat = |w: f64, h: f64, r: f64, dy: f64| (w - r) + (dy.abs() - (h - r)).min(0.);
+        let extent = flat(wide, high, radius1, dy1).min(flat(hw, hh, radius, dy2));
+        // Use a conservative whole-column boundary and retain the
+        // original path for asymmetric coverage.
+        let edge = if mirrored {
+            ((cx - extent).ceil() as usize).max(start).min(stop)
+        } else {
+            stop
+        };
+        let shade = |x: usize| {
+            let px = x as f64 + 0.5 - cx;
+            let d1 = distance(px, dy1, wide, high, radius1);
+            let d2 = distance(px, dy2, hw, hh, radius);
             let a1 = 0.45 * lookup(&table1, d1);
             let a2 = 0.30 * lookup(&table2, d2);
             let value = ((1.0 - (1.0 - a1) * (1.0 - a2)) * spec.alpha * 255.0)
                 .round()
                 .clamp(0.0, 255.0) as u32;
-            row[x] = value << 24;
+            value << 24
+        };
+        if edge < stop {
+            row[edge..bw - edge].fill(shade(edge));
+        }
+        for x in start..edge {
+            let value = shade(x);
+            row[x] = value;
             if mirrored {
-                row[bw - 1 - x] = value << 24;
+                row[bw - 1 - x] = value;
             }
         }
     }
@@ -140,6 +153,39 @@ mod tests {
                         "scale={scale}, width={width}, height={height}, alpha={alpha}"
                     );
                 }
+            }
+        }
+    }
+
+    #[test]
+    fn flat_runs_match_the_reference_at_both_distance_boundaries() {
+        for (width, height, radius, top) in [
+            (72., 36., 18., 0.),
+            (375.125, 168.375, 39.875, 8.25),
+            (96., 320., 30., -1.5),
+            (36.75, 34.25, 3.5, 2.25),
+            (369.25, 33.5, 0., 0.),
+        ] {
+            for (canvas_width, scale) in [(711, 1.), (712, 1.25), (425, 1.5), (877, 2.25)] {
+                let spec = ShadowSpec {
+                    canvas_width,
+                    canvas_height: 312,
+                    scale,
+                    width,
+                    height,
+                    radius,
+                    top,
+                    alpha: 0.673,
+                };
+                let mut actual = vec![u32::MAX; spec.canvas_width * spec.canvas_height];
+                let mut expected = vec![0; actual.len()];
+                render(&mut actual, &spec).unwrap();
+                performance_reference::render_shadow(&mut expected, &spec);
+                assert_eq!(
+                    actual.iter().zip(&expected).position(|(a, b)| a != b),
+                    None,
+                    "width {width}, radius {radius}, scale {scale}"
+                );
             }
         }
     }

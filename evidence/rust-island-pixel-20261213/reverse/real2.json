@@ -1,0 +1,635 @@
+{
+  "viewport": {
+    "width": 768,
+    "height": 900
+  },
+  "baseFiles": {
+    "src/clinical/ClinicalIsland.tsx": "251e6fc240bb6368e9bf38cc4b7ebcb0098ada42297b6044a61cff3d4aa12b70",
+    "src/clinical/useClinicalLayout.ts": "512eb553417b7a37228694b277178d0788bb5b9b2c918e869376fbad82f28665",
+    "src/clinical/clinical.css": "42c4e01fc407874248c70d644ec4be30002207af1f2a734f6700bb8f1414119f",
+    "node_modules/gsap/src/CSSPlugin.js": "8e141f02d26f00f0d3259aa480e3eddff55ad25e0363272321b883602af1f824",
+    "scripts/rust-parity/tracks.mjs": "c3f2f847f971fd2b82aa90a09d31e2fe0af1ae70056f32fe7a648948f1de1b2f",
+    "dist/island/clinical.html": "3219333d71404ccdc1ae65e7e025e22cb9856b68e6fbbcfce60598198bee7dad"
+  },
+  "cases": [
+    {
+      "name": "real2-normal",
+      "source": "built",
+      "method": "mouse",
+      "clock": "real",
+      "route": "http://127.0.0.1:17322/clinical.html?view=island",
+      "clicks": [
+        {
+          "now": 1393,
+          "x": 384,
+          "y": 8
+        },
+        {
+          "now": 4331.5,
+          "x": 470,
+          "y": 128
+        }
+      ],
+      "samples": [
+        {
+          "now": 1352.1000000089407,
+          "target": "idle",
+          "presented": "idle",
+          "phase": "settled",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 322,
+          "hostW": 124,
+          "contentX": 322,
+          "contentW": 124,
+          "offset": 0,
+          "inline": {
+            "translate": "",
+            "transform": "none"
+          },
+          "computed": {
+            "translate": "-50%",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "gsap": null,
+          "controls": [
+            {
+              "name": "打开协作动态",
+              "x": 322,
+              "y": 0,
+              "visible": true,
+              "disabled": false
+            }
+          ],
+          "label": "idle"
+        },
+        {
+          "now": 1770.300000011921,
+          "target": "rich",
+          "presented": "rich",
+          "phase": "expanding",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 310.25,
+          "hostW": 147.484375,
+          "contentX": 205.42437744140625,
+          "contentW": 357.1199951171875,
+          "offset": -0.0078125,
+          "headerX": 224.62437438964844,
+          "inline": {
+            "translate": "none",
+            "transform": "translate(-50%, 0%) translate(0px, 8px) scale(0.96, 0.96)"
+          },
+          "computed": {
+            "translate": "none",
+            "transform": "matrix(0.96, 0, 0, 0.96, -186, 8)",
+            "opacity": "0"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": -50,
+            "y": "8px",
+            "uncache": 0
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 516.46435546875,
+              "y": 23.360000610351562,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 224.62437438964844,
+              "y": 113.5999984741211,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "开始 25 分钟",
+              "x": 447.3443603515625,
+              "y": 113.5999984741211,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 501.1043701171875,
+              "y": 113.5999984741211,
+              "visible": false,
+              "disabled": true
+            }
+          ],
+          "label": "opened"
+        },
+        {
+          "now": 4199.600000008941,
+          "target": "rich",
+          "presented": "rich",
+          "phase": "settled",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 198,
+          "hostW": 372,
+          "contentX": 198,
+          "contentW": 372,
+          "offset": 0,
+          "headerX": 218,
+          "inline": {
+            "translate": "",
+            "transform": ""
+          },
+          "computed": {
+            "translate": "-50%",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": 0,
+            "y": "0px",
+            "uncache": 1
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 522,
+              "y": 12,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 218,
+              "y": 106,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "开始 25 分钟",
+              "x": 450,
+              "y": 106,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 506,
+              "y": 106,
+              "visible": true,
+              "disabled": true
+            }
+          ],
+          "label": "settled"
+        },
+        {
+          "now": 4345.800000011921,
+          "target": "rich",
+          "presented": "rich",
+          "phase": "settled",
+          "mode": "full",
+          "connection": "online",
+          "timer": "running",
+          "inert": false,
+          "hostX": 198,
+          "hostW": 372,
+          "contentX": 198,
+          "contentW": 372,
+          "offset": 0,
+          "headerX": 218,
+          "inline": {
+            "translate": "",
+            "transform": ""
+          },
+          "computed": {
+            "translate": "-50%",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": 0,
+            "y": "0px",
+            "uncache": 1
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 522,
+              "y": 12,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 218,
+              "y": 106,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "暂停计时",
+              "x": 450,
+              "y": 106,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 506,
+              "y": 106,
+              "visible": true,
+              "disabled": false
+            }
+          ],
+          "label": "hit-start"
+        }
+      ]
+    },
+    {
+      "name": "real2-reverse",
+      "source": "built",
+      "method": "mouse",
+      "clock": "real",
+      "route": "http://127.0.0.1:17322/clinical.html?view=island",
+      "clicks": [
+        {
+          "now": 624.5,
+          "x": 384,
+          "y": 8
+        },
+        {
+          "now": 865.5,
+          "x": 700,
+          "y": 400
+        },
+        {
+          "now": 981.1000000089407,
+          "x": 384,
+          "y": 8
+        },
+        {
+          "now": 2442.1000000089407,
+          "x": 470,
+          "y": 128
+        }
+      ],
+      "samples": [
+        {
+          "now": 607.6000000089407,
+          "target": "idle",
+          "presented": "idle",
+          "phase": "settled",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 322,
+          "hostW": 124,
+          "contentX": 322,
+          "contentW": 124,
+          "offset": 0,
+          "inline": {
+            "translate": "",
+            "transform": "none"
+          },
+          "computed": {
+            "translate": "-50%",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "gsap": null,
+          "controls": [
+            {
+              "name": "打开协作动态",
+              "x": 322,
+              "y": 0,
+              "visible": true,
+              "disabled": false
+            }
+          ],
+          "label": "idle"
+        },
+        {
+          "now": 854.1000000089407,
+          "target": "rich",
+          "presented": "rich",
+          "phase": "expanding",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 263.71875,
+          "hostW": 240.546875,
+          "contentX": 205.42437744140625,
+          "contentW": 357.1199951171875,
+          "offset": -0.0078125,
+          "headerX": 224.62437438964844,
+          "inline": {
+            "translate": "none",
+            "transform": "translate(-50%, 0%) translate(0px, 8px) scale(0.96, 0.96)"
+          },
+          "computed": {
+            "translate": "none",
+            "transform": "matrix(0.96, 0, 0, 0.96, -186, 8)",
+            "opacity": "0"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": -50,
+            "y": "8px",
+            "uncache": 0
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 516.46435546875,
+              "y": 23.360000610351562,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 224.62437438964844,
+              "y": 113.5999984741211,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "开始 25 分钟",
+              "x": 447.3443603515625,
+              "y": 113.5999984741211,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 501.1043701171875,
+              "y": 113.5999984741211,
+              "visible": false,
+              "disabled": true
+            }
+          ],
+          "label": "opened"
+        },
+        {
+          "now": 971.3000000119209,
+          "target": "idle",
+          "presented": "rich",
+          "phase": "collapsing",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": true,
+          "hostX": 255.8125,
+          "hostW": 256.375,
+          "contentX": 199.04159545898438,
+          "contentW": 369.9167785644531,
+          "offset": -0.0000152587890625,
+          "headerX": 218.92959594726562,
+          "inline": {
+            "translate": "none",
+            "transform": "translate(-50%, 0%) translate3d(0px, 6.6871px, 0px) scale(0.9944, 0.9944)"
+          },
+          "computed": {
+            "translate": "none",
+            "transform": "matrix(0.9944, 0, 0, 0.9944, -186, 6.6871)",
+            "opacity": "0.0277"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": -50,
+            "y": "6.6871px",
+            "uncache": 0
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 521.2271728515625,
+              "y": 21.554275512695312,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 218.92959594726562,
+              "y": 116.07110595703125,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "开始 25 分钟",
+              "x": 449.6304016113281,
+              "y": 116.07110595703125,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 505.3168029785156,
+              "y": 116.07110595703125,
+              "visible": false,
+              "disabled": true
+            }
+          ],
+          "label": "before-resume"
+        },
+        {
+          "now": 998.8000000119209,
+          "target": "rich",
+          "presented": "rich",
+          "phase": "expanding",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 260.890625,
+          "hostW": 246.203125,
+          "contentX": 383.984375,
+          "contentW": 372,
+          "offset": 185.9921875,
+          "headerX": 403.984375,
+          "inline": {
+            "translate": "none",
+            "transform": "none"
+          },
+          "computed": {
+            "translate": "none",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": -50,
+            "y": "6.6871px",
+            "uncache": 0
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 707.984375,
+              "y": 12,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 403.984375,
+              "y": 106,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "开始 25 分钟",
+              "x": 635.984375,
+              "y": 106,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 691.984375,
+              "y": 106,
+              "visible": false,
+              "disabled": true
+            }
+          ],
+          "label": "resume"
+        },
+        {
+          "now": 2361.5,
+          "target": "rich",
+          "presented": "rich",
+          "phase": "settled",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 198,
+          "hostW": 372,
+          "contentX": 384,
+          "contentW": 372,
+          "offset": 186,
+          "headerX": 404,
+          "inline": {
+            "translate": "none",
+            "transform": "none"
+          },
+          "computed": {
+            "translate": "none",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": -50,
+            "y": "6.6871px",
+            "uncache": 0
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 708,
+              "y": 12,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 404,
+              "y": 106,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "开始 25 分钟",
+              "x": 636,
+              "y": 106,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 692,
+              "y": 106,
+              "visible": false,
+              "disabled": true
+            }
+          ],
+          "label": "settled"
+        },
+        {
+          "now": 2446,
+          "target": "rich",
+          "presented": "rich",
+          "phase": "settled",
+          "mode": "full",
+          "connection": "online",
+          "timer": "idle",
+          "inert": false,
+          "hostX": 198,
+          "hostW": 372,
+          "contentX": 384,
+          "contentW": 372,
+          "offset": 186,
+          "headerX": 404,
+          "inline": {
+            "translate": "none",
+            "transform": "none"
+          },
+          "computed": {
+            "translate": "none",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "gsap": {
+            "x": "0px",
+            "xPercent": -50,
+            "y": "6.6871px",
+            "uncache": 0
+          },
+          "controls": [
+            {
+              "name": "收起协作详情",
+              "x": 708,
+              "y": 12,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "活动与个人工具",
+              "x": 404,
+              "y": 106,
+              "visible": true,
+              "disabled": false
+            },
+            {
+              "name": "开始 25 分钟",
+              "x": 636,
+              "y": 106,
+              "visible": false,
+              "disabled": false
+            },
+            {
+              "name": "结束本次",
+              "x": 692,
+              "y": 106,
+              "visible": false,
+              "disabled": true
+            }
+          ],
+          "label": "hit-start"
+        }
+      ]
+    }
+  ],
+  "chrome": "158.0.8127.109"
+}

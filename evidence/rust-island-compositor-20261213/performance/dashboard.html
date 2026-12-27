@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>同频灵动岛 · Windows 性能对照</title>
+<style>
+:root{--paper:#f4f6f7;--type:#122336;--muted:#516478;--border:#d3dce4;--old:#526989;--new:#047769;color:var(--type);background:var(--paper);font:15px/1.6 "Segoe UI Variable","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:36px 28px 64px}
+header,.row,.legend,.controls,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.controls{justify-content:space-between}header{border-bottom:1px solid var(--border);padding-bottom:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.03em}
+.logo i{height:22px;width:44px;background:#132538;display:flex;align-items:center;justify-content:center;gap:3px;border-radius:13px}
+.logo b{display:block;border-radius:4px;width:3px;height:7px;background:#b0f5e8}.logo b:nth-child(2){height:13px}.logo b:nth-child(3){height:9px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,40px);line-height:1.25;margin:32px 0 10px;letter-spacing:-.02em}h2{font-size:20px;margin:0}h3{font-size:16px}
+.meta,p,small{color:var(--muted)}p{margin:8px 0}small,.meta{font-size:13px}
+.legend span:before,.version:before{content:'';display:inline-block;background:var(--old);width:10px;height:10px;margin-right:7px;border-radius:3px}.legend span+span:before,.version.rust:before{background:var(--new)}
+.legend{font-size:14px}.panel{margin-top:22px;padding:24px;border:1px solid var(--border);border-radius:16px;background:#fff}
+nav{gap:2px;padding:4px;background:#eef2f5;border-radius:10px}button{cursor:pointer;border:0;color:#425369;font:inherit;font-weight:500;padding:6px 14px;background:transparent;border-radius:7px}
+button[aria-pressed=true]{color:#fff;background:var(--type)}button:focus-visible{outline:3px solid #4498ff;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px;margin-top:24px}
+.bar{display:grid;grid-template-columns:44px 1fr 98px;gap:10px;align-items:center;margin-top:9px;font-size:14px}.track{height:13px;background:#edf1f5;border-radius:3px}.track div{border-radius:inherit;background:var(--old);height:100%}.bar.rust .track div{background:var(--new)}.bar strong{text-align:right}
+.scroll{overflow:auto;margin-top:13px}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap}th,td{padding:10px 14px;border-bottom:1px solid #e4e9ee}th{font-weight:500;color:#4c6072;background:#f5f7fa}
+td:first-child,th:first-child{text-align:left}td.rust,.rust strong{color:var(--new)}.label{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}.label small{font-weight:500}details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+footer{margin-top:24px;font-size:13px;color:var(--muted)}code{font-family:Consolas,monospace;overflow-wrap:anywhere}
+@media(max-width:740px){body{padding:20px 13px}.panel{padding:16px}.grid{grid-template-columns:1fr}button{font-size:14px;padding:6px 9px}.bar{grid-template-columns:37px 1fr 84px}td,th{padding:9px}}
+</style>
+</head>
+<body>
+<header><div class="logo"><i><b></b><b></b><b></b></i>Samewave 灵动岛</div><div class="legend"><span>原版 Tauri + WebView2</span><span>纯 Rust</span></div></header>
+<h1>Windows 实机性能对照</h1>
+<p id="device"></p>
+<section class="panel"><div class="controls"><h2>两版进程树资源</h2><nav aria-label="测试阶段">
+<button value="idle" aria-pressed="true">静止待机</button><button value="openClose" aria-pressed="false">连续开合</button><button value="countdown" aria-pressed="false">倒计时</button></nav></div>
+<p id="phase"></p><div class="grid" id="bars" aria-live="polite"></div>
+<div class="scroll"><table><thead><tr><th>计量范围</th><th>私有提交 MiB</th><th>工作集 MiB</th><th>CPU 毫秒 / 秒</th><th>整机 CPU</th></tr></thead><tbody id="parts"></tbody></table></div>
+<p>每版独立启动四次。图表取单次窗口统计值的中位数。工作集直接相加可能重复计算共享内存，私有提交更适合比较独立内存需求。CPU 毫秒 / 秒允许多个核心同时工作，1,000 对应持续使用一个逻辑核。</p>
+<details><summary>查看当前阶段每次启动的记录</summary><div class="scroll"><table><thead><tr><th>顺序与程序</th><th>首个区域 ms</th><th>进程数</th><th>采样时长 s</th><th>私有提交 MiB</th><th>CPU 毫秒 / 秒</th><th>整机 CPU</th></tr></thead><tbody id="trials"></tbody></table></div></details>
+</section>
+<section class="panel">
+<h2>启动和动效响应</h2>
+<div class="grid" id="startup"></div>
+<p>启动计时从发起进程到首次读到可见的静默岛输入区域。动效响应从发送本机合成命令到首次观察到区域变化。含进程调度、消息传递和轮询误差。</p>
+<div class="scroll"><table><thead><tr><th>方向与程序</th><th>首次变化 ms</th><th>变化间隔中位 ms</th><th>间隔 P95 ms</th><th>前 500 ms 变化次数</th><th>漏读 / 采样</th></tr></thead><tbody id="motion"></tbody></table></div>
+<p id="freq"></p><p>这里统计 Windows 窗口区域变化，包含轮廓交接的并集以及收敛。静止或取整后形状不变时不会产生新记录。这些间隔不能换算为屏幕实际帧率。</p>
+</section>
+<section class="panel"><h2>实验条件与限制</h2><p>两版使用同一台设备、相同本地合成来源和完整动效，每次从独立临时目录启动。原版仅在自有进程使用 QA 调试端口核验生效模式和退出，采样期间已断开观察器。Rust 启用原生数值诊断。服务、测试工具、设备级 GPU 与 DWM 不计入应用资源。</p><p id="quality"></p><p>这是本机样本，无法由此推断其他 DPI、硬件、运行时版本或长时间使用的表现。</p></section>
+<footer id="stamp"></footer>
+<script>
+const report=/*MEASURED*/null;
+const $=id=>document.getElementById(id);
+const fmt=(n,d=2)=>n.toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const names={original:'原版',rust:'Rust'}, clients=Object.keys(names);
+const subs={idle:'6 秒静默等待，未启动个人计时器。',openClose:'8.1 秒内完成三次展开和收起，每个目标保持 1.35 秒。',countdown:'启动五分钟个人计时器并收至紧凑态，稳定后测量 6 秒。'};
+$('device').textContent=['Windows '+report.windows,report.logicalCPUs+' 个逻辑核',report.display.join(' × '),report.dpi+' DPI','WebView2 '+report.webViewRuntime].join('  ·  ');
+function pair(title,unit,values,digits=2){
+ const [x,y]=values;
+ const desc=(x>0?'Rust '+(y<x?'降低 ':y>x?'增加 ':'相同')+(x===y?'':fmt(100*Math.abs(y-x)/x,1)+'%'):'');
+ return '<article><div class="label"><h3>'+title+'</h3><small>'+desc+'</small></div>'+clients.map((k,i)=>'<div class="bar '+k+'"><span>'+names[k]+'</span><div class="track"><div style="width:'+100*values[i]/Math.max(...values,0.000001)+'%"></div></div><strong>'+fmt(values[i],digits)+unit+'</strong></div>').join('')+'</article>';
+}
+function tr(k,values){return '<tr>'+values.map((v,i)=>'<td class="'+(i?'':'version ')+k+'">'+v+'</td>').join('')+'</tr>'}
+function refresh(key){
+ for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',b.value===key);
+ $('phase').textContent=subs[key];
+ const columns=[['私有提交','privateMiB',' MiB',1],['工作集总和','workingSetMiB',' MiB',1],['CPU 时间','cpuMsPerSecond',' ms/s',1],['整机 CPU 占用','cpuMachinePct','%',3]];
+ $('bars').innerHTML=columns.map(([label,v,unit,d])=>pair(label,unit,clients.map(k=>report[k].phases[key].tree[v].median),d)).join('');
+ $('parts').innerHTML=[['原版全树','original','tree'],['其中主进程','original','host'],['其中 WebView2','original','webview'],['Rust 全树','rust','tree']].map(([label,k,role])=>tr(k,[label,...columns.map(([,v,u,d])=>fmt(report[k].phases[key][role][v].median,d)+(u==='%'?'%':''))])).join('');
+ $('trials').innerHTML=report.trials.map(t=>{let p=t.phases[key],m=p.tree;return tr(t.client,[t.index+'　'+names[t.client],fmt(t.firstRegionMs),p.maxProcs,fmt(p.seconds),fmt(m.privateMiB),fmt(m.cpuMsPerSecond),fmt(m.cpuMachinePct,3)+'%'])}).join('');
+}
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>refresh(b.value)));
+refresh('idle');
+$('startup').innerHTML=pair('启动到首个可见区域',' ms',clients.map(k=>report[k].firstRegionMs.median),1)+pair('展开首次区域变化',' ms',clients.map(k=>report[k].trace.open.latencyMs.median),1);
+$('motion').innerHTML=['open','close'].flatMap(d=>clients.map(k=>{let m=report[k].trace[d];return tr(k,[names[k]+'　'+(d==='open'?'展开':'收起'),fmt(m.latencyMs.median),fmt(m.intervalMs.median),fmt(m.intervalMs.p95),fmt(m.first500msCount.median,1),m.misses+' / '+m.polls])})).join('');
+$('freq').textContent='每版分别测量 12 次展开和 12 次收起。间隔基于发送命令后前 500 毫秒的区域变化。'+clients.map(k=>names[k]+'展开轮询间隔中位数 '+fmt(report[k].trace.open.pollMedianMs.median,2)+' ms').join('，')+'。';
+const churn=report.trials.flatMap(t=>Object.values(t.phases)).filter(p=>p.churn).length;
+$('quality').textContent='24 个资源采样窗口中有 '+churn+' 个出现进程成员变化。遇到变化时只汇总实际观察到的 CPU 增量。测试后两版应用和自有端口均已退出。原版临时会话目录残留 '+report.original.profileDirsAfterExit+' 个。';
+$('stamp').innerHTML='实验时间 '+report.started+' 至 '+report.ended+'<br>'+clients.map(k=>names[k]+' SHA256　<code>'+report[k].sha256+'</code>').join('<br>')+'<br>原始测试记录 SHA256　<code>'+report.sourceHash+'</code>';
+</script>
+</body>
+</html>

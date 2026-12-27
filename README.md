@@ -1,6 +1,40 @@
-> 2026-10-14：默认原型已拆成两个独立 EXE。运行 `npm run desktop:build` 后，产物位于 `dist/desktop/`。`samewave-island.exe` 可单独运行个人工具；`samewave-workbench.exe` 内置模拟源并提供独立预览。消息与生命周期边界见 [程序拆分说明](docs/APP-SPLIT-20261014.md)。下方旧启动及单进程说明属于历史记录。
+# 同频 · Samewave Island
 
-# 同频 · Samewave Island / 原型 0.1
+Windows 合成数据原型。桌面灵动岛默认用 Rust 和 CPU 常驻，打开业务窗口时按需加载 GPUI Kit。独立工作台提供合成来源和独立预览。请勿输入真实患者资料。没有医院接入、临床确认或诊疗功能。
+
+[开发文档](docs/README.md) · [术语](GLOSSARY.md) · [窗口操作与故障处理](docs/RUST-HYBRID.md) · [架构决策](docs/adr/0001-resident-island-on-demand-windows.md) · [本地基线记录](evidence/main-baseline-20261227/README.md)
+
+## 在 Windows 上体验
+
+本机的第 37 轮独立包为 `dist/samewave-island-hybrid37-windows-x64.zip`。解压整个目录，保留两个 EXE 同目录，双击 `samewave-island.exe`。岛和业务窗口可以离线运行。仅独立工作台和历史桌面对照使用 WebView2。
+
+| 操作 | 结果 |
+| --- | --- |
+| Ctrl+Alt+Space | 唤出主岛。开始计时并收起后，可拖出计时器停放，拖近出现液桥时松手归并 |
+| Ctrl+Alt+Q | 打开 AI 问答。试问“如何拖出计时器”。本地检索演示未连接模型 |
+| Ctrl+Alt+L | 打开只读检验报告检索。首次离线体验可搜索“血常规” |
+| 中键点击主岛或右键点击托盘 | 查看入口、快捷键冲突和渲染状态 |
+
+两个业务窗口共用按需助手。关窗销毁视图和会话，最后一扇业务窗口关闭后默认保温 30 秒。传入 `--business-idle-ms=0` 可立即回收。GPU 不可用时助手可切换至 Win32 兼容控件。
+
+## 构建与验证
+
+Windows 构建依赖见[运行和构建](docs/RUST-HYBRID.md#运行和构建)。Git 仓库只提供源码和证据，`dist/` 中的本地产物不随检出分发。
+
+```powershell
+npm ci
+npm run desktop:build
+.\start-prototype.cmd
+```
+
+完整构建在 `dist/desktop/` 生成主岛、助手和原型工作台。只需要岛与助手时用 `npm run desktop:build:island`，再执行 `.\scripts\start-prototype.ps1 -IslandOnly`。整套退出使用 `.\stop-prototype.cmd`，单独退出主岛可使用托盘菜单。工作台关闭不影响桌面个人计时。
+
+- [脚本入口](scripts/README.md)与[验证指南](docs/agents/validation.md)区分 `npm run check`、Chrome 交互、Cargo 和桌面验证。
+- [主岛动效与可选 GPU 后端](docs/RUST-ISLAND.md)和[第 37 轮实测](evidence/rust-hybrid-20261226/README.md)记录了与原版的像素差异。新液态交互和旧圆环单独对照。
+- [性能对照](evidence/rust-hybrid-20261226/performance/README.md)覆盖四版共有动作，以及混合版业务窗口唤醒与回收。本机查看页为 `dist/samewave-hybrid37-performance.html`。
+
+<details>
+<summary>2026 年 9–10 月的 WebView2 版历史说明（旧启动方式、尺寸和实验动作）</summary>
 
 > **2026-10-06 当前视觉规范：** `docs/Windows 灵动岛 UI UX 设计规范 v1.0.md`。临床默认入口现在使用 S0/S1/S2/S4/S5/S6、Notch/Floating、数值弹簧与单一语义色；历史 160×34/540ms 说明仅用于旧版对照。解释、边界和未验收项见 `docs/UIUX-V1-IMPLEMENTATION.md`；本轮证据在 `evidence/uiux-final-20261006`。临床业务仍为只读模拟来源。
 
@@ -84,3 +118,5 @@ Use `--qa-cdp --hover-diagnostics` only for a deliberate native audit, or `?hove
 默认空岛保持纯黑 124×32，hover 只显示手形光标；有活动的 Compact 保留 120ms 后的有限 Peek。去除原生系统边框，并在首次轮廓就绪、窗口显示后清除旧的非客户区绘制缓存，保留透明抗锯齿余量。通用内容缓动与图标线宽使用规范原值。
 
 三处截图问题、逐条规范对照、当前测试及原生屏幕结果见 [UIUX-REFINEMENT-20261013.md](docs/UIUX-REFINEMENT-20261013.md)。测试用底板在结束时自动关闭；正常查看运行最新版 EXE，不带 QA 参数。
+
+</details>

@@ -1,0 +1,4552 @@
+{
+  "sha256": "fb5dfaeda7243233274b5d23d4150932d57f6d2ef70ac1ec07acac289cd92ecf",
+  "components": 315,
+  "texts": 186,
+  "items": [
+    {
+      "name": "accesskit",
+      "version": "0.24.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/AccessKit/accesskit",
+      "files": [],
+      "copies": [
+        1
+      ],
+      "authors": "The AccessKit contributors"
+    },
+    {
+      "name": "adler2",
+      "version": "2.0.1",
+      "license": "0BSD OR MIT OR Apache-2.0",
+      "repository": "https://github.com/oyvindln/adler2",
+      "files": [
+        "LICENSE-0BSD",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        4,
+        5,
+        6
+      ],
+      "authors": "Jonas Schievink, oyvindln"
+    },
+    {
+      "name": "aho-corasick",
+      "version": "1.1.5",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/aho-corasick",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant"
+    },
+    {
+      "name": "aligned",
+      "version": "0.4.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-embedded-community/aligned",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        10
+      ],
+      "authors": ""
+    },
+    {
+      "name": "aligned-vec",
+      "version": "0.6.4",
+      "license": "MIT",
+      "repository": "https://github.com/sarah-ek/aligned-vec/",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        11
+      ],
+      "authors": "sarah"
+    },
+    {
+      "name": "anyhow",
+      "version": "1.0.105",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/anyhow",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "arg_enum_proc_macro",
+      "version": "0.3.4",
+      "license": "MIT",
+      "repository": "https://github.com/lu-zero/arg_enum_proc_macro",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        13
+      ],
+      "authors": "Luca Barbato"
+    },
+    {
+      "name": "arrayref",
+      "version": "0.3.9",
+      "license": "BSD-2-Clause",
+      "repository": "https://github.com/droundy/arrayref",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        14
+      ],
+      "authors": "David Roundy"
+    },
+    {
+      "name": "arrayvec",
+      "version": "0.7.9",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/bluss/arrayvec",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        15
+      ],
+      "authors": "bluss"
+    },
+    {
+      "name": "as-slice",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/japaric/as-slice",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        16
+      ],
+      "authors": "Jorge Aparicio, Emil Fresk"
+    },
+    {
+      "name": "async-channel",
+      "version": "2.5.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/smol-rs/async-channel",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Stjepan Glavina"
+    },
+    {
+      "name": "async-task",
+      "version": "4.8.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/smol-rs/async-task",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Stjepan Glavina"
+    },
+    {
+      "name": "autocfg",
+      "version": "1.5.1",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/cuviper/autocfg",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        17
+      ],
+      "authors": "Josh Stone"
+    },
+    {
+      "name": "av-scenechange",
+      "version": "0.14.1",
+      "license": "MIT",
+      "repository": "https://github.com/rust-av/av-scenechange",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        18
+      ],
+      "authors": "Josh Holmer"
+    },
+    {
+      "name": "av1-grain",
+      "version": "0.2.5",
+      "license": "BSD-2-Clause",
+      "repository": "https://github.com/rust-av/av1-grain",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        19
+      ],
+      "authors": ""
+    },
+    {
+      "name": "avif-serialize",
+      "version": "0.8.9",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/kornelski/avif-serialize",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        20
+      ],
+      "authors": "Kornel Lesiński"
+    },
+    {
+      "name": "backtrace",
+      "version": "0.3.77",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/backtrace-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "base64",
+      "version": "0.23.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/marshallpierce/rust-base64",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        22
+      ],
+      "authors": "Marshall Pierce"
+    },
+    {
+      "name": "bit_field",
+      "version": "0.10.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/phil-opp/rust-bit-field",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        23,
+        24
+      ],
+      "authors": "Philipp Oppermann"
+    },
+    {
+      "name": "bitflags",
+      "version": "1.3.2",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/bitflags/bitflags",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "bitflags",
+      "version": "2.13.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/bitflags/bitflags",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "bitstream-io",
+      "version": "4.10.0",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/tuffy/bitstream-io",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        26
+      ],
+      "authors": "Brian Langenberger"
+    },
+    {
+      "name": "block-buffer",
+      "version": "0.10.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RustCrypto/utils",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        27,
+        28
+      ],
+      "authors": "RustCrypto Developers"
+    },
+    {
+      "name": "built",
+      "version": "0.8.1",
+      "license": "MIT",
+      "repository": "https://github.com/lukaslueg/built",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        29
+      ],
+      "authors": "Lukas Lueg"
+    },
+    {
+      "name": "bumpalo",
+      "version": "3.20.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/fitzgen/bumpalo",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        30
+      ],
+      "authors": "Nick Fitzgerald"
+    },
+    {
+      "name": "bytemuck",
+      "version": "1.25.2",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/Lokathor/bytemuck",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-ZLIB"
+      ],
+      "copies": [
+        31,
+        32,
+        33
+      ],
+      "authors": "Lokathor"
+    },
+    {
+      "name": "bytemuck_derive",
+      "version": "1.12.1",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/Lokathor/bytemuck",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-ZLIB"
+      ],
+      "copies": [
+        31,
+        32,
+        33
+      ],
+      "authors": "Lokathor"
+    },
+    {
+      "name": "byteorder",
+      "version": "1.5.1",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/byteorder",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant"
+    },
+    {
+      "name": "byteorder-lite",
+      "version": "0.1.0",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/image-rs/byteorder-lite",
+      "files": [
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        8
+      ],
+      "authors": ""
+    },
+    {
+      "name": "bytes",
+      "version": "1.12.2",
+      "license": "MIT",
+      "repository": "https://github.com/tokio-rs/bytes",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        34
+      ],
+      "authors": "Carl Lerche, Sean McArthur"
+    },
+    {
+      "name": "cc",
+      "version": "1.14.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/cc-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": ""
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/cfg-if",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "Alex Crichton"
+    },
+    {
+      "name": "color_quant",
+      "version": "1.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/image-rs/color_quant.git",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        35
+      ],
+      "authors": "nwin"
+    },
+    {
+      "name": "concurrent-queue",
+      "version": "2.5.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/smol-rs/concurrent-queue",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Stjepan Glavina, Taiki Endo, John Nunley"
+    },
+    {
+      "name": "convert_case",
+      "version": "0.10.0",
+      "license": "MIT",
+      "repository": "https://github.com/rutrum/convert-case",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        36
+      ],
+      "authors": "rutrum"
+    },
+    {
+      "name": "cpufeatures",
+      "version": "0.2.17",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RustCrypto/utils",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        27,
+        37
+      ],
+      "authors": "RustCrypto Developers"
+    },
+    {
+      "name": "crc32fast",
+      "version": "1.5.6",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/srijs/rust-crc32fast",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        23,
+        38
+      ],
+      "authors": "Sam Rijs, Alex Crichton"
+    },
+    {
+      "name": "crossbeam-deque",
+      "version": "0.8.8",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        39
+      ],
+      "authors": ""
+    },
+    {
+      "name": "crossbeam-epoch",
+      "version": "0.9.21",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        39
+      ],
+      "authors": ""
+    },
+    {
+      "name": "crossbeam-utils",
+      "version": "0.8.23",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        39
+      ],
+      "authors": ""
+    },
+    {
+      "name": "crypto-common",
+      "version": "0.1.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RustCrypto/traits",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        27,
+        40
+      ],
+      "authors": "RustCrypto Developers"
+    },
+    {
+      "name": "data-encoding",
+      "version": "2.11.1",
+      "license": "MIT",
+      "repository": "https://github.com/ia0/data-encoding",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        41
+      ],
+      "authors": ""
+    },
+    {
+      "name": "data-url",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/servo/rust-url",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        42
+      ],
+      "authors": "Simon Sapin"
+    },
+    {
+      "name": "derive_more",
+      "version": "2.1.1",
+      "license": "MIT",
+      "repository": "https://github.com/JelteF/derive_more",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        43
+      ],
+      "authors": "Jelte Fennema"
+    },
+    {
+      "name": "derive_more-impl",
+      "version": "2.1.1",
+      "license": "MIT",
+      "repository": "https://github.com/JelteF/derive_more",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        43
+      ],
+      "authors": "Jelte Fennema"
+    },
+    {
+      "name": "digest",
+      "version": "0.10.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RustCrypto/traits",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        27,
+        44
+      ],
+      "authors": "RustCrypto Developers"
+    },
+    {
+      "name": "displaydoc",
+      "version": "0.2.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/yaahc/displaydoc",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Jane Lusby"
+    },
+    {
+      "name": "dyn-clone",
+      "version": "1.0.20",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/dyn-clone",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "either",
+      "version": "1.19.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rayon-rs/either",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        45
+      ],
+      "authors": ""
+    },
+    {
+      "name": "embed-resource",
+      "version": "3.0.12",
+      "license": "MIT",
+      "repository": "https://github.com/nabijaczleweli/rust-embed-resource",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        46
+      ],
+      "authors": "наб, Cat Plus Plus, Liigo, azyobuzin, Peter Atashian, pravic, Gabriel Majeri, SonnyX, Johan Andersson, Jordan Poles, MSxDOS, Jim McGrath, roblabla, Jasper Bekkers, Richard Markiewicz, Emerson de Freitas Barcelos, Li Keqing, Alexis Bourget, Michael Farrell, Jacob Okamoto, Marijn Suijten, Lucas Nogueira, CharlesChen0823, Daniel Schaefer, Rene Leonhardt, ssrlive, Kan-Ru Chen, Tony, Berrysoft, Marcus Ahlberg, Thomas Eizinger"
+    },
+    {
+      "name": "enumn",
+      "version": "0.1.14",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/enumn",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "equator",
+      "version": "0.4.2",
+      "license": "MIT",
+      "repository": "https://github.com/sarah-ek/equator/",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        47
+      ],
+      "authors": "sarah"
+    },
+    {
+      "name": "equator-macro",
+      "version": "0.4.2",
+      "license": "MIT",
+      "repository": "https://github.com/sarah-ek/equator/",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        47
+      ],
+      "authors": "sarah"
+    },
+    {
+      "name": "equivalent",
+      "version": "1.0.3",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/indexmap-rs/equivalent",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        48
+      ],
+      "authors": ""
+    },
+    {
+      "name": "etagere",
+      "version": "0.2.15",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/nical/etagere",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        49,
+        50
+      ],
+      "authors": "Nicolas Silva"
+    },
+    {
+      "name": "euclid",
+      "version": "0.22.14",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/servo/euclid",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        51,
+        9,
+        52
+      ],
+      "authors": "The Servo Project Developers"
+    },
+    {
+      "name": "event-listener",
+      "version": "5.4.2",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/smol-rs/event-listener",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Stjepan Glavina, John Nunley"
+    },
+    {
+      "name": "event-listener-strategy",
+      "version": "0.5.4",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/smol-rs/event-listener-strategy",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "John Nunley"
+    },
+    {
+      "name": "exr",
+      "version": "1.74.3",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/johannesvollmer/exrs",
+      "files": [
+        "LICENSE.md"
+      ],
+      "copies": [
+        53
+      ],
+      "authors": "johannesvollmer"
+    },
+    {
+      "name": "fax",
+      "version": "0.2.7",
+      "license": "MIT",
+      "repository": "https://github.com/pdf-rs/fax",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        54
+      ],
+      "authors": "Sebastian K"
+    },
+    {
+      "name": "fdeflate",
+      "version": "0.3.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/fdeflate",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        56
+      ],
+      "authors": "The image-rs Developers"
+    },
+    {
+      "name": "find-msvc-tools",
+      "version": "0.1.18",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/cc-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": ""
+    },
+    {
+      "name": "flate2",
+      "version": "1.1.11",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/flate2-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        57
+      ],
+      "authors": "Alex Crichton, Josh Triplett"
+    },
+    {
+      "name": "float-cmp",
+      "version": "0.9.0",
+      "license": "MIT",
+      "repository": "https://github.com/mikedilger/float-cmp",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        58
+      ],
+      "authors": "Mike Dilger"
+    },
+    {
+      "name": "flume",
+      "version": "0.12.0",
+      "license": "Apache-2.0/MIT",
+      "repository": "https://github.com/zesterer/flume",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        59,
+        6
+      ],
+      "authors": "Joshua Barretto"
+    },
+    {
+      "name": "foldhash",
+      "version": "0.2.0",
+      "license": "Zlib",
+      "repository": "https://github.com/orlp/foldhash",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        60
+      ],
+      "authors": "Orson Peters"
+    },
+    {
+      "name": "font-types",
+      "version": "0.12.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/googlefonts/fontations",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        61,
+        62
+      ],
+      "authors": ""
+    },
+    {
+      "name": "fontdb",
+      "version": "0.24.0",
+      "license": "MIT",
+      "repository": "https://github.com/RazrFalcon/fontdb",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        63
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "form_urlencoded",
+      "version": "1.2.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/servo/rust-url",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        64
+      ],
+      "authors": "The rust-url developers"
+    },
+    {
+      "name": "futures",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-channel",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-core",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-executor",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-io",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-macro",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-sink",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-task",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "futures-util",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        65,
+        66
+      ],
+      "authors": ""
+    },
+    {
+      "name": "generic-array",
+      "version": "0.14.7",
+      "license": "MIT",
+      "repository": "https://github.com/fizyk20/generic-array.git",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        67
+      ],
+      "authors": "Bartłomiej Kamiński, Aaron Trent"
+    },
+    {
+      "name": "getrandom",
+      "version": "0.3.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-random/getrandom",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        68,
+        69
+      ],
+      "authors": "The Rand Project Developers"
+    },
+    {
+      "name": "getrandom",
+      "version": "0.4.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-random/getrandom",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        68,
+        70
+      ],
+      "authors": "The Rand Project Developers"
+    },
+    {
+      "name": "gif",
+      "version": "0.14.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/image-gif",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        71
+      ],
+      "authors": "The image-rs Developers"
+    },
+    {
+      "name": "gpui",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui-macros",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_derive_refineable",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_http_client",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_refineable",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_renderer_d3d11",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_scheduler",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_shared_string",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_sum_tree",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "gpui_util",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/zed-industries/gpui",
+      "files": [
+        "LICENSE-APACHE"
+      ],
+      "copies": [
+        1
+      ],
+      "authors": ""
+    },
+    {
+      "name": "half",
+      "version": "2.7.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/VoidStarKat/half-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        72
+      ],
+      "authors": "Kathryn Long"
+    },
+    {
+      "name": "harfrust",
+      "version": "0.12.0",
+      "license": "MIT",
+      "repository": "https://github.com/harfbuzz/harfrust",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        73
+      ],
+      "authors": ""
+    },
+    {
+      "name": "hash32",
+      "version": "0.3.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/japaric/hash32",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        16
+      ],
+      "authors": "Jorge Aparicio"
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/hashbrown",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        74
+      ],
+      "authors": ""
+    },
+    {
+      "name": "heapless",
+      "version": "0.9.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-embedded/heapless",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        10
+      ],
+      "authors": "Jorge Aparicio, Per Lindgren, Emil Fresk"
+    },
+    {
+      "name": "heck",
+      "version": "0.5.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/withoutboats/heck",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        75
+      ],
+      "authors": ""
+    },
+    {
+      "name": "http",
+      "version": "1.6.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/hyperium/http",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        76,
+        77
+      ],
+      "authors": "Alex Crichton, Carl Lerche, Sean McArthur"
+    },
+    {
+      "name": "http-body",
+      "version": "1.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/hyperium/http-body",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        78
+      ],
+      "authors": "Carl Lerche, Lucio Franco, Sean McArthur"
+    },
+    {
+      "name": "httparse",
+      "version": "1.10.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/seanmonstar/httparse",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        79
+      ],
+      "authors": "Sean McArthur"
+    },
+    {
+      "name": "icu_collections",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_locale_core",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_locale_fallback",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_locale_fallback_data",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_normalizer",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_normalizer_data",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_properties",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_properties_data",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_provider",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_segmenter",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "icu_segmenter_data",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "idna",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/servo/rust-url/",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        42
+      ],
+      "authors": "The rust-url developers"
+    },
+    {
+      "name": "idna_adapter",
+      "version": "1.2.2",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/hsivonen/idna_adapter",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        81
+      ],
+      "authors": "The rust-url developers"
+    },
+    {
+      "name": "image",
+      "version": "0.25.10",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/image",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        56
+      ],
+      "authors": "The image-rs Developers"
+    },
+    {
+      "name": "image-webp",
+      "version": "0.2.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/image-webp",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        56
+      ],
+      "authors": ""
+    },
+    {
+      "name": "imagesize",
+      "version": "0.15.0",
+      "license": "MIT",
+      "repository": "https://github.com/Roughsketch/imagesize",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        82
+      ],
+      "authors": "Maid Dog"
+    },
+    {
+      "name": "imgref",
+      "version": "1.12.3",
+      "license": "CC0-1.0 OR Apache-2.0",
+      "repository": "https://github.com/kornelski/imgref",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-CC0"
+      ],
+      "copies": [
+        59,
+        83
+      ],
+      "authors": "Kornel Lesiński"
+    },
+    {
+      "name": "indexmap",
+      "version": "2.15.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/indexmap-rs/indexmap",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        84
+      ],
+      "authors": ""
+    },
+    {
+      "name": "inventory",
+      "version": "0.3.29",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/inventory",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "itertools",
+      "version": "0.14.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-itertools/itertools",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        45
+      ],
+      "authors": "bluss"
+    },
+    {
+      "name": "itoa",
+      "version": "1.0.19",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/itoa",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "jiff",
+      "version": "0.2.46",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/jiff",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant"
+    },
+    {
+      "name": "jiff-core",
+      "version": "0.1.8",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/jiff",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant"
+    },
+    {
+      "name": "jiff-static",
+      "version": "0.2.46",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/jiff",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant"
+    },
+    {
+      "name": "jiff-tzdb",
+      "version": "0.1.10",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/jiff",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant"
+    },
+    {
+      "name": "jiff-tzdb-platform",
+      "version": "0.1.3",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/jiff",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant"
+    },
+    {
+      "name": "jobserver",
+      "version": "0.1.36",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/jobserver-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "Alex Crichton"
+    },
+    {
+      "name": "kurbo",
+      "version": "0.11.3",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/kurbo",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        59,
+        85
+      ],
+      "authors": "Raph Levien"
+    },
+    {
+      "name": "kurbo",
+      "version": "0.13.2",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/kurbo",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        59,
+        85
+      ],
+      "authors": ""
+    },
+    {
+      "name": "lebe",
+      "version": "0.5.3",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/johannesvollmer/lebe",
+      "files": [
+        "LICENSE-BSD-3-Clause"
+      ],
+      "copies": [
+        86
+      ],
+      "authors": "johannesvollmer"
+    },
+    {
+      "name": "libc",
+      "version": "0.2.191",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/libc",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        87
+      ],
+      "authors": ""
+    },
+    {
+      "name": "libm",
+      "version": "0.2.16",
+      "license": "MIT",
+      "repository": "https://github.com/rust-lang/compiler-builtins",
+      "files": [
+        "LICENSE.txt"
+      ],
+      "copies": [
+        88
+      ],
+      "authors": "Alex Crichton, Amanieu d'Antras, Jorge Aparicio, Trevor Gross"
+    },
+    {
+      "name": "litemap",
+      "version": "0.8.3",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "lock_api",
+      "version": "0.4.14",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/Amanieu/parking_lot",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        89
+      ],
+      "authors": "Amanieu d'Antras"
+    },
+    {
+      "name": "log",
+      "version": "0.4.35",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/log",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "loop9",
+      "version": "0.1.5",
+      "license": "MIT",
+      "repository": "https://gitlab.com/kornelski/loop9.git",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        90
+      ],
+      "authors": "Kornel"
+    },
+    {
+      "name": "lyon_geom",
+      "version": "1.0.20",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/nical/lyon",
+      "files": [],
+      "copies": [
+        1
+      ],
+      "authors": "Nicolas Silva"
+    },
+    {
+      "name": "lyon_path",
+      "version": "1.0.19",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/nical/lyon",
+      "files": [],
+      "copies": [
+        1
+      ],
+      "authors": "Nicolas Silva"
+    },
+    {
+      "name": "maybe-rayon",
+      "version": "0.1.1",
+      "license": "MIT",
+      "repository": "https://github.com/shssoichiro/maybe-rayon",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        91
+      ],
+      "authors": ""
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.4",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/memchr",
+      "files": [
+        "COPYING",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        7,
+        8
+      ],
+      "authors": "Andrew Gallant, bluss"
+    },
+    {
+      "name": "memmap2",
+      "version": "0.9.12",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RazrFalcon/memmap2-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        92,
+        93
+      ],
+      "authors": "Dan Burkert, Yevhenii Reizner, The Contributors"
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.8.9",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "repository": "https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide",
+      "files": [
+        "LICENSE",
+        "LICENSE-APACHE.md",
+        "LICENSE-MIT.md",
+        "LICENSE-ZLIB.md"
+      ],
+      "copies": [
+        94,
+        55,
+        95,
+        96
+      ],
+      "authors": "Frommi, oyvindln, Rich Geldreich richgel99@gmail.com"
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.9.1",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "repository": "https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide",
+      "files": [
+        "LICENSE",
+        "LICENSE-APACHE.md",
+        "LICENSE-MIT.md",
+        "LICENSE-ZLIB.md"
+      ],
+      "copies": [
+        94,
+        55,
+        95,
+        96
+      ],
+      "authors": "Frommi, oyvindln, Rich Geldreich richgel99@gmail.com"
+    },
+    {
+      "name": "mio",
+      "version": "1.2.6",
+      "license": "MIT",
+      "repository": "https://github.com/tokio-rs/mio",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        97
+      ],
+      "authors": "Carl Lerche, Thomas de Zeeuw, Tokio Contributors"
+    },
+    {
+      "name": "moxcms",
+      "version": "0.8.2",
+      "license": "BSD-3-Clause OR Apache-2.0",
+      "repository": "https://github.com/awxkee/moxcms.git",
+      "files": [
+        "LICENSE-APACHE.md",
+        "LICENSE.md"
+      ],
+      "copies": [
+        98,
+        99
+      ],
+      "authors": "Radzivon Bartoshyk"
+    },
+    {
+      "name": "multiversion",
+      "version": "0.8.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/calebzulawski/multiversion",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        59,
+        100
+      ],
+      "authors": "Caleb Zulawski"
+    },
+    {
+      "name": "multiversion-macros",
+      "version": "0.8.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/calebzulawski/multiversion",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        59,
+        100
+      ],
+      "authors": "Caleb Zulawski"
+    },
+    {
+      "name": "new_debug_unreachable",
+      "version": "1.0.6",
+      "license": "MIT",
+      "repository": "https://github.com/mbrubeck/rust-debug-unreachable",
+      "files": [
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        101
+      ],
+      "authors": "Matt Brubeck, Jonathan Reem"
+    },
+    {
+      "name": "no_std_io2",
+      "version": "0.9.4",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/wcampbell0x2a/no-std-io2",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        23,
+        102
+      ],
+      "authors": ""
+    },
+    {
+      "name": "nom",
+      "version": "8.0.0",
+      "license": "MIT",
+      "repository": "https://github.com/rust-bakery/nom",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        103
+      ],
+      "authors": "contact@geoffroycouprie.com"
+    },
+    {
+      "name": "noop_proc_macro",
+      "version": "0.3.0",
+      "license": "MIT",
+      "repository": "https://github.com/lu-zero/noop_proc_macro",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        104
+      ],
+      "authors": "Luca Barbato"
+    },
+    {
+      "name": "num-bigint",
+      "version": "0.4.8",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-num/num-bigint",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "num-derive",
+      "version": "0.4.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-num/num-derive",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "num-integer",
+      "version": "0.1.47",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-num/num-integer",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "num-rational",
+      "version": "0.4.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-num/num-rational",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "num-traits",
+      "version": "0.2.19",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-num/num-traits",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "num_cpus",
+      "version": "1.17.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/seanmonstar/num_cpus",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        79
+      ],
+      "authors": "Sean McArthur"
+    },
+    {
+      "name": "once_cell",
+      "version": "1.21.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/matklad/once_cell",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Aleksey Kladov"
+    },
+    {
+      "name": "parking",
+      "version": "2.2.1",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/smol-rs/parking",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-THIRD-PARTY"
+      ],
+      "copies": [
+        9,
+        6,
+        105
+      ],
+      "authors": "Stjepan Glavina, The Rust Project Developers"
+    },
+    {
+      "name": "parking_lot",
+      "version": "0.12.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/Amanieu/parking_lot",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        89
+      ],
+      "authors": "Amanieu d'Antras"
+    },
+    {
+      "name": "parking_lot_core",
+      "version": "0.9.12",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/Amanieu/parking_lot",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        89
+      ],
+      "authors": "Amanieu d'Antras"
+    },
+    {
+      "name": "paste",
+      "version": "1.0.15",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/paste",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "pastey",
+      "version": "0.1.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/as1100k/pastey",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "Aditya Kumar, David Tolnay"
+    },
+    {
+      "name": "percent-encoding",
+      "version": "2.3.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/servo/rust-url/",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        42
+      ],
+      "authors": "The rust-url developers"
+    },
+    {
+      "name": "pico-args",
+      "version": "0.5.0",
+      "license": "MIT",
+      "repository": "https://github.com/RazrFalcon/pico-args",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        106
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "pin-project",
+      "version": "1.2.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/taiki-e/pin-project",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        6
+      ],
+      "authors": ""
+    },
+    {
+      "name": "pin-project-internal",
+      "version": "1.2.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/taiki-e/pin-project",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        6
+      ],
+      "authors": ""
+    },
+    {
+      "name": "pin-project-lite",
+      "version": "0.2.19",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/taiki-e/pin-project-lite",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        6
+      ],
+      "authors": ""
+    },
+    {
+      "name": "png",
+      "version": "0.17.16",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/image-png",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        107
+      ],
+      "authors": "The image-rs Developers"
+    },
+    {
+      "name": "png",
+      "version": "0.18.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/image-png",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        107
+      ],
+      "authors": "The image-rs Developers"
+    },
+    {
+      "name": "pollster",
+      "version": "0.4.0",
+      "license": "Apache-2.0/MIT",
+      "repository": "https://github.com/zesterer/pollster",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        108
+      ],
+      "authors": "Joshua Barretto"
+    },
+    {
+      "name": "polycool",
+      "version": "0.4.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/linebender/kurbo",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        59,
+        85
+      ],
+      "authors": ""
+    },
+    {
+      "name": "potential_utf",
+      "version": "0.1.6",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "ppv-lite86",
+      "version": "0.2.21",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/cryptocorrosion/cryptocorrosion",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        109,
+        110
+      ],
+      "authors": "The CryptoCorrosion Contributors"
+    },
+    {
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/proc-macro2",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay, Alex Crichton"
+    },
+    {
+      "name": "profiling",
+      "version": "1.0.18",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/aclysma/profiling",
+      "files": [],
+      "copies": [
+        1
+      ],
+      "authors": "Philip Degarmo"
+    },
+    {
+      "name": "profiling-procmacros",
+      "version": "1.0.18",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/aclysma/profiling",
+      "files": [],
+      "copies": [
+        1
+      ],
+      "authors": "Philip Degarmo"
+    },
+    {
+      "name": "pxfm",
+      "version": "0.2.4",
+      "license": "BSD-3-Clause OR Apache-2.0",
+      "repository": "https://github.com/awxkee/pxfm",
+      "files": [
+        "LICENSE-APACHE.md",
+        "LICENSE.md"
+      ],
+      "copies": [
+        98,
+        99
+      ],
+      "authors": "Radzivon Bartoshyk"
+    },
+    {
+      "name": "qoi",
+      "version": "0.4.1",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/aldanor/qoi-rust",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        111,
+        112
+      ],
+      "authors": "Ivan Smirnov"
+    },
+    {
+      "name": "quick-error",
+      "version": "2.0.1",
+      "license": "MIT/Apache-2.0",
+      "repository": "http://github.com/tailhook/quick-error",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        23,
+        113
+      ],
+      "authors": "Paul Colomiets, Colin Kiegel"
+    },
+    {
+      "name": "quote",
+      "version": "1.0.47",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/quote",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "rand",
+      "version": "0.9.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-random/rand",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        114,
+        115,
+        116
+      ],
+      "authors": "The Rand Project Developers, The Rust Project Developers"
+    },
+    {
+      "name": "rand_chacha",
+      "version": "0.9.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-random/rand",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        114,
+        115,
+        116
+      ],
+      "authors": "The Rand Project Developers, The Rust Project Developers, The CryptoCorrosion Contributors"
+    },
+    {
+      "name": "rand_core",
+      "version": "0.9.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-random/rand",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        114,
+        117,
+        116
+      ],
+      "authors": "The Rand Project Developers, The Rust Project Developers"
+    },
+    {
+      "name": "rav1e",
+      "version": "0.8.1",
+      "license": "BSD-2-Clause",
+      "repository": "https://github.com/xiph/rav1e/",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        118
+      ],
+      "authors": "Thomas Daede"
+    },
+    {
+      "name": "ravif",
+      "version": "0.13.0",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/kornelski/cavif-rs",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        119
+      ],
+      "authors": "Kornel Lesiński"
+    },
+    {
+      "name": "raw-window-handle",
+      "version": "0.6.2",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "repository": "https://github.com/rust-windowing/raw-window-handle",
+      "files": [
+        "LICENSE-APACHE.md",
+        "LICENSE-MIT.md",
+        "LICENSE-ZLIB.md"
+      ],
+      "copies": [
+        55,
+        120,
+        121
+      ],
+      "authors": "Osspial"
+    },
+    {
+      "name": "rayon",
+      "version": "1.12.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rayon-rs/rayon",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        122
+      ],
+      "authors": ""
+    },
+    {
+      "name": "rayon-core",
+      "version": "1.13.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rayon-rs/rayon",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        122
+      ],
+      "authors": ""
+    },
+    {
+      "name": "read-fonts",
+      "version": "0.41.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/googlefonts/fontations",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        61,
+        62
+      ],
+      "authors": ""
+    },
+    {
+      "name": "ref-cast",
+      "version": "1.0.27",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/ref-cast",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "ref-cast-impl",
+      "version": "1.0.27",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/ref-cast",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "regex",
+      "version": "1.13.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/regex",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers, Andrew Gallant"
+    },
+    {
+      "name": "regex-automata",
+      "version": "0.4.19",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/regex",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers, Andrew Gallant"
+    },
+    {
+      "name": "regex-syntax",
+      "version": "0.8.12",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/regex",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        25
+      ],
+      "authors": "The Rust Project Developers, Andrew Gallant"
+    },
+    {
+      "name": "resvg",
+      "version": "0.49.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/resvg",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        123
+      ],
+      "authors": ""
+    },
+    {
+      "name": "rgb",
+      "version": "0.8.53",
+      "license": "MIT",
+      "repository": "https://github.com/kornelski/rust-rgb",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        124
+      ],
+      "authors": "Kornel Lesiński, James Forster"
+    },
+    {
+      "name": "roxmltree",
+      "version": "0.21.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RazrFalcon/roxmltree",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        125
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "rustc-demangle",
+      "version": "0.1.28",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/rust-lang/rustc-demangle",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "Alex Crichton"
+    },
+    {
+      "name": "rustc-hash",
+      "version": "2.1.5",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/rust-lang/rustc-hash",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "The Rust Project Developers"
+    },
+    {
+      "name": "rustc_version",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/djc/rustc-version-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        89
+      ],
+      "authors": ""
+    },
+    {
+      "name": "rustversion",
+      "version": "1.0.23",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/rustversion",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "ryu",
+      "version": "1.0.23",
+      "license": "Apache-2.0 OR BSL-1.0",
+      "repository": "https://github.com/dtolnay/ryu",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-BOOST"
+      ],
+      "copies": [
+        12,
+        126
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "schemars",
+      "version": "1.2.3",
+      "license": "MIT",
+      "repository": "https://github.com/GREsau/schemars",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        127
+      ],
+      "authors": "Graham Esau"
+    },
+    {
+      "name": "schemars_derive",
+      "version": "1.2.3",
+      "license": "MIT",
+      "repository": "https://github.com/GREsau/schemars",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        127
+      ],
+      "authors": "Graham Esau"
+    },
+    {
+      "name": "scopeguard",
+      "version": "1.2.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/bluss/scopeguard",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        128
+      ],
+      "authors": "bluss"
+    },
+    {
+      "name": "seahash",
+      "version": "4.1.0",
+      "license": "MIT",
+      "repository": "https://gitlab.redox-os.org/redox-os/seahash",
+      "files": [],
+      "copies": [
+        2
+      ],
+      "authors": "ticki, Tom Almeida"
+    },
+    {
+      "name": "semver",
+      "version": "1.0.28",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/semver",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "serde",
+      "version": "1.0.230",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "Erick Tryzelaar, David Tolnay"
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.230",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "Erick Tryzelaar, David Tolnay"
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.230",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "Erick Tryzelaar, David Tolnay"
+    },
+    {
+      "name": "serde_derive_internals",
+      "version": "0.30.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "Erick Tryzelaar, David Tolnay"
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.157",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/json",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": ""
+    },
+    {
+      "name": "serde_spanned",
+      "version": "1.1.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        129,
+        130
+      ],
+      "authors": ""
+    },
+    {
+      "name": "serde_urlencoded",
+      "version": "0.7.1",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/nox/serde_urlencoded",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        131
+      ],
+      "authors": "Anthony Ramine"
+    },
+    {
+      "name": "sha1",
+      "version": "0.10.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RustCrypto/hashes",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        27,
+        132
+      ],
+      "authors": "RustCrypto Developers"
+    },
+    {
+      "name": "shlex",
+      "version": "2.0.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/comex/rust-shlex",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        133,
+        134
+      ],
+      "authors": "comex, Fenhl, Adrian Taylor, Alex Touchet, Daniel Parks, Garrett Berg"
+    },
+    {
+      "name": "simd-adler32",
+      "version": "0.3.10",
+      "license": "MIT",
+      "repository": "https://github.com/mcountryman/simd-adler32",
+      "files": [
+        "LICENSE.md"
+      ],
+      "copies": [
+        135
+      ],
+      "authors": "Marvin Countryman"
+    },
+    {
+      "name": "simd_helpers",
+      "version": "0.1.1",
+      "license": "MIT",
+      "repository": "https://github.com/lu-zero/simd_helpers",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        136
+      ],
+      "authors": "Luca Barbato"
+    },
+    {
+      "name": "simplecss",
+      "version": "0.2.2",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/simplecss",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        137
+      ],
+      "authors": ""
+    },
+    {
+      "name": "siphasher",
+      "version": "1.0.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/jedisct1/rust-siphash",
+      "files": [
+        "COPYING",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        138,
+        59,
+        2
+      ],
+      "authors": "Frank Denis"
+    },
+    {
+      "name": "skrifa",
+      "version": "0.44.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/googlefonts/fontations",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        61,
+        62
+      ],
+      "authors": ""
+    },
+    {
+      "name": "slab",
+      "version": "0.4.12",
+      "license": "MIT",
+      "repository": "https://github.com/tokio-rs/slab",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        139
+      ],
+      "authors": "Carl Lerche"
+    },
+    {
+      "name": "slotmap",
+      "version": "1.1.1",
+      "license": "Zlib",
+      "repository": "https://github.com/orlp/slotmap",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        140
+      ],
+      "authors": "Orson Peters"
+    },
+    {
+      "name": "smallvec",
+      "version": "1.16.6",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/smallvec/smallvec",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        141
+      ],
+      "authors": "The Servo Project Developers"
+    },
+    {
+      "name": "smol_str",
+      "version": "0.3.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/rust-analyzer/tree/master/lib/smol_str",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Aleksey Kladov, Lukas Wirth"
+    },
+    {
+      "name": "socket2",
+      "version": "0.6.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/socket2",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "Alex Crichton, Thomas de Zeeuw"
+    },
+    {
+      "name": "spin",
+      "version": "0.9.9",
+      "license": "MIT",
+      "repository": "https://github.com/mvdnes/spin-rs.git",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        142
+      ],
+      "authors": "Mathijs van de Nes, John Ericson, Joshua Barretto"
+    },
+    {
+      "name": "spin",
+      "version": "0.10.1",
+      "license": "MIT",
+      "repository": "https://github.com/mvdnes/spin-rs.git",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        142
+      ],
+      "authors": "Mathijs van de Nes, John Ericson, Joshua Barretto"
+    },
+    {
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/storyyeller/stable_deref_trait",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        143
+      ],
+      "authors": "Robert Grosse"
+    },
+    {
+      "name": "strict-num",
+      "version": "0.1.1",
+      "license": "MIT",
+      "repository": "https://github.com/RazrFalcon/strict-num",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        144
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "strum",
+      "version": "0.28.0",
+      "license": "MIT",
+      "repository": "https://github.com/Peternator7/strum",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        145
+      ],
+      "authors": "Peter Glotfelty"
+    },
+    {
+      "name": "strum_macros",
+      "version": "0.28.0",
+      "license": "MIT",
+      "repository": "https://github.com/Peternator7/strum",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        145
+      ],
+      "authors": "Peter Glotfelty"
+    },
+    {
+      "name": "svg_fmt",
+      "version": "0.4.5",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/nical/rust_debug",
+      "files": [],
+      "copies": [
+        1
+      ],
+      "authors": "Nicolas Silva"
+    },
+    {
+      "name": "svgtypes",
+      "version": "0.15.3",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/svgtypes",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        146
+      ],
+      "authors": ""
+    },
+    {
+      "name": "svgtypes",
+      "version": "0.16.2",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/svgtypes",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        146
+      ],
+      "authors": ""
+    },
+    {
+      "name": "syn",
+      "version": "2.0.119",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/syn",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "syn",
+      "version": "3.0.10",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/syn",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "synstructure",
+      "version": "0.14.0",
+      "license": "MIT",
+      "repository": "https://github.com/mystor/synstructure",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        147
+      ],
+      "authors": "Nika Layzell"
+    },
+    {
+      "name": "taffy",
+      "version": "0.16.1",
+      "license": "MIT",
+      "repository": "https://github.com/DioxusLabs/taffy",
+      "files": [],
+      "copies": [
+        3
+      ],
+      "authors": "Alice Cecile, Johnathan Kelley, Nico Burns"
+    },
+    {
+      "name": "target-features",
+      "version": "0.1.6",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/calebzulawski/target-features",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        59,
+        148
+      ],
+      "authors": "Caleb Zulawski"
+    },
+    {
+      "name": "thiserror",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/thiserror",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/thiserror",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "tiff",
+      "version": "0.11.3",
+      "license": "MIT",
+      "repository": "https://github.com/image-rs/image-tiff",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        149
+      ],
+      "authors": "The image-rs Developers"
+    },
+    {
+      "name": "tiny-skia",
+      "version": "0.11.4",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/RazrFalcon/tiny-skia",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        150
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "tiny-skia",
+      "version": "0.12.0",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/linebender/tiny-skia",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        150
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "tiny-skia-path",
+      "version": "0.11.4",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/RazrFalcon/tiny-skia/tree/master/path",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        150
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "tiny-skia-path",
+      "version": "0.12.0",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/linebender/tiny-skia/tree/master/path",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        150
+      ],
+      "authors": "Yevhenii Reizner"
+    },
+    {
+      "name": "tinystr",
+      "version": "0.8.5",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "tinyvec",
+      "version": "1.13.3",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/Lokathor/tinyvec",
+      "files": [
+        "LICENSE-APACHE.md",
+        "LICENSE-MIT.md",
+        "LICENSE-ZLIB.md"
+      ],
+      "copies": [
+        59,
+        151,
+        33
+      ],
+      "authors": "Lokathor"
+    },
+    {
+      "name": "tokio",
+      "version": "1.54.2",
+      "license": "MIT",
+      "repository": "https://github.com/tokio-rs/tokio",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        152
+      ],
+      "authors": "Tokio Contributors"
+    },
+    {
+      "name": "tokio-macros",
+      "version": "2.7.2",
+      "license": "MIT",
+      "repository": "https://github.com/tokio-rs/tokio",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        153
+      ],
+      "authors": "Tokio Contributors"
+    },
+    {
+      "name": "tokio-tungstenite",
+      "version": "0.28.0",
+      "license": "MIT",
+      "repository": "https://github.com/snapview/tokio-tungstenite",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        154
+      ],
+      "authors": "Daniel Abramov, Alexey Galakhov"
+    },
+    {
+      "name": "toml",
+      "version": "1.2.3+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        129,
+        130
+      ],
+      "authors": ""
+    },
+    {
+      "name": "toml_datetime",
+      "version": "1.1.3+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        129,
+        130
+      ],
+      "authors": ""
+    },
+    {
+      "name": "toml_parser",
+      "version": "1.1.7+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        129,
+        130
+      ],
+      "authors": ""
+    },
+    {
+      "name": "toml_writer",
+      "version": "1.2.0+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        129,
+        130
+      ],
+      "authors": ""
+    },
+    {
+      "name": "ttf-parser",
+      "version": "0.25.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/harfbuzz/ttf-parser",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        146
+      ],
+      "authors": "Caleb Maclennan, Laurenz Stampfl, Yevhenii Reizner, خالد حسني (Khaled Hosny)"
+    },
+    {
+      "name": "tungstenite",
+      "version": "0.28.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/snapview/tungstenite-rs",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        155
+      ],
+      "authors": "Alexey Galakhov, Daniel Abramov"
+    },
+    {
+      "name": "typenum",
+      "version": "1.20.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/paholg/typenum",
+      "files": [
+        "LICENSE",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        156,
+        157,
+        158
+      ],
+      "authors": ""
+    },
+    {
+      "name": "unicode-bidi",
+      "version": "0.3.18",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/servo/unicode-bidi",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        159,
+        9,
+        75
+      ],
+      "authors": "The Servo Project Developers"
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "repository": "https://github.com/dtolnay/unicode-ident",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-UNICODE"
+      ],
+      "copies": [
+        12,
+        6,
+        160
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "unicode-script",
+      "version": "0.5.9",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/unicode-rs/unicode-script",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        161,
+        162
+      ],
+      "authors": "Manish Goregaokar"
+    },
+    {
+      "name": "unicode-segmentation",
+      "version": "1.14.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/unicode-rs/unicode-segmentation",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        163,
+        9,
+        75
+      ],
+      "authors": "kwantam, Manish Goregaokar"
+    },
+    {
+      "name": "unicode-vo",
+      "version": "0.1.0",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/RazrFalcon/unicode-vo",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        137
+      ],
+      "authors": "Evgeniy Reizner"
+    },
+    {
+      "name": "url",
+      "version": "2.5.9",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/servo/rust-url",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        42
+      ],
+      "authors": "The rust-url developers"
+    },
+    {
+      "name": "usvg",
+      "version": "0.49.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/resvg",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        55,
+        123
+      ],
+      "authors": ""
+    },
+    {
+      "name": "utf-8",
+      "version": "0.7.6",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/SimonSapin/rust-utf8",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        12,
+        6
+      ],
+      "authors": "Simon Sapin"
+    },
+    {
+      "name": "utf8_iter",
+      "version": "1.1.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/hsivonen/utf8_iter",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        164,
+        59,
+        165
+      ],
+      "authors": "Henri Sivonen"
+    },
+    {
+      "name": "utf_types",
+      "version": "1.0.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/hsivonen/utf_types",
+      "files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        166,
+        59,
+        165
+      ],
+      "authors": "Henri Sivonen"
+    },
+    {
+      "name": "uuid",
+      "version": "1.29.3",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/uuid-rs/uuid",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        167
+      ],
+      "authors": ""
+    },
+    {
+      "name": "v_frame",
+      "version": "0.3.9",
+      "license": "BSD-2-Clause",
+      "repository": "https://github.com/rust-av/v_frame",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        168
+      ],
+      "authors": "Luca Barbato"
+    },
+    {
+      "name": "version_check",
+      "version": "0.9.5",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/SergioBenitez/version_check",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        169
+      ],
+      "authors": "Sergio Benitez"
+    },
+    {
+      "name": "vswhom",
+      "version": "0.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/nabijaczleweli/vswhom.rs",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        170
+      ],
+      "authors": "nabijaczleweli"
+    },
+    {
+      "name": "vswhom-sys",
+      "version": "0.1.3",
+      "license": "MIT",
+      "repository": "https://github.com/nabijaczleweli/vswhom-sys.rs",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        170
+      ],
+      "authors": "наб, forrestsmithfb"
+    },
+    {
+      "name": "waker-fn",
+      "version": "1.2.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/smol-rs/waker-fn",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        6
+      ],
+      "authors": "Stjepan Glavina"
+    },
+    {
+      "name": "wasm-bindgen",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "The wasm-bindgen Developers"
+    },
+    {
+      "name": "wasm-bindgen-macro",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "The wasm-bindgen Developers"
+    },
+    {
+      "name": "wasm-bindgen-macro-support",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "The wasm-bindgen Developers"
+    },
+    {
+      "name": "wasm-bindgen-shared",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        21
+      ],
+      "authors": "The wasm-bindgen Developers"
+    },
+    {
+      "name": "web-time",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/daxpedda/web-time",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        171,
+        172
+      ],
+      "authors": ""
+    },
+    {
+      "name": "weezl",
+      "version": "0.1.12",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/weezl",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        9,
+        173
+      ],
+      "authors": "The image-rs Developers"
+    },
+    {
+      "name": "which",
+      "version": "8.0.7",
+      "license": "MIT",
+      "repository": "https://github.com/harryfei/which-rs.git",
+      "files": [
+        "LICENSE.txt"
+      ],
+      "copies": [
+        174
+      ],
+      "authors": "Harry Fei , Jacob Kiesel"
+    },
+    {
+      "name": "windows",
+      "version": "0.62.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-collections",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-core",
+      "version": "0.62.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-future",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-implement",
+      "version": "0.60.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-interface",
+      "version": "0.59.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-numerics",
+      "version": "0.3.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-result",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-strings",
+      "version": "0.5.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.61.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "windows-threading",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "copies": [
+        175,
+        176
+      ],
+      "authors": ""
+    },
+    {
+      "name": "winnow",
+      "version": "1.0.5",
+      "license": "MIT",
+      "repository": "https://github.com/winnow-rs/winnow",
+      "files": [
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        177
+      ],
+      "authors": ""
+    },
+    {
+      "name": "winreg",
+      "version": "0.56.0",
+      "license": "MIT",
+      "repository": "https://github.com/gentoo90/winreg-rs",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        178
+      ],
+      "authors": "Igor Shaula"
+    },
+    {
+      "name": "writeable",
+      "version": "0.6.4",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "xmlwriter",
+      "version": "0.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/RazrFalcon/xmlwriter",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        179
+      ],
+      "authors": "Evgeniy Reizner"
+    },
+    {
+      "name": "y4m",
+      "version": "0.8.0",
+      "license": "MIT",
+      "repository": "https://github.com/image-rs/y4m.git",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        180
+      ],
+      "authors": "Kagami Hiiragi"
+    },
+    {
+      "name": "yoke",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "Manish Goregaokar"
+    },
+    {
+      "name": "yoke-derive",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "Manish Goregaokar"
+    },
+    {
+      "name": "zerocopy",
+      "version": "0.8.66",
+      "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/google/zerocopy",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-BSD",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        181,
+        182,
+        183
+      ],
+      "authors": ""
+    },
+    {
+      "name": "zerocopy-derive",
+      "version": "0.8.66",
+      "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/google/zerocopy",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-BSD",
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        181,
+        182,
+        183
+      ],
+      "authors": ""
+    },
+    {
+      "name": "zerofrom",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "zerofrom-derive",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "Manish Goregaokar"
+    },
+    {
+      "name": "zerotrie",
+      "version": "0.2.5",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "zerovec",
+      "version": "0.11.9",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "The ICU4X Project Developers"
+    },
+    {
+      "name": "zerovec-derive",
+      "version": "0.11.7",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        80
+      ],
+      "authors": "Manish Goregaokar"
+    },
+    {
+      "name": "zlib-rs",
+      "version": "0.6.9",
+      "license": "Zlib",
+      "repository": "https://github.com/trifectatechfoundation/zlib-rs",
+      "files": [
+        "LICENSE"
+      ],
+      "copies": [
+        184
+      ],
+      "authors": ""
+    },
+    {
+      "name": "zmij",
+      "version": "1.0.23",
+      "license": "MIT",
+      "repository": "https://github.com/dtolnay/zmij",
+      "files": [
+        "LICENSE-MIT"
+      ],
+      "copies": [
+        6
+      ],
+      "authors": "David Tolnay"
+    },
+    {
+      "name": "zune-core",
+      "version": "0.5.6",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "repository": "https://github.com/etemesi254/zune-image",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-ZLIB"
+      ],
+      "copies": [
+        59,
+        185,
+        186
+      ],
+      "authors": ""
+    },
+    {
+      "name": "zune-inflate",
+      "version": "0.2.56",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "repository": "https://github.com/etemesi254/zune-image/tree/dev/crates/zune-inflate",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-ZLIB"
+      ],
+      "copies": [
+        59,
+        185,
+        186
+      ],
+      "authors": ""
+    },
+    {
+      "name": "zune-jpeg",
+      "version": "0.5.19",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "repository": "https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg",
+      "files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-ZLIB"
+      ],
+      "copies": [
+        59,
+        185,
+        186
+      ],
+      "authors": "caleb"
+    }
+  ]
+}

@@ -1,0 +1,3528 @@
+{
+  "status": "MEASURED",
+  "sourceHash": "079f1d79b83eb9828fb974c1fb874cd3c6c9f039b5e307b19c625cfc1d645e86",
+  "probeSHA256": "dc62d8ac0f226f3a4f2133aca2b7ed337ef14f532aecfee3a981b2aa39f29bf3",
+  "windows": 26300,
+  "physicalCPUs": 12,
+  "logicalCPUs": 16,
+  "display": [
+    1920,
+    1080
+  ],
+  "webViewRuntime": "158.0.4370.61",
+  "dpi": 96,
+  "canvas": [
+    608,
+    0,
+    1312,
+    622
+  ],
+  "started": "2026-12-13T07:58:43+0800",
+  "ended": "2026-12-13T08:03:21+0800",
+  "metrics": "Median across four independent launches per executable. Phase memory uses the time-window sample mean in each trial. Trace medians pool 12 cycles per direction, with intervals only between changes in the first 500 ms.",
+  "original": {
+    "sha256": "d48b1c0a4260125f9a9fa60e993cddeb1397c90c33d2301a782bc74ad1fff71a",
+    "firstRegionMs": {
+      "n": 4,
+      "median": 1066.209,
+      "avg": 1081.38625,
+      "min": 1028.063,
+      "max": 1165.064,
+      "p95": 1165.064
+    },
+    "phases": {
+      "idle": {
+        "tree": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 29.95407,
+            "avg": 42.10101,
+            "min": 7.90035,
+            "max": 100.59554,
+            "p95": 100.59554
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0.18721,
+            "avg": 0.26313,
+            "min": 0.04938,
+            "max": 0.62872,
+            "p95": 0.62872
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 170.91281,
+            "avg": 170.62117,
+            "min": 167.58672,
+            "max": 173.07234,
+            "p95": 173.07234
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 383.31906,
+            "avg": 383.78461,
+            "min": 382.09016,
+            "max": 386.41016,
+            "p95": 386.41016
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 171.47071,
+            "avg": 171.10254,
+            "min": 167.94922,
+            "max": 173.51953,
+            "p95": 173.51953
+          }
+        },
+        "host": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 0,
+            "avg": 0.65288,
+            "min": 0,
+            "max": 2.61152,
+            "p95": 2.61152
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0,
+            "avg": 0.00408,
+            "min": 0,
+            "max": 0.01632,
+            "p95": 0.01632
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 7.44571,
+            "avg": 7.44504,
+            "min": 7.16531,
+            "max": 7.72344,
+            "p95": 7.72344
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 26.04102,
+            "avg": 26.01445,
+            "min": 25.82734,
+            "max": 26.14844,
+            "p95": 26.14844
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 7.46289,
+            "avg": 7.45605,
+            "min": 7.17188,
+            "max": 7.72656,
+            "p95": 7.72656
+          }
+        },
+        "webview": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 28.64831,
+            "avg": 41.44813,
+            "min": 7.90035,
+            "max": 100.59554,
+            "p95": 100.59554
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0.17905,
+            "avg": 0.25905,
+            "min": 0.04938,
+            "max": 0.62872,
+            "p95": 0.62872
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 163.55867,
+            "avg": 163.17613,
+            "min": 160.23828,
+            "max": 165.34891,
+            "p95": 165.34891
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 357.27805,
+            "avg": 357.77015,
+            "min": 355.94172,
+            "max": 360.58281,
+            "p95": 360.58281
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 164.12304,
+            "avg": 163.66504,
+            "min": 160.60547,
+            "max": 165.80859,
+            "p95": 165.80859
+          }
+        },
+        "processes": {
+          "n": 4,
+          "median": 7,
+          "avg": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        },
+        "churn": 0
+      },
+      "openClose": {
+        "tree": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 848.53672,
+            "avg": 861.48049,
+            "min": 769.36086,
+            "max": 979.48768,
+            "p95": 979.48768
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 5.30335,
+            "avg": 5.38425,
+            "min": 4.80851,
+            "max": 6.1218,
+            "p95": 6.1218
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 234.36087,
+            "avg": 233.86294,
+            "min": 231.16958,
+            "max": 235.56043,
+            "p95": 235.56043
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 455.71456,
+            "avg": 455.29185,
+            "min": 452.57238,
+            "max": 457.1659,
+            "p95": 457.1659
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 266.44727,
+            "avg": 266.13379,
+            "min": 263.94922,
+            "max": 267.69141,
+            "p95": 267.69141
+          }
+        },
+        "host": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 151.55174,
+            "avg": 150.95319,
+            "min": 125.64939,
+            "max": 175.05988,
+            "p95": 175.05988
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0.9472,
+            "avg": 0.94346,
+            "min": 0.78531,
+            "max": 1.09412,
+            "p95": 1.09412
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 9.61971,
+            "avg": 9.7475,
+            "min": 9.3619,
+            "max": 10.38867,
+            "p95": 10.38867
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 30.22082,
+            "avg": 30.22515,
+            "min": 30.13051,
+            "max": 30.32847,
+            "p95": 30.32847
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 9.71289,
+            "avg": 9.84766,
+            "min": 9.44141,
+            "max": 10.52344,
+            "p95": 10.52344
+          }
+        },
+        "webview": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 687.69813,
+            "avg": 710.52731,
+            "min": 643.71147,
+            "max": 823.00148,
+            "p95": 823.00148
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 4.29812,
+            "avg": 4.4408,
+            "min": 4.0232,
+            "max": 5.14376,
+            "p95": 5.14376
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 224.29291,
+            "avg": 224.11543,
+            "min": 221.80767,
+            "max": 226.06824,
+            "p95": 226.06824
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 425.48506,
+            "avg": 425.06669,
+            "min": 422.31997,
+            "max": 426.97668,
+            "p95": 426.97668
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 256.33008,
+            "avg": 256.33789,
+            "min": 254.52344,
+            "max": 258.16797,
+            "p95": 258.16797
+          }
+        },
+        "processes": {
+          "n": 4,
+          "median": 7,
+          "avg": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        },
+        "churn": 0
+      },
+      "countdown": {
+        "tree": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 80.41224,
+            "avg": 75.9925,
+            "min": 49.39637,
+            "max": 93.74914,
+            "p95": 93.74914
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0.50257,
+            "avg": 0.47495,
+            "min": 0.30873,
+            "max": 0.58593,
+            "p95": 0.58593
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 269.48766,
+            "avg": 270.04891,
+            "min": 267.11313,
+            "max": 274.10719,
+            "p95": 274.10719
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 500.94914,
+            "avg": 501.78398,
+            "min": 499.25687,
+            "max": 505.98078,
+            "p95": 505.98078
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 272.9043,
+            "avg": 272.91602,
+            "min": 268.76953,
+            "max": 277.08594,
+            "p95": 277.08594
+          }
+        },
+        "host": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 9.64016,
+            "avg": 9.78387,
+            "min": 9.38094,
+            "max": 10.47422,
+            "p95": 10.47422
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 30.41508,
+            "avg": 30.42899,
+            "min": 30.30344,
+            "max": 30.58234,
+            "p95": 30.58234
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 9.66016,
+            "avg": 9.79883,
+            "min": 9.39844,
+            "max": 10.47656,
+            "p95": 10.47656
+          }
+        },
+        "webview": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 80.41224,
+            "avg": 75.9925,
+            "min": 49.39637,
+            "max": 93.74914,
+            "p95": 93.74914
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0.50257,
+            "avg": 0.47495,
+            "min": 0.30873,
+            "max": 0.58593,
+            "p95": 0.58593
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 259.50297,
+            "avg": 260.26504,
+            "min": 257.73219,
+            "max": 264.32203,
+            "p95": 264.32203
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 470.43836,
+            "avg": 471.355,
+            "min": 468.86594,
+            "max": 475.67734,
+            "p95": 475.67734
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 262.92969,
+            "avg": 263.13965,
+            "min": 259.39844,
+            "max": 267.30078,
+            "p95": 267.30078
+          }
+        },
+        "processes": {
+          "n": 4,
+          "median": 7,
+          "avg": 7,
+          "min": 7,
+          "max": 7,
+          "p95": 7
+        },
+        "churn": 0
+      }
+    },
+    "trace": {
+      "open": {
+        "latencyMs": {
+          "n": 12,
+          "median": 33.983,
+          "avg": 35.47975,
+          "min": 19.07,
+          "max": 46.041,
+          "p95": 46.041
+        },
+        "httpMs": {
+          "n": 12,
+          "median": 10.639,
+          "avg": 11.51808,
+          "min": 1.595,
+          "max": 28.092,
+          "p95": 28.092
+        },
+        "lastChangeMs": {
+          "n": 12,
+          "median": 699.1355,
+          "avg": 701.65133,
+          "min": 686.619,
+          "max": 714.684,
+          "p95": 714.684
+        },
+        "first500msCount": {
+          "n": 12,
+          "median": 28.5,
+          "avg": 28.5,
+          "min": 28,
+          "max": 29,
+          "p95": 29
+        },
+        "intervalMs": {
+          "n": 330,
+          "median": 17.1375,
+          "avg": 16.62083,
+          "min": 10.442,
+          "max": 22.139,
+          "p95": 20.575
+        },
+        "pollMedianMs": {
+          "n": 12,
+          "median": 3.487,
+          "avg": 3.49067,
+          "min": 3.425,
+          "max": 3.547,
+          "p95": 3.547
+        },
+        "polls": 4613,
+        "misses": 10
+      },
+      "close": {
+        "latencyMs": {
+          "n": 12,
+          "median": 91.8595,
+          "avg": 88.15975,
+          "min": 73.512,
+          "max": 98.259,
+          "p95": 98.259
+        },
+        "httpMs": {
+          "n": 12,
+          "median": 14.5775,
+          "avg": 12.3275,
+          "min": 1.087,
+          "max": 25.716,
+          "p95": 25.716
+        },
+        "lastChangeMs": {
+          "n": 12,
+          "median": 657.935,
+          "avg": 654.48175,
+          "min": 638.201,
+          "max": 667.581,
+          "p95": 667.581
+        },
+        "first500msCount": {
+          "n": 12,
+          "median": 24,
+          "avg": 24,
+          "min": 24,
+          "max": 24,
+          "p95": 24
+        },
+        "intervalMs": {
+          "n": 276,
+          "median": 17.272,
+          "avg": 16.61958,
+          "min": 10.79,
+          "max": 21.216,
+          "p95": 18.538
+        },
+        "pollMedianMs": {
+          "n": 12,
+          "median": 3.5045,
+          "avg": 3.49875,
+          "min": 3.444,
+          "max": 3.525,
+          "p95": 3.525
+        },
+        "polls": 4597,
+        "misses": 4
+      }
+    },
+    "profileDirsAfterExit": 4
+  },
+  "rust": {
+    "sha256": "db1a30409a9c7f78e529f1bf259003200118898073de44b0ef250a4a1477eab7",
+    "firstRegionMs": {
+      "n": 4,
+      "median": 46.1025,
+      "avg": 72.0645,
+      "min": 44.674,
+      "max": 151.379,
+      "p95": 151.379
+    },
+    "phases": {
+      "idle": {
+        "tree": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 0,
+            "avg": 0.65093,
+            "min": 0,
+            "max": 2.60373,
+            "p95": 2.60373
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0,
+            "avg": 0.00407,
+            "min": 0,
+            "max": 0.01627,
+            "p95": 0.01627
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 3.9375,
+            "avg": 3.94043,
+            "min": 3.92969,
+            "max": 3.95703,
+            "p95": 3.95703
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 17.67687,
+            "avg": 18.13914,
+            "min": 17.66766,
+            "max": 19.53516,
+            "p95": 19.53516
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 3.9375,
+            "avg": 3.94043,
+            "min": 3.92969,
+            "max": 3.95703,
+            "p95": 3.95703
+          }
+        },
+        "host": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 0,
+            "avg": 0.65093,
+            "min": 0,
+            "max": 2.60373,
+            "p95": 2.60373
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0,
+            "avg": 0.00407,
+            "min": 0,
+            "max": 0.01627,
+            "p95": 0.01627
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 3.9375,
+            "avg": 3.94043,
+            "min": 3.92969,
+            "max": 3.95703,
+            "p95": 3.95703
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 17.67687,
+            "avg": 18.13914,
+            "min": 17.66766,
+            "max": 19.53516,
+            "p95": 19.53516
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 3.9375,
+            "avg": 3.94043,
+            "min": 3.92969,
+            "max": 3.95703,
+            "p95": 3.95703
+          }
+        },
+        "webview": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          }
+        },
+        "processes": {
+          "n": 4,
+          "median": 1,
+          "avg": 1,
+          "min": 1,
+          "max": 1,
+          "p95": 1
+        },
+        "churn": 0
+      },
+      "openClose": {
+        "tree": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 320.29495,
+            "avg": 345.0644,
+            "min": 314.29972,
+            "max": 425.36799,
+            "p95": 425.36799
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 2.00184,
+            "avg": 2.15665,
+            "min": 1.96437,
+            "max": 2.65855,
+            "p95": 2.65855
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 10.31038,
+            "avg": 10.30506,
+            "min": 10.19256,
+            "max": 10.40694,
+            "p95": 10.40694
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 31.85294,
+            "avg": 32.09048,
+            "min": 31.58755,
+            "max": 33.06847,
+            "p95": 33.06847
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 12.82617,
+            "avg": 12.84668,
+            "min": 12.62891,
+            "max": 13.10547,
+            "p95": 13.10547
+          }
+        },
+        "host": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 320.29495,
+            "avg": 345.0644,
+            "min": 314.29972,
+            "max": 425.36799,
+            "p95": 425.36799
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 2.00184,
+            "avg": 2.15665,
+            "min": 1.96437,
+            "max": 2.65855,
+            "p95": 2.65855
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 10.31038,
+            "avg": 10.30506,
+            "min": 10.19256,
+            "max": 10.40694,
+            "p95": 10.40694
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 31.85294,
+            "avg": 32.09048,
+            "min": 31.58755,
+            "max": 33.06847,
+            "p95": 33.06847
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 12.82617,
+            "avg": 12.84668,
+            "min": 12.62891,
+            "max": 13.10547,
+            "p95": 13.10547
+          }
+        },
+        "webview": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          }
+        },
+        "processes": {
+          "n": 4,
+          "median": 1,
+          "avg": 1,
+          "min": 1,
+          "max": 1,
+          "p95": 1
+        },
+        "churn": 0
+      },
+      "countdown": {
+        "tree": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 11.71304,
+            "avg": 12.36763,
+            "min": 5.20797,
+            "max": 20.83649,
+            "p95": 20.83649
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0.0732,
+            "avg": 0.0773,
+            "min": 0.03255,
+            "max": 0.13023,
+            "p95": 0.13023
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 10.98156,
+            "avg": 10.99238,
+            "min": 10.73234,
+            "max": 11.27406,
+            "p95": 11.27406
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 32.87157,
+            "avg": 33.06672,
+            "min": 32.53656,
+            "max": 33.98719,
+            "p95": 33.98719
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 11.04102,
+            "avg": 11.05274,
+            "min": 10.79297,
+            "max": 11.33594,
+            "p95": 11.33594
+          }
+        },
+        "host": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 11.71304,
+            "avg": 12.36763,
+            "min": 5.20797,
+            "max": 20.83649,
+            "p95": 20.83649
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0.0732,
+            "avg": 0.0773,
+            "min": 0.03255,
+            "max": 0.13023,
+            "p95": 0.13023
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 10.98156,
+            "avg": 10.99238,
+            "min": 10.73234,
+            "max": 11.27406,
+            "p95": 11.27406
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 32.87157,
+            "avg": 33.06672,
+            "min": 32.53656,
+            "max": 33.98719,
+            "p95": 33.98719
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 11.04102,
+            "avg": 11.05274,
+            "min": 10.79297,
+            "max": 11.33594,
+            "p95": 11.33594
+          }
+        },
+        "webview": {
+          "cpuMsPerSecond": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "cpuMachinePct": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "privateMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "workingSetMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          },
+          "peakPrivateMiB": {
+            "n": 4,
+            "median": 0,
+            "avg": 0,
+            "min": 0,
+            "max": 0,
+            "p95": 0
+          }
+        },
+        "processes": {
+          "n": 4,
+          "median": 1,
+          "avg": 1,
+          "min": 1,
+          "max": 1,
+          "p95": 1
+        },
+        "churn": 0
+      }
+    },
+    "trace": {
+      "open": {
+        "latencyMs": {
+          "n": 12,
+          "median": 28.247,
+          "avg": 29.8995,
+          "min": 19.484,
+          "max": 45.354,
+          "p95": 45.354
+        },
+        "httpMs": {
+          "n": 12,
+          "median": 7.6425,
+          "avg": 10.86517,
+          "min": 0.977,
+          "max": 27.533,
+          "p95": 27.533
+        },
+        "lastChangeMs": {
+          "n": 12,
+          "median": 682.927,
+          "avg": 684.70308,
+          "min": 671.136,
+          "max": 706.404,
+          "p95": 706.404
+        },
+        "first500msCount": {
+          "n": 12,
+          "median": 27.5,
+          "avg": 27,
+          "min": 22,
+          "max": 29,
+          "p95": 29
+        },
+        "intervalMs": {
+          "n": 312,
+          "median": 17.451,
+          "avg": 17.69027,
+          "min": 3.185,
+          "max": 35.349,
+          "p95": 25.302
+        },
+        "pollMedianMs": {
+          "n": 12,
+          "median": 3.5005,
+          "avg": 3.50158,
+          "min": 3.485,
+          "max": 3.527,
+          "p95": 3.527
+        },
+        "polls": 4597,
+        "misses": 3
+      },
+      "close": {
+        "latencyMs": {
+          "n": 12,
+          "median": 76.584,
+          "avg": 74.09325,
+          "min": 60.035,
+          "max": 91.454,
+          "p95": 91.454
+        },
+        "httpMs": {
+          "n": 12,
+          "median": 17.033,
+          "avg": 13.57725,
+          "min": 1.41,
+          "max": 25.807,
+          "p95": 25.807
+        },
+        "lastChangeMs": {
+          "n": 12,
+          "median": 653.086,
+          "avg": 650.84475,
+          "min": 634.661,
+          "max": 664.68,
+          "p95": 664.68
+        },
+        "first500msCount": {
+          "n": 12,
+          "median": 25,
+          "avg": 24.58333,
+          "min": 24,
+          "max": 25,
+          "p95": 25
+        },
+        "intervalMs": {
+          "n": 283,
+          "median": 17.263,
+          "avg": 17.34869,
+          "min": 7.07,
+          "max": 36.143,
+          "p95": 21.236
+        },
+        "pollMedianMs": {
+          "n": 12,
+          "median": 3.505,
+          "avg": 3.497,
+          "min": 3.456,
+          "max": 3.527,
+          "p95": 3.527
+        },
+        "polls": 4617,
+        "misses": 0
+      }
+    },
+    "profileDirsAfterExit": 0
+  },
+  "trials": [
+    {
+      "index": 1,
+      "client": "original",
+      "pid": 23088,
+      "firstRegionMs": 1030.579,
+      "sha256": "d48b1c0a4260125f9a9fa60e993cddeb1397c90c33d2301a782bc74ad1fff71a",
+      "profileDirsAfterExit": 1,
+      "phases": {
+        "idle": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 5.933278,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 7.90035,
+            "cpuMachinePct": 0.04938,
+            "privateMiB": 167.58672,
+            "workingSetMiB": 382.09016,
+            "peakPrivateMiB": 167.94922
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 7.34844,
+            "workingSetMiB": 26.14844,
+            "peakPrivateMiB": 7.38281
+          },
+          "webview": {
+            "cpuMsPerSecond": 7.90035,
+            "cpuMachinePct": 0.04938,
+            "privateMiB": 160.23828,
+            "workingSetMiB": 355.94172,
+            "peakPrivateMiB": 160.60547
+          }
+        },
+        "openClose": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 8.122221,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 894.53673,
+            "cpuMachinePct": 5.59085,
+            "privateMiB": 231.16958,
+            "workingSetMiB": 452.57238,
+            "peakPrivateMiB": 263.94922
+          },
+          "host": {
+            "cpuMsPerSecond": 175.05988,
+            "cpuMachinePct": 1.09412,
+            "privateMiB": 9.3619,
+            "workingSetMiB": 30.25241,
+            "peakPrivateMiB": 9.44141
+          },
+          "webview": {
+            "cpuMsPerSecond": 719.47685,
+            "cpuMachinePct": 4.49673,
+            "privateMiB": 221.80767,
+            "workingSetMiB": 422.31997,
+            "peakPrivateMiB": 254.52344
+          }
+        },
+        "countdown": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 6.010057,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 49.39637,
+            "cpuMachinePct": 0.30873,
+            "privateMiB": 267.11313,
+            "workingSetMiB": 499.25687,
+            "peakPrivateMiB": 268.76953
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 9.38094,
+            "workingSetMiB": 30.39094,
+            "peakPrivateMiB": 9.39844
+          },
+          "webview": {
+            "cpuMsPerSecond": 49.39637,
+            "cpuMachinePct": 0.30873,
+            "privateMiB": 257.73219,
+            "workingSetMiB": 468.86594,
+            "peakPrivateMiB": 259.39844
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            41.252,
+            28.953,
+            33.638
+          ],
+          "httpMs": [
+            16.505,
+            1.605,
+            2.021
+          ],
+          "lastChangeMs": [
+            704.988,
+            694.806,
+            698.137
+          ],
+          "first500msCount": [
+            28,
+            29,
+            29
+          ],
+          "intervalMs": [
+            14.029,
+            17.714,
+            14.368,
+            17.105,
+            17.76,
+            17.488,
+            17.845,
+            14.012,
+            17.676,
+            17.051,
+            17.265,
+            14.197,
+            17.161,
+            17.715,
+            14.044,
+            17.605,
+            17.668,
+            21.306,
+            10.442,
+            17.746,
+            20.948,
+            13.5,
+            17.563,
+            13.796,
+            17.535,
+            17.723,
+            14.274,
+            14.006,
+            17.882,
+            17.818,
+            17.967,
+            14.155,
+            18.028,
+            17.376,
+            17.036,
+            13.528,
+            20.973,
+            14.074,
+            17.964,
+            14.248,
+            17.059,
+            17.572,
+            16.861,
+            17.752,
+            13.692,
+            17.534,
+            21.319,
+            14.211,
+            17.757,
+            13.765,
+            17.474,
+            17.572,
+            14.411,
+            17.436,
+            14.4,
+            14.489,
+            17.214,
+            17.216,
+            18.02,
+            17.165,
+            17.978,
+            14.555,
+            17.367,
+            13.876,
+            20.271,
+            13.406,
+            19.578,
+            14.29,
+            17.451,
+            17.23,
+            13.716,
+            21.089,
+            13.401,
+            17.111,
+            16.837,
+            16.996,
+            13.816,
+            17.056,
+            17.136,
+            17.574,
+            13.826,
+            19.606,
+            16.905
+          ],
+          "pollMedianMs": [
+            3.486,
+            3.524,
+            3.481
+          ],
+          "polls": 1157,
+          "misses": 5
+        },
+        "close": {
+          "latencyMs": [
+            98.259,
+            91.052,
+            93.395
+          ],
+          "httpMs": [
+            25.716,
+            14.583,
+            21.2
+          ],
+          "lastChangeMs": [
+            667.581,
+            659.912,
+            660.346
+          ],
+          "first500msCount": [
+            24,
+            24,
+            24
+          ],
+          "intervalMs": [
+            17.783,
+            14.166,
+            17.306,
+            17.295,
+            17.843,
+            17.052,
+            14.958,
+            17.494,
+            18.017,
+            14.484,
+            18.821,
+            13.93,
+            17.793,
+            17.83,
+            14.27,
+            17.224,
+            17.574,
+            17.893,
+            17.696,
+            14.649,
+            17.267,
+            14.114,
+            17.71,
+            17.993,
+            14.035,
+            17.803,
+            17.998,
+            14.149,
+            17.406,
+            17.44,
+            17.338,
+            17.311,
+            13.967,
+            17.065,
+            17.209,
+            17.545,
+            14.082,
+            17.146,
+            17.653,
+            17.243,
+            18.395,
+            14.229,
+            17.752,
+            13.827,
+            17.371,
+            17.46,
+            16.925,
+            16.952,
+            14.357,
+            16.297,
+            17.468,
+            17.108,
+            17.598,
+            18.047,
+            14.728,
+            16.715,
+            17.81,
+            16.475,
+            17.058,
+            16.658,
+            14.38,
+            16.233,
+            17.823,
+            16.561,
+            17.148,
+            16.571,
+            17.264,
+            16.55,
+            13.983
+          ],
+          "pollMedianMs": [
+            3.512,
+            3.519,
+            3.493
+          ],
+          "polls": 1142,
+          "misses": 0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "client": "rust",
+      "pid": 4856,
+      "firstRegionMs": 151.379,
+      "sha256": "db1a30409a9c7f78e529f1bf259003200118898073de44b0ef250a4a1477eab7",
+      "profileDirsAfterExit": 0,
+      "phases": {
+        "idle": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 6.000996,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 2.60373,
+            "cpuMachinePct": 0.01627,
+            "privateMiB": 3.95703,
+            "workingSetMiB": 19.53516,
+            "peakPrivateMiB": 3.95703
+          },
+          "host": {
+            "cpuMsPerSecond": 2.60373,
+            "cpuMachinePct": 0.01627,
+            "privateMiB": 3.95703,
+            "workingSetMiB": 19.53516,
+            "peakPrivateMiB": 3.95703
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "openClose": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 8.099384,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 322.16956,
+            "cpuMachinePct": 2.01356,
+            "privateMiB": 10.27401,
+            "workingSetMiB": 33.06847,
+            "peakPrivateMiB": 13.10547
+          },
+          "host": {
+            "cpuMsPerSecond": 322.16956,
+            "cpuMachinePct": 2.01356,
+            "privateMiB": 10.27401,
+            "workingSetMiB": 33.06847,
+            "peakPrivateMiB": 13.10547
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "countdown": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 6.000132,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 13.02055,
+            "cpuMachinePct": 0.08138,
+            "privateMiB": 10.83859,
+            "workingSetMiB": 33.98719,
+            "peakPrivateMiB": 10.89844
+          },
+          "host": {
+            "cpuMsPerSecond": 13.02055,
+            "cpuMachinePct": 0.08138,
+            "privateMiB": 10.83859,
+            "workingSetMiB": 33.98719,
+            "peakPrivateMiB": 10.89844
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            36.676,
+            45.354,
+            21.411
+          ],
+          "httpMs": [
+            19.113,
+            27.533,
+            1.309
+          ],
+          "lastChangeMs": [
+            696.709,
+            706.404,
+            680.472
+          ],
+          "first500msCount": [
+            28,
+            27,
+            29
+          ],
+          "intervalMs": [
+            16.756,
+            17.828,
+            17.432,
+            17.077,
+            24.713,
+            20.672,
+            18.017,
+            21.855,
+            14.825,
+            17.63,
+            17.543,
+            16.923,
+            17.11,
+            17.31,
+            16.776,
+            13.698,
+            17.539,
+            16.638,
+            17.558,
+            17.774,
+            14.119,
+            3.624,
+            13.603,
+            17.339,
+            13.331,
+            16.901,
+            17.544,
+            19.946,
+            14.009,
+            17.059,
+            18.132,
+            25.276,
+            21.893,
+            17.547,
+            21.484,
+            10.815,
+            24.217,
+            14.459,
+            17.826,
+            14.272,
+            17.924,
+            17.737,
+            17.704,
+            17.736,
+            14.829,
+            17.056,
+            17.206,
+            13.981,
+            3.824,
+            20.687,
+            14.943,
+            13.631,
+            14.539,
+            17.082,
+            17.274,
+            17.52,
+            14.379,
+            20.831,
+            27.717,
+            17.643,
+            21.129,
+            13.757,
+            17.333,
+            14.305,
+            21.146,
+            17.434,
+            13.673,
+            16.615,
+            17.064,
+            13.786,
+            20.72,
+            14.414,
+            21.46,
+            13.59,
+            3.515,
+            14.105,
+            17.558,
+            14.233,
+            16.609,
+            17.68,
+            14.279
+          ],
+          "pollMedianMs": [
+            3.506,
+            3.487,
+            3.508
+          ],
+          "polls": 1143,
+          "misses": 2
+        },
+        "close": {
+          "latencyMs": [
+            81.201,
+            60.988,
+            73.666
+          ],
+          "httpMs": [
+            18.667,
+            1.41,
+            11.628
+          ],
+          "lastChangeMs": [
+            655.496,
+            636.614,
+            649.097
+          ],
+          "first500msCount": [
+            24,
+            25,
+            25
+          ],
+          "intervalMs": [
+            13.935,
+            20.078,
+            16.566,
+            17.037,
+            10.584,
+            20.512,
+            17.825,
+            13.824,
+            20.46,
+            14.229,
+            17.499,
+            17.537,
+            17.996,
+            14.228,
+            21.787,
+            13.706,
+            18.171,
+            17.235,
+            14.403,
+            18.166,
+            17.703,
+            14.63,
+            21.11,
+            21.888,
+            21.027,
+            14.768,
+            17.28,
+            10.844,
+            14.539,
+            17.27,
+            17.464,
+            17.177,
+            17.189,
+            17.514,
+            17.355,
+            17.227,
+            17.235,
+            17.866,
+            17.418,
+            13.799,
+            17.676,
+            18.114,
+            17.997,
+            13.402,
+            17.806,
+            16.856,
+            31.058,
+            17.263,
+            20.666,
+            15.995,
+            10.452,
+            16.942,
+            17.545,
+            17.733,
+            17.197,
+            13.833,
+            17.584,
+            17.531,
+            18.132,
+            14.223,
+            21.233,
+            14.193,
+            17.356,
+            17.375,
+            17.718,
+            13.858,
+            17.588,
+            17.769,
+            17.284,
+            17.291,
+            34.162
+          ],
+          "pollMedianMs": [
+            3.527,
+            3.512,
+            3.511
+          ],
+          "polls": 1153,
+          "misses": 0
+        }
+      }
+    },
+    {
+      "index": 3,
+      "client": "rust",
+      "pid": 12880,
+      "firstRegionMs": 47.152,
+      "sha256": "db1a30409a9c7f78e529f1bf259003200118898073de44b0ef250a4a1477eab7",
+      "profileDirsAfterExit": 0,
+      "phases": {
+        "idle": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 6.016382999999999,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 3.92969,
+            "workingSetMiB": 17.67016,
+            "peakPrivateMiB": 3.92969
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 3.92969,
+            "workingSetMiB": 17.67016,
+            "peakPrivateMiB": 3.92969
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "openClose": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 8.081238,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 425.36799,
+            "cpuMachinePct": 2.65855,
+            "privateMiB": 10.40694,
+            "workingSetMiB": 31.88971,
+            "peakPrivateMiB": 12.83984
+          },
+          "host": {
+            "cpuMsPerSecond": 425.36799,
+            "cpuMachinePct": 2.65855,
+            "privateMiB": 10.40694,
+            "workingSetMiB": 31.88971,
+            "peakPrivateMiB": 12.83984
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "countdown": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 6.006424,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 10.40553,
+            "cpuMachinePct": 0.06503,
+            "privateMiB": 10.73234,
+            "workingSetMiB": 32.53656,
+            "peakPrivateMiB": 10.79297
+          },
+          "host": {
+            "cpuMsPerSecond": 10.40553,
+            "cpuMachinePct": 0.06503,
+            "privateMiB": 10.73234,
+            "workingSetMiB": 32.53656,
+            "peakPrivateMiB": 10.79297
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            23.116,
+            40.422,
+            40.426
+          ],
+          "httpMs": [
+            2.231,
+            22.491,
+            22.334
+          ],
+          "lastChangeMs": [
+            671.686,
+            697.787,
+            697.791
+          ],
+          "first500msCount": [
+            27,
+            22,
+            27
+          ],
+          "intervalMs": [
+            14.112,
+            17.89,
+            17.294,
+            17.284,
+            25.37,
+            27.266,
+            21.538,
+            13.821,
+            22.258,
+            24.86,
+            18.091,
+            18.395,
+            21.5,
+            17.116,
+            20.424,
+            13.6,
+            20.625,
+            14.188,
+            17.86,
+            13.941,
+            3.185,
+            20.808,
+            10.091,
+            17.518,
+            16.898,
+            17.495,
+            19.341,
+            15.47,
+            17.436,
+            19.17,
+            28.886,
+            28.803,
+            28.954,
+            25.747,
+            29.052,
+            21.31,
+            27.621,
+            23.704,
+            25.892,
+            20.869,
+            24.435,
+            25.931,
+            3.757,
+            18.835,
+            14.614,
+            14.869,
+            20.154,
+            20.051,
+            16.87,
+            17.829,
+            14.143,
+            23.166,
+            21.353,
+            21.71,
+            20.965,
+            14.625,
+            17.791,
+            17.398,
+            13.604,
+            20.916,
+            14.201,
+            17.346,
+            17.318,
+            13.899,
+            20.141,
+            17.91,
+            13.703,
+            17.364,
+            17.617,
+            17.442,
+            10.343,
+            17.352,
+            17.918
+          ],
+          "pollMedianMs": [
+            3.497,
+            3.527,
+            3.491
+          ],
+          "polls": 1144,
+          "misses": 0
+        },
+        "close": {
+          "latencyMs": [
+            60.035,
+            61.829,
+            91.454
+          ],
+          "httpMs": [
+            1.437,
+            1.517,
+            25.807
+          ],
+          "lastChangeMs": [
+            634.661,
+            639.793,
+            664.68
+          ],
+          "first500msCount": [
+            25,
+            25,
+            25
+          ],
+          "intervalMs": [
+            16.952,
+            21.236,
+            18.079,
+            14.264,
+            13.889,
+            16.672,
+            17.267,
+            17.051,
+            17.206,
+            17.183,
+            13.415,
+            17.228,
+            16.894,
+            17.067,
+            17.553,
+            17.913,
+            17.175,
+            17.288,
+            17.29,
+            16.643,
+            17.56,
+            17.387,
+            17.232,
+            31.603,
+            16.415,
+            24.397,
+            17.278,
+            17.391,
+            7.07,
+            17.258,
+            16.401,
+            17.173,
+            17.436,
+            17.594,
+            21.782,
+            18.666,
+            10.372,
+            17.624,
+            17.275,
+            17.45,
+            17.651,
+            17.018,
+            17.511,
+            17.864,
+            14.195,
+            17.226,
+            17.632,
+            36.143,
+            14.108,
+            24.031,
+            14.191,
+            10.567,
+            17.225,
+            13.735,
+            20.555,
+            14.333,
+            17.605,
+            17.94,
+            14.222,
+            20.48,
+            17.976,
+            17.622,
+            13.812,
+            17.464,
+            14.61,
+            21.587,
+            14.335,
+            20.826,
+            13.433,
+            21.08,
+            17.462,
+            13.944
+          ],
+          "pollMedianMs": [
+            3.503,
+            3.507,
+            3.513
+          ],
+          "polls": 1154,
+          "misses": 0
+        }
+      }
+    },
+    {
+      "index": 4,
+      "client": "original",
+      "pid": 23608,
+      "firstRegionMs": 1028.063,
+      "sha256": "d48b1c0a4260125f9a9fa60e993cddeb1397c90c33d2301a782bc74ad1fff71a",
+      "profileDirsAfterExit": 1,
+      "phases": {
+        "idle": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 6.005645,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 41.6275,
+            "cpuMachinePct": 0.26017,
+            "privateMiB": 170.72438,
+            "workingSetMiB": 383.60078,
+            "peakPrivateMiB": 171.29297
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 7.54297,
+            "workingSetMiB": 26.11719,
+            "peakPrivateMiB": 7.54297
+          },
+          "webview": {
+            "cpuMsPerSecond": 41.6275,
+            "cpuMachinePct": 0.26017,
+            "privateMiB": 163.18141,
+            "workingSetMiB": 357.48359,
+            "peakPrivateMiB": 163.75
+          }
+        },
+        "openClose": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 8.083008,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 769.36086,
+            "cpuMachinePct": 4.80851,
+            "privateMiB": 234.28596,
+            "workingSetMiB": 455.27309,
+            "peakPrivateMiB": 267.14063
+          },
+          "host": {
+            "cpuMsPerSecond": 125.64939,
+            "cpuMachinePct": 0.78531,
+            "privateMiB": 10.38867,
+            "workingSetMiB": 30.32847,
+            "peakPrivateMiB": 10.52344
+          },
+          "webview": {
+            "cpuMsPerSecond": 643.71147,
+            "cpuMachinePct": 4.0232,
+            "privateMiB": 223.89729,
+            "workingSetMiB": 424.94462,
+            "peakPrivateMiB": 256.67578
+          }
+        },
+        "countdown": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 6.0248740000000005,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 70.02221,
+            "cpuMachinePct": 0.43764,
+            "privateMiB": 269.72969,
+            "workingSetMiB": 500.76828,
+            "peakPrivateMiB": 271.20313
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 10.47422,
+            "workingSetMiB": 30.43922,
+            "peakPrivateMiB": 10.47656
+          },
+          "webview": {
+            "cpuMsPerSecond": 70.02221,
+            "cpuMachinePct": 0.43764,
+            "privateMiB": 259.25547,
+            "workingSetMiB": 470.32906,
+            "peakPrivateMiB": 260.72656
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            46.041,
+            39.831,
+            32.763
+          ],
+          "httpMs": [
+            28.092,
+            19.225,
+            8.486
+          ],
+          "lastChangeMs": [
+            714.684,
+            706.108,
+            696.977
+          ],
+          "first500msCount": [
+            28,
+            28,
+            29
+          ],
+          "intervalMs": [
+            17.303,
+            17.493,
+            17.121,
+            17.483,
+            17.932,
+            13.829,
+            20.543,
+            13.532,
+            17.75,
+            17.761,
+            17.347,
+            13.663,
+            16.917,
+            16.676,
+            16.825,
+            17.072,
+            17.884,
+            17.314,
+            13.475,
+            17.333,
+            17.259,
+            16.839,
+            17.115,
+            13.642,
+            17.125,
+            20.981,
+            13.942,
+            16.95,
+            17.142,
+            17.739,
+            14.186,
+            16.696,
+            20.018,
+            13.427,
+            17.405,
+            16.681,
+            17.168,
+            16.037,
+            17.171,
+            16.516,
+            17.304,
+            17.099,
+            16.526,
+            17.574,
+            13.669,
+            17.728,
+            17.285,
+            14.141,
+            20.082,
+            17.51,
+            13.619,
+            20.537,
+            13.471,
+            17.471,
+            17.632,
+            17.636,
+            13.65,
+            19.077,
+            14.401,
+            17.516,
+            16.825,
+            17.169,
+            16.811,
+            14.701,
+            17.288,
+            17.363,
+            17.635,
+            17.139,
+            13.561,
+            17.831,
+            17.033,
+            17.203,
+            13.552,
+            17.257,
+            20.064,
+            14.055,
+            17.131,
+            13.629,
+            18.262,
+            20.479,
+            13.604,
+            16.815
+          ],
+          "pollMedianMs": [
+            3.468,
+            3.425,
+            3.472
+          ],
+          "polls": 1156,
+          "misses": 2
+        },
+        "close": {
+          "latencyMs": [
+            79.846,
+            83.816,
+            92.667
+          ],
+          "httpMs": [
+            1.087,
+            15.046,
+            18.981
+          ],
+          "lastChangeMs": [
+            642.714,
+            654.246,
+            657.909
+          ],
+          "first500msCount": [
+            24,
+            24,
+            24
+          ],
+          "intervalMs": [
+            14.287,
+            17.703,
+            16.851,
+            18.289,
+            13.578,
+            17.437,
+            17.111,
+            18.747,
+            14.559,
+            17.281,
+            18.271,
+            14.541,
+            17.218,
+            17.812,
+            14.154,
+            16.993,
+            18.485,
+            14.944,
+            18.278,
+            17.44,
+            13.602,
+            17.24,
+            17.323,
+            17.892,
+            18.07,
+            17.437,
+            14.329,
+            17.536,
+            17.142,
+            17.272,
+            17.086,
+            14.228,
+            17.666,
+            17.663,
+            17.487,
+            13.238,
+            16.42,
+            16.707,
+            16.587,
+            17.8,
+            17.737,
+            14.793,
+            16.913,
+            17.213,
+            16.76,
+            17.744,
+            14.757,
+            17.786,
+            17.608,
+            18.538,
+            13.959,
+            16.821,
+            17.631,
+            16.272,
+            18.041,
+            13.955,
+            17.295,
+            17.861,
+            17.859,
+            13.435,
+            17.272,
+            16.861,
+            13.821,
+            17.226,
+            17.852,
+            17.288,
+            17.694,
+            13.333,
+            17.586
+          ],
+          "pollMedianMs": [
+            3.524,
+            3.444,
+            3.525
+          ],
+          "polls": 1146,
+          "misses": 1
+        }
+      }
+    },
+    {
+      "index": 5,
+      "client": "original",
+      "pid": 13552,
+      "firstRegionMs": 1165.064,
+      "sha256": "d48b1c0a4260125f9a9fa60e993cddeb1397c90c33d2301a782bc74ad1fff71a",
+      "profileDirsAfterExit": 1,
+      "phases": {
+        "idle": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 5.983102,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 18.28065,
+            "cpuMachinePct": 0.11425,
+            "privateMiB": 173.07234,
+            "workingSetMiB": 386.41016,
+            "peakPrivateMiB": 173.51953
+          },
+          "host": {
+            "cpuMsPerSecond": 2.61152,
+            "cpuMachinePct": 0.01632,
+            "privateMiB": 7.72344,
+            "workingSetMiB": 25.82734,
+            "peakPrivateMiB": 7.72656
+          },
+          "webview": {
+            "cpuMsPerSecond": 15.66913,
+            "cpuMachinePct": 0.09793,
+            "privateMiB": 165.34891,
+            "workingSetMiB": 360.58281,
+            "peakPrivateMiB": 165.80859
+          }
+        },
+        "openClose": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 8.087774,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 979.48768,
+            "cpuMachinePct": 6.1218,
+            "privateMiB": 234.43578,
+            "workingSetMiB": 456.15602,
+            "peakPrivateMiB": 265.75391
+          },
+          "host": {
+            "cpuMsPerSecond": 156.4862,
+            "cpuMachinePct": 0.97804,
+            "privateMiB": 9.74724,
+            "workingSetMiB": 30.13051,
+            "peakPrivateMiB": 9.84375
+          },
+          "webview": {
+            "cpuMsPerSecond": 823.00148,
+            "cpuMachinePct": 5.14376,
+            "privateMiB": 224.68853,
+            "workingSetMiB": 426.02551,
+            "peakPrivateMiB": 255.98438
+          }
+        },
+        "countdown": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 6.000055000000001,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 93.74914,
+            "cpuMachinePct": 0.58593,
+            "privateMiB": 274.10719,
+            "workingSetMiB": 505.98078,
+            "peakPrivateMiB": 277.08594
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 9.78516,
+            "workingSetMiB": 30.30344,
+            "peakPrivateMiB": 9.78516
+          },
+          "webview": {
+            "cpuMsPerSecond": 93.74914,
+            "cpuMachinePct": 0.58593,
+            "privateMiB": 264.32203,
+            "workingSetMiB": 475.67734,
+            "peakPrivateMiB": 267.30078
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            42.141,
+            29.504,
+            32.643
+          ],
+          "httpMs": [
+            13.84,
+            1.602,
+            10.992
+          ],
+          "lastChangeMs": [
+            710.744,
+            694.89,
+            700.134
+          ],
+          "first500msCount": [
+            28,
+            29,
+            28
+          ],
+          "intervalMs": [
+            17.145,
+            14.441,
+            17.743,
+            17.681,
+            17.442,
+            17.146,
+            14.14,
+            18.062,
+            17.616,
+            17.009,
+            17.191,
+            13.851,
+            17.775,
+            17.928,
+            14.022,
+            17.421,
+            17.85,
+            17.681,
+            13.809,
+            20.501,
+            13.677,
+            17.849,
+            17.548,
+            13.63,
+            21.918,
+            14.563,
+            13.999,
+            14.328,
+            17.122,
+            18.492,
+            15.574,
+            15.77,
+            17.694,
+            21.215,
+            13.904,
+            17.303,
+            17.319,
+            17.348,
+            14.02,
+            17.257,
+            14.043,
+            16.709,
+            16.525,
+            16.816,
+            16.993,
+            17.326,
+            13.596,
+            20.258,
+            14.379,
+            20.575,
+            13.368,
+            16.76,
+            17.834,
+            14.086,
+            17.082,
+            17.043,
+            16.806,
+            16.954,
+            17.081,
+            17.707,
+            13.87,
+            21.193,
+            13.917,
+            17.626,
+            14.276,
+            20.856,
+            14.238,
+            13.685,
+            17.24,
+            16.588,
+            16.841,
+            17.644,
+            20.049,
+            13.992,
+            17.657,
+            16.452,
+            16.642,
+            17.304,
+            13.41,
+            17.471,
+            17.938,
+            13.786
+          ],
+          "pollMedianMs": [
+            3.509,
+            3.468,
+            3.488
+          ],
+          "polls": 1157,
+          "misses": 1
+        },
+        "close": {
+          "latencyMs": [
+            83.324,
+            75.656,
+            93.081
+          ],
+          "httpMs": [
+            12.483,
+            2.016,
+            2.524
+          ],
+          "lastChangeMs": [
+            651.417,
+            642.105,
+            657.961
+          ],
+          "first500msCount": [
+            24,
+            24,
+            24
+          ],
+          "intervalMs": [
+            16.789,
+            14.019,
+            20.389,
+            14.342,
+            17.873,
+            17.383,
+            16.593,
+            17.504,
+            13.583,
+            18.101,
+            17.778,
+            20.553,
+            13.98,
+            14.22,
+            16.996,
+            17.128,
+            17.447,
+            13.606,
+            19.835,
+            13.566,
+            20.125,
+            14.094,
+            17.543,
+            13.597,
+            17.254,
+            17.363,
+            17.62,
+            16.834,
+            17.916,
+            13.996,
+            18.518,
+            14.1,
+            17.224,
+            17.199,
+            17.795,
+            17.926,
+            14.179,
+            17.147,
+            18.03,
+            14.259,
+            17.952,
+            15.085,
+            20.262,
+            14.055,
+            17.576,
+            13.809,
+            13.85,
+            18.089,
+            13.972,
+            21.216,
+            13.773,
+            17.634,
+            13.937,
+            17.836,
+            18.82,
+            17.847,
+            14.087,
+            17.938,
+            17.959,
+            14.119,
+            17.973,
+            17.718,
+            14.248,
+            17.484,
+            14.45,
+            17.407,
+            17.531,
+            17.405,
+            14.142
+          ],
+          "pollMedianMs": [
+            3.504,
+            3.505,
+            3.51
+          ],
+          "polls": 1151,
+          "misses": 1
+        }
+      }
+    },
+    {
+      "index": 6,
+      "client": "rust",
+      "pid": 19932,
+      "firstRegionMs": 45.053,
+      "sha256": "db1a30409a9c7f78e529f1bf259003200118898073de44b0ef250a4a1477eab7",
+      "profileDirsAfterExit": 0,
+      "phases": {
+        "idle": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 6.003589,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 3.94531,
+            "workingSetMiB": 17.68359,
+            "peakPrivateMiB": 3.94531
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 3.94531,
+            "workingSetMiB": 17.68359,
+            "peakPrivateMiB": 3.94531
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "openClose": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 8.096609,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 318.42034,
+            "cpuMachinePct": 1.99013,
+            "privateMiB": 10.34674,
+            "workingSetMiB": 31.81618,
+            "peakPrivateMiB": 12.8125
+          },
+          "host": {
+            "cpuMsPerSecond": 318.42034,
+            "cpuMachinePct": 1.99013,
+            "privateMiB": 10.34674,
+            "workingSetMiB": 31.81618,
+            "peakPrivateMiB": 12.8125
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "countdown": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 5.999091999999999,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 20.83649,
+            "cpuMachinePct": 0.13023,
+            "privateMiB": 11.27406,
+            "workingSetMiB": 32.78297,
+            "peakPrivateMiB": 11.33594
+          },
+          "host": {
+            "cpuMsPerSecond": 20.83649,
+            "cpuMachinePct": 0.13023,
+            "privateMiB": 11.27406,
+            "workingSetMiB": 32.78297,
+            "peakPrivateMiB": 11.33594
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            34.176,
+            19.484,
+            33.188
+          ],
+          "httpMs": [
+            15.05,
+            0.977,
+            12.055
+          ],
+          "lastChangeMs": [
+            685.179,
+            671.898,
+            685.555
+          ],
+          "first500msCount": [
+            28,
+            28,
+            26
+          ],
+          "intervalMs": [
+            17.718,
+            17.485,
+            14.652,
+            17.266,
+            24.499,
+            17.411,
+            17.808,
+            17.348,
+            14.06,
+            17.43,
+            13.565,
+            17.221,
+            16.938,
+            17.35,
+            19.827,
+            17.299,
+            17.72,
+            13.173,
+            20.042,
+            13.613,
+            17.46,
+            16.973,
+            17.327,
+            16.988,
+            16.563,
+            17.209,
+            17.461,
+            17.318,
+            17.547,
+            18.194,
+            17.318,
+            22.305,
+            24.966,
+            14.465,
+            20.341,
+            10.301,
+            17.189,
+            17.206,
+            13.987,
+            16.785,
+            20.274,
+            14.348,
+            16.827,
+            20.996,
+            14.061,
+            18.727,
+            17.827,
+            18.054,
+            14.101,
+            18.278,
+            13.595,
+            17.351,
+            17.125,
+            16.637,
+            14.172,
+            17.475,
+            17.992,
+            16.954,
+            20.508,
+            35.349,
+            21.076,
+            17.822,
+            23.051,
+            25.716,
+            21.023,
+            18.03,
+            25.302,
+            21.403,
+            13.556,
+            14.482,
+            20.954,
+            17.493,
+            17.184,
+            3.68,
+            10.629,
+            16.975,
+            17.596,
+            14.56,
+            17.838
+          ],
+          "pollMedianMs": [
+            3.485,
+            3.493,
+            3.499
+          ],
+          "polls": 1151,
+          "misses": 0
+        },
+        "close": {
+          "latencyMs": [
+            81.121,
+            76.11,
+            77.058
+          ],
+          "httpMs": [
+            24.765,
+            16.484,
+            17.582
+          ],
+          "lastChangeMs": [
+            663.426,
+            652.289,
+            653.883
+          ],
+          "first500msCount": [
+            24,
+            25,
+            24
+          ],
+          "intervalMs": [
+            17.353,
+            20.995,
+            16.75,
+            13.559,
+            17.459,
+            17.428,
+            14.881,
+            16.989,
+            16.376,
+            17.292,
+            17.41,
+            17.271,
+            17.055,
+            17.721,
+            17.393,
+            16.898,
+            17.177,
+            16.998,
+            17.098,
+            16.732,
+            16.876,
+            17.018,
+            17.877,
+            14.037,
+            20.433,
+            16.42,
+            13.443,
+            16.688,
+            17.735,
+            17.071,
+            16.764,
+            17.585,
+            18.242,
+            17.179,
+            17.497,
+            17.478,
+            13.933,
+            17.52,
+            17.158,
+            17.049,
+            17.471,
+            17.361,
+            20.764,
+            13.964,
+            17.128,
+            18.056,
+            32.074,
+            17.021,
+            19.434,
+            17.05,
+            13.309,
+            16.933,
+            17.665,
+            17.285,
+            16.992,
+            17.355,
+            17.225,
+            13.837,
+            20.952,
+            14.826,
+            21.031,
+            13.884,
+            17.415,
+            16.7,
+            17.138,
+            15.794,
+            16.799,
+            16.907,
+            17.056,
+            17.085
+          ],
+          "pollMedianMs": [
+            3.456,
+            3.473,
+            3.464
+          ],
+          "polls": 1155,
+          "misses": 0
+        }
+      }
+    },
+    {
+      "index": 7,
+      "client": "rust",
+      "pid": 7592,
+      "firstRegionMs": 44.674,
+      "sha256": "db1a30409a9c7f78e529f1bf259003200118898073de44b0ef250a4a1477eab7",
+      "profileDirsAfterExit": 0,
+      "phases": {
+        "idle": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 5.996796,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 3.92969,
+            "workingSetMiB": 17.66766,
+            "peakPrivateMiB": 3.92969
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 3.92969,
+            "workingSetMiB": 17.66766,
+            "peakPrivateMiB": 3.92969
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "openClose": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 8.103332,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 314.29972,
+            "cpuMachinePct": 1.96437,
+            "privateMiB": 10.19256,
+            "workingSetMiB": 31.58755,
+            "peakPrivateMiB": 12.62891
+          },
+          "host": {
+            "cpuMsPerSecond": 314.29972,
+            "cpuMachinePct": 1.96437,
+            "privateMiB": 10.19256,
+            "workingSetMiB": 31.58755,
+            "peakPrivateMiB": 12.62891
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        },
+        "countdown": {
+          "maxProcs": 1,
+          "churn": false,
+          "seconds": 6.000422,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 5.20797,
+            "cpuMachinePct": 0.03255,
+            "privateMiB": 11.12453,
+            "workingSetMiB": 32.96016,
+            "peakPrivateMiB": 11.18359
+          },
+          "host": {
+            "cpuMsPerSecond": 5.20797,
+            "cpuMachinePct": 0.03255,
+            "privateMiB": 11.12453,
+            "workingSetMiB": 32.96016,
+            "peakPrivateMiB": 11.18359
+          },
+          "webview": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 0,
+            "workingSetMiB": 0,
+            "peakPrivateMiB": 0
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            20.144,
+            21.091,
+            23.306
+          ],
+          "httpMs": [
+            1.932,
+            3.23,
+            2.127
+          ],
+          "lastChangeMs": [
+            671.145,
+            680.675,
+            671.136
+          ],
+          "first500msCount": [
+            28,
+            26,
+            28
+          ],
+          "intervalMs": [
+            17.696,
+            17.472,
+            16.888,
+            16.953,
+            20.937,
+            20.985,
+            17.207,
+            17.841,
+            13.595,
+            17.61,
+            20.6,
+            14.149,
+            17.557,
+            17.087,
+            17.616,
+            17.044,
+            13.736,
+            17.79,
+            17.13,
+            16.803,
+            17.715,
+            20.665,
+            14.394,
+            14.095,
+            16.74,
+            16.802,
+            17.771,
+            17.901,
+            16.819,
+            17.658,
+            17.805,
+            24.929,
+            27.553,
+            20.93,
+            14.088,
+            21.001,
+            18.463,
+            25.366,
+            17.09,
+            24.539,
+            23.873,
+            16.84,
+            20.355,
+            14.073,
+            17.375,
+            13.956,
+            21.593,
+            13.862,
+            13.709,
+            18.235,
+            14.078,
+            20.425,
+            20.583,
+            10.335,
+            18.141,
+            17.264,
+            21.123,
+            25.176,
+            17.7,
+            20.834,
+            14.739,
+            17.817,
+            18.829,
+            14.384,
+            21.203,
+            17.984,
+            21.967,
+            17.325,
+            17.893,
+            16.242,
+            17.25,
+            16.471,
+            3.497,
+            13.498,
+            19.922,
+            9.977,
+            21.181,
+            13.994,
+            18.322
+          ],
+          "pollMedianMs": [
+            3.502,
+            3.51,
+            3.514
+          ],
+          "polls": 1159,
+          "misses": 1
+        },
+        "close": {
+          "latencyMs": [
+            80.387,
+            65.824,
+            79.446
+          ],
+          "httpMs": [
+            20.48,
+            2.681,
+            20.469
+          ],
+          "lastChangeMs": [
+            664.387,
+            640.017,
+            655.794
+          ],
+          "first500msCount": [
+            24,
+            25,
+            24
+          ],
+          "intervalMs": [
+            16.852,
+            30.357,
+            13.943,
+            9.744,
+            17.212,
+            17.695,
+            17.158,
+            17.211,
+            17.018,
+            16.633,
+            17.018,
+            17.131,
+            16.077,
+            16.744,
+            16.338,
+            20.501,
+            16.447,
+            17.68,
+            13.952,
+            17.836,
+            20.979,
+            31.123,
+            17.282,
+            14.604,
+            20.097,
+            16.706,
+            17.459,
+            10.494,
+            17.279,
+            17.901,
+            17.367,
+            13.517,
+            20.909,
+            17.955,
+            18.077,
+            13.455,
+            16.871,
+            17.027,
+            17.458,
+            17.101,
+            17.603,
+            17.044,
+            18.137,
+            13.408,
+            17.743,
+            21.143,
+            30.804,
+            17.821,
+            20.7,
+            14.017,
+            20.968,
+            10.673,
+            17.609,
+            17.59,
+            16.812,
+            17.514,
+            13.955,
+            17.155,
+            17.502,
+            17.971,
+            17.338,
+            16.677,
+            17.104,
+            17.064,
+            17.447,
+            16.822,
+            16.928,
+            17.378,
+            17.331,
+            13.938
+          ],
+          "pollMedianMs": [
+            3.496,
+            3.509,
+            3.493
+          ],
+          "polls": 1155,
+          "misses": 0
+        }
+      }
+    },
+    {
+      "index": 8,
+      "client": "original",
+      "pid": 10404,
+      "firstRegionMs": 1101.839,
+      "sha256": "d48b1c0a4260125f9a9fa60e993cddeb1397c90c33d2301a782bc74ad1fff71a",
+      "profileDirsAfterExit": 1,
+      "phases": {
+        "idle": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 5.902349,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 100.59554,
+            "cpuMachinePct": 0.62872,
+            "privateMiB": 171.10125,
+            "workingSetMiB": 383.03734,
+            "peakPrivateMiB": 171.64844
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 7.16531,
+            "workingSetMiB": 25.96484,
+            "peakPrivateMiB": 7.17188
+          },
+          "webview": {
+            "cpuMsPerSecond": 100.59554,
+            "cpuMachinePct": 0.62872,
+            "privateMiB": 163.93594,
+            "workingSetMiB": 357.0725,
+            "peakPrivateMiB": 164.49609
+          }
+        },
+        "openClose": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 8.099318,
+          "samples": 34,
+          "tree": {
+            "cpuMsPerSecond": 802.53671,
+            "cpuMachinePct": 5.01585,
+            "privateMiB": 235.56043,
+            "workingSetMiB": 457.1659,
+            "peakPrivateMiB": 267.69141
+          },
+          "host": {
+            "cpuMsPerSecond": 146.61728,
+            "cpuMachinePct": 0.91636,
+            "privateMiB": 9.49219,
+            "workingSetMiB": 30.18922,
+            "peakPrivateMiB": 9.58203
+          },
+          "webview": {
+            "cpuMsPerSecond": 655.91942,
+            "cpuMachinePct": 4.0995,
+            "privateMiB": 226.06824,
+            "workingSetMiB": 426.97668,
+            "peakPrivateMiB": 258.16797
+          }
+        },
+        "countdown": {
+          "maxProcs": 7,
+          "churn": false,
+          "seconds": 6.022701,
+          "samples": 25,
+          "tree": {
+            "cpuMsPerSecond": 90.80228,
+            "cpuMachinePct": 0.56751,
+            "privateMiB": 269.24563,
+            "workingSetMiB": 501.13,
+            "peakPrivateMiB": 274.60547
+          },
+          "host": {
+            "cpuMsPerSecond": 0,
+            "cpuMachinePct": 0,
+            "privateMiB": 9.49516,
+            "workingSetMiB": 30.58234,
+            "peakPrivateMiB": 9.53516
+          },
+          "webview": {
+            "cpuMsPerSecond": 90.80228,
+            "cpuMachinePct": 0.56751,
+            "privateMiB": 259.75047,
+            "workingSetMiB": 470.54766,
+            "peakPrivateMiB": 265.13281
+          }
+        }
+      },
+      "trace": {
+        "open": {
+          "latencyMs": [
+            45.593,
+            34.328,
+            19.07
+          ],
+          "httpMs": [
+            23.968,
+            10.286,
+            1.595
+          ],
+          "lastChangeMs": [
+            713.594,
+            698.135,
+            686.619
+          ],
+          "first500msCount": [
+            28,
+            29,
+            29
+          ],
+          "intervalMs": [
+            16.789,
+            16.616,
+            16.656,
+            17.975,
+            16.623,
+            14.413,
+            18.305,
+            17.289,
+            16.863,
+            13.987,
+            21.015,
+            14.603,
+            17.365,
+            14.698,
+            16.922,
+            18.491,
+            16.654,
+            16.375,
+            14.117,
+            17.845,
+            18.277,
+            14.285,
+            17.522,
+            17.756,
+            17.628,
+            17.618,
+            14.186,
+            13.526,
+            17.566,
+            16.758,
+            17.311,
+            17.069,
+            17.791,
+            13.48,
+            22.139,
+            13.941,
+            17.876,
+            14.586,
+            17.224,
+            17.636,
+            14.326,
+            17.789,
+            17.711,
+            14.362,
+            21.734,
+            10.947,
+            21.585,
+            14.329,
+            17.636,
+            15.056,
+            14.793,
+            17.791,
+            17.073,
+            17.111,
+            14.274,
+            17.205,
+            17.356,
+            17.834,
+            17.515,
+            14.018,
+            17.634,
+            17.723,
+            14.199,
+            17.646,
+            17.389,
+            16.755,
+            13.611,
+            20.507,
+            14.186,
+            16.78,
+            17.83,
+            17.076,
+            17.335,
+            13.981,
+            17.25,
+            20.853,
+            13.653,
+            17.647,
+            13.912,
+            16.872,
+            21.187,
+            13.867,
+            13.952
+          ],
+          "pollMedianMs": [
+            3.547,
+            3.53,
+            3.49
+          ],
+          "polls": 1143,
+          "misses": 2
+        },
+        "close": {
+          "latencyMs": [
+            73.512,
+            95.959,
+            97.35
+          ],
+          "httpMs": [
+            1.657,
+            14.572,
+            18.065
+          ],
+          "lastChangeMs": [
+            638.201,
+            659.015,
+            662.374
+          ],
+          "first500msCount": [
+            24,
+            24,
+            24
+          ],
+          "intervalMs": [
+            17.758,
+            17.756,
+            14.228,
+            18.22,
+            18.571,
+            13.927,
+            17.781,
+            16.473,
+            13.84,
+            17.517,
+            17.823,
+            17.771,
+            14.821,
+            18.215,
+            13.247,
+            17.166,
+            18.214,
+            17.844,
+            14.207,
+            17.465,
+            17.503,
+            17.754,
+            14.116,
+            13.685,
+            17.3,
+            17.342,
+            18.544,
+            17.632,
+            14.432,
+            17.905,
+            17.271,
+            19.894,
+            18.061,
+            18.139,
+            14.393,
+            10.79,
+            17.993,
+            15.023,
+            17.779,
+            13.365,
+            17.089,
+            17.336,
+            17.291,
+            14.635,
+            17.658,
+            18.221,
+            17.209,
+            17.948,
+            14.377,
+            17.771,
+            17.055,
+            18.537,
+            14.204,
+            17.659,
+            16.972,
+            17.016,
+            17.433,
+            17.597,
+            13.534,
+            16.774,
+            17.171,
+            13.45,
+            20.751,
+            14.059,
+            16.403,
+            17.828,
+            17.753,
+            17.365,
+            16.656
+          ],
+          "pollMedianMs": [
+            3.495,
+            3.491,
+            3.463
+          ],
+          "polls": 1158,
+          "misses": 2
+        }
+      }
+    }
+  ]
+}

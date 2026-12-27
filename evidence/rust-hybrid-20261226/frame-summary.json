@@ -1,0 +1,159 @@
+{
+  "regression": "PASS",
+  "rawOriginal": {
+    "classic": "RED",
+    "standard": "RED"
+  },
+  "qaSHA256": "1b65ddd8cfdca56916b1bddf4717904eaef7eb2af21cf97cd435cfa69fa55b67",
+  "byteEqualToPrevious": 13112,
+  "geometryEqualToPrevious": 13112,
+  "newChangedPixels": 0,
+  "cpuGpuPairs": 6556,
+  "sameBytesWithinPair": 6556,
+  "liquidPoses": [
+    {
+      "name": "gpui35-activity",
+      "pairs": 264,
+      "scale": 1,
+      "effects": "standard",
+      "shadows": true,
+      "companionFrames": 69
+    },
+    {
+      "name": "gpui35-drag",
+      "pairs": 264,
+      "scale": 1,
+      "effects": "standard",
+      "shadows": true,
+      "companionFrames": 69
+    },
+    {
+      "name": "gpui35-light",
+      "pairs": 264,
+      "scale": 1.25,
+      "effects": "liquid",
+      "shadows": true,
+      "companionFrames": 69
+    },
+    {
+      "name": "gpui35-pair2",
+      "pairs": 264,
+      "scale": 2,
+      "effects": "standard",
+      "shadows": true,
+      "companionFrames": 69
+    },
+    {
+      "name": "gpui35-reduced",
+      "pairs": 264,
+      "scale": 1.5,
+      "effects": "standard",
+      "shadows": true,
+      "companionFrames": 68
+    },
+    {
+      "name": "gpui35-solo",
+      "pairs": 264,
+      "scale": 1,
+      "effects": "standard",
+      "shadows": true,
+      "companionFrames": 67
+    },
+    {
+      "name": "gpui35-solo2",
+      "pairs": 264,
+      "scale": 2,
+      "effects": "standard",
+      "shadows": true,
+      "companionFrames": 67
+    }
+  ],
+  "appearance": {
+    "classic": {
+      "original": {
+        "run": "run-2026-12-26T13-45-35-585Z",
+        "rawStatus": "RED",
+        "compareExit": 1,
+        "scopeStatus": "RED",
+        "scopeExit": 1,
+        "required": {
+          "frames": 2279,
+          "exact": 1665,
+          "visible": 119468288,
+          "changed": 178444,
+          "alpha": 6274,
+          "rgb": 173699,
+          "absoluteError": 657198,
+          "maxDelta": 255
+        },
+        "accepted": {
+          "frames": 75,
+          "exact": 0,
+          "visible": 17386530,
+          "changed": 5205017,
+          "alpha": 797,
+          "rgb": 5205017,
+          "absoluteError": 714576728,
+          "maxDelta": 255
+        },
+        "geometry": {
+          "frames": 2354,
+          "sizeMismatches": 0,
+          "motionMismatches": {}
+        }
+      },
+      "viewer": "original/temp/run-2026-12-26T13-45-35-585Z/viewer.html",
+      "differencePct": 0.149365,
+      "equalToPriorSummary": true
+    },
+    "standard": {
+      "original": {
+        "run": "run-2026-12-26T13-48-18-931Z",
+        "rawStatus": "RED",
+        "compareExit": 1,
+        "scopeStatus": "RED",
+        "scopeExit": 1,
+        "required": {
+          "frames": 2279,
+          "exact": 1591,
+          "visible": 119569265,
+          "changed": 359298,
+          "alpha": 160306,
+          "rgb": 212030,
+          "absoluteError": 51027043,
+          "maxDelta": 255
+        },
+        "accepted": {
+          "frames": 75,
+          "exact": 0,
+          "visible": 17386530,
+          "changed": 5205017,
+          "alpha": 797,
+          "rgb": 5205017,
+          "absoluteError": 714576728,
+          "maxDelta": 255
+        },
+        "geometry": {
+          "frames": 2354,
+          "sizeMismatches": 102,
+          "motionMismatches": {
+            "velocityX": 88,
+            "neck": 22
+          }
+        }
+      },
+      "viewer": "original/temp/run-2026-12-26T13-48-18-931Z/viewer.html",
+      "differencePct": 0.300494,
+      "equalToPriorSummary": true
+    }
+  },
+  "sources": {
+    "evidence/rust-hybrid-20261226/frames03/results.json": "dd00ce33201708a0fabf57a864e96feeb2d81ea4191749cf99b2b8f251d8b3c9",
+    "evidence/rust-hybrid-20261226/original/scope-final.json": "742c3eaa9fef5748f6c11d48e51532e345f7a60a72fb7d01b890ecf2e4fe73c6",
+    "evidence/rust-island-gpu-20261226/gpui35-modes.json": "1ab16d50cd0a4ee732d197bfe6532b635c8d94827a881cccb55dd3f907e04bed",
+    "evidence/rust-hybrid-20261226/original/run-2026-12-26T13-45-35-585Z.json": "5cc21251861219ba0c7465a08e590b18a097aade2c5e2f20488cbb613820cee0",
+    "evidence/rust-hybrid-20261226/original/temp/run-2026-12-26T13-45-35-585Z/viewer-check.json": "f4164fd29c0d8f48aece618ecfb5dec2467124559828d499e4cd32cbe16a9bf9",
+    "evidence/rust-hybrid-20261226/original/run-2026-12-26T13-48-18-931Z.json": "562e8ec4502b71c2faf81f179359f00ffb6e629bea3c9a390382d2a0e2444d06",
+    "evidence/rust-hybrid-20261226/original/temp/run-2026-12-26T13-48-18-931Z/viewer-check.json": "e37082457197cccb3ac4852c5250bbe623571cb5bbceafab9c7dbe8a5b149050"
+  }
+}

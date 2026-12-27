@@ -1,0 +1,530 @@
+{
+  "method": "Probe built using the existing release rlibs and rustc --edition 2021 --cfg feature=qa -C opt-level=1 -C panic=abort. Feed each complete track in order with --render-parity. Compare raw RGBA bytes from unscaled PNGs. Bounds are left, top, exclusive right, exclusive bottom. Regions overlap in time and are not summed.",
+  "inputs": {
+    "timer": "62407953adcb2bccea9fb84964557fe4c64a9702ab91746efc5b325ba3937ff4",
+    "activity": "ac9b5de1ef77420d0a0271ab47c56933e5bac806f6940d4a64bbfde9c77b568e",
+    "dock": "93b97fe88cc7700aaf1ab808f4a0977079dd8571de0b0b5a436e9fa3ece5ef2f"
+  },
+  "probeSHA256": "e3bbc6727ec8b15e17abb7a5a591d52d6f183ed5e9a92f84cff1fd38eff30c9c",
+  "probeSource": {
+    "blur.rs": "2494f43a9324a15ed29bb853f2594bdc12dd384e6666827aac82f4a23d02c446",
+    "content\\feedback.rs": "20cc32cbc82af28f8628789e47103be5b7267816d11ba32156829c9e23960111",
+    "content\\island.rs": "f61602f66e5c4bf9e3c6fdc04a61ffd7cc3b5607b6dc9685a8f179d0d8eb6829",
+    "content\\lab.rs": "cd42bc82a4031ce04990d212dd1777409d4bf0b70d820f88136bcf17eef0c9c1",
+    "content\\panels.rs": "e68b0212ee2ad7f0492f24c3901e9b6f85cee3488bd7effdb7e7f2acc83b9b3d",
+    "content\\source.rs": "cdbb8f256e80c02c6a72e7b3894d81b4253a24ff4bc39f1d718aaf595cda05c8",
+    "content.rs": "19c88c04bbde78f79793c3b7f26f6fbb01b7639198cf3cf0250e1f86630309f4",
+    "draw.rs": "b68e57cb99e2cc54372a01b2df5dcc1dd248db76f341110dd45bf1c9129bc8e2",
+    "input.rs": "12518520b9c38e0fa22fa861d390a5946b2b7be4a9cd416f23e566e9c4962ce2",
+    "main.rs": "9c14b9fdbf096cdbafa96911376e6b198e038a14cecd887c1bd7af3487f03ea0",
+    "motion\\easing.rs": "75d5c31c568b8469e1f05f5e3798095531db2bd89b4e6f9b41a65942b658b719",
+    "motion\\geometry.rs": "3e32f3bb19df913db86d121b2830637c3c5a3d858079eeb0fdefd25872f8a53e",
+    "motion\\tests.rs": "bfaa4162df766d371c1789d045a0ddb9dfdaddbae1dbe8af56afe1c675e35846",
+    "motion.rs": "8f5165c5817b200fa715541b0e075717b00b2e8a555b6e985d27e8a0e8756048",
+    "network\\tests.rs": "f446cb5552e6565bd9dee310a04900722a6a36c6cd9738caf1aae74d1448d1c7",
+    "network.rs": "e41fec3ee3ea8baf71de7320964a921acbc06ff230c6834cacdf501ae6262f3f",
+    "parity.rs": "79534bfce91d15e39811d9553242124b62a74e6455aac0839369c591da37b8af",
+    "reader_window.rs": "2de24a9cb5d9ab2d198d2275b12b8b6b960bf4a85773a69a17e9cffc80b0874c",
+    "scene.rs": "6c67190c2ff5527bba8445c232b731ded60574a16153fdb884ae1a78c39ef437",
+    "silhouette.rs": "5bbe691298197e7d1bf45fad20fd8d28623846f96504ebd312eb9ef0e5a20863",
+    "state\\contract.rs": "ea342dde66113d71bdce21c03c028173dd62218469ab12e03db69c8b8c20aaf5",
+    "state\\events.rs": "2356e07f0cc8754c259ddb3a1a9103a9452012add24e5b3f9e68e7861605a6f7",
+    "state\\fixture.rs": "73efcd8acf238b2b91eddb9c04f8baab5576d34383101f038fa8d51d40c77b6c",
+    "state\\reader.rs": "0f890815af4809e2bbd7b842f7d9b0f727151332d4e7d4443d468de5b3240b1b",
+    "state\\tests.rs": "b08fe437b7938bc1a3dc439f754f52920d3fd0c0a91f795e1c29b757aa4cb6aa",
+    "state.rs": "e6c9892a876b33447c351b0c8553a0985c437631f835b694787eb123bbc5bfba",
+    "strokes.rs": "57c21dc3bb5a4ab1994c6b76f0313d5df10f77a0c26b7a5752c808f9ce9da2ed",
+    "typeface\\glyphs.rs": "e936ec140b799e6999dd6d8898182ebf1b085e23f74bcf91bcb6697aebbd19dd",
+    "typeface.rs": "3f4101f52150d099d427803bb36d4bb84a12d8ea5295baca89d821f7d06e03b1",
+    "window\\desktop.rs": "56dae1be1e0d3b9e5e9f078e63bead0ce9f3fa5ec69c2aaab9bf2d268b0ca82d",
+    "window\\surface.rs": "90f420e951cf88b2a81c357e72dd90f8d72a7fd8d269c638ec6cac767b1467c1",
+    "window.rs": "fdfe5303d9eb3338848b9b55d4e673e07197a45cdfa316975957d3e3949c182e"
+  },
+  "QA8": {
+    "timer": {
+      "samePngAsBaseline": 367,
+      "frames": 367
+    },
+    "activity": {
+      "samePngAsBaseline": 529,
+      "frames": 529
+    },
+    "dock": {
+      "samePngAsBaseline": 200,
+      "frames": 200
+    }
+  },
+  "regions": [
+    {
+      "track": "timer",
+      "region": "roll",
+      "bounds": [
+        282,
+        45,
+        367,
+        86
+      ],
+      "first": "0092-roll",
+      "last": "0107-roll",
+      "before": {
+        "samples": 16,
+        "absolute": 0,
+        "changed": 0,
+        "max": 0,
+        "exact": 16
+      },
+      "after": {
+        "samples": 16,
+        "absolute": 0,
+        "changed": 0,
+        "max": 0,
+        "exact": 16
+      },
+      "worst": {
+        "id": "0092-roll",
+        "absolute": 0,
+        "changed": 0,
+        "max": 0
+      }
+    },
+    {
+      "track": "timer",
+      "region": "compact",
+      "bounds": [
+        462,
+        4,
+        510,
+        35
+      ],
+      "first": "0144-compact",
+      "last": "0178-compact",
+      "before": {
+        "samples": 35,
+        "absolute": 29790,
+        "changed": 4399,
+        "max": 93,
+        "exact": 19
+      },
+      "after": {
+        "samples": 35,
+        "absolute": 23034,
+        "changed": 4133,
+        "max": 26,
+        "exact": 19
+      },
+      "worst": {
+        "id": "0164-compact",
+        "absolute": 3135,
+        "changed": 752,
+        "max": 3
+      }
+    },
+    {
+      "track": "timer",
+      "region": "peek-press-release-leave",
+      "bounds": [
+        462,
+        4,
+        510,
+        35
+      ],
+      "first": "0179-peek",
+      "last": "0290-leave",
+      "before": {
+        "samples": 112,
+        "absolute": 44463,
+        "changed": 419,
+        "max": 93,
+        "exact": 0
+      },
+      "after": {
+        "samples": 112,
+        "absolute": 528,
+        "changed": 112,
+        "max": 5,
+        "exact": 109
+      },
+      "worst": {
+        "id": "0179-peek",
+        "absolute": 306,
+        "changed": 53,
+        "max": 5
+      }
+    },
+    {
+      "track": "activity",
+      "region": "badge_intro",
+      "bounds": [
+        465,
+        4,
+        510,
+        32
+      ],
+      "first": "0155-badge",
+      "last": "0198-badge",
+      "before": {
+        "samples": 44,
+        "absolute": 300507,
+        "changed": 4705,
+        "max": 254,
+        "exact": 23
+      },
+      "after": {
+        "samples": 44,
+        "absolute": 300462,
+        "changed": 4624,
+        "max": 254,
+        "exact": 24
+      },
+      "worst": {
+        "id": "0192-badge",
+        "absolute": 52569,
+        "changed": 196,
+        "max": 253
+      }
+    },
+    {
+      "track": "activity",
+      "region": "badge_split_join",
+      "bounds": [
+        465,
+        4,
+        510,
+        32
+      ],
+      "first": "0199-split",
+      "last": "0311-same-size",
+      "before": {
+        "samples": 113,
+        "absolute": 336885,
+        "changed": 6491,
+        "max": 250,
+        "exact": 49
+      },
+      "after": {
+        "samples": 113,
+        "absolute": 321438,
+        "changed": 6495,
+        "max": 250,
+        "exact": 77
+      },
+      "worst": {
+        "id": "0299-same-size",
+        "absolute": 42507,
+        "changed": 215,
+        "max": 240
+      }
+    },
+    {
+      "track": "activity",
+      "region": "badge_enlarged",
+      "bounds": [
+        466,
+        4,
+        509,
+        32
+      ],
+      "first": "0312-marquee",
+      "last": "0528-marquee",
+      "before": {
+        "samples": 217,
+        "absolute": 3090126,
+        "changed": 15632,
+        "max": 255,
+        "exact": 1
+      },
+      "after": {
+        "samples": 217,
+        "absolute": 139116,
+        "changed": 6513,
+        "max": 240,
+        "exact": 194
+      },
+      "worst": {
+        "id": "0327-marquee",
+        "absolute": 25650,
+        "changed": 397,
+        "max": 101
+      }
+    },
+    {
+      "track": "activity",
+      "region": "marquee",
+      "bounds": [
+        294,
+        4,
+        458,
+        32
+      ],
+      "first": "0312-marquee",
+      "last": "0528-marquee",
+      "before": {
+        "samples": 217,
+        "absolute": 1989401,
+        "changed": 48236,
+        "max": 102,
+        "exact": 8
+      },
+      "after": {
+        "samples": 217,
+        "absolute": 723842,
+        "changed": 31753,
+        "max": 102,
+        "exact": 201
+      },
+      "worst": {
+        "id": "0327-marquee",
+        "absolute": 205833,
+        "changed": 2695,
+        "max": 102
+      }
+    },
+    {
+      "track": "dock",
+      "region": "enlarged_digits",
+      "bounds": [
+        186,
+        75,
+        379,
+        165
+      ],
+      "first": "0048-enlarged",
+      "last": "0123-enlarged",
+      "before": {
+        "samples": 76,
+        "absolute": 1269581,
+        "changed": 29146,
+        "max": 242,
+        "exact": 54
+      },
+      "after": {
+        "samples": 76,
+        "absolute": 1217798,
+        "changed": 18875,
+        "max": 242,
+        "exact": 55
+      },
+      "worst": {
+        "id": "0072-enlarged",
+        "absolute": 237804,
+        "changed": 1635,
+        "max": 242
+      }
+    },
+    {
+      "track": "dock",
+      "region": "enlarged_header",
+      "bounds": [
+        149,
+        18,
+        612,
+        62
+      ],
+      "first": "0048-enlarged",
+      "last": "0123-enlarged",
+      "before": {
+        "samples": 76,
+        "absolute": 22870661,
+        "changed": 189524,
+        "max": 255,
+        "exact": 2
+      },
+      "after": {
+        "samples": 76,
+        "absolute": 584727,
+        "changed": 34292,
+        "max": 255,
+        "exact": 2
+      },
+      "worst": {
+        "id": "0064-enlarged",
+        "absolute": 274979,
+        "changed": 3856,
+        "max": 85
+      }
+    },
+    {
+      "track": "dock",
+      "region": "enlarged_caption",
+      "bounds": [
+        181,
+        169,
+        311,
+        204
+      ],
+      "first": "0048-enlarged",
+      "last": "0123-enlarged",
+      "before": {
+        "samples": 76,
+        "absolute": 13390328,
+        "changed": 97333,
+        "max": 147,
+        "exact": 7
+      },
+      "after": {
+        "samples": 76,
+        "absolute": 168028,
+        "changed": 13614,
+        "max": 38,
+        "exact": 7
+      },
+      "worst": {
+        "id": "0062-enlarged",
+        "absolute": 90235,
+        "changed": 2718,
+        "max": 38
+      }
+    },
+    {
+      "track": "dock",
+      "region": "normal_digits",
+      "bounds": [
+        282,
+        45,
+        367,
+        86
+      ],
+      "first": "0124-normal",
+      "last": "0199-normal",
+      "before": {
+        "samples": 76,
+        "absolute": 0,
+        "changed": 0,
+        "max": 0,
+        "exact": 76
+      },
+      "after": {
+        "samples": 76,
+        "absolute": 0,
+        "changed": 0,
+        "max": 0,
+        "exact": 76
+      },
+      "worst": {
+        "id": "0124-normal",
+        "absolute": 0,
+        "changed": 0,
+        "max": 0
+      }
+    }
+  ],
+  "samples": [
+    {
+      "frame": "timer/0061-expand",
+      "bounds": [
+        282,
+        45,
+        367,
+        86
+      ],
+      "changed": [
+        0,
+        0
+      ]
+    },
+    {
+      "frame": "timer/0178-compact",
+      "bounds": [
+        471,
+        6,
+        509,
+        31
+      ],
+      "changed": [
+        38,
+        53
+      ]
+    },
+    {
+      "frame": "timer/0217-peek",
+      "bounds": [
+        471,
+        6,
+        509,
+        31
+      ],
+      "changed": [
+        3,
+        0
+      ]
+    },
+    {
+      "frame": "activity/0239-split",
+      "bounds": [
+        479,
+        4,
+        510,
+        31
+      ],
+      "changed": [
+        3,
+        0
+      ]
+    },
+    {
+      "frame": "activity/0528-marquee",
+      "bounds": [
+        466,
+        4,
+        509,
+        32
+      ],
+      "changed": [
+        43,
+        0
+      ]
+    },
+    {
+      "frame": "activity/0528-marquee",
+      "bounds": [
+        294,
+        4,
+        458,
+        32
+      ],
+      "changed": [
+        11,
+        0
+      ]
+    },
+    {
+      "frame": "dock/0123-enlarged",
+      "bounds": [
+        186,
+        75,
+        379,
+        165
+      ],
+      "changed": [
+        0,
+        0
+      ]
+    },
+    {
+      "frame": "dock/0123-enlarged",
+      "bounds": [
+        149,
+        18,
+        612,
+        62
+      ],
+      "changed": [
+        2289,
+        160
+      ]
+    },
+    {
+      "frame": "dock/0123-enlarged",
+      "bounds": [
+        181,
+        169,
+        311,
+        204
+      ],
+      "changed": [
+        1262,
+        54
+      ]
+    }
+  ]
+}

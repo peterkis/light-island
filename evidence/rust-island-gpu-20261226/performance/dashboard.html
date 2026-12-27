@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同频灵动岛 · 三版性能实测</title>
+<style>
+:root{font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;color:#142b39;background:#f5f7f8;font-variant-numeric:tabular-nums;--ink:#142b39;--line:#dce4e9;--muted:#566877}
+*{box-sizing:border-box}body{margin:0}.original{--bar:#617489}.cpu{--bar:#007f74}.gpu{--bar:#4b56ca}
+main{max-width:1136px;margin:auto;padding:32px 40px 48px}header,.row,nav,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row{justify-content:space-between}header{font-size:14px;padding-bottom:18px;border-bottom:1px solid var(--line)}header b{display:flex;align-items:center;gap:10px}.mark{width:30px;height:14px;border-radius:0 0 9px 9px;background:var(--ink);position:relative}.mark:after{position:absolute;right:-5px;width:4px;height:4px;top:2px;border-radius:50%;background:#007f74;content:""}
+.legend span{color:var(--muted);font-size:13px}span i,.tag:before{content:"";display:inline-block;background:var(--bar);width:9px;height:9px;border-radius:100%;margin-right:6px}
+h1{font-size:clamp(26px,4vw,40px);margin:26px 0 4px;letter-spacing:-.035em}h2{font-size:20px;margin:0}h3{font-size:15px;margin:0 0 15px;font-weight:600}p{color:var(--muted);line-height:1.7;font-size:14px;margin:8px 0 12px}section{background:white;border:1px solid var(--line);margin-top:20px;padding:24px;border-radius:15px}
+nav{gap:3px;padding:4px;background:#edf1f4;border-radius:11px}button{border:0;background:transparent;font-weight:600;font-family:inherit;font-size:14px;color:var(--muted);padding:8px 15px;border-radius:8px;cursor:pointer}button[aria-pressed=true]{background:#153444;color:white}button:focus-visible,summary:focus-visible{outline:3px solid #b35411;outline-offset:3px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:22px 32px;margin:20px 0}article{border-top:1px solid var(--line);padding-top:16px}
+.bar{display:grid;grid-template-columns:77px 1fr minmax(74px,auto);align-items:center;gap:12px;font-size:13px;margin-top:9px;min-height:18px}.bar strong{text-align:right;font-weight:650}.bar output{background:#edf1f4;border-radius:5px;overflow:hidden;height:10px}.bar output b{display:block;background:var(--bar);height:100%;border-radius:5px}.table{overflow:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:13px;text-align:right;white-space:nowrap}th,td{padding:10px 11px;border-bottom:1px solid var(--line)}th{background:#f4f7f9;color:#476071;font-size:12px}td:first-child,th:first-child{text-align:left}.tag{font-weight:600}details{border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;color:#204e63;font-weight:600;font-size:14px}.note{color:#4e5d67;font-size:13px}footer{padding:16px 0;word-break:break-all;font-size:12px;color:var(--muted)}#system{font-size:14px}.unit{font-weight:400;color:var(--muted);margin-left:6px}
+@media(max-width:720px){main{padding:20px 14px}section{padding:16px}.charts{grid-template-columns:1fr;gap:12px}.legend{gap:10px}.legend span{font-size:12px}nav{flex-wrap:nowrap;max-width:100%}button{font-size:13px;padding:8px 10px}.bar{gap:6px;grid-template-columns:74px 1fr 72px}h2{font-size:18px}}
+</style></head>
+<body><main>
+<header><b><i class="mark"></i>同频灵动岛</b><div class="legend"><span class="original"><i></i>原版 WebView2</span><span class="cpu"><i></i>Rust CPU</span><span class="gpu"><i></i>Rust GPUI</span></div></header>
+<h1>三版 Windows 性能实测</h1><p id="system"></p>
+<section><div class="row"><h2>进程树资源</h2><nav id="phase" aria-label="测试场景"><button value="idle">空闲</button><button value="openClose">展开收起</button><button value="countdown">倒计时</button></nav></div>
+<p id="description"></p><div id="resources" class="charts" aria-live="polite"></div>
+<p class="note">每版独立启动 6 次。每轮内存按采样时间窗取均值，图中显示 6 次结果的中位数。CPU 占比以整机逻辑核心总时间为分母。GPU 占比按每段采样间隔取进程树中最忙的硬件引擎，再按时长加权。</p>
+<details><summary>查看每次采样与实际启动顺序</summary><div class="table"><table><thead><tr><th>顺序与版本</th><th>进程数</th><th>首个区域 ms</th><th>私有 MiB</th><th>工作集 MiB</th><th>CPU %</th><th>GPU %</th><th>共享显存 MiB</th></tr></thead><tbody id="raw"></tbody></table></div></details></section>
+<section><div class="row"><h2>屏幕上实际发生的变化</h2><nav id="direction" aria-label="方向"><button value="open">展开</button><button value="close">收起</button></nav></div>
+<p>DXGI 只观察受控底板上的岛体区域。每版每方向 12 条轨迹。只统计指令发出后 500 ms 内相邻两次画面更新的间隔，单列时间超过 25 ms 的次数。</p>
+<div id="motion" class="charts"></div>
+<div class="table"><table><thead><tr><th>版本</th><th>间隔样本</th><th>超过 25 ms</th><th>合并更新</th><th>输入区域首次变化 ms</th><th>输入区域间隔 P95 ms</th></tr></thead><tbody id="motionFacts"></tbody></table></div>
+<p class="note">另行读取 HWND 输入区域，每方向 18 条轨迹。窗口几何变化和屏幕内容更新分开测量。合并更新反映采集器来不及逐次获取的桌面更新量，不能据此计算应用掉帧数。</p></section>
+<section><h2>测试条件</h2><p id="setup"></p><p>三版连接相同的本地合成消息源并使用完整动效。原版包含 WebView2 子进程。两种 Rust 模式使用相同 EXE，分别强制启用 CPU 或 GPUI 硬件设备，后端意外切换会使测试失败。</p><p>首次区域指从启动程序到检测到首个可见空岛输入区域。屏幕观察和资源采样分时进行。服务、观察工具与 DWM 未计入应用进程树。共享显存和进程内存可能重叠，不能直接相加。没有硬件引擎计数器的时段按未观察到活动记录。结果限于本次设备与合成负载。</p></section>
+<footer id="hash"></footer></main>
+<script>
+const data=/*MEASURED*/null;
+const $=id=>document.getElementById(id),names={original:'原版',cpu:'Rust CPU',gpu:'Rust GPUI'},clients=Object.keys(names);
+const fmt=(v,p=2)=>v.toLocaleString('zh-CN',{minimumFractionDigits:p,maximumFractionDigits:p});
+const select=(id,key)=>$(id).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.value===key)));
+const info={idle:'6 秒内保持空岛静置。',openClose:'8.1 秒内完成 3 轮展开与收起，每次目标保持 1.35 秒。',countdown:'设置 5 分钟个人计时器，收起后稳定计时 6 秒。'};
+const bars=(title,unit,get,n=2)=>{
+ const values=clients.map(k=>get(data[k])),limit=Math.max(...values,.00001);
+ return '<article><h3>'+title+'<span class="unit">'+unit+'</span></h3>'+clients.map((k,i)=>'<div class="bar '+k+'"><span>'+names[k]+'</span><output><b style="width:'+100*values[i]/limit+'%"></b></output><strong>'+fmt(values[i],n)+'</strong></div>').join('')+'</article>';
+};
+const row=(key,v)=>'<tr><td class="tag '+key+'">'+v.join('</td><td>')+'</td></tr>';
+function phase(k){
+ select('phase',k);$('description').textContent=info[k];
+ const v=(group,field)=>s=>s.phases[k][group][field].median;
+ $('resources').innerHTML=bars('私有提交内存','MiB',v('tree','privateMiB'))+bars('工作集','MiB',v('tree','workingSetMiB'))+
+  bars('CPU 占比','%',v('tree','cpuMachinePct'),3)+bars('GPU 最忙引擎','%',v('gpu','busiestEnginePct'),3)+
+  bars('共享显存','MiB',v('gpu','sharedMiB'))+bars('专用显存','MiB',v('gpu','dedicatedMiB'));
+ $('raw').innerHTML=data.trials.map(t=>{const r=t.phases[k],s=r.tree;return row(t.client,[t.index+' · '+names[t.client],r.maxProcs,fmt(t.firstRegionMs),fmt(s.privateMiB),fmt(s.workingSetMiB),fmt(s.cpuMachinePct,3),fmt(r.gpu.busiestEnginePct,3),fmt(r.gpu.sharedMiB)])}).join('');
+}
+function direction(k){
+ select('direction',k);const m=s=>s.desktop[k];
+ $('motion').innerHTML=bars('启动至首个可见区域','ms',s=>s.firstRegionMs.median)+bars('指令至画面首次变化','ms',s=>m(s).latencyMs.median)+
+ bars('500 ms 内画面变化次数','次',s=>m(s).first500msCount.median,1)+bars('画面变化间隔 P95','ms',s=>m(s).intervalMs.p95);
+ $('motionFacts').innerHTML=clients.map(key=>{const s=data[key],d=m(s);return row(key,[names[key],d.intervalMs.n,d.over25ms,d.mergedUpdates,fmt(s.trace[k].latencyMs.median),fmt(s.trace[k].intervalMs.p95)])}).join('');
+}
+for(const [id,fn] of [['phase',phase],['direction',direction]])$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>fn(b.value));
+$('system').textContent='Windows '+data.windows+'　·　'+data.display.join(' × ')+'　·　'+data.dpi+' DPI　·　'+data.trials.length+' 次独立启动';
+$('setup').textContent=data.physicalCPUs+' 个物理核心，'+data.logicalCPUs+' 个逻辑处理器。WebView2 '+data.webViewRuntime+'。起始时间 '+data.started+'。';
+$('hash').textContent='原始测量 SHA-256　'+data.sourceHash;
+phase('openClose');direction('open');
+</script></body></html>

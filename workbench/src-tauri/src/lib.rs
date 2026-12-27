@@ -48,7 +48,7 @@ fn island_executable() -> Result<PathBuf, String> {
         return Ok(sibling);
     }
     let development = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../src-tauri/target/release/samewave-island.exe");
+        .join("../../native-island/target/release/samewave-island.exe");
     if development.is_file() {
         return Ok(development);
     }
