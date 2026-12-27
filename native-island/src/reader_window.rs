@@ -97,8 +97,24 @@ impl ReaderWindow {
             self.close();
             return false;
         }
+        // A hidden launcher can override the first ShowWindow of an
+        // overlapped window. Show the protected reader explicitly and only
+        // hand it focus once it is visible.
         unsafe {
-            ShowWindow(hwnd, SW_SHOW);
+            if SetWindowPos(
+                hwnd,
+                null_mut(),
+                0,
+                0,
+                0,
+                0,
+                SWP_SHOWWINDOW | SWP_NOACTIVATE | SWP_NOSIZE | SWP_NOMOVE | SWP_NOZORDER,
+            ) == 0
+                || IsWindowVisible(hwnd) == 0
+            {
+                self.close();
+                return false;
+            }
             SetForegroundWindow(hwnd);
             SetFocus(hwnd);
         }

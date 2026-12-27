@@ -952,6 +952,7 @@ class Witness:
         self.pointer(-132, height-32, h, click=True)
         source = wait("source reader", lambda: USER.FindWindowW("Samewave.Native.SourceReader", None))
         require(owner(source) == owner(h), "Reader not owned by native island")
+        wait("visible source reader", lambda: owner(source) == owner(h) and USER.IsWindowVisible(source))
         run.send("configure", settings={"privacy": True})
         run.await_qa("Lab", 1)
         run.await_qa("Report", 1)
