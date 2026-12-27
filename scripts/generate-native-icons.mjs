@@ -142,4 +142,3 @@ try{
 } finally {await browser.close();}
 assert.ok(largeTimer);
 await exportIconPhases(assets,marks,tiles,largeTimer);
-

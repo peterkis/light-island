@@ -45,4 +45,3 @@ const output=html.replace('<script>',()=>resources+'<script>')
 assert.equal(output.match(/\.src=localImage\(/g)?.length,3);
 writeFileSync(destination,output,{flag:'wx'});
 console.log({file:destination,frames:summary.summary.frames,paths:Object.keys(items).length,uniqueImages:images.length});
-
