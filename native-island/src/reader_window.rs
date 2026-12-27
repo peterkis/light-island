@@ -4,7 +4,7 @@
 use crate::{
     content,
     draw::{Canvas, Ink, Rect},
-    state::{can_view, Action, State},
+    state::{Action, State},
     window::Wake,
 };
 use std::{
@@ -58,7 +58,7 @@ impl ReaderWindow {
     /// this window. No notification frame calls ShowWindow or SetFocus.
     pub fn open(&mut self, wake: Wake, state: &State) -> bool {
         self.close();
-        if !authorized(state) {
+        if !state.source_authorized() {
             return false;
         }
         // SAFETY: the window and all callbacks live on the island UI thread.
@@ -109,7 +109,7 @@ impl ReaderWindow {
         let Some(reader) = &self.0 else {
             return;
         };
-        if !authorized(state) {
+        if !state.source_authorized() {
             self.close();
             return;
         }
@@ -153,15 +153,6 @@ impl Drop for ReaderWindow {
     fn drop(&mut self) {
         self.close();
     }
-}
-
-fn authorized(state: &State) -> bool {
-    state.connection == "online"
-        && state.settings["connectivity"] == "fresh"
-        && state
-            .source
-            .as_ref()
-            .is_some_and(|a| can_view(a, &state.settings))
 }
 
 unsafe fn protect(h: HWND) -> bool {

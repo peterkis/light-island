@@ -281,16 +281,76 @@ fn capture_failure_timeout_and_invalid_reports_do_not_start_a_read() {
     assert!(!s.lab.error.is_empty());
 }
 
+fn source_reply(s: &mut State, activity: &Value) -> (Value, Value) {
+    s.action(Action::OpenSource);
+    let route = json!({"type":"clinical:route","requestId":last_send(s)["requestId"],
+        "identity":activity["identity"],"version":activity["version"],
+        "ticket":"12345678-abcd-1234-bcde-000000000000"});
+    s.receive(&route);
+    assert_eq!(last_send(s)["type"], "clinical:source-read");
+    let source = json!({"type":"clinical:source","ticket":route["ticket"],"activity":activity,"labReport":report(activity)});
+    (route, source)
+}
+
+#[test]
+fn source_expiry_wakes_without_a_selected_activity_and_preserves_timer() {
+    let mut s = online();
+    let mut a = item("report-baseline");
+    a["syncedAt"] = json!(WALL - STALE_MS + 300.0);
+    s.receive(&snapshot(std::slice::from_ref(&a)));
+    s.select(Some(identity_key(&a)));
+    let (_, reply) = source_reply(&mut s, &a);
+    s.receive(&reply);
+    assert!(s.source_report.is_some());
+    s.choose("timer".into(), false);
+    assert!(s.primary().is_none());
+    assert_eq!(s.next_ms(), Some(301.0));
+    s.action(Action::Personal("start"));
+    let before = s.timer.deadline.unwrap();
+    s.effects.clear();
+    s.tick(300.0, WALL + 300.0);
+    assert!(s.source_report.is_some());
+    assert_eq!(s.next_ms(), Some(1.0));
+    s.tick(301.0, WALL + 301.0);
+    assert!(s.source.is_none() && s.source_report.is_none());
+    assert_eq!(s.effects, vec![Effect::CloseSource]);
+    assert_eq!(s.timer.deadline, Some(before));
+    s.receive(&reply);
+    assert!(s.source_report.is_none());
+}
+
+#[test]
+fn source_expiry_checks_both_the_reply_and_the_authoritative_activity() {
+    let mut s = online();
+    let mut a = item("report-baseline");
+    a["syncedAt"] = json!(WALL);
+    s.receive(&snapshot(std::slice::from_ref(&a)));
+    s.select(Some(identity_key(&a)));
+    let (_, reply) = source_reply(&mut s, &a);
+    let mut old = reply.clone();
+    old["activity"]["syncedAt"] = json!(WALL - STALE_MS - 1.0);
+    let mut rejected = s.clone();
+    rejected.receive(&old);
+    assert!(rejected.source.is_none() && rejected.source_report.is_none());
+    let mut sooner = reply.clone();
+    sooner["activity"]["syncedAt"] = json!(WALL - STALE_MS + 500.0);
+    s.receive(&sooner);
+    assert!(s.source_report.is_some());
+    assert_eq!(s.next_ms(), Some(501.0));
+    a["syncedAt"] = json!(WALL - STALE_MS + 50.0);
+    s.receive(&snapshot(std::slice::from_ref(&a)));
+    s.choose("timer".into(), false);
+    assert_eq!(s.next_ms(), Some(51.0));
+    s.tick(51.0, WALL + 51.0);
+    assert!(s.source_report.is_none() && s.source.is_none());
+    assert_eq!(s.next_ms(), None);
+}
+
 #[test]
 fn source_window_and_delayed_ticket_must_match_live_revision() {
     let (mut s, _) = with_lab("read");
-    s.action(Action::OpenSource);
     let a = s.items[0].clone();
-    let route = json!({"type":"clinical:route","requestId":last_send(&s)["requestId"],"identity":a["identity"],
-        "version":a["version"],"ticket":"12345678-abcd-1234-bcde-000000000000"});
-    s.receive(&route);
-    assert_eq!(last_send(&s)["type"], "clinical:source-read");
-    let source = json!({"type":"clinical:source","ticket":route["ticket"],"activity":a,"labReport":report(&a)});
+    let (route, source) = source_reply(&mut s, &a);
     let mut deleted = s.clone();
     deleted.receive(&snapshot(&[]));
     deleted.receive(&source);

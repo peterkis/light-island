@@ -193,7 +193,7 @@ impl Search {
         }
         let (source, rows) = match catalog {
             Catalog::Blocked => (Source::Blocked, vec![]),
-            Catalog::Online(v) if !v.is_empty() => (
+            Catalog::Online(v) => (
                 Source::Live,
                 v.into_iter()
                     .map(|card| {
@@ -208,7 +208,7 @@ impl Search {
                     })
                     .collect(),
             ),
-            _ => (Source::Demo, samples()),
+            Catalog::Local => (Source::Demo, samples()),
         };
         *self = Self {
             generation,
@@ -348,6 +348,26 @@ const MASK_MS: u64 = 8000;
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn empty_online_catalog_never_falls_back_to_local_samples() {
+        let mut m = Search::default();
+        m.scope(1, Catalog::Local);
+        m.select(1, 0, 10);
+        assert!(m.shown().is_some());
+        m.scope(2, Catalog::Online(vec![]));
+        assert_eq!(m.source, Source::Live);
+        assert!(m.rows.is_empty() && m.visible.is_empty() && m.shown().is_none());
+        assert!(m.select(1, 0, 20).is_empty() && m.selected.is_none());
+        m.scope(3, Catalog::Online(vec![card()]));
+        m.select(1, 0, 30);
+        let ticket = m.ticket;
+        m.scope(4, Catalog::Online(vec![]));
+        m.accept(3, ticket, Some(reply()), 200, 40);
+        m.scope(1, Catalog::Local);
+        assert_eq!(m.source, Source::Live);
+        assert!(m.rows.is_empty() && !m.loading && m.report.is_none());
+    }
+
     #[test]
     fn background_reply_is_masked_and_visibility_never_extends_the_deadline() {
         let mut m = Search::default();

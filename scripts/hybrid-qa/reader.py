@@ -212,6 +212,15 @@ def readers(p,software=False):
             p.passed("retired report on "+event,observedCloseMs=elapsed,helper=pid,deadlineUnchanged=True)
             if event=="disconnect":
                 break
+            if event=="delete":
+                empty=p.show(REPORTS,backend)
+                p.expect(empty,"Source",3)
+                p.expect(empty,"Rows",0)
+                p.key(empty,13)
+                p.expect(empty,"Items",0)
+                p.expect(empty,"Loading",0)
+                p.close(empty)
+                p.passed("empty online catalog stays empty after reopening and Enter")
             if event=="revision":
                 source.emit("reply")
             source.emit("publish")

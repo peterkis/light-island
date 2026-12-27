@@ -258,6 +258,7 @@ impl State {
         let Some(a) = contract::activity(&event["activity"]).filter(|a| {
             same_revision(&p.target, a)
                 && can_view(a, &self.settings)
+                && !self.stale_activity(a)
                 && !self.stale()
                 && self
                     .primary()
@@ -279,15 +280,27 @@ impl State {
         self.route = "opened";
         self.effects.push(Effect::OpenSource);
     }
-    pub(super) fn invalidate_readers(&mut self) {
-        if self.source.as_ref().is_some_and(|a| {
-            !self
-                .items
-                .iter()
-                .any(|b| same_revision(a, b) && can_view(b, &self.settings))
-        }) {
+    pub(super) fn source_row(&self) -> Option<&Value> {
+        let source = self.source.as_ref()?;
+        self.items.iter().find(|a| same_revision(source, a))
+    }
+    // A same-revision sync may carry a different timestamp. Both the retained
+    // snapshot and its current authorization must still be fresh.
+    pub(crate) fn source_authorized(&self) -> bool {
+        self.source
+            .as_ref()
+            .is_some_and(|a| can_view(a, &self.settings) && !self.stale_activity(a))
+            && self
+                .source_row()
+                .is_some_and(|a| !self.stale_activity(a) && can_view(a, &self.settings))
+    }
+    fn invalidate_source(&mut self) {
+        if self.source.is_some() && !self.source_authorized() {
             self.close_source();
         }
+    }
+    pub(super) fn invalidate_readers(&mut self) {
+        self.invalidate_source();
         let valid = |a: &Value| {
             !self.unavailable()
                 && !self.stale()
@@ -475,6 +488,7 @@ impl State {
         }
     }
     pub(super) fn advance_reader(&mut self, elapsed: f64) {
+        self.invalidate_source();
         if self.lab.stage != "idle" && self.stale() {
             self.close_lab();
         }

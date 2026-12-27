@@ -278,14 +278,24 @@ impl State {
             && (self.settings["locked"] == true || self.settings["fullscreen"] == true))
             || (self.settings["hideIdle"] == true && self.view == "idle" && !self.undo())
     }
+    fn fresh_through(activity: &Value) -> Option<f64> {
+        activity["syncedAt"]
+            .as_f64()
+            .filter(|&t| t > 0.0)
+            .map(|t| t + STALE_MS)
+    }
+    fn stale_activity(&self, activity: &Value) -> bool {
+        self.connection != "online"
+            || self.settings["connectivity"] != "fresh"
+            || Self::fresh_through(activity).is_some_and(|at| self.wall > at)
+    }
+    fn freshness_wake(&self, activity: &Value) -> Option<f64> {
+        Self::fresh_through(activity)
+            .filter(|&at| self.wall <= at)
+            .map(|at| at + 1.0 - self.wall)
+    }
     pub fn stale(&self) -> bool {
-        self.primary().is_some_and(|a| {
-            self.connection != "online"
-                || self.settings["connectivity"] != "fresh"
-                || a["syncedAt"]
-                    .as_f64()
-                    .is_some_and(|t| t > 0.0 && self.wall - t > STALE_MS)
-        })
+        self.primary().is_some_and(|a| self.stale_activity(a))
     }
     pub fn timer_secondary(&self) -> bool {
         self.primary().is_some() && self.timer.status != "idle"
@@ -676,9 +686,15 @@ impl State {
                 schedule(if tick == 0.0 { 1000.0 } else { tick });
             }
         }
-        if let Some(t) = self.primary().and_then(|a| a["syncedAt"].as_f64()) {
-            if t > 0.0 && self.wall <= t + STALE_MS {
-                schedule(t + STALE_MS + 1.0 - self.wall);
+        // The open source snapshot can outlive a change of island selection.
+        for activity in self
+            .primary()
+            .into_iter()
+            .chain(self.source.as_ref())
+            .chain(self.source_row())
+        {
+            if let Some(ms) = self.freshness_wake(activity) {
+                schedule(ms);
             }
         }
         next.map(|ms| ms.max(1.0))

@@ -114,11 +114,7 @@ impl State {
             let Some(id) = a["labRef"]["id"].as_str() else {
                 continue;
             };
-            if !can_view(a, &self.settings)
-                || a["syncedAt"]
-                    .as_f64()
-                    .is_some_and(|at| at > 0. && self.wall - at > STALE_MS)
-            {
+            if !can_view(a, &self.settings) || self.stale_activity(a) {
                 continue;
             }
             scope.targets.push(Target {
@@ -141,9 +137,7 @@ impl State {
         self.items
             .iter()
             .filter(|a| a.get("labRef").is_some())
-            .filter_map(|a| a["syncedAt"].as_f64())
-            .filter(|&at| at > 0. && self.wall <= at + STALE_MS)
-            .map(|at| (at + STALE_MS + 1. - self.wall).max(1.))
+            .filter_map(|a| self.freshness_wake(a))
             .reduce(f64::min)
     }
 }
