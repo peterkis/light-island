@@ -119,13 +119,31 @@ class Probe(Run):
         self.root.update()
         self.plate = USER.GetAncestor(self.root.winfo_id(), 2)
         require(self.plate and owner(self.plate) == os.getpid(), "Missing owned witness")
+        self.focus_witness()
+        self.report["status"] = "RED"
+
+    def focus_witness(self, *, after_workbench=False):
+        # A newly launched workbench can take foreground before the first
+        # shortcut. This setup step must finish before testing notifications.
+        def owned_desktop():
+            require(native["desktop_ready"]() and owner(self.plate)==os.getpid()
+                    and cursor()==self.last, "Desktop or witness changed")
+            if after_workbench:
+                active=USER.GetForegroundWindow()
+                require(active==self.plate or owner(active)==self.verify("workbench").pid,
+                        "Unexpected foreground after workbench launch")
+        owned_desktop()
         USER.SetForegroundWindow(self.plate)
         self.settle(.15)
         if USER.GetForegroundWindow()!=self.plate:
             # Windows may keep a freshly created, inactive witness in the
             # background. Click only its own verified client after raising
             # that client. No keystrokes are sent to a foreign foreground.
-            require(cursor()==self.last and idle_seconds()>=59.9, "Desktop no longer idle")
+            if after_workbench:
+                # The first witness click can have reset the idle clock.
+                self.await_("quiet workbench desktop",lambda:idle_seconds()>=60,65,interval=.1)
+            owned_desktop()
+            require(idle_seconds()>=59.9, "Desktop no longer idle")
             USER.SetWindowPos(self.plate,W.HWND(-1),0,0,0,0,0x13)
             try:
                 self.settle(.12)
@@ -136,17 +154,18 @@ class Probe(Run):
                 require(USER.SetCursorPos(*target), "Cannot place pointer on owned witness")
                 self.last=target
                 self.settle(.12)
+                owned_desktop()
                 require(cursor()==target and hit(*target)==self.plate and owner(self.plate)==os.getpid()
                         and not any(USER.GetAsyncKeyState(k)<0 for k in (1,2,4,16,17,18)),
                         "Focus click no longer targets the owned client")
                 batch=(Input*2)(*[Input(0,Payload(mouse=Mouse(flags=f))) for f in (2,4)])
                 require(USER.SendInput(2,batch,C.sizeof(Input))==2,"Witness click failed")
+                self.report.setdefault("witnessClicks",[]).append("workbench" if after_workbench else "setup")
                 self.settle(.12)
             finally:
                 if owner(self.plate)==os.getpid():
                     USER.SetWindowPos(self.plate,W.HWND(-2),0,0,0,0,0x13)
         self.await_("witness foreground", lambda: USER.GetForegroundWindow() == self.plate)
-        self.report["status"] = "RED"
 
     def await_(self, name, probe, timeout=6., interval=.006):
         end = clock()+timeout

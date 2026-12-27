@@ -75,8 +75,7 @@ def workbench(p):
     p.connected()
     p.await_("independent preview",lambda:any(c["role"]=="preview" for c in p.request()["clients"]),30,interval=.25)
     if USER.GetForegroundWindow()!=p.plate:
-        USER.SetForegroundWindow(p.plate)
-        p.await_("witness after workbench launch",lambda:USER.GetForegroundWindow()==p.plate)
+        p.focus_witness(after_workbench=True)
     p.send("personal",command="start",duration=300000)
     deadline=p.deadline()
     a=p.show(ASK)
