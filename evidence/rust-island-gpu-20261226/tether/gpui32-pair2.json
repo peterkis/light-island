@@ -1,0 +1,247 @@
+{
+  "kind": "pair",
+  "tag": "gpui32-pair2",
+  "effect": "standard",
+  "scale": 2,
+  "frames": 264,
+  "exe": "84fea2b397ee55dcc348f56a5637245cace54b320f4580580d0ce24d363563b5",
+  "timeline": "7ce717a1828bf636334c3a1dd24be6ea25a6921c944630c32f16014602bb5387",
+  "cues": [
+    {
+      "name": "joined",
+      "first": 0,
+      "last": 11
+    },
+    {
+      "name": "grab",
+      "first": 12,
+      "last": 16
+    },
+    {
+      "name": "stretch",
+      "first": 17,
+      "last": 46
+    },
+    {
+      "name": "neck",
+      "first": 47,
+      "last": 64
+    },
+    {
+      "name": "tear",
+      "first": 65,
+      "last": 93
+    },
+    {
+      "name": "park",
+      "first": 94,
+      "last": 128
+    },
+    {
+      "name": "regrab",
+      "first": 129,
+      "last": 134
+    },
+    {
+      "name": "near",
+      "first": 135,
+      "last": 172
+    },
+    {
+      "name": "bridge",
+      "first": 173,
+      "last": 198
+    },
+    {
+      "name": "merge",
+      "first": 199,
+      "last": 250
+    },
+    {
+      "name": "rest",
+      "first": 251,
+      "last": 263
+    }
+  ],
+  "backends": {
+    "cpu": {
+      "renderer": "cpu",
+      "frames": 264,
+      "effects": "standard",
+      "companionFrames": 69,
+      "shadows": true
+    },
+    "gpu": {
+      "renderer": "gpu",
+      "engine": "gpui_renderer_d3d11",
+      "gpuiFrames": 264,
+      "adapter": "Intel(R) Iris(R) Xe Graphics",
+      "frames": 264,
+      "panels": 0,
+      "filters": 0,
+      "effects": "standard",
+      "companionFrames": 69,
+      "shadows": true
+    }
+  },
+  "proof": [
+    {
+      "name": "joined",
+      "pose": 11,
+      "unit": 2,
+      "contours": 1,
+      "outboard": null,
+      "host": 356
+    },
+    {
+      "name": "grab",
+      "pose": 16,
+      "unit": 2,
+      "contours": 1,
+      "outboard": null,
+      "host": 356
+    },
+    {
+      "name": "stretch",
+      "pose": 46,
+      "unit": 3,
+      "contours": 4,
+      "outboard": null,
+      "host": 267.8441844359924
+    },
+    {
+      "name": "neck",
+      "pose": 64,
+      "unit": 3,
+      "contours": 4,
+      "outboard": null,
+      "host": 267.9980542802163
+    },
+    {
+      "name": "tear",
+      "pose": 93,
+      "unit": 4,
+      "contours": 1,
+      "outboard": [
+        1091,
+        381
+      ],
+      "host": 268
+    },
+    {
+      "name": "park",
+      "pose": 128,
+      "unit": 5,
+      "contours": 1,
+      "outboard": [
+        1094,
+        387
+      ],
+      "host": 268
+    },
+    {
+      "name": "regrab",
+      "pose": 134,
+      "unit": 5,
+      "contours": 1,
+      "outboard": [
+        1094,
+        387
+      ],
+      "host": 268
+    },
+    {
+      "name": "near",
+      "pose": 172,
+      "unit": 4,
+      "contours": 2,
+      "outboard": null,
+      "host": 268
+    },
+    {
+      "name": "bridge",
+      "pose": 198,
+      "unit": 3,
+      "contours": 4,
+      "outboard": null,
+      "host": 268
+    },
+    {
+      "name": "merge",
+      "pose": 250,
+      "unit": 2,
+      "contours": 1,
+      "outboard": null,
+      "host": 356
+    },
+    {
+      "name": "rest",
+      "pose": 263,
+      "unit": 2,
+      "contours": 1,
+      "outboard": null,
+      "host": 356
+    }
+  ],
+  "seen": [
+    {
+      "i": 0,
+      "state": "2/1/false"
+    },
+    {
+      "i": 22,
+      "state": "3/2/false"
+    },
+    {
+      "i": 42,
+      "state": "3/4/false"
+    },
+    {
+      "i": 70,
+      "state": "4/4/false"
+    },
+    {
+      "i": 71,
+      "state": "4/2/false"
+    },
+    {
+      "i": 83,
+      "state": "4/1/true"
+    },
+    {
+      "i": 94,
+      "state": "5/1/true"
+    },
+    {
+      "i": 138,
+      "state": "4/1/true"
+    },
+    {
+      "i": 152,
+      "state": "4/2/false"
+    },
+    {
+      "i": 173,
+      "state": "3/2/false"
+    },
+    {
+      "i": 174,
+      "state": "3/4/false"
+    },
+    {
+      "i": 199,
+      "state": "6/4/false"
+    },
+    {
+      "i": 204,
+      "state": "6/2/false"
+    },
+    {
+      "i": 234,
+      "state": "2/1/false"
+    }
+  ],
+  "fail": [],
+  "hash": "01e522dee2e32d6b0096444646ab523caaedf63d2b3f350969e94be756cebf6e",
+  "status": "PASS"
+}

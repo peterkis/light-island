@@ -1,0 +1,1013 @@
+{
+  "scope": "Unmodified Windows captures. Clock runs in real time. Different second boundaries may differ.",
+  "sources": {
+    "drag-cpu04": {
+      "driver": "6de4af3049266366344db5f5e36b85897edc99a5b9644e814ef2369338122df3",
+      "mode": "cpu",
+      "frames": [
+        {
+          "frame": "01-joined",
+          "renderer": 2,
+          "tether": 2,
+          "deadline": 1798295067996,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 0,
+          "popupGpui": 0,
+          "sha256": "c05a7038c6a54e69e273067a439706db4af80260591ef417bb9ac674343a3f4c"
+        },
+        {
+          "frame": "02-draw",
+          "renderer": 2,
+          "tether": 3,
+          "deadline": 1798295067996,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 0,
+          "popupGpui": 0,
+          "sha256": "96fa95c8ed4f4c04a2a96dc7f7ff8ee6c3696c98fdcfbec2c77fb9c8c2756624"
+        },
+        {
+          "frame": "03-off",
+          "renderer": 2,
+          "tether": 4,
+          "deadline": 1798295067996,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 0,
+          "popupGpui": 0,
+          "sha256": "918af6dd238fe752c355c54e451d45c8c088fe7f370e9c142c38212744fd1e3a"
+        },
+        {
+          "frame": "04-parked",
+          "renderer": 2,
+          "tether": 5,
+          "deadline": 1798295067996,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "gpui": 0,
+          "popupGpui": 0,
+          "sha256": "0a3ce1ad43cea284e5077e03ce7f2e6950091d65d7f7cd25bb7a566eae2ee156"
+        },
+        {
+          "frame": "05-bridge",
+          "renderer": 2,
+          "tether": 3,
+          "deadline": 1798295067996,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 0,
+          "popupGpui": 0,
+          "sha256": "45ee4360791c0db75aded0766022b7981b4a9b72abee475a8e922df97c5d9b0b"
+        },
+        {
+          "frame": "06-merged",
+          "renderer": 2,
+          "tether": 2,
+          "deadline": 1798295067996,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 0,
+          "popupGpui": 0,
+          "sha256": "490af62ed7649ae742b6e8b85400e7a238c3dd6cecb6a5fcb2fcfa8c6f776c0d"
+        }
+      ],
+      "oneTimerDeadline": true,
+      "checks": [
+        {
+          "name": "single joined host does not take notification focus",
+          "deadline": 1798295067996,
+          "dpi": 96.0
+        },
+        {
+          "name": "separate timer is visible, active and click-through outside the capsule",
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "style": "0x8080088",
+          "renderer": 2
+        },
+        {
+          "name": "second grab forwards to the same stable HWND, reconnects and merges"
+        },
+        {
+          "name": "second tear, tray return and click-to-open preserve deadline"
+        }
+      ]
+    },
+    "drag-gpu02": {
+      "driver": "6de4af3049266366344db5f5e36b85897edc99a5b9644e814ef2369338122df3",
+      "mode": "gpu",
+      "frames": [
+        {
+          "frame": "01-joined",
+          "renderer": 1,
+          "tether": 2,
+          "deadline": 1798294074984,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 101,
+          "popupGpui": 0,
+          "sha256": "c05a7038c6a54e69e273067a439706db4af80260591ef417bb9ac674343a3f4c"
+        },
+        {
+          "frame": "02-draw",
+          "renderer": 1,
+          "tether": 3,
+          "deadline": 1798294074984,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 163,
+          "popupGpui": 0,
+          "sha256": "eca4ec96fd525f5a2c3c5c9913fdaae7d0e57a961bb6a337bd7f504f9596d425"
+        },
+        {
+          "frame": "03-off",
+          "renderer": 1,
+          "tether": 4,
+          "deadline": 1798294074984,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 197,
+          "popupGpui": 0,
+          "sha256": "62a2bd080196912cbd769c204b8aa86ee437660a9c5569bc08f7e4da76ce227a"
+        },
+        {
+          "frame": "04-parked",
+          "renderer": 1,
+          "tether": 5,
+          "deadline": 1798294074984,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "gpui": 264,
+          "popupGpui": 42,
+          "sha256": "0a3ce1ad43cea284e5077e03ce7f2e6950091d65d7f7cd25bb7a566eae2ee156"
+        },
+        {
+          "frame": "05-bridge",
+          "renderer": 1,
+          "tether": 3,
+          "deadline": 1798294074984,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 357,
+          "popupGpui": 58,
+          "sha256": "45ee4360791c0db75aded0766022b7981b4a9b72abee475a8e922df97c5d9b0b"
+        },
+        {
+          "frame": "06-merged",
+          "renderer": 1,
+          "tether": 2,
+          "deadline": 1798294074984,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 417,
+          "popupGpui": 58,
+          "sha256": "490af62ed7649ae742b6e8b85400e7a238c3dd6cecb6a5fcb2fcfa8c6f776c0d"
+        }
+      ],
+      "oneTimerDeadline": true,
+      "checks": [
+        {
+          "name": "single joined host does not take notification focus",
+          "deadline": 1798294074984,
+          "dpi": 96.0
+        },
+        {
+          "name": "separate timer is visible, active and click-through outside the capsule",
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "style": "0x8200088",
+          "renderer": 1
+        },
+        {
+          "name": "second grab forwards to the same stable HWND, reconnects and merges"
+        },
+        {
+          "name": "second tear, tray return and click-to-open preserve deadline"
+        }
+      ]
+    },
+    "drag-loss01": {
+      "driver": "6de4af3049266366344db5f5e36b85897edc99a5b9644e814ef2369338122df3",
+      "mode": "host-loss",
+      "frames": [
+        {
+          "frame": "01-joined",
+          "renderer": 1,
+          "tether": 2,
+          "deadline": 1798294917663,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 104,
+          "popupGpui": 0,
+          "sha256": "c05a7038c6a54e69e273067a439706db4af80260591ef417bb9ac674343a3f4c"
+        },
+        {
+          "frame": "02-draw",
+          "renderer": 1,
+          "tether": 3,
+          "deadline": 1798294917663,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 168,
+          "popupGpui": 0,
+          "sha256": "eca4ec96fd525f5a2c3c5c9913fdaae7d0e57a961bb6a337bd7f504f9596d425"
+        },
+        {
+          "frame": "03-off",
+          "renderer": 1,
+          "tether": 4,
+          "deadline": 1798294917663,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 201,
+          "popupGpui": 0,
+          "sha256": "62a2bd080196912cbd769c204b8aa86ee437660a9c5569bc08f7e4da76ce227a"
+        },
+        {
+          "frame": "04-parked",
+          "renderer": 3,
+          "tether": 5,
+          "deadline": 1798294917663,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "gpui": 226,
+          "popupGpui": 1,
+          "sha256": "0a3ce1ad43cea284e5077e03ce7f2e6950091d65d7f7cd25bb7a566eae2ee156"
+        },
+        {
+          "frame": "05-bridge",
+          "renderer": 3,
+          "tether": 3,
+          "deadline": 1798294917663,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 226,
+          "popupGpui": 1,
+          "sha256": "45ee4360791c0db75aded0766022b7981b4a9b72abee475a8e922df97c5d9b0b"
+        },
+        {
+          "frame": "06-merged",
+          "renderer": 3,
+          "tether": 2,
+          "deadline": 1798294917663,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 226,
+          "popupGpui": 1,
+          "sha256": "490af62ed7649ae742b6e8b85400e7a238c3dd6cecb6a5fcb2fcfa8c6f776c0d"
+        }
+      ],
+      "oneTimerDeadline": true,
+      "checks": [
+        {
+          "name": "single joined host does not take notification focus",
+          "deadline": 1798294917663,
+          "dpi": 96.0
+        },
+        {
+          "name": "separate timer is visible, active and click-through outside the capsule",
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "style": "0x8280088",
+          "renderer": 3
+        },
+        {
+          "name": "second grab forwards to the same stable HWND, reconnects and merges"
+        },
+        {
+          "name": "second tear, tray return and click-to-open preserve deadline"
+        }
+      ]
+    },
+    "drag-pill01": {
+      "driver": "6de4af3049266366344db5f5e36b85897edc99a5b9644e814ef2369338122df3",
+      "mode": "pill-loss",
+      "frames": [
+        {
+          "frame": "01-joined",
+          "renderer": 1,
+          "tether": 2,
+          "deadline": 1798294992780,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 103,
+          "popupGpui": 0,
+          "sha256": "c05a7038c6a54e69e273067a439706db4af80260591ef417bb9ac674343a3f4c"
+        },
+        {
+          "frame": "02-draw",
+          "renderer": 1,
+          "tether": 3,
+          "deadline": 1798294992780,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 169,
+          "popupGpui": 0,
+          "sha256": "96fa95c8ed4f4c04a2a96dc7f7ff8ee6c3696c98fdcfbec2c77fb9c8c2756624"
+        },
+        {
+          "frame": "03-off",
+          "renderer": 1,
+          "tether": 4,
+          "deadline": 1798294992780,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 211,
+          "popupGpui": 0,
+          "sha256": "918af6dd238fe752c355c54e451d45c8c088fe7f370e9c142c38212744fd1e3a"
+        },
+        {
+          "frame": "04-parked",
+          "renderer": 3,
+          "tether": 5,
+          "deadline": 1798294992780,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "gpui": 234,
+          "popupGpui": 1,
+          "sha256": "0a3ce1ad43cea284e5077e03ce7f2e6950091d65d7f7cd25bb7a566eae2ee156"
+        },
+        {
+          "frame": "05-bridge",
+          "renderer": 3,
+          "tether": 3,
+          "deadline": 1798294992780,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 234,
+          "popupGpui": 1,
+          "sha256": "45ee4360791c0db75aded0766022b7981b4a9b72abee475a8e922df97c5d9b0b"
+        },
+        {
+          "frame": "06-merged",
+          "renderer": 3,
+          "tether": 2,
+          "deadline": 1798294992780,
+          "box": [
+            608,
+            0,
+            1312,
+            622
+          ],
+          "popup": null,
+          "gpui": 234,
+          "popupGpui": 1,
+          "sha256": "490af62ed7649ae742b6e8b85400e7a238c3dd6cecb6a5fcb2fcfa8c6f776c0d"
+        }
+      ],
+      "oneTimerDeadline": true,
+      "checks": [
+        {
+          "name": "single joined host does not take notification focus",
+          "deadline": 1798294992780,
+          "dpi": 96.0
+        },
+        {
+          "name": "separate timer is visible, active and click-through outside the capsule",
+          "popup": [
+            1057,
+            167,
+            1157,
+            213
+          ],
+          "style": "0x8280088",
+          "renderer": 3
+        },
+        {
+          "name": "second grab forwards to the same stable HWND, reconnects and merges"
+        },
+        {
+          "name": "second tear, tray return and click-to-open preserve deadline"
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "first": "drag-cpu04",
+      "second": "drag-gpu02",
+      "allSixExact": false,
+      "details": [
+        {
+          "scene": "01-joined",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "02-draw",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 45,
+          "bounds": [
+            355,
+            55,
+            362,
+            65
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "03-off",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 67,
+          "bounds": [
+            352,
+            96,
+            359,
+            106
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "04-parked",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "05-bridge",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "06-merged",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        }
+      ]
+    },
+    {
+      "first": "drag-cpu04",
+      "second": "drag-loss01",
+      "allSixExact": false,
+      "details": [
+        {
+          "scene": "01-joined",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "02-draw",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 45,
+          "bounds": [
+            355,
+            55,
+            362,
+            65
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "03-off",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 67,
+          "bounds": [
+            352,
+            96,
+            359,
+            106
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "04-parked",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "05-bridge",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "06-merged",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        }
+      ]
+    },
+    {
+      "first": "drag-cpu04",
+      "second": "drag-pill01",
+      "allSixExact": true,
+      "details": [
+        {
+          "scene": "01-joined",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "02-draw",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "03-off",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "04-parked",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "05-bridge",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "06-merged",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        }
+      ]
+    },
+    {
+      "first": "drag-gpu02",
+      "second": "drag-loss01",
+      "allSixExact": true,
+      "details": [
+        {
+          "scene": "01-joined",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "02-draw",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "03-off",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "04-parked",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "05-bridge",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "06-merged",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        }
+      ]
+    },
+    {
+      "first": "drag-gpu02",
+      "second": "drag-pill01",
+      "allSixExact": false,
+      "details": [
+        {
+          "scene": "01-joined",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "02-draw",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 45,
+          "bounds": [
+            355,
+            55,
+            362,
+            65
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "03-off",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 67,
+          "bounds": [
+            352,
+            96,
+            359,
+            106
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "04-parked",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "05-bridge",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "06-merged",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        }
+      ]
+    },
+    {
+      "first": "drag-loss01",
+      "second": "drag-pill01",
+      "allSixExact": false,
+      "details": [
+        {
+          "scene": "01-joined",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "02-draw",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 45,
+          "bounds": [
+            355,
+            55,
+            362,
+            65
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "03-off",
+          "byteMatch": false,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 67,
+          "bounds": [
+            352,
+            96,
+            359,
+            106
+          ],
+          "maxChannelDelta": 255
+        },
+        {
+          "scene": "04-parked",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "05-bridge",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        },
+        {
+          "scene": "06-merged",
+          "byteMatch": true,
+          "size": [
+            488,
+            215
+          ],
+          "visibleDifferencePixels": 0,
+          "bounds": null,
+          "maxChannelDelta": 0
+        }
+      ]
+    }
+  ]
+}

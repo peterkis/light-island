@@ -10,6 +10,7 @@ test('a failed native handoff masks a hover-paused reader and preserves its boun
   const internals={metadata:{currentWindow:{label:'island'},currentWebview:{label:'island'}},transformCallback:(fn:(e:unknown)=>void)=>{callbacks.set(++serial,fn);return serial;},invoke:async(command:string,args:Record<string,unknown>={})=>{
    if(command==='plugin:event|listen'){const event=String(args.event),handler=Number(args.handler);listeners.set(++serial,{event,handler});return serial;}
    if(command==='plugin:event|unlisten'){listeners.delete(Number(args.eventId));return;}
+   if(command==='get_motion_preference')return 'system';
    if(command==='clinical_metrics')return {available:1920,height:1080,scale:1,canvasWidth:1200,topReserved:false};
    if(command==='clinical_layout'){if(state.failLayout&&args.phase!=='cancel')throw new Error('Injected region failure');return true;}
    if(command==='clinical_platform_status')return {notificationState:5,animationsEnabled:true,outsideClickAvailable:true,shortcutRegistered:true};
@@ -27,8 +28,11 @@ test('a failed native handoff masks a hover-paused reader and preserves its boun
   window.__TAURI_INTERNALS__=internals;Object.assign(window,{__TAURI_EVENT_PLUGIN_INTERNALS__:{unregisterListener:()=>{}}});
  },(process.env.ISLAND_TEST_SOURCE_URL??'http://127.0.0.1:17322').replace('http:','ws:')+'/events');
  const push=async(data:object)=>expect((await request.post(((process.env.ISLAND_TEST_SOURCE_URL??'http://127.0.0.1:17322')+'/api/push'),{data})).ok()).toBeTruthy();
- await push({type:'clinical:reset'});await page.clock.install();await page.goto('/clinical.html?view=island');
- const island=page.getByTestId('clinical-island');await expect(island).toHaveAttribute('data-motion-phase','settled');
+ await push({type:'clinical:reset'});await page.emulateMedia({reducedMotion:'no-preference'});await page.clock.install();await page.goto('/clinical.html?view=island');
+ const island=page.getByTestId('clinical-island');
+ // A reduced-to-reduced media change never requests another native handoff.
+ await expect(island).toHaveAttribute('data-connection','online');
+ await expect(island).toHaveAttribute('data-effective-reduced','false');await expect(island).toHaveAttribute('data-motion-phase','settled');
  await push({type:'clinical:scenario',scenario:'S04',labVariant:'baseline'});await island.getByRole('button',{name:'查看检验报告摘要'}).click();
  await island.getByRole('button',{name:'阅读报告',exact:true}).click();await expect(island).toHaveAttribute('data-lab-state','read');await expect(island).toHaveAttribute('data-motion-phase','settled');
  await page.mouse.move(1,700);await island.locator('.lab-body').hover();

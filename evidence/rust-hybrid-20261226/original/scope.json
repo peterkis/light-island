@@ -1,0 +1,74 @@
+{
+  "renderer": "cpu",
+  "executable": "fab5f2bf82064ca6ce512a72bf952b8f6d3e740f8c34b8261819694cc294a057",
+  "reference": "1B7888ECD53D7E37A77707563E6159A1930DC396E6A4CF00A748CAF674B36826",
+  "comparisons": {
+    "classic": {
+      "run": "run-2026-12-26T13-34-21-302Z",
+      "rawStatus": "RED",
+      "compareExit": 1,
+      "scopeStatus": "RED",
+      "scopeExit": 1,
+      "required": {
+        "frames": 2279,
+        "exact": 1665,
+        "visible": 119468288,
+        "changed": 178444,
+        "alpha": 6274,
+        "rgb": 173699,
+        "absoluteError": 657198,
+        "maxDelta": 255
+      },
+      "accepted": {
+        "frames": 75,
+        "exact": 0,
+        "visible": 17386530,
+        "changed": 5205017,
+        "alpha": 797,
+        "rgb": 5205017,
+        "absoluteError": 714576728,
+        "maxDelta": 255
+      },
+      "geometry": {
+        "frames": 2354,
+        "sizeMismatches": 0,
+        "motionMismatches": {}
+      }
+    },
+    "standard": {
+      "run": "run-2026-12-26T13-36-29-073Z",
+      "rawStatus": "RED",
+      "compareExit": 1,
+      "scopeStatus": "RED",
+      "scopeExit": 1,
+      "required": {
+        "frames": 2279,
+        "exact": 1591,
+        "visible": 119569265,
+        "changed": 359298,
+        "alpha": 160306,
+        "rgb": 212030,
+        "absoluteError": 51027043,
+        "maxDelta": 255
+      },
+      "accepted": {
+        "frames": 75,
+        "exact": 0,
+        "visible": 17386530,
+        "changed": 5205017,
+        "alpha": 797,
+        "rgb": 5205017,
+        "absoluteError": 714576728,
+        "maxDelta": 255
+      },
+      "geometry": {
+        "frames": 2354,
+        "sizeMismatches": 102,
+        "motionMismatches": {
+          "velocityX": 88,
+          "neck": 22
+        }
+      }
+    }
+  }
+}

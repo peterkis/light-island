@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-renderer=cpu",
+        "--business-idle-ms=200"
+      ],
+      "preference": "full",
+      "pid": 2564,
+      "created": 1798292338.032222,
+      "parent": 12960,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 7868214,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-renderer=cpu",
+        "--business-idle-ms=200"
+      ]
+    },
+    {
+      "name": "measured concealment",
+      "duplicate": false,
+      "seconds": 8.021,
+      "maskDueBefore": 106016453,
+      "maskDueAfter": 106016453,
+      "absoluteReadDeadlineUnchanged": true
+    },
+    {
+      "name": "measured concealment",
+      "duplicate": true,
+      "seconds": 8.013,
+      "maskDueBefore": 106024515,
+      "maskDueAfter": 106024515,
+      "absoluteReadDeadlineUnchanged": true
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-26T21:38:56+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-hybrid-20261226/probes/mask-check.py",
+    "mask-after"
+  ],
+  "scriptSHA256": "0aec0891c795ac80cb78025e4b397cd417c97da0303d06463362b27a8029f025",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "mask-diagnostic",
+  "businessSHA256": "a92b1fbaf8a6fa686c19a5f210c251d697cb3ee233e7099b30858266cbe672d2",
+  "helpers": [
+    {
+      "pid": 21184,
+      "created": 1798292338.8644824,
+      "parent": 2564,
+      "sha256": "a92b1fbaf8a6fa686c19a5f210c251d697cb3ee233e7099b30858266cbe672d2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 161.985,
+  "quietWaitSeconds": 0.04,
+  "observations": [
+    8.021,
+    8.013
+  ],
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 18.72
+}

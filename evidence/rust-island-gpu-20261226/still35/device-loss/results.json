@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "port": 17326,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "19056d2a049a3c65c8424ec4e6d9ba3e3e8f883cd897c6435ce9eb5c1380293f",
+      "flags": [
+        "--qa-native",
+        "--qa-device-loss"
+      ],
+      "preference": "full",
+      "pid": 24492,
+      "created": 1798278276.79044,
+      "parent": 9740,
+      "initialRenderer": 1,
+      "initialGpuFrames": 1,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 3,
+      "gpuFrames": 7,
+      "gpuiBodies": 7,
+      "filterFrames": 0,
+      "gpuFailure": 2289696773,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e3954048991064d5620a0f6f160cc3dc380bd70684fa414eeda3a073a032cc03",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 16720,
+      "created": 1798278276.9806616,
+      "parent": 9740,
+      "hwnd": 1775000,
+      "children": [],
+      "listenerPid": 16720,
+      "beforeShutdown": [
+        {
+          "create_time": 1798278277.1976476,
+          "ppid": 16720,
+          "pid": 23296,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "create_time": 1798278277.2542613,
+          "ppid": 23296,
+          "pid": 30784,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "create_time": 1798278277.5408328,
+          "ppid": 23296,
+          "pid": 29572,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "create_time": 1798278277.546562,
+          "ppid": 23296,
+          "pid": 31480,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "create_time": 1798278277.5992713,
+          "ppid": 23296,
+          "pid": 18784,
+          "name": "msedgewebview2.exe"
+        },
+        {
+          "create_time": 1798278277.761875,
+          "ppid": 23296,
+          "pid": 18520,
+          "name": "msedgewebview2.exe"
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "reported rest 0",
+      "elapsedMs": 1156.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    },
+    {
+      "name": "reported rest 1",
+      "elapsedMs": 1109.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    },
+    {
+      "name": "reported rest 2",
+      "elapsedMs": 1125.0,
+      "repeat": {
+        "all": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "inside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        },
+        "outside": {
+          "changed": 0,
+          "bounds": null,
+          "peak": 0,
+          "sum": 0
+        }
+      }
+    }
+  ],
+  "time": "2026-12-26T17:44:36+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-island-gpu-20261226/probes/stills.py",
+    "evidence/rust-island-gpu-20261226/still35",
+    "--modes",
+    "cpu",
+    "gpu",
+    "device-loss"
+  ],
+  "scriptSHA256": "aab8389e12fe748a654ea568d6a7b54afd06e525234212ec850291237ec8afc9",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "synthetic screen plate",
+  "renderer": "device-loss",
+  "liquid": false,
+  "driver": "3f59d9c523b96c038b81ac02866647a178292a96cc7cb2681ac72a33aefc0490",
+  "remainingApps": [],
+  "remainingListeners": []
+}

@@ -4,16 +4,20 @@
 
 ## 选择检查
 
+默认岛用 [Rust 桌面验证](../RUST-ISLAND.md) 的原生检查、逐帧脚本和 `scripts/qa-native-rust.py`。岛不开放 CDP，下文岛 9223、WebView 与旧 QA 脚本仅用于可选历史版本。CI 的 `native-island` 任务检查格式、测试、Clippy 和独立构建。
+
+[混合架构复测](../RUST-HYBRID.md#复测)还包括 `business-host` 的格式、测试、Clippy 与构建，`scripts/qa-hybrid.py` 检查两种业务后端，`scripts/rust-parity/verify-hybrid.mjs` 核对旧版 Rust 动效。保留原版对照和未通过的尝试。
+
 | 改动 | 必要检查 |
 | --- | --- |
 | 指令、索引、复盘 | `npm run instructions:check`；改检查器时跑其单测和 typecheck |
 | TS/React/Node 或一般可发布候选 | `npm run check`：输入/导航检查、单测、Node 协议夹具、完整前端 build/typecheck、来源/应用 bundle 边界 |
 | 交互、来源失效、动效、目标隔离 | 构建完成后运行 `npm run test:e2e` 或明确列出的相关用例；记录实际匹配数量 |
-| Rust/协议跨语言行为 | 两工程适用的 Cargo test/Clippy；协议改动对照同一 golden fixtures。仅 `test:protocol` 不证明 Rust 已运行 |
-| 原生行为、打包、启动 | `npm run desktop:build`；两个 EXE 的独立启动/退出、不同顺序、重启、崩溃、端口冲突及协议不兼容；加实际桌面 QA |
+| Rust/协议跨语言行为 | 所涉工程适用的 Cargo test/Clippy；协议改动对照同一 golden fixtures。仅 `test:protocol` 不证明 Rust 已运行 |
+| 原生行为、打包、启动 | `npm run desktop:build` 生成三份 EXE。两款应用分别验证启动、退出、次序、重启、崩溃、端口冲突及协议不兼容，按需助手另验双入口、合并请求、异常退出、保温回收与图形故障 |
 | 性能 | 相同基线/候选/模式与机器条件；按所改热路径追加有限测量，不重复跑无关大矩阵 |
 
-前端 CI 定义在 [validate.yml](../../.github/workflows/validate.yml)，运行 `npm run check` 并核对生成 tokens 无差异。它不包含桌面屏幕验收，也不替代两套 Rust 检查。目前没有自动安装本地 Git hook。CI 配置文件存在不等于远端已成功执行。
+[validate.yml](../../.github/workflows/validate.yml) 的前端任务运行 `npm run check`、逐帧比较器测试和生成 tokens 差异检查。另有原生岛和业务宿主的独立任务。两项 Tauri 检查、桌面屏幕验收和整包验证需在相应环境另跑。CI 配置文件存在不等于远端已成功执行。
 
 ```powershell
 cargo test --manifest-path src-tauri/Cargo.toml --lib --release --locked
@@ -38,10 +42,11 @@ cargo clippy --manifest-path workbench/src-tauri/Cargo.toml --all-targets --all-
 用 `scripts/optimization-qa.ps1` 或拆分 QA 的所有权清单启动/停止。核实 EXE 路径与哈希、PID、启动时间、父子进程及监听端口；允许有限 SendInput/采样，不把测试采样加入应用循环。
 
 - 正常启动不开 QA。显式 `--qa-cdp` 仅岛 9223 / 工作台 9224；`--qa-control` 才启用工作台 HTTP 测试接口。二级 WebView 共用 profile 时继承一致浏览器参数。
+- 自动键鼠和桌面画面采样要求当前 Windows 会话已解锁且允许交互。依据[会话状态](https://learn.microsoft.com/en-us/windows/win32/api/wtsapi32/ns-wtsapi32-wtsinfoex_level1_w)与通知状态核对，不尝试解锁。离屏比对可独立执行。
 - 不连接用户既有浏览器 profile、无关调试端点；不为释放 17322/17321/9223/9224 停止未知进程。受占用的旧 EXE 先核实所有权和正常退出路径。
 - 灰色背景框、两侧亮边、空 S0 hover 高亮各是独立案例；灰框先核实是否残留合成 QA 窗口，再验透明根/底板像素；另外核对窗口样式/AA、hover 计算样式/尺寸。再验真实点击穿透、通知前台焦点、SVG viewport/path 一致及阅读清理。
 - 检查完整动效与 reduced 的实际生效信号。rAF/native IPC/实际屏幕连续性分别记录；有限截图不是 DWM 逐帧呈现证明。
-- 统计每个应用的完整 Rust + WebView2 进程树，明确工作集/私有提交及采样时长；Rust EXE 单进程不是应用总内存。
+- 统计整个应用进程树。业务窗口打开和保温时把助手计入主岛，工作台单列。报告工作集、私有提交、实际后端与采样时长，另测快捷键到首字符确实进入输入框。
 - `--hover-diagnostics` 只显式、有限、内存内使用；QA 结束关闭自有进程、合成背景与端点。强制结束不等于正常退出、profile 擦除或内存擦除保证。
 
 ## 证据的完成条件

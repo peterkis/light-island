@@ -1,0 +1,626 @@
+{
+  "commit": "685f09aa1b38f182c466334b336433b8598eb067",
+  "sha256": {
+    "package-lock.json": "3e35b142c0dc6a98ee041e8adf05f65074d6f2f47f5f4630b54c95e99b68455f",
+    "shared/lab-fixtures.json": "53d3f59a8ab649cce314c078dff9af3fc1f5ad5904c845956f7e59e5d5609407",
+    "shared/source-contract.json": "44c4203bd5aa7262f9635bc1cf487ce6c0c1e618efd2b7e151286a9dce190bf2",
+    "src/clinical/AnimatedDigits.tsx": "3a2e1d05bed18267304c48e3591dbf01fcde435427c4f025f1ec038c0b33c197",
+    "src/clinical/ClinicalApp.tsx": "865ec9e3f1025260413eef82d3ece29fbdbb4dee610f92e871126a9e665d3991",
+    "src/clinical/ClinicalIsland.tsx": "251e6fc240bb6368e9bf38cc4b7ebcb0098ada42297b6044a61cff3d4aa12b70",
+    "src/clinical/ClinicalStudio.tsx": "634c5809679b98de5f90886d0fc2eeb71a7475742f2f1c7f5187db2589ecfe10",
+    "src/clinical/CompactLabel.tsx": "71bfd08a942511159a7bbfcda4a5b8bd497747c479cd1cd37ab27f1300995e9f",
+    "src/clinical/MotionPreferenceSelect.tsx": "aec9a8470e8a7ae5a1f6cf494c99637ec631ed71bbe5544d5b2fa8b8273f2a2e",
+    "src/clinical/SourcePage.tsx": "1fece228947c351f512d709a98a62eec735164c710f22b7b095485d118f03ad8",
+    "src/clinical/SourceView.tsx": "e622b26aa14de4e9b9c2579f25c69520d1cf7bde20bae8e3e9c7f1d01b5bfb7b",
+    "src/clinical/attention.ts": "add8bc39087de24ceaebcffea7bc1d40adc74c3f23a8b5eb432bb5d8d1d74cb5",
+    "src/clinical/catalogue.json": "7a2769ea73b6da971cd3042e325c4691f099ed3cf58d9e691f8d92e5ca1ef3b7",
+    "src/clinical/clinical.css": "42c4e01fc407874248c70d644ec4be30002207af1f2a734f6700bb8f1414119f",
+    "src/clinical/contentEases.ts": "0a22fe98b3bfbe30e21ca337a4594d48dcd2306d051d5fdeef91933a7b722b0e",
+    "src/clinical/controller.ts": "18b183d35272065f5d79e2a918816b4bd4b6cdc713fdd2700fddbcb23bcc83c0",
+    "src/clinical/geometry.ts": "591eb5b2c18ee717968a5e5b59d53701742004d99db3058688203ce4c70ba7da",
+    "src/clinical/lab-reader/LabScene.tsx": "a2dcc2603119e92dbd1222e5394b2c7dc3484d966821fda1180dff02852ef543",
+    "src/clinical/lab-reader/ReportRows.tsx": "4dc376407635cecac2f47a83946cef12327a0070a0d5b76cac74397172d86710",
+    "src/clinical/lab-reader/geometry.ts": "acf3628aecfc6cdd046e82cdd55252359094796dfb06a3476d1e751efc5cc466",
+    "src/clinical/lab-reader/model.ts": "6a529acec5bf54c56b5998e41894f4c569e622d99824ae704eb2cb4990f976f4",
+    "src/clinical/lab-reader/reader.css": "4bcae342a9828e9f2e1a21a13bdda71808d6697b7d8c253c3ec38c402635c1a2",
+    "src/clinical/lab-reader/tokens.json": "0d96c6ec722563581076a5297d93e50d56f93a543a71280a60ecb6f27b55e728",
+    "src/clinical/lab-reader/useLabReader.ts": "b1bea33e1522052c74809c5f169d5bc333ca8698c746e1d3c1e11e04c6e00539",
+    "src/clinical/main.tsx": "1461aedef90f350b885d5236742d506a4f81ffbbe46cee0b92e7486b69daa1de",
+    "src/clinical/model.ts": "8f14dc6aaab1ff73310b3058a6910ae5860a9b4d890396fde08c12debc0b3ce2",
+    "src/clinical/motionPreference.ts": "33e6402d93e6492b3d693b2f9a55b9247f4bba334fd8adf3ff8113824bddaae8",
+    "src/clinical/native-contract.ts": "6c15f747bece617853582d3c403d6f87bf2daa18cec57a3c584db8c64bcd6518",
+    "src/clinical/platformStatus.ts": "b134b3d633fdc513a4407e1f16bde993cc722bae1673d0fbe197d11f8ea7c395",
+    "src/clinical/presentation.ts": "a27e6f6c2e100e5216b07450cc03efc53dfbfca21488907ac31d138ef933605e",
+    "src/clinical/spring.ts": "f99c2387d747c887173f3a271e6dc0e8ff92b3e05a1e4f91bcfe620107a2518c",
+    "src/clinical/tokens.css": "21aab769349152ca4fddf2cab2120716ef790db4d27007655a5fe8d5d17046c2",
+    "src/clinical/tokens.json": "3312f4b7c4db40c027a536b41ffe777c2cdc6a8b59e9e9cd3d4cce12344512ec",
+    "src/clinical/uiux.css": "edf460895e5d4cced2d929de8859d905788ff27f91b6e3171b1fef4bd4d1959a",
+    "src/clinical/useButtonFeedback.ts": "8a43f586b5e90f658da0a49babeee4599ef7af9590b19031d4fa6ab8a6b6c441",
+    "src/clinical/useClinicalLayout.ts": "512eb553417b7a37228694b277178d0788bb5b9b2c918e869376fbad82f28665",
+    "src/clinical/usePlatform.ts": "b1cb096d66606d5a4199b999d9f7d47e9e7631f0660bbae063eb738f30c15519",
+    "src/clinical/useSourceWindow.ts": "e42016a2ee418fa5a9095a0763e4a21627bca5b41f131472a449b5961c62b064",
+    "src/clinical/useSurfaceInput.ts": "dbc2e0b49e06ff5b5104b8b7c0505ab670fecc39c3017206d7b2aa07aee12ee6",
+    "src/lib/bridge.ts": "3b719ae74ed339b8ae6f8ee5e76b5a2616fe6851d95c7506b939093a8a6ef86b"
+  },
+  "chrome": "158.0.8127.109",
+  "node": "v24.18.0",
+  "viewport": {
+    "width": 768,
+    "height": 900
+  },
+  "scale": 1,
+  "timezone": "Asia/Shanghai",
+  "preference": "full",
+  "media": "reduce",
+  "shadow": "separate native window excluded",
+  "tracks": [
+    {
+      "name": "timer",
+      "frames": 367,
+      "steps": [
+        {
+          "name": "idle",
+          "id": "0000-idle",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "expand",
+          "id": "0061-expand",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 371.9945,
+          "height": 167.999
+        },
+        {
+          "name": "button-down",
+          "id": "0070-button-down",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 372.0001,
+          "height": 168
+        },
+        {
+          "name": "button-up",
+          "id": "0091-button-up",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 168
+        },
+        {
+          "name": "roll",
+          "id": "0107-roll",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 168
+        },
+        {
+          "name": "compact",
+          "id": "0178-compact",
+          "phase": "settled",
+          "mode": "full",
+          "width": 268,
+          "height": 36
+        },
+        {
+          "name": "peek",
+          "id": "0217-peek",
+          "phase": "settled",
+          "mode": "full",
+          "width": 281.4,
+          "height": 37.8
+        },
+        {
+          "name": "press",
+          "id": "0228-press",
+          "phase": "collapsing",
+          "mode": "full",
+          "width": 260.6457,
+          "height": 35.0121
+        },
+        {
+          "name": "release",
+          "id": "0249-release",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 281.3379,
+          "height": 37.7917
+        },
+        {
+          "name": "leave",
+          "id": "0290-leave",
+          "phase": "collapsing",
+          "mode": "full",
+          "width": 267.9937,
+          "height": 36
+        },
+        {
+          "name": "collapse",
+          "id": "0366-collapse",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        }
+      ],
+      "timeline": "19196aa241851b59eb918cfd8c106bff589eb255a8c3e72b3d62ddde5e229336",
+      "reference": "2f80cff01d99634539290a0a7412e1f0756676b3cb0061c9a8396d4307464a18"
+    },
+    {
+      "name": "lab",
+      "frames": 592,
+      "steps": [
+        {
+          "name": "idle",
+          "id": "0000-idle",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "alert",
+          "id": "0061-alert",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 371.9945,
+          "height": 87.9996
+        },
+        {
+          "name": "peek",
+          "id": "0100-peek",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 388.8602,
+          "height": 91.9823
+        },
+        {
+          "name": "leave",
+          "id": "0141-leave",
+          "phase": "collapsing",
+          "mode": "full",
+          "width": 371.9367,
+          "height": 87.99
+        },
+        {
+          "name": "summary",
+          "id": "0202-summary",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 372,
+          "height": 199.9992
+        },
+        {
+          "name": "read",
+          "id": "0313-read",
+          "phase": "settled",
+          "mode": "full",
+          "width": 400,
+          "height": 580
+        },
+        {
+          "name": "warning",
+          "id": "0323-warning",
+          "phase": "settled",
+          "mode": "full",
+          "width": 400,
+          "height": 580
+        },
+        {
+          "name": "mask",
+          "id": "0326-mask",
+          "phase": "settled",
+          "mode": "full",
+          "width": 400,
+          "height": 580
+        },
+        {
+          "name": "reveal",
+          "id": "0337-reveal",
+          "phase": "settled",
+          "mode": "full",
+          "width": 400,
+          "height": 580
+        },
+        {
+          "name": "burn",
+          "id": "0407-burn",
+          "phase": "settled",
+          "mode": "full",
+          "width": 400,
+          "height": 580
+        },
+        {
+          "name": "done",
+          "id": "0515-done",
+          "phase": "settled",
+          "mode": "full",
+          "width": 210,
+          "height": 36
+        },
+        {
+          "name": "collapse",
+          "id": "0591-collapse",
+          "phase": "settled",
+          "mode": "full",
+          "width": 268,
+          "height": 36
+        }
+      ],
+      "timeline": "632e78d6d84639e16ff6378e8321d439bf5238c6d0249253961714874f82bb57",
+      "reference": "50dcd0280049ce73fa1a1cb59e01460f74d0cb5cdbb62b8de48d465f7ee0273f"
+    },
+    {
+      "name": "activity",
+      "frames": 343,
+      "steps": [
+        {
+          "name": "idle",
+          "id": "0000-idle",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "alert",
+          "id": "0061-alert",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 371.9945,
+          "height": 87.9996
+        },
+        {
+          "name": "details",
+          "id": "0122-details",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 372,
+          "height": 167.9994
+        },
+        {
+          "name": "badge",
+          "id": "0198-badge",
+          "phase": "settled",
+          "mode": "full",
+          "width": 268,
+          "height": 36
+        },
+        {
+          "name": "split",
+          "id": "0239-split",
+          "phase": "settled",
+          "mode": "full",
+          "width": 268,
+          "height": 36
+        },
+        {
+          "name": "join",
+          "id": "0280-join",
+          "phase": "settled",
+          "mode": "full",
+          "width": 268,
+          "height": 36
+        },
+        {
+          "name": "same-size",
+          "id": "0311-same-size",
+          "phase": "settled",
+          "mode": "full",
+          "width": 268,
+          "height": 36
+        },
+        {
+          "name": "compact-text",
+          "id": "0342-compact-text",
+          "phase": "settled",
+          "mode": "full",
+          "width": 268,
+          "height": 36
+        }
+      ],
+      "timeline": "a548e0057de04dad50904e700f6f6567bf5eced4bd37510fe832fd0d4cf14e8d",
+      "reference": "31df5c6fcc6aedd8e7a64d9f2a1d130d8b100adbf30c2bbe10587292b9a86eb5"
+    },
+    {
+      "name": "stack",
+      "frames": 230,
+      "steps": [
+        {
+          "name": "rich",
+          "id": "0000-rich",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 168
+        },
+        {
+          "name": "tray",
+          "id": "0061-tray",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 400,
+          "height": 267.9993
+        },
+        {
+          "name": "back",
+          "id": "0137-back",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 168
+        },
+        {
+          "name": "details",
+          "id": "0198-details",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 400,
+          "height": 267.9993
+        },
+        {
+          "name": "settings",
+          "id": "0229-settings",
+          "phase": "settled",
+          "mode": "full",
+          "width": 400,
+          "height": 268
+        }
+      ],
+      "timeline": "00520e76c46b5368e07896bddb01e5a66cc85312cdc90798301e3f967a81aa17",
+      "reference": "d868f58eafecef62d2ee05bb186605bd6b43a219528c137998bb9fcc0f05419f"
+    },
+    {
+      "name": "swipe",
+      "frames": 156,
+      "steps": [
+        {
+          "name": "alert",
+          "id": "0000-alert",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 88
+        },
+        {
+          "name": "down",
+          "id": "0002-down",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 88
+        },
+        {
+          "name": "drag",
+          "id": "0012-drag",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 88
+        },
+        {
+          "name": "return",
+          "id": "0058-return",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 372,
+          "height": 88
+        },
+        {
+          "name": "again",
+          "id": "0060-again",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 372,
+          "height": 88
+        },
+        {
+          "name": "pull",
+          "id": "0064-pull",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 88
+        },
+        {
+          "name": "dismiss",
+          "id": "0078-dismiss",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 372,
+          "height": 88
+        },
+        {
+          "name": "undo",
+          "id": "0155-undo",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        }
+      ],
+      "timeline": "76464d669cf569ecf38b6f676b1d62e5082ed10f7800d6ebbed7fe709e217e5f",
+      "reference": "a34082bee415560a81ce7a8fb7a2997fd37879a4640580748d2b4d2329f0e166"
+    },
+    {
+      "name": "dock",
+      "frames": 200,
+      "steps": [
+        {
+          "name": "idle",
+          "id": "0000-idle",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "floating",
+          "id": "0046-floating",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "rim",
+          "id": "0047-rim",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "enlarged",
+          "id": "0123-enlarged",
+          "phase": "settled",
+          "mode": "full",
+          "width": 560,
+          "height": 332
+        },
+        {
+          "name": "normal",
+          "id": "0199-normal",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 168
+        }
+      ],
+      "timeline": "64a934e1624d57730b3104b5134b45af630f8ad71bc9b833279f54f61992726f",
+      "reference": "3c33fc8b18bf2b5e9e7860ab9206699e3c231436723aa1531faab462279e8b3b"
+    },
+    {
+      "name": "reverse",
+      "frames": 156,
+      "steps": [
+        {
+          "name": "idle",
+          "id": "0000-idle",
+          "phase": "settled",
+          "mode": "full",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "expand",
+          "id": "0008-expand",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 256.4576,
+          "height": 109.033
+        },
+        {
+          "name": "reverse",
+          "id": "0015-reverse",
+          "phase": "collapsing",
+          "mode": "full",
+          "width": 244.2753,
+          "height": 101.3252
+        },
+        {
+          "name": "resume",
+          "id": "0076-resume",
+          "phase": "expanding",
+          "mode": "full",
+          "width": 371.9956,
+          "height": 168
+        },
+        {
+          "name": "finished",
+          "id": "0155-finished",
+          "phase": "settled",
+          "mode": "full",
+          "width": 372,
+          "height": 168
+        }
+      ],
+      "timeline": "abb04084fcaeff2d7a25cf1df8f7d590d86cc55d3a456139579248e85db4f064",
+      "reference": "722f542b365e3a538703443882fac19bb9c934ef8417dcff3a7cbffcfb506fa9"
+    },
+    {
+      "name": "reduced",
+      "frames": 113,
+      "steps": [
+        {
+          "name": "idle",
+          "id": "0000-idle",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 124,
+          "height": 32
+        },
+        {
+          "name": "expand",
+          "id": "0015-expand",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 372,
+          "height": 168
+        },
+        {
+          "name": "compact",
+          "id": "0030-compact",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 268,
+          "height": 36
+        },
+        {
+          "name": "split",
+          "id": "0045-split",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 268,
+          "height": 36
+        },
+        {
+          "name": "summary",
+          "id": "0060-summary",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 372,
+          "height": 200
+        },
+        {
+          "name": "read",
+          "id": "0075-read",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 400,
+          "height": 580
+        },
+        {
+          "name": "burn",
+          "id": "0080-burn",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 400,
+          "height": 580
+        },
+        {
+          "name": "done",
+          "id": "0096-done",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 210,
+          "height": 36
+        },
+        {
+          "name": "collapse",
+          "id": "0112-collapse",
+          "phase": "settled",
+          "mode": "reduced",
+          "width": 124,
+          "height": 32
+        }
+      ],
+      "timeline": "7837c9929b16afed2bd511f9f00d1f12c6aefd4a4d6933fccd4533f032380abe",
+      "reference": "30344a2f5532b7a5c95007394bfa698e37dcb5d451dece9165f2e494ea935179"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "scope": "Machine totals around trials and between launches including the apps and observers. No per-user events or names. Does not filter, normalize, or alter measurements.",
+  "observations": "6e60851efb94e75ccbf2dee161a2514069d3b7764e6c946ec14a2f378318201a",
+  "sourceHash": "2a75795c9377fefa270ee78a67cce9eda543f607941f710633908d9ba4028523",
+  "total": {
+    "count": 762,
+    "min": 10.9,
+    "median": 41.3,
+    "p95": 82,
+    "max": 99.9,
+    "above80": 45,
+    "minAvailableMiB": 2305.2
+  },
+  "duringTrials": {
+    "count": 699,
+    "min": 10.9,
+    "median": 41.2,
+    "p95": 83,
+    "max": 99.9,
+    "above80": 44,
+    "minAvailableMiB": 2305.2
+  },
+  "longestIntervalSeconds": 1.154,
+  "byMode": {
+    "original": {
+      "count": 255,
+      "min": 13.6,
+      "median": 46.6,
+      "p95": 86.9,
+      "max": 99.9,
+      "above80": 26,
+      "minAvailableMiB": 2872.6
+    },
+    "cpu": {
+      "count": 220,
+      "min": 10.9,
+      "median": 39.65,
+      "p95": 71.7,
+      "max": 88.7,
+      "above80": 7,
+      "minAvailableMiB": 3402.6
+    },
+    "gpu": {
+      "count": 224,
+      "min": 14.1,
+      "median": 35.3,
+      "p95": 79,
+      "max": 98.4,
+      "above80": 11,
+      "minAvailableMiB": 2305.2
+    }
+  },
+  "byTrial": [
+    {
+      "index": 1,
+      "mode": "original",
+      "count": 45,
+      "min": 17.5,
+      "median": 53.5,
+      "p95": 86.9,
+      "max": 97.7,
+      "above80": 6,
+      "minAvailableMiB": 4119.3
+    },
+    {
+      "index": 2,
+      "mode": "cpu",
+      "count": 36,
+      "min": 22.5,
+      "median": 44.3,
+      "p95": 87,
+      "max": 88.7,
+      "above80": 5,
+      "minAvailableMiB": 4374
+    },
+    {
+      "index": 3,
+      "mode": "gpu",
+      "count": 38,
+      "min": 19.3,
+      "median": 37.5,
+      "p95": 78.7,
+      "max": 80.9,
+      "above80": 1,
+      "minAvailableMiB": 4374.8
+    },
+    {
+      "index": 4,
+      "mode": "gpu",
+      "count": 37,
+      "min": 15.1,
+      "median": 32.8,
+      "p95": 76.5,
+      "max": 81.4,
+      "above80": 1,
+      "minAvailableMiB": 4410.2
+    },
+    {
+      "index": 5,
+      "mode": "cpu",
+      "count": 37,
+      "min": 15.3,
+      "median": 41.8,
+      "p95": 79.8,
+      "max": 83.5,
+      "above80": 1,
+      "minAvailableMiB": 4442
+    },
+    {
+      "index": 6,
+      "mode": "original",
+      "count": 41,
+      "min": 17.8,
+      "median": 46.1,
+      "p95": 80.3,
+      "max": 86.3,
+      "above80": 3,
+      "minAvailableMiB": 4194.4
+    },
+    {
+      "index": 7,
+      "mode": "cpu",
+      "count": 37,
+      "min": 10.9,
+      "median": 25.5,
+      "p95": 65,
+      "max": 81.7,
+      "above80": 1,
+      "minAvailableMiB": 4497.3
+    },
+    {
+      "index": 8,
+      "mode": "gpu",
+      "count": 37,
+      "min": 14.1,
+      "median": 51.4,
+      "p95": 98.3,
+      "max": 98.4,
+      "above80": 7,
+      "minAvailableMiB": 3012.9
+    },
+    {
+      "index": 9,
+      "mode": "original",
+      "count": 41,
+      "min": 20.5,
+      "median": 40.7,
+      "p95": 99.3,
+      "max": 99.9,
+      "above80": 7,
+      "minAvailableMiB": 3251.3
+    },
+    {
+      "index": 10,
+      "mode": "original",
+      "count": 43,
+      "min": 13.6,
+      "median": 41.9,
+      "p95": 94.4,
+      "max": 97.2,
+      "above80": 7,
+      "minAvailableMiB": 3359.4
+    },
+    {
+      "index": 11,
+      "mode": "gpu",
+      "count": 37,
+      "min": 15.5,
+      "median": 42,
+      "p95": 72.7,
+      "max": 78.8,
+      "above80": 0,
+      "minAvailableMiB": 2748
+    },
+    {
+      "index": 12,
+      "mode": "cpu",
+      "count": 36,
+      "min": 20.4,
+      "median": 30.75,
+      "p95": 54.3,
+      "max": 55.1,
+      "above80": 0,
+      "minAvailableMiB": 3402.6
+    },
+    {
+      "index": 13,
+      "mode": "gpu",
+      "count": 38,
+      "min": 19.2,
+      "median": 39.55,
+      "p95": 91.2,
+      "max": 98.3,
+      "above80": 2,
+      "minAvailableMiB": 2975.8
+    },
+    {
+      "index": 14,
+      "mode": "original",
+      "count": 43,
+      "min": 22.3,
+      "median": 44.3,
+      "p95": 74.1,
+      "max": 84,
+      "above80": 1,
+      "minAvailableMiB": 4349.7
+    },
+    {
+      "index": 15,
+      "mode": "cpu",
+      "count": 37,
+      "min": 36,
+      "median": 44.2,
+      "p95": 60.5,
+      "max": 63.3,
+      "above80": 0,
+      "minAvailableMiB": 4667
+    },
+    {
+      "index": 16,
+      "mode": "cpu",
+      "count": 37,
+      "min": 31.9,
+      "median": 41.4,
+      "p95": 57.2,
+      "max": 58.3,
+      "above80": 0,
+      "minAvailableMiB": 4575.2
+    },
+    {
+      "index": 17,
+      "mode": "original",
+      "count": 42,
+      "min": 33.2,
+      "median": 57.2,
+      "p95": 75.9,
+      "max": 93.3,
+      "above80": 2,
+      "minAvailableMiB": 2872.6
+    },
+    {
+      "index": 18,
+      "mode": "gpu",
+      "count": 37,
+      "min": 18.6,
+      "median": 27.7,
+      "p95": 38.2,
+      "max": 38.7,
+      "above80": 0,
+      "minAvailableMiB": 2305.2
+    }
+  ]
+}

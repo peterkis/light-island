@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "23c7fa08655992423f90a741d85088350b2f6a5d0b780544d5c4e652ee47f471",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=0",
+        "--business-renderer=auto"
+      ],
+      "preference": "full",
+      "pid": 31484,
+      "created": 1798291958.903129,
+      "parent": 26568,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 4460348,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=0",
+        "--business-renderer=auto"
+      ]
+    },
+    {
+      "name": "inactive reader masked at eight seconds without renewing deadline",
+      "seconds": 8.051
+    },
+    {
+      "name": "actual 60s expiry in a still-open window",
+      "seconds": 60.055,
+      "backend": 1
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-26T21:31:42+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-hybrid.py",
+    "--island-sha",
+    "23C7FA08655992423F90A741D85088350B2F6A5D0B780544D5C4E652EE47F471",
+    "--business-sha",
+    "2C1189A27FB462214EDB1E7B64E9D346B3A16D829354DFCFB57732F4F9EC12C2",
+    "--output",
+    "evidence/rust-hybrid-20261226/gpu-expiry01",
+    "--backend",
+    "gpu",
+    "--suite",
+    "expiry"
+  ],
+  "scriptSHA256": "0aec0891c795ac80cb78025e4b397cd417c97da0303d06463362b27a8029f025",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "expiry",
+  "businessSHA256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+  "helpers": [
+    {
+      "pid": 31776,
+      "created": 1798291959.178882,
+      "parent": 31484,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 5.172,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "0e54c5c7fd50fc24281cfa3fa6b0811b9d381472ecb9a4da71db8a9c729d6586",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+    "scripts\\hybrid-qa\\reader.py": "4e854c42070746cad574d929150273f87c0c2fcf30aa7392937990a7c502b947",
+    "scripts\\compare-island-performance.py": "59249d723d9682111e31813efbf2a37fb90afe620a959884110db273f39c6b13",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "0aec0891c795ac80cb78025e4b397cd417c97da0303d06463362b27a8029f025"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "gpu",
+  "quietWaitSeconds": 55.08,
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 117.67
+}

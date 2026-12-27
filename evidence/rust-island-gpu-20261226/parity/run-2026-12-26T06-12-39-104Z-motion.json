@@ -1,0 +1,2305 @@
+{
+  "scope": "Virtual-clock geometry and transitions. No raster, text, child effects, DWM or device claims.",
+  "source": "685f09aa1b38f182c466334b336433b8598eb067",
+  "chrome": "158.0.8127.109",
+  "viewport": {
+    "width": 768,
+    "height": 900
+  },
+  "precision": "Numeric properties compared to 4 decimal places, x and top within 0.00005 DIP due to DOMRect float32. Other properties exact.",
+  "command": "node D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-20261213\\animation\\check.mjs evidence/rust-island-gpu-20261226/parity evidence/rust-island-gpu-20261226/parity/temp/run-2026-12-26T06-12-39-104Z evidence/rust-island-gpu-20261226/parity/run-2026-12-26T06-12-39-104Z-motion.json",
+  "inputs": {
+    "native-island/src/motion.rs": "117430330ababa4563d0c45ca1801edad756520a44028f26bfff45e628e9b4d9",
+    "native-island/src/motion/geometry.rs": "ad7147058952b127eb121340738f1803b6414712961248d6f105af6317f5ab6e",
+    "native-island/src/motion/easing.rs": "75d5c31c568b8469e1f05f5e3798095531db2bd89b4e6f9b41a65942b658b719",
+    "evidence\\rust-island-gpu-20261226\\parity\\capture.json": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826"
+  },
+  "fields": [
+    "width",
+    "height",
+    "velocityX",
+    "velocityY",
+    "x",
+    "top",
+    "opacity",
+    "scale",
+    "y",
+    "blur",
+    "hostOpacity",
+    "satelliteProgress",
+    "neck",
+    "surface",
+    "settled",
+    "reduced"
+  ],
+  "frames": 2354,
+  "mismatched": 103,
+  "tracks": [
+    {
+      "name": "activity",
+      "frames": 529,
+      "browserSHA256": "b2fb107da2b0912e0214b483b3f3227d61c6403848c6428e52bb46e494672985",
+      "geometrySHA256": "663bfcf2e6892627c9cb9cc926138242aa380d71c5ad10ea019957d6fff59ea7",
+      "mismatches": [
+        {
+          "id": "0200-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 270.36681881363415
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 221.3268607205376
+            },
+            "x": {
+              "browser": 250,
+              "rust": 248.8125
+            },
+            "satelliteProgress": {
+              "browser": 0.0457859,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0201-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 275.1995162209747
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 339.96985061309124
+            },
+            "x": {
+              "browser": 250,
+              "rust": 246.40625
+            },
+            "satelliteProgress": {
+              "browser": 0.141645,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0202-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 281.20342666975563
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 389.48311310374254
+            },
+            "x": {
+              "browser": 250,
+              "rust": 243.390625
+            },
+            "satelliteProgress": {
+              "browser": 0.263111,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0203-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 287.5276068027802
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 394.38847187711485
+            },
+            "x": {
+              "browser": 250,
+              "rust": 240.234375
+            },
+            "satelliteProgress": {
+              "browser": 0.392636,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0204-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 293.6413672086119
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 372.2304905419919
+            },
+            "x": {
+              "browser": 250,
+              "rust": 237.171875
+            },
+            "satelliteProgress": {
+              "browser": 0.518349,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0205-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 299.23984745848395
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 335.25292971332146
+            },
+            "x": {
+              "browser": 250,
+              "rust": 234.375
+            },
+            "satelliteProgress": {
+              "browser": 0.632863,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0206-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 304.1730176681404
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 291.74146466771305
+            },
+            "x": {
+              "browser": 250,
+              "rust": 231.90625
+            },
+            "satelliteProgress": {
+              "browser": 0.732197,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0207-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 308.39324732618076
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 247.0808076704868
+            },
+            "x": {
+              "browser": 250,
+              "rust": 229.796875
+            },
+            "satelliteProgress": {
+              "browser": 0.81484,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0208-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 311.91734565473564
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 204.57328264690605
+            },
+            "x": {
+              "browser": 250,
+              "rust": 228.046875
+            },
+            "satelliteProgress": {
+              "browser": 0.880979,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0209-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 314.7996963112936
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 166.06224813729492
+            },
+            "x": {
+              "browser": 250,
+              "rust": 226.59375
+            },
+            "satelliteProgress": {
+              "browser": 0.931883,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0210-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 317.11375507886294
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 132.39881274062864
+            },
+            "x": {
+              "browser": 250,
+              "rust": 225.4375
+            },
+            "satelliteProgress": {
+              "browser": 0.969428,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0211-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 318.9397403268963
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 103.78487104951688
+            },
+            "x": {
+              "browser": 250,
+              "rust": 224.53125
+            },
+            "satelliteProgress": {
+              "browser": 0.995751,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0212-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 320.3568206527634
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 80.02013803771949
+            },
+            "x": {
+              "browser": 250,
+              "rust": 223.828125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0213-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 321.43849665626936
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 60.67588998312107
+            },
+            "x": {
+              "browser": 250,
+              "rust": 223.28125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0214-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 322.25019213440993
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 45.2136944065796
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222.875
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0215-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 322.8483235565642
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 33.06359395871371
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222.578125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0216-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 323.28031527814045
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 23.67299924231395
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222.359375
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0217-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 323.5851809409547
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 16.534904278498132
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222.203125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0218-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 323.7944074116382
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 11.201906167340956
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222.109375
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0219-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 323.9329638950188
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 7.290819349450933
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222.03125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0220-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.02032189228015
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 4.4813558321769085
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.984375
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0221-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.07141675042544
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 2.511330795484769
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.96875
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0222-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.09751298931224
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 1.1700896093543336
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.953125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0223-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.1069568533299
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.29128655819319793
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.953125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0224-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.105813338267
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.2542656360507468
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.953125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0225-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.09839339677075
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.5652487619146157
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.953125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0226-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.0876817319669
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.7157702932494279
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.953125
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0227-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.07567774858524
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.7604842477186939
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.96875
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0228-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.0636627262059
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.7389002002720392
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.96875
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0229-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.05240574479285
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.6789312023490448
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.96875
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0230-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.0423197747287
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.599759479427017
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.984375
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0231-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.03357794683933
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.5141106244576577
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.984375
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0232-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.0261985428753
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.4300283346363688
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.984375
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0233-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.02010581882666
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.3522366783852101
+            },
+            "x": {
+              "browser": 250,
+              "rust": 221.984375
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0234-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.01517246437754
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.2831683086197041
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0235-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.0112483474307
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.22372690791947678
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0236-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.0081792044913
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.17384173020975743
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0237-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.005818112134
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.13286217150031007
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0238-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.0040318992516
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.09983129549047674
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0239-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.00270411722386
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.0736693612299544
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0240-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.00270411722386
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.0736693612299544
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0241-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.00270411722386
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.0736693612299544
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 0.954214,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0242-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324.00270411722386
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.0736693612299544
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 0.858355,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0243-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 321.634916943227
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -221.38015241988555
+            },
+            "x": {
+              "browser": 250,
+              "rust": 223.1875
+            },
+            "satelliteProgress": {
+              "browser": 0.736889,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0244-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 316.8015283474951
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -340.0075303286284
+            },
+            "x": {
+              "browser": 250,
+              "rust": 225.59375
+            },
+            "satelliteProgress": {
+              "browser": 0.607364,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0245-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 310.797136917734
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -389.5090323696002
+            },
+            "x": {
+              "browser": 250,
+              "rust": 228.59375
+            },
+            "satelliteProgress": {
+              "browser": 0.481651,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0246-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 304.472632474768
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -394.4056888999062
+            },
+            "x": {
+              "browser": 250,
+              "rust": 231.765625
+            },
+            "satelliteProgress": {
+              "browser": 0.367137,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0247-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 298.3586623536486
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -372.2413931428726
+            },
+            "x": {
+              "browser": 250,
+              "rust": 234.828125
+            },
+            "satelliteProgress": {
+              "browser": 0.267803,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0248-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 292.7600544570879
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -335.25935172049645
+            },
+            "x": {
+              "browser": 250,
+              "rust": 237.625
+            },
+            "satelliteProgress": {
+              "browser": 0.18516,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0249-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 287.8268139406014
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -291.74479097374575
+            },
+            "x": {
+              "browser": 250,
+              "rust": 240.09375
+            },
+            "satelliteProgress": {
+              "browser": 0.119021,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0250-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 283.6065528366511
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -247.0820658058775
+            },
+            "x": {
+              "browser": 250,
+              "rust": 242.203125
+            },
+            "satelliteProgress": {
+              "browser": 0.0681169,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0251-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 280.0824483681826
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -204.57322043960718
+            },
+            "x": {
+              "browser": 250,
+              "rust": 243.953125
+            },
+            "satelliteProgress": {
+              "browser": 0.0305724,
+              "rust": 0
+            },
+            "neck": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0252-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 277.20010713835666
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -166.06139808561306
+            },
+            "x": {
+              "browser": 250,
+              "rust": 245.40625
+            },
+            "satelliteProgress": {
+              "browser": 0.00424874,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0253-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 274.88606653282767
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -132.39754432138193
+            },
+            "x": {
+              "browser": 250,
+              "rust": 246.5625
+            }
+          }
+        },
+        {
+          "id": "0254-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 273.06010352948846
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -103.78343246202057
+            },
+            "x": {
+              "browser": 250,
+              "rust": 247.46875
+            }
+          }
+        },
+        {
+          "id": "0255-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 271.6430464809655
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -80.01868895581238
+            },
+            "x": {
+              "browser": 250,
+              "rust": 248.171875
+            }
+          }
+        },
+        {
+          "id": "0256-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 270.5613928926605
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -60.674526830349436
+            },
+            "x": {
+              "browser": 250,
+              "rust": 248.71875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0257-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 269.7497178861477
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -45.2124695389879
+            },
+            "x": {
+              "browser": 250,
+              "rust": 249.125
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0258-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 269.1516044672123
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -33.06252997322262
+            },
+            "x": {
+              "browser": 250,
+              "rust": 249.421875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0259-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 268.7196281227994
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -23.67209945132052
+            },
+            "x": {
+              "browser": 250,
+              "rust": 249.640625
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0260-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 268.41477528368057
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -16.534160218752515
+            },
+            "x": {
+              "browser": 250,
+              "rust": 249.796875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0261-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 268.2055592892629
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -11.201302852411164
+            },
+            "x": {
+              "browser": 250,
+              "rust": 249.890625
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0262-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 268.0670112076741
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -7.290338834750441
+            },
+            "x": {
+              "browser": 250,
+              "rust": 249.96875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0263-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9796598334448
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -4.480979541158538
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.015625
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0264-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9285701101139
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -2.5110409548678736
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.03125
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0265-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.90247778677417
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -1.1698700587015178
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.046875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0266-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.8930368579209
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": -0.2911231327658964
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.046875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0267-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.89418253341734
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.2543850027069226
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.046875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0268-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9016040332502
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.5653341099878691
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.046875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0269-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.91231679614003
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.7158298088074951
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.046875
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0270-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.924321531713
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.7605244839435892
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.03125
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0271-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9363370509813
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.7389263140536639
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.03125
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0272-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9475943445567
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.678947185031773
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.03125
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0273-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.95768049613673
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.5997683693655604
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.015625
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0274-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9664224156419
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.5141146951363365
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.015625
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0275-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9738018514784
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.43002925616081156
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.015625
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0276-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9798945695433
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.35223565272887203
+            },
+            "x": {
+              "browser": 250,
+              "rust": 250.015625
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0277-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.98482789568743
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.2831661805230031
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0278-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9887519727445
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.22372425413082966
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0279-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9918210713857
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.1738389300586249
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0280-join",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.99418211962006
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.13285946178386587
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        },
+        {
+          "id": "0281-same-size",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.99418211962006
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.13285946178386587
+            }
+          }
+        },
+        {
+          "id": "0282-same-size",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.99605425342247
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.10758742512041101
+            }
+          }
+        },
+        {
+          "id": "0283-same-size",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9975352287562
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.08381837445635568
+            }
+          }
+        },
+        {
+          "id": "0284-same-size",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.99866112044214
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.06267075303691089
+            }
+          }
+        },
+        {
+          "id": "0285-same-size",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 267.9994798692374
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.04468313671273478
+            }
+          }
+        },
+        {
+          "id": "0286-same-size",
+          "diff": {
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.02998292013460648
+            }
+          }
+        },
+        {
+          "id": "0287-same-size",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 268.00040410550724
+            },
+            "velocityX": {
+              "browser": 0,
+              "rust": 0.018423627969059973
+            },
+            "settled": {
+              "browser": true,
+              "rust": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "reverse",
+      "frames": 156,
+      "browserSHA256": "e6c4016264d85a66cbd28d07caf283e51e9fb983ef7a18efd297d22202d9fc07",
+      "geometrySHA256": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d",
+      "mismatches": []
+    },
+    {
+      "name": "lab",
+      "frames": 592,
+      "browserSHA256": "626d81e008238af79ad1ca695bce5032f60ccd1392c679a52dab2b8f8cbf663b",
+      "geometrySHA256": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7",
+      "mismatches": []
+    },
+    {
+      "name": "timer",
+      "frames": 367,
+      "browserSHA256": "2444512e2b552a995f88d0f2d8504b6e474668268f3be63bf347a66acea4e716",
+      "geometrySHA256": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6",
+      "mismatches": []
+    },
+    {
+      "name": "swipe",
+      "frames": 156,
+      "browserSHA256": "34fc0248034d32b97a13aa570fc5f64d3a190295984a4732b790850722869b78",
+      "geometrySHA256": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b",
+      "mismatches": []
+    },
+    {
+      "name": "reduced",
+      "frames": 113,
+      "browserSHA256": "4c050a2b90d854e282840978c0fb8bee5a9eff08597f615abf3e6e02a9d106a0",
+      "geometrySHA256": "b3e0d8e2baf8032828b63b639e83c48d4df6a7cb95d0e4174a546bb7dcb3ccd8",
+      "mismatches": [
+        {
+          "id": "0031-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0032-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0033-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0034-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0035-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0036-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0037-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0038-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0039-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0040-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0041-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0042-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0043-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0044-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        },
+        {
+          "id": "0045-split",
+          "diff": {
+            "width": {
+              "browser": 268,
+              "rust": 324
+            },
+            "x": {
+              "browser": 250,
+              "rust": 222
+            },
+            "satelliteProgress": {
+              "browser": 1,
+              "rust": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "dock",
+      "frames": 200,
+      "browserSHA256": "fe5969332c932797611197c7c59db4e67b079e819f86b6274e0ed4a430b7deba",
+      "geometrySHA256": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302",
+      "mismatches": []
+    },
+    {
+      "name": "stack",
+      "frames": 241,
+      "browserSHA256": "f3b0a40a754ea3f526320bfae784bb1e15e696324ec67c987341cbdf4c0d3647",
+      "geometrySHA256": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61",
+      "mismatches": []
+    }
+  ],
+  "status": "RED"
+}

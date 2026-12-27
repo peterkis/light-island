@@ -1,0 +1,123 @@
+{
+  "status": "RED",
+  "port": 17324,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "05a03fd59e6d17a6e64e9ace9cf87ce44cef0207aecb045d8672e2b18a162870",
+      "flags": [
+        "--qa-native",
+        "--renderer=cpu"
+      ],
+      "preference": "full",
+      "pid": 3096,
+      "created": 1798252166.3223455,
+      "parent": 15128,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e362ed6bb8a77bb4e9f156fe119cee7fa22fe387d0dcc605c8cb47eb15d3d3a2",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 21412,
+      "created": 1798252166.3827455,
+      "parent": 15128,
+      "hwnd": 7407114,
+      "children": [
+        {
+          "create_time": 1798252166.4343863,
+          "name": "msedgewebview2.exe",
+          "ppid": 21412,
+          "pid": 22692
+        }
+      ],
+      "listenerPid": 21412,
+      "beforeShutdown": [
+        {
+          "create_time": 1798252166.4343863,
+          "name": "msedgewebview2.exe",
+          "ppid": 21412,
+          "pid": 22692
+        },
+        {
+          "create_time": 1798252166.4576,
+          "name": "msedgewebview2.exe",
+          "ppid": 22692,
+          "pid": 15172
+        },
+        {
+          "create_time": 1798252166.5558567,
+          "name": "msedgewebview2.exe",
+          "ppid": 22692,
+          "pid": 8476
+        },
+        {
+          "create_time": 1798252166.5599115,
+          "name": "msedgewebview2.exe",
+          "ppid": 22692,
+          "pid": 25520
+        },
+        {
+          "create_time": 1798252166.5875957,
+          "name": "msedgewebview2.exe",
+          "ppid": 22692,
+          "pid": 11956
+        },
+        {
+          "create_time": 1798252166.648746,
+          "name": "msedgewebview2.exe",
+          "ppid": 22692,
+          "pid": 8836
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [],
+  "time": "2026-12-26T10:29:26+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-island-gpu-20261226/probes/backends.py",
+    "evidence/rust-island-gpu-20261226/native-probe02"
+  ],
+  "scriptSHA256": "ede0a81d9096077b3f73a3e71b99b03faf2177d77702680d86b46194843b3808",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "screen pixels",
+    "DWM delivery",
+    "focus and physical input",
+    "other machines",
+    "real clinical data"
+  ],
+  "capture": "none",
+  "renderer": "cpu",
+  "liquid": false,
+  "driverSHA256": "db147aafa8fce2343cfc19abba9c275746d3993cfe3aca7fa7e92498934fba85",
+  "failure": "Native geometry rich",
+  "remainingApps": [],
+  "remainingListeners": []
+}

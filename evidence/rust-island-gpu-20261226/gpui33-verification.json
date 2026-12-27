@@ -1,0 +1,238 @@
+{
+  "tag": "gpui33",
+  "release": "0ff1166adc6adf843d35c660ebbefd0f2faba8c5b767c02bdb84f561f8185b9d",
+  "qa": "7aeb796b96597458f0f085c497d4b83c7955dbc317408396fc2be69fc9202037",
+  "workbench": "f36a5bc8ce2e7a8f34ae374ee7e5a22e34440ae4e3fb22ef794bb8e507075906",
+  "standalone": "PASS",
+  "tests": [
+    {
+      "label": "native-final33/auto",
+      "checks": 4,
+      "mode": "auto",
+      "light": false,
+      "hash": "09dcfb662ed8a72ea4835a349246fb8a7d5464283155b924f1c49e727cdad70b",
+      "first": 1,
+      "last": 1,
+      "hardware": 336,
+      "devices": 0
+    },
+    {
+      "label": "native-final33/cpu",
+      "checks": 4,
+      "mode": "cpu",
+      "light": false,
+      "hash": "ac066a75f2fa5d92d0a6d1644f84308f8a44253969bbde680c8061ce4847847a",
+      "first": 2,
+      "last": 2,
+      "hardware": 0,
+      "devices": 0
+    },
+    {
+      "label": "native-final33/no-device",
+      "checks": 4,
+      "mode": "no-device",
+      "light": false,
+      "hash": "06e9c7f86768542e6b7cc6f258c514a32095fb2d335239a93cbd1762132a84bd",
+      "first": 3,
+      "last": 3,
+      "hardware": 0,
+      "devices": 2289696772
+    },
+    {
+      "label": "native-final33/device-loss",
+      "checks": 4,
+      "mode": "device-loss",
+      "light": false,
+      "hash": "c6fdb9f97684ed9d92717955677c2bcc35afcfaf2303e75bf448a64c041150f0",
+      "first": 1,
+      "last": 3,
+      "hardware": 9,
+      "devices": 2289696773
+    },
+    {
+      "label": "native-final33/liquid",
+      "checks": 4,
+      "mode": "gpu",
+      "light": true,
+      "hash": "d432c76ef4c2cadce7992d308869e55cb98eba1d7e4599edfdebed84412a3160",
+      "first": 1,
+      "last": 1,
+      "hardware": 308,
+      "devices": 0
+    },
+    {
+      "label": "still33/cpu",
+      "checks": 3,
+      "mode": "cpu",
+      "light": false,
+      "hash": "cfb136ba424f41b8460060eea5a54b6620a247bfa6ede70d4f1e215c33794fb7",
+      "first": 2,
+      "last": 2,
+      "hardware": 0,
+      "devices": 0
+    },
+    {
+      "label": "still33/gpu",
+      "checks": 3,
+      "mode": "gpu",
+      "light": false,
+      "hash": "9f51c4ceabd469ada0b7b794aaedcb70614cceb2ed0b7b1bf0707949a6500f26",
+      "first": 1,
+      "last": 1,
+      "hardware": 392,
+      "devices": 0
+    },
+    {
+      "label": "still33/device-loss",
+      "checks": 3,
+      "mode": "device-loss",
+      "light": false,
+      "hash": "1999a02953cc6381d11a3fd60bf484e319949c7f2b8608d3940d833ef5a805c2",
+      "first": 1,
+      "last": 3,
+      "hardware": 7,
+      "devices": 2289696773
+    },
+    {
+      "label": "tether33-auto",
+      "checks": 4,
+      "mode": "auto",
+      "light": false,
+      "hash": "f26df74bbf97e7649bd179e655e131e575f224a00b35301a4ba1b42c22e637ac",
+      "first": 1,
+      "last": 1,
+      "hardware": 623,
+      "devices": 0
+    },
+    {
+      "label": "tether33-cpu",
+      "checks": 4,
+      "mode": "cpu",
+      "light": false,
+      "hash": "af024824cc1b90b831664d1bb09f20cd14d78efa512a69e827e34024c78b9836",
+      "first": 2,
+      "last": 2,
+      "hardware": 0,
+      "devices": 0
+    },
+    {
+      "label": "tether33-pill",
+      "checks": 4,
+      "mode": "pill-loss",
+      "light": true,
+      "hash": "2d5ca7f0181a46df6c92310a4b42d593ddfec04ec5849831737883d06b8923b9",
+      "first": 1,
+      "last": 3,
+      "hardware": 222,
+      "devices": 2289696773
+    },
+    {
+      "label": "tether33-host",
+      "checks": 4,
+      "mode": "host-loss",
+      "light": false,
+      "hash": "2a2fc79c577591b96baf315f6a077026ce2a25eba93ccc56b9c9ab998bd1b6d1",
+      "first": 1,
+      "last": 3,
+      "hardware": 214,
+      "devices": 2289696773
+    },
+    {
+      "label": "release33-gpu",
+      "checks": 21,
+      "mode": "auto",
+      "light": false,
+      "hash": "38a8dc68a391f40f28572e2e00a63706055957ed10a80a13080e5eb40babf3c6",
+      "first": 1,
+      "last": 1,
+      "hardware": 1944,
+      "devices": 0
+    },
+    {
+      "label": "release33-cpu",
+      "checks": 20,
+      "mode": "cpu",
+      "light": false,
+      "hash": "4d4382df01758144b669ff5cc631f97594e44d8874a0cfb51f74389c78d150eb",
+      "first": 2,
+      "last": 2,
+      "hardware": 0,
+      "devices": 0
+    },
+    {
+      "label": "release33-fallback",
+      "checks": 21,
+      "mode": "device-loss",
+      "light": false,
+      "hash": "bba6ec4a148b61dd53c5a1f802278d2f27cf7c21610b74a6c26b65291b709f44",
+      "first": 1,
+      "last": 3,
+      "hardware": 11,
+      "devices": 2289696773
+    }
+  ],
+  "timelines": [
+    {
+      "suffix": "drag",
+      "kind": "pair",
+      "effect": "standard",
+      "scale": 1,
+      "frames": 264,
+      "hash": "e57bfdb85c8917dac448a494555ab0b90b2d5a0e2130bcc7e230c47c7b565903"
+    },
+    {
+      "suffix": "solo",
+      "kind": "solo",
+      "effect": "standard",
+      "scale": 1,
+      "frames": 264,
+      "hash": "2d069fdf2ea688bfc01b0e24762784af0bd48f22545cbe3250ffb66dbd4610b3"
+    },
+    {
+      "suffix": "activity",
+      "kind": "activity",
+      "effect": "standard",
+      "scale": 1,
+      "frames": 264,
+      "hash": "21df66617bd55f9a8d774e610f7cff388eef55444319b2992a9c3cc40918c611"
+    },
+    {
+      "suffix": "reduced",
+      "kind": "reduced",
+      "effect": "standard",
+      "scale": 1.5,
+      "frames": 264,
+      "hash": "b8dad20e367be54ae08d09a8e4cb26b7767f2733fa3fb6b6c0f483c51858251f"
+    },
+    {
+      "suffix": "light",
+      "kind": "pair",
+      "effect": "liquid",
+      "scale": 1.25,
+      "frames": 264,
+      "hash": "d93194815320958bf39c42e26a4805daa4acc560b0b29e74a37d089844171074"
+    },
+    {
+      "suffix": "pair2",
+      "kind": "pair",
+      "effect": "standard",
+      "scale": 2,
+      "frames": 264,
+      "hash": "01e522dee2e32d6b0096444646ab523caaedf63d2b3f350969e94be756cebf6e"
+    },
+    {
+      "suffix": "solo2",
+      "kind": "solo",
+      "effect": "standard",
+      "scale": 2,
+      "frames": 264,
+      "hash": "a7c113f7f477e0188c04cef2031a7a7dbb54aa60442927e98df8f1f958e98987"
+    }
+  ],
+  "desktopPairs": {
+    "rest": 9,
+    "pairs": 36,
+    "changed": 0
+  },
+  "verifiedFrames": 6556
+}

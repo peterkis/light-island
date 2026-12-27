@@ -1,0 +1,96 @@
+{
+  "scope": "Virtual-clock geometry and transitions. No raster, text, child effects, DWM or device claims.",
+  "source": "685f09aa1b38f182c466334b336433b8598eb067",
+  "chrome": "158.0.8127.109",
+  "viewport": {
+    "width": 768,
+    "height": 900
+  },
+  "precision": "Numeric properties compared to 4 decimal places, x and top within 0.00005 DIP due to DOMRect float32. Other properties exact.",
+  "command": "node D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-20261213\\animation\\check.mjs evidence/rust-island-gpu-20261226/parity evidence/rust-island-gpu-20261226/parity/temp/run-2026-12-26T04-50-24-574Z evidence/rust-island-gpu-20261226/parity/run-2026-12-26T04-50-24-574Z-motion.json",
+  "inputs": {
+    "native-island/src/motion.rs": "08d0aa58312b69698043e73829f5c96a4fb462a3d55bb0e83966d5eba85cde7c",
+    "native-island/src/motion/geometry.rs": "ad7147058952b127eb121340738f1803b6414712961248d6f105af6317f5ab6e",
+    "native-island/src/motion/easing.rs": "75d5c31c568b8469e1f05f5e3798095531db2bd89b4e6f9b41a65942b658b719",
+    "evidence\\rust-island-gpu-20261226\\parity\\capture.json": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826"
+  },
+  "fields": [
+    "width",
+    "height",
+    "velocityX",
+    "velocityY",
+    "x",
+    "top",
+    "opacity",
+    "scale",
+    "y",
+    "blur",
+    "hostOpacity",
+    "satelliteProgress",
+    "neck",
+    "surface",
+    "settled",
+    "reduced"
+  ],
+  "frames": 2354,
+  "mismatched": 0,
+  "tracks": [
+    {
+      "name": "activity",
+      "frames": 529,
+      "browserSHA256": "b2fb107da2b0912e0214b483b3f3227d61c6403848c6428e52bb46e494672985",
+      "geometrySHA256": "98fc59bcb2ba92f6fe47491390a50465e586f9796f29ccc22f23b9af496061da",
+      "mismatches": []
+    },
+    {
+      "name": "reverse",
+      "frames": 156,
+      "browserSHA256": "e6c4016264d85a66cbd28d07caf283e51e9fb983ef7a18efd297d22202d9fc07",
+      "geometrySHA256": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d",
+      "mismatches": []
+    },
+    {
+      "name": "lab",
+      "frames": 592,
+      "browserSHA256": "626d81e008238af79ad1ca695bce5032f60ccd1392c679a52dab2b8f8cbf663b",
+      "geometrySHA256": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7",
+      "mismatches": []
+    },
+    {
+      "name": "timer",
+      "frames": 367,
+      "browserSHA256": "2444512e2b552a995f88d0f2d8504b6e474668268f3be63bf347a66acea4e716",
+      "geometrySHA256": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6",
+      "mismatches": []
+    },
+    {
+      "name": "swipe",
+      "frames": 156,
+      "browserSHA256": "34fc0248034d32b97a13aa570fc5f64d3a190295984a4732b790850722869b78",
+      "geometrySHA256": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b",
+      "mismatches": []
+    },
+    {
+      "name": "reduced",
+      "frames": 113,
+      "browserSHA256": "4c050a2b90d854e282840978c0fb8bee5a9eff08597f615abf3e6e02a9d106a0",
+      "geometrySHA256": "3f3ce06e5a39d3a83f9dfa1e0f565f4eebf244b10d04246483e5b5df0096e2de",
+      "mismatches": []
+    },
+    {
+      "name": "dock",
+      "frames": 200,
+      "browserSHA256": "fe5969332c932797611197c7c59db4e67b079e819f86b6274e0ed4a430b7deba",
+      "geometrySHA256": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302",
+      "mismatches": []
+    },
+    {
+      "name": "stack",
+      "frames": 241,
+      "browserSHA256": "f3b0a40a754ea3f526320bfae784bb1e15e696324ec67c987341cbdf4c0d3647",
+      "geometrySHA256": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61",
+      "mismatches": []
+    }
+  ],
+  "status": "PASS"
+}

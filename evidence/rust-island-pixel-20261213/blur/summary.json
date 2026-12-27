@@ -1,0 +1,121 @@
+{
+  "scope": "Synthetic, 768x900 DPR1. All N=463 QA8 frames invoking content blur. Fully composed RGBA bytes compared against original Chrome. Every intermediate baseline matched QA8 bytes first. No threshold",
+  "renderStatus": "PARTIAL",
+  "sourceSHA256": "2494f43a9324a15ed29bb853f2594bdc12dd384e6666827aac82f4a23d02c446",
+  "beforeSHA256": "91cc13f5dc7ff669f6bcdf72ca5a289a187a7cd609fae3774672102c7dd9c03a",
+  "afterSHA256": "aa511c313f913f224687cf9690d086f423921df1836b7d9f1bd1800373d1268a",
+  "probeSHA256": "b297d602f1e5b1b7fac4c39b679f959913d8792215c16ae590afc34528ee47e9",
+  "recordsSHA256": "0ebdaf592bb2f8b3e4ef55e81aefb5410bd2d268ad8c39bef4c4d33c52d709c0",
+  "QA8": "run-2026-12-12T20-53-35-472Z",
+  "tracks": {
+    "stack": {
+      "frames": 94,
+      "beforeChanged": 1073885,
+      "beforeAbsolute": 13388182,
+      "afterChanged": 975346,
+      "afterAbsolute": 13096717,
+      "sameInitialFrame": 94,
+      "fewerErrors": 66,
+      "exact": 0
+    },
+    "activity": {
+      "frames": 117,
+      "beforeChanged": 244655,
+      "beforeAbsolute": 5111484,
+      "afterChanged": 205329,
+      "afterAbsolute": 5008414,
+      "sameInitialFrame": 117,
+      "fewerErrors": 76,
+      "exact": 1
+    },
+    "swipe": {
+      "frames": 25,
+      "beforeChanged": 28957,
+      "beforeAbsolute": 157486,
+      "afterChanged": 17633,
+      "afterAbsolute": 126411,
+      "sameInitialFrame": 25,
+      "fewerErrors": 17,
+      "exact": 8
+    },
+    "dock": {
+      "frames": 23,
+      "beforeChanged": 166118,
+      "beforeAbsolute": 7619354,
+      "afterChanged": 157858,
+      "afterAbsolute": 7594168,
+      "sameInitialFrame": 23,
+      "fewerErrors": 12,
+      "exact": 0
+    },
+    "lab": {
+      "frames": 117,
+      "beforeChanged": 600264,
+      "beforeAbsolute": 16665319,
+      "afterChanged": 530428,
+      "afterAbsolute": 16484069,
+      "sameInitialFrame": 117,
+      "fewerErrors": 75,
+      "exact": 0
+    },
+    "timer": {
+      "frames": 74,
+      "beforeChanged": 92742,
+      "beforeAbsolute": 884092,
+      "afterChanged": 75402,
+      "afterAbsolute": 841360,
+      "sameInitialFrame": 74,
+      "fewerErrors": 35,
+      "exact": 18
+    },
+    "reverse": {
+      "frames": 13,
+      "beforeChanged": 3455,
+      "beforeAbsolute": 8114,
+      "afterChanged": 3338,
+      "afterAbsolute": 7890,
+      "sameInitialFrame": 13,
+      "fewerErrors": 6,
+      "exact": 0
+    }
+  },
+  "total": {
+    "frames": 463,
+    "beforeChanged": 2210076,
+    "beforeAbsolute": 43834031,
+    "afterChanged": 1965334,
+    "afterAbsolute": 43159029,
+    "sameInitialFrame": 463,
+    "fewerErrors": 287,
+    "exact": 27
+  },
+  "timing": {
+    "scope": "Single pairs on loaded host for isolated content convolution, no transfer, DWM, vsync or frame-rate claims. In final.csv both ns and time_us captured as Duration::as_micros.",
+    "before": {
+      "frames": 420,
+      "unit": "microseconds",
+      "total": 3336646,
+      "median": 2666.0,
+      "p95": 34292,
+      "peak": 124145
+    },
+    "after": {
+      "frames": 420,
+      "unit": "microseconds",
+      "total": 1671410,
+      "median": 1227.0,
+      "p95": 17186,
+      "peak": 73507
+    }
+  },
+  "limits": [
+    "Remaining discrepancies, including 13 of these 463 frames with increased absolute error",
+    "No Gaussian path on reduced track",
+    "Maximum measured sigma = 10.2885px at this scale. Higher-DPI resampling path verified by unit tests only",
+    "Frame comparison used a temporary build with identical tap math and scratch buffer layout before memory reuse. All 420 nonzero input buffers replayed against blur.rs are byte identical."
+  ],
+  "references": [
+    "https://github.com/google/skia/blob/main/src/core/SkBlurEngine.h",
+    "https://github.com/google/skia/blob/main/src/gpu/ganesh/GrBlurUtils.cpp"
+  ]
+}

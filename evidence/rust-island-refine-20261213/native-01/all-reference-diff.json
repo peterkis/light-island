@@ -1,0 +1,95 @@
+{
+  "scope": "Release 18 native-01 RGB only. PrintWindow; no desktop, alpha, or DWM capture.",
+  "exe": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13",
+  "files": {
+    "dist\\desktop\\samewave-island.exe": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13",
+    "native-island\\target\\release\\samewave-island.exe": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13",
+    "dist\\samewave-island-v18\\samewave-island.exe": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13",
+    "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-refine-20261213\\standalone-01\\temp\\single\\samewave-island.exe": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13"
+  },
+  "qa18": "838e2607105e8ffb1cf0838270755f778e06ec597181b249f014adb05df0ccff",
+  "reference": "reverse-click.png",
+  "referenceRGB": "17b80b0dc891b277322ae5aec33e0191c01a6549dffdd567ef04e7dc52f8e657",
+  "dimensions": [
+    488,
+    215
+  ],
+  "comparisons": [
+    {
+      "file": "click-rich.png",
+      "differentPixels": 1382,
+      "channelMax": 16,
+      "diffBounds": [
+        49,
+        0,
+        439,
+        169
+      ],
+      "absolute": 21000,
+      "rgbSha256": "b3e36dd5f738edb28fe8b809efb3084447c0500f07022e4c8b4107da06af53cc"
+    },
+    {
+      "file": "full-rich.png",
+      "differentPixels": 124,
+      "channelMax": 53,
+      "diffBounds": [
+        162,
+        53,
+        179,
+        77
+      ],
+      "absolute": 6573,
+      "rgbSha256": "6eb97f1fefb8203ceffdc183bca08bc24ad041d562b8472415e46112018c4e28"
+    },
+    {
+      "file": "reduced-rich.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0,
+      "rgbSha256": "17b80b0dc891b277322ae5aec33e0191c01a6549dffdd567ef04e7dc52f8e657"
+    },
+    {
+      "file": "reverse-hover-after.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0,
+      "rgbSha256": "17b80b0dc891b277322ae5aec33e0191c01a6549dffdd567ef04e7dc52f8e657"
+    },
+    {
+      "file": "reverse-keyboard-after.png",
+      "differentPixels": 0,
+      "channelMax": 0,
+      "diffBounds": null,
+      "absolute": 0,
+      "rgbSha256": "17b80b0dc891b277322ae5aec33e0191c01a6549dffdd567ef04e7dc52f8e657"
+    },
+    {
+      "file": "reverse-hover-before.png",
+      "differentPixels": 8619,
+      "channelMax": 255,
+      "diffBounds": [
+        80,
+        16,
+        410,
+        150
+      ],
+      "absolute": 2531186,
+      "rgbSha256": "02711f02c14aac7ce3238c3ec6349451e31c730af63ece9524899dece0884087"
+    },
+    {
+      "file": "reverse-keyboard-before.png",
+      "differentPixels": 8619,
+      "channelMax": 255,
+      "diffBounds": [
+        80,
+        16,
+        410,
+        150
+      ],
+      "absolute": 2531186,
+      "rgbSha256": "02711f02c14aac7ce3238c3ec6349451e31c730af63ece9524899dece0884087"
+    }
+  ]
+}

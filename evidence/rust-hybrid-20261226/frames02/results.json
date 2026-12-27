@@ -1,0 +1,1422 @@
+{
+  "status": "PASS",
+  "start": "2026-12-26T13:30:39.024Z",
+  "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\hybrid-qa02.exe",
+  "qaExecutableSHA256": "fab5f2bf82064ca6ce512a72bf952b8f6d3e740f8c34b8261819694cc294a057",
+  "archive": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226",
+  "referenceMetadataSHA256": "1ab16d50cd0a4ee732d197bfe6532b635c8d94827a881cccb55dd3f907e04bed",
+  "previousQAExecutable": "b0bcd40aaddd5a25433d085418a662e551a1b56d05e5ed7fdfba7cd695f59ab8",
+  "scriptSHA256": "e98e56fe00dc5b9c9d453d00e0bf41ec81a193a0cb9f693152bd6c347d37b8b7",
+  "tracks": [
+    {
+      "name": "classic-activity",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\activity",
+      "timelineSHA256": "ac9b5de1ef77420d0a0271ab47c56933e5bac806f6940d4a64bbfde9c77b568e",
+      "frames": 529,
+      "exact": 529,
+      "geometryExact": 529,
+      "bytesIdentical": 529,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 529,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "75af1dcbdea95fa61c07ff54b3fb9a7b16f51583d0c61ef8e6540398d8293115",
+        "after": "75af1dcbdea95fa61c07ff54b3fb9a7b16f51583d0c61ef8e6540398d8293115"
+      },
+      "geometrySHA256": {
+        "before": "98fc59bcb2ba92f6fe47491390a50465e586f9796f29ccc22f23b9af496061da",
+        "after": "98fc59bcb2ba92f6fe47491390a50465e586f9796f29ccc22f23b9af496061da"
+      }
+    },
+    {
+      "name": "classic-reverse",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\reverse",
+      "timelineSHA256": "80ae634b9af703907976a94f0d3df8a4b1744a8ab73b894b29c09c363becb70e",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 156,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b",
+        "after": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b"
+      },
+      "geometrySHA256": {
+        "before": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d",
+        "after": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d"
+      }
+    },
+    {
+      "name": "classic-lab",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\lab",
+      "timelineSHA256": "b2b1b371867ad14025df42613e5b95dd6a274d0c9189af2096118d6bbc1e19b2",
+      "frames": 592,
+      "exact": 592,
+      "geometryExact": 592,
+      "bytesIdentical": 592,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 592,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01",
+        "after": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01"
+      },
+      "geometrySHA256": {
+        "before": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7",
+        "after": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7"
+      }
+    },
+    {
+      "name": "classic-timer",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\timer",
+      "timelineSHA256": "62407953adcb2bccea9fb84964557fe4c64a9702ab91746efc5b325ba3937ff4",
+      "frames": 367,
+      "exact": 367,
+      "geometryExact": 367,
+      "bytesIdentical": 367,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 367,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91",
+        "after": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91"
+      },
+      "geometrySHA256": {
+        "before": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6",
+        "after": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6"
+      }
+    },
+    {
+      "name": "classic-swipe",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\swipe",
+      "timelineSHA256": "909484926ee9154df497b6894b9e3170f63ddbc16457b902830a6689be5539af",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 156,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1",
+        "after": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1"
+      },
+      "geometrySHA256": {
+        "before": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b",
+        "after": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b"
+      }
+    },
+    {
+      "name": "classic-reduced",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\reduced",
+      "timelineSHA256": "cb72166abe8567ad33f3acf47520ba3bd7035182b53ff5589743644ffe547d98",
+      "frames": 113,
+      "exact": 113,
+      "geometryExact": 113,
+      "bytesIdentical": 113,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 113,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "e250078c0942e825e7902b5b20e5468233bf7a0d01dd772766ee5ec96a720a69",
+        "after": "e250078c0942e825e7902b5b20e5468233bf7a0d01dd772766ee5ec96a720a69"
+      },
+      "geometrySHA256": {
+        "before": "3f3ce06e5a39d3a83f9dfa1e0f565f4eebf244b10d04246483e5b5df0096e2de",
+        "after": "3f3ce06e5a39d3a83f9dfa1e0f565f4eebf244b10d04246483e5b5df0096e2de"
+      }
+    },
+    {
+      "name": "classic-dock",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\dock",
+      "timelineSHA256": "93b97fe88cc7700aaf1ab808f4a0977079dd8571de0b0b5a436e9fa3ece5ef2f",
+      "frames": 200,
+      "exact": 200,
+      "geometryExact": 200,
+      "bytesIdentical": 200,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 200,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a",
+        "after": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a"
+      },
+      "geometrySHA256": {
+        "before": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302",
+        "after": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302"
+      }
+    },
+    {
+      "name": "classic-stack",
+      "renderer": "cpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-25-57-162Z\\stack",
+      "timelineSHA256": "a0265d5271c75d0ddd627480ab474e06c38e6f63232d18bdfda164a04d401b6c",
+      "frames": 241,
+      "exact": 241,
+      "geometryExact": 241,
+      "bytesIdentical": 241,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 241,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de",
+        "after": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de"
+      },
+      "geometrySHA256": {
+        "before": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61",
+        "after": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61"
+      }
+    },
+    {
+      "name": "standard-activity",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\activity",
+      "timelineSHA256": "ac9b5de1ef77420d0a0271ab47c56933e5bac806f6940d4a64bbfde9c77b568e",
+      "frames": 529,
+      "exact": 529,
+      "geometryExact": 529,
+      "bytesIdentical": 529,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 529,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "ddfc2441aac7917dc422bd993d17839d2a01de890f4bb219bfebff92375ada3a",
+        "after": "ddfc2441aac7917dc422bd993d17839d2a01de890f4bb219bfebff92375ada3a"
+      },
+      "geometrySHA256": {
+        "before": "663bfcf2e6892627c9cb9cc926138242aa380d71c5ad10ea019957d6fff59ea7",
+        "after": "663bfcf2e6892627c9cb9cc926138242aa380d71c5ad10ea019957d6fff59ea7"
+      }
+    },
+    {
+      "name": "standard-reverse",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\reverse",
+      "timelineSHA256": "80ae634b9af703907976a94f0d3df8a4b1744a8ab73b894b29c09c363becb70e",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 156,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b",
+        "after": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b"
+      },
+      "geometrySHA256": {
+        "before": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d",
+        "after": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d"
+      }
+    },
+    {
+      "name": "standard-lab",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\lab",
+      "timelineSHA256": "b2b1b371867ad14025df42613e5b95dd6a274d0c9189af2096118d6bbc1e19b2",
+      "frames": 592,
+      "exact": 592,
+      "geometryExact": 592,
+      "bytesIdentical": 592,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 592,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01",
+        "after": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01"
+      },
+      "geometrySHA256": {
+        "before": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7",
+        "after": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7"
+      }
+    },
+    {
+      "name": "standard-timer",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\timer",
+      "timelineSHA256": "62407953adcb2bccea9fb84964557fe4c64a9702ab91746efc5b325ba3937ff4",
+      "frames": 367,
+      "exact": 367,
+      "geometryExact": 367,
+      "bytesIdentical": 367,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 367,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91",
+        "after": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91"
+      },
+      "geometrySHA256": {
+        "before": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6",
+        "after": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6"
+      }
+    },
+    {
+      "name": "standard-swipe",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\swipe",
+      "timelineSHA256": "909484926ee9154df497b6894b9e3170f63ddbc16457b902830a6689be5539af",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 156,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1",
+        "after": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1"
+      },
+      "geometrySHA256": {
+        "before": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b",
+        "after": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b"
+      }
+    },
+    {
+      "name": "standard-reduced",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\reduced",
+      "timelineSHA256": "cb72166abe8567ad33f3acf47520ba3bd7035182b53ff5589743644ffe547d98",
+      "frames": 113,
+      "exact": 113,
+      "geometryExact": 113,
+      "bytesIdentical": 113,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 113,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "f140623bc8bf8b01bde3d25209a3824b12b96d5b7041192648ea55d6ed44b30a",
+        "after": "f140623bc8bf8b01bde3d25209a3824b12b96d5b7041192648ea55d6ed44b30a"
+      },
+      "geometrySHA256": {
+        "before": "b3e0d8e2baf8032828b63b639e83c48d4df6a7cb95d0e4174a546bb7dcb3ccd8",
+        "after": "b3e0d8e2baf8032828b63b639e83c48d4df6a7cb95d0e4174a546bb7dcb3ccd8"
+      }
+    },
+    {
+      "name": "standard-dock",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\dock",
+      "timelineSHA256": "93b97fe88cc7700aaf1ab808f4a0977079dd8571de0b0b5a436e9fa3ece5ef2f",
+      "frames": 200,
+      "exact": 200,
+      "geometryExact": 200,
+      "bytesIdentical": 200,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 200,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a",
+        "after": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a"
+      },
+      "geometrySHA256": {
+        "before": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302",
+        "after": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302"
+      }
+    },
+    {
+      "name": "standard-stack",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-19-39-102Z\\stack",
+      "timelineSHA256": "a0265d5271c75d0ddd627480ab474e06c38e6f63232d18bdfda164a04d401b6c",
+      "frames": 241,
+      "exact": 241,
+      "geometryExact": 241,
+      "bytesIdentical": 241,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 241,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de",
+        "after": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de"
+      },
+      "geometrySHA256": {
+        "before": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61",
+        "after": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61"
+      }
+    },
+    {
+      "name": "gpui35-activity",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-activity\\cpu",
+      "timelineSHA256": "f7af06783ec25d54dc689ebb6640ee9afe4f61257025431c27a5f5719c34b167",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 264,
+        "effects": "standard",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "04bbdf4d59f5fcee27a2b05a26b9f65947683e3300d6ec99fd521768b2b5af04",
+        "after": "04bbdf4d59f5fcee27a2b05a26b9f65947683e3300d6ec99fd521768b2b5af04"
+      },
+      "geometrySHA256": {
+        "before": "782cd5aba2f7ac613e5561d55a6b5464582aea022e5dee91b23b8d6249c11813",
+        "after": "782cd5aba2f7ac613e5561d55a6b5464582aea022e5dee91b23b8d6249c11813"
+      }
+    },
+    {
+      "name": "gpui35-drag",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-drag\\cpu",
+      "timelineSHA256": "8c5163d2651e56ec682d74ee34b7863453148b0dd47dc0750abae4e5d5481bf4",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 264,
+        "effects": "standard",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "9959e21636883259c8d7651b1fcc9f4876b349bd8708c421463e2de5ee88682a",
+        "after": "9959e21636883259c8d7651b1fcc9f4876b349bd8708c421463e2de5ee88682a"
+      },
+      "geometrySHA256": {
+        "before": "366727110e16cfbdf42ce0c33c60f8354bf3a5695f4646f585617c05e8a54f79",
+        "after": "366727110e16cfbdf42ce0c33c60f8354bf3a5695f4646f585617c05e8a54f79"
+      }
+    },
+    {
+      "name": "gpui35-light",
+      "renderer": "cpu",
+      "effects": "liquid",
+      "scale": 1.25,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-light\\cpu",
+      "timelineSHA256": "d777ed9596b26e5d19d39bc0615673aad03037af0b230db4d21dd2546781cef2",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 264,
+        "effects": "liquid",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "c961813a232b43553df7a22de5e62136dbdc7d7cffbf4068791e59b63ed9942a",
+        "after": "c961813a232b43553df7a22de5e62136dbdc7d7cffbf4068791e59b63ed9942a"
+      },
+      "geometrySHA256": {
+        "before": "7b866e69ccf87c14b983db0f459d040ec3d9e4bb0c1c9bbccc7a9ce865de6f8a",
+        "after": "7b866e69ccf87c14b983db0f459d040ec3d9e4bb0c1c9bbccc7a9ce865de6f8a"
+      }
+    },
+    {
+      "name": "gpui35-pair2",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 2,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-pair2\\cpu",
+      "timelineSHA256": "7ce717a1828bf636334c3a1dd24be6ea25a6921c944630c32f16014602bb5387",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 264,
+        "effects": "standard",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "a8160fec7b48e26d00aac649be0ce262a11f586df02ccab6b14ef0e0f3a0d7f1",
+        "after": "a8160fec7b48e26d00aac649be0ce262a11f586df02ccab6b14ef0e0f3a0d7f1"
+      },
+      "geometrySHA256": {
+        "before": "e73cd3680ef778424c7a17092919a40b85f34b58d0ad27fb254b731cf8aa0e41",
+        "after": "e73cd3680ef778424c7a17092919a40b85f34b58d0ad27fb254b731cf8aa0e41"
+      }
+    },
+    {
+      "name": "gpui35-reduced",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1.5,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-reduced\\cpu",
+      "timelineSHA256": "04e28860eaf2e5f03e55073fc61f087b4f3dc7e9e0cecc3283ecae7a0f4ae02f",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 264,
+        "effects": "standard",
+        "companionFrames": 68,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "b8dad20e367be54ae08d09a8e4cb26b7767f2733fa3fb6b6c0f483c51858251f",
+        "after": "b8dad20e367be54ae08d09a8e4cb26b7767f2733fa3fb6b6c0f483c51858251f"
+      },
+      "geometrySHA256": {
+        "before": "13e8895a5d43574a39387959b9a5c9feadd69bb7f6d87cf9819138dcefc3eea8",
+        "after": "13e8895a5d43574a39387959b9a5c9feadd69bb7f6d87cf9819138dcefc3eea8"
+      }
+    },
+    {
+      "name": "gpui35-solo",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-solo\\cpu",
+      "timelineSHA256": "01b9b0b96eebdbf53f2ee88d7fd50b23c866b4466fb73244d42760958c7aa8ae",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 264,
+        "effects": "standard",
+        "companionFrames": 67,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "2d069fdf2ea688bfc01b0e24762784af0bd48f22545cbe3250ffb66dbd4610b3",
+        "after": "2d069fdf2ea688bfc01b0e24762784af0bd48f22545cbe3250ffb66dbd4610b3"
+      },
+      "geometrySHA256": {
+        "before": "a89801732345aa852b05ea85894a544f8c7aee1553e5fc852160a3908b22d0c0",
+        "after": "a89801732345aa852b05ea85894a544f8c7aee1553e5fc852160a3908b22d0c0"
+      }
+    },
+    {
+      "name": "gpui35-solo2",
+      "renderer": "cpu",
+      "effects": "standard",
+      "scale": 2,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-solo2\\cpu",
+      "timelineSHA256": "e9287352384dc5e7c23285c93f2a8826b625221d3c7b190028e692d171605bcf",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "cpu",
+        "frames": 264,
+        "effects": "standard",
+        "companionFrames": 67,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "a7c113f7f477e0188c04cef2031a7a7dbb54aa60442927e98df8f1f958e98987",
+        "after": "a7c113f7f477e0188c04cef2031a7a7dbb54aa60442927e98df8f1f958e98987"
+      },
+      "geometrySHA256": {
+        "before": "e029945caf774018c2f09bf2ca76e03147763eb5c87eff0a21251d576abbf95c",
+        "after": "e029945caf774018c2f09bf2ca76e03147763eb5c87eff0a21251d576abbf95c"
+      }
+    },
+    {
+      "name": "classic-activity",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\activity",
+      "timelineSHA256": "ac9b5de1ef77420d0a0271ab47c56933e5bac806f6940d4a64bbfde9c77b568e",
+      "frames": 529,
+      "exact": 529,
+      "geometryExact": 529,
+      "bytesIdentical": 529,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 529,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 529,
+        "panels": 122,
+        "filters": 83,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "75af1dcbdea95fa61c07ff54b3fb9a7b16f51583d0c61ef8e6540398d8293115",
+        "after": "75af1dcbdea95fa61c07ff54b3fb9a7b16f51583d0c61ef8e6540398d8293115"
+      },
+      "geometrySHA256": {
+        "before": "98fc59bcb2ba92f6fe47491390a50465e586f9796f29ccc22f23b9af496061da",
+        "after": "98fc59bcb2ba92f6fe47491390a50465e586f9796f29ccc22f23b9af496061da"
+      }
+    },
+    {
+      "name": "classic-reverse",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\reverse",
+      "timelineSHA256": "80ae634b9af703907976a94f0d3df8a4b1744a8ab73b894b29c09c363becb70e",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 156,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 156,
+        "panels": 13,
+        "filters": 12,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b",
+        "after": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b"
+      },
+      "geometrySHA256": {
+        "before": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d",
+        "after": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d"
+      }
+    },
+    {
+      "name": "classic-lab",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\lab",
+      "timelineSHA256": "b2b1b371867ad14025df42613e5b95dd6a274d0c9189af2096118d6bbc1e19b2",
+      "frames": 592,
+      "exact": 592,
+      "geometryExact": 592,
+      "bytesIdentical": 592,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 592,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 592,
+        "panels": 122,
+        "filters": 86,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01",
+        "after": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01"
+      },
+      "geometrySHA256": {
+        "before": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7",
+        "after": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7"
+      }
+    },
+    {
+      "name": "classic-timer",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\timer",
+      "timelineSHA256": "62407953adcb2bccea9fb84964557fe4c64a9702ab91746efc5b325ba3937ff4",
+      "frames": 367,
+      "exact": 367,
+      "geometryExact": 367,
+      "bytesIdentical": 367,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 367,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 367,
+        "panels": 77,
+        "filters": 54,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91",
+        "after": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91"
+      },
+      "geometrySHA256": {
+        "before": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6",
+        "after": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6"
+      }
+    },
+    {
+      "name": "classic-swipe",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\swipe",
+      "timelineSHA256": "909484926ee9154df497b6894b9e3170f63ddbc16457b902830a6689be5539af",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 156,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 156,
+        "panels": 26,
+        "filters": 18,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1",
+        "after": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1"
+      },
+      "geometrySHA256": {
+        "before": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b",
+        "after": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b"
+      }
+    },
+    {
+      "name": "classic-reduced",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\reduced",
+      "timelineSHA256": "cb72166abe8567ad33f3acf47520ba3bd7035182b53ff5589743644ffe547d98",
+      "frames": 113,
+      "exact": 113,
+      "geometryExact": 113,
+      "bytesIdentical": 113,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 113,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 113,
+        "panels": 54,
+        "filters": 0,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "e250078c0942e825e7902b5b20e5468233bf7a0d01dd772766ee5ec96a720a69",
+        "after": "e250078c0942e825e7902b5b20e5468233bf7a0d01dd772766ee5ec96a720a69"
+      },
+      "geometrySHA256": {
+        "before": "3f3ce06e5a39d3a83f9dfa1e0f565f4eebf244b10d04246483e5b5df0096e2de",
+        "after": "3f3ce06e5a39d3a83f9dfa1e0f565f4eebf244b10d04246483e5b5df0096e2de"
+      }
+    },
+    {
+      "name": "classic-dock",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\dock",
+      "timelineSHA256": "93b97fe88cc7700aaf1ab808f4a0977079dd8571de0b0b5a436e9fa3ece5ef2f",
+      "frames": 200,
+      "exact": 200,
+      "geometryExact": 200,
+      "bytesIdentical": 200,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 200,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 200,
+        "panels": 24,
+        "filters": 16,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a",
+        "after": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a"
+      },
+      "geometrySHA256": {
+        "before": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302",
+        "after": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302"
+      }
+    },
+    {
+      "name": "classic-stack",
+      "renderer": "gpu",
+      "effects": "classic",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-27-54-212Z\\stack",
+      "timelineSHA256": "a0265d5271c75d0ddd627480ab474e06c38e6f63232d18bdfda164a04d401b6c",
+      "frames": 241,
+      "exact": 241,
+      "geometryExact": 241,
+      "bytesIdentical": 241,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 241,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 241,
+        "panels": 98,
+        "filters": 67,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de",
+        "after": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de"
+      },
+      "geometrySHA256": {
+        "before": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61",
+        "after": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61"
+      }
+    },
+    {
+      "name": "standard-activity",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\activity",
+      "timelineSHA256": "ac9b5de1ef77420d0a0271ab47c56933e5bac806f6940d4a64bbfde9c77b568e",
+      "frames": 529,
+      "exact": 529,
+      "geometryExact": 529,
+      "bytesIdentical": 529,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 529,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 529,
+        "panels": 122,
+        "filters": 83,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "ddfc2441aac7917dc422bd993d17839d2a01de890f4bb219bfebff92375ada3a",
+        "after": "ddfc2441aac7917dc422bd993d17839d2a01de890f4bb219bfebff92375ada3a"
+      },
+      "geometrySHA256": {
+        "before": "663bfcf2e6892627c9cb9cc926138242aa380d71c5ad10ea019957d6fff59ea7",
+        "after": "663bfcf2e6892627c9cb9cc926138242aa380d71c5ad10ea019957d6fff59ea7"
+      }
+    },
+    {
+      "name": "standard-reverse",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\reverse",
+      "timelineSHA256": "80ae634b9af703907976a94f0d3df8a4b1744a8ab73b894b29c09c363becb70e",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 156,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 156,
+        "panels": 13,
+        "filters": 12,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b",
+        "after": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b"
+      },
+      "geometrySHA256": {
+        "before": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d",
+        "after": "1cfee64873d8f3b36f3f91053238f98292bb403ccf04fa2b704017ce584e234d"
+      }
+    },
+    {
+      "name": "standard-lab",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\lab",
+      "timelineSHA256": "b2b1b371867ad14025df42613e5b95dd6a274d0c9189af2096118d6bbc1e19b2",
+      "frames": 592,
+      "exact": 592,
+      "geometryExact": 592,
+      "bytesIdentical": 592,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 592,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 592,
+        "panels": 122,
+        "filters": 86,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01",
+        "after": "4d41478689bd13340d02a4f9f19c2f9ba47af2cc0a540870e9859e263304cf01"
+      },
+      "geometrySHA256": {
+        "before": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7",
+        "after": "e00d1ad609ddbd98bcb6579238c35c9818871c17fee08e48c82a369a5c8d01f7"
+      }
+    },
+    {
+      "name": "standard-timer",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\timer",
+      "timelineSHA256": "62407953adcb2bccea9fb84964557fe4c64a9702ab91746efc5b325ba3937ff4",
+      "frames": 367,
+      "exact": 367,
+      "geometryExact": 367,
+      "bytesIdentical": 367,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 367,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 367,
+        "panels": 77,
+        "filters": 54,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91",
+        "after": "8206a0a24db038517d492bf953bffd6b10b38d416a7bf0ae4a0499fe85815f91"
+      },
+      "geometrySHA256": {
+        "before": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6",
+        "after": "aa74843bb1bcd7923649d5f720b6faef2cd69e306654f26ad43a117c3a3b96a6"
+      }
+    },
+    {
+      "name": "standard-swipe",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\swipe",
+      "timelineSHA256": "909484926ee9154df497b6894b9e3170f63ddbc16457b902830a6689be5539af",
+      "frames": 156,
+      "exact": 156,
+      "geometryExact": 156,
+      "bytesIdentical": 156,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 156,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 156,
+        "panels": 26,
+        "filters": 18,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1",
+        "after": "c1cacf8acad36ef35ea88974e5098e976bdc9f53f6560cf8b6fa053ff40bacc1"
+      },
+      "geometrySHA256": {
+        "before": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b",
+        "after": "2001fd25b3395a893db7ddc71cfffffde3058fbb6732cee6257a9ff96eefaf1b"
+      }
+    },
+    {
+      "name": "standard-reduced",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\reduced",
+      "timelineSHA256": "cb72166abe8567ad33f3acf47520ba3bd7035182b53ff5589743644ffe547d98",
+      "frames": 113,
+      "exact": 113,
+      "geometryExact": 113,
+      "bytesIdentical": 113,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 113,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 113,
+        "panels": 54,
+        "filters": 0,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "f140623bc8bf8b01bde3d25209a3824b12b96d5b7041192648ea55d6ed44b30a",
+        "after": "f140623bc8bf8b01bde3d25209a3824b12b96d5b7041192648ea55d6ed44b30a"
+      },
+      "geometrySHA256": {
+        "before": "b3e0d8e2baf8032828b63b639e83c48d4df6a7cb95d0e4174a546bb7dcb3ccd8",
+        "after": "b3e0d8e2baf8032828b63b639e83c48d4df6a7cb95d0e4174a546bb7dcb3ccd8"
+      }
+    },
+    {
+      "name": "standard-dock",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\dock",
+      "timelineSHA256": "93b97fe88cc7700aaf1ab808f4a0977079dd8571de0b0b5a436e9fa3ece5ef2f",
+      "frames": 200,
+      "exact": 200,
+      "geometryExact": 200,
+      "bytesIdentical": 200,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 200,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 200,
+        "panels": 24,
+        "filters": 16,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a",
+        "after": "6760d0cbdcb649a3e5d4a409b2faa8d803f2df744e8898ef83f45fd174ea105a"
+      },
+      "geometrySHA256": {
+        "before": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302",
+        "after": "d8171bc070bf03fdafc413eb07127f1f3f1313df08796c2cfc4b23f33c102302"
+      }
+    },
+    {
+      "name": "standard-stack",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\parity\\temp\\run-2026-12-26T09-22-28-142Z\\stack",
+      "timelineSHA256": "a0265d5271c75d0ddd627480ab474e06c38e6f63232d18bdfda164a04d401b6c",
+      "frames": 241,
+      "exact": 241,
+      "geometryExact": 241,
+      "bytesIdentical": 241,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 241,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 241,
+        "panels": 98,
+        "filters": 67,
+        "effects": "standard",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "orderedImagesSHA256": {
+        "before": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de",
+        "after": "754a207399d301a6724a98d9fd14a46f15203b904a5477d8f485a582066a12de"
+      },
+      "geometrySHA256": {
+        "before": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61",
+        "after": "9324bc75977daf7b65d638d4a0cd58ba8de8357feccd76b4d15f7c72b0746a61"
+      }
+    },
+    {
+      "name": "gpui35-activity",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-activity\\gpu",
+      "timelineSHA256": "f7af06783ec25d54dc689ebb6640ee9afe4f61257025431c27a5f5719c34b167",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 264,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 264,
+        "panels": 0,
+        "filters": 0,
+        "effects": "standard",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "04bbdf4d59f5fcee27a2b05a26b9f65947683e3300d6ec99fd521768b2b5af04",
+        "after": "04bbdf4d59f5fcee27a2b05a26b9f65947683e3300d6ec99fd521768b2b5af04"
+      },
+      "geometrySHA256": {
+        "before": "782cd5aba2f7ac613e5561d55a6b5464582aea022e5dee91b23b8d6249c11813",
+        "after": "782cd5aba2f7ac613e5561d55a6b5464582aea022e5dee91b23b8d6249c11813"
+      }
+    },
+    {
+      "name": "gpui35-drag",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-drag\\gpu",
+      "timelineSHA256": "8c5163d2651e56ec682d74ee34b7863453148b0dd47dc0750abae4e5d5481bf4",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 264,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 264,
+        "panels": 0,
+        "filters": 0,
+        "effects": "standard",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "9959e21636883259c8d7651b1fcc9f4876b349bd8708c421463e2de5ee88682a",
+        "after": "9959e21636883259c8d7651b1fcc9f4876b349bd8708c421463e2de5ee88682a"
+      },
+      "geometrySHA256": {
+        "before": "366727110e16cfbdf42ce0c33c60f8354bf3a5695f4646f585617c05e8a54f79",
+        "after": "366727110e16cfbdf42ce0c33c60f8354bf3a5695f4646f585617c05e8a54f79"
+      }
+    },
+    {
+      "name": "gpui35-light",
+      "renderer": "gpu",
+      "effects": "liquid",
+      "scale": 1.25,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-light\\gpu",
+      "timelineSHA256": "d777ed9596b26e5d19d39bc0615673aad03037af0b230db4d21dd2546781cef2",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 264,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 264,
+        "panels": 0,
+        "filters": 0,
+        "effects": "liquid",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "c961813a232b43553df7a22de5e62136dbdc7d7cffbf4068791e59b63ed9942a",
+        "after": "c961813a232b43553df7a22de5e62136dbdc7d7cffbf4068791e59b63ed9942a"
+      },
+      "geometrySHA256": {
+        "before": "7b866e69ccf87c14b983db0f459d040ec3d9e4bb0c1c9bbccc7a9ce865de6f8a",
+        "after": "7b866e69ccf87c14b983db0f459d040ec3d9e4bb0c1c9bbccc7a9ce865de6f8a"
+      }
+    },
+    {
+      "name": "gpui35-pair2",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 2,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-pair2\\gpu",
+      "timelineSHA256": "7ce717a1828bf636334c3a1dd24be6ea25a6921c944630c32f16014602bb5387",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 264,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 264,
+        "panels": 0,
+        "filters": 0,
+        "effects": "standard",
+        "companionFrames": 69,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "a8160fec7b48e26d00aac649be0ce262a11f586df02ccab6b14ef0e0f3a0d7f1",
+        "after": "a8160fec7b48e26d00aac649be0ce262a11f586df02ccab6b14ef0e0f3a0d7f1"
+      },
+      "geometrySHA256": {
+        "before": "e73cd3680ef778424c7a17092919a40b85f34b58d0ad27fb254b731cf8aa0e41",
+        "after": "e73cd3680ef778424c7a17092919a40b85f34b58d0ad27fb254b731cf8aa0e41"
+      }
+    },
+    {
+      "name": "gpui35-reduced",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1.5,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-reduced\\gpu",
+      "timelineSHA256": "04e28860eaf2e5f03e55073fc61f087b4f3dc7e9e0cecc3283ecae7a0f4ae02f",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 264,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 264,
+        "panels": 0,
+        "filters": 0,
+        "effects": "standard",
+        "companionFrames": 68,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "b8dad20e367be54ae08d09a8e4cb26b7767f2733fa3fb6b6c0f483c51858251f",
+        "after": "b8dad20e367be54ae08d09a8e4cb26b7767f2733fa3fb6b6c0f483c51858251f"
+      },
+      "geometrySHA256": {
+        "before": "13e8895a5d43574a39387959b9a5c9feadd69bb7f6d87cf9819138dcefc3eea8",
+        "after": "13e8895a5d43574a39387959b9a5c9feadd69bb7f6d87cf9819138dcefc3eea8"
+      }
+    },
+    {
+      "name": "gpui35-solo",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 1,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-solo\\gpu",
+      "timelineSHA256": "01b9b0b96eebdbf53f2ee88d7fd50b23c866b4466fb73244d42760958c7aa8ae",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 264,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 264,
+        "panels": 2,
+        "filters": 0,
+        "effects": "standard",
+        "companionFrames": 67,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "2d069fdf2ea688bfc01b0e24762784af0bd48f22545cbe3250ffb66dbd4610b3",
+        "after": "2d069fdf2ea688bfc01b0e24762784af0bd48f22545cbe3250ffb66dbd4610b3"
+      },
+      "geometrySHA256": {
+        "before": "a89801732345aa852b05ea85894a544f8c7aee1553e5fc852160a3908b22d0c0",
+        "after": "a89801732345aa852b05ea85894a544f8c7aee1553e5fc852160a3908b22d0c0"
+      }
+    },
+    {
+      "name": "gpui35-solo2",
+      "renderer": "gpu",
+      "effects": "standard",
+      "scale": 2,
+      "baseline": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\tether\\gpui35-solo2\\gpu",
+      "timelineSHA256": "e9287352384dc5e7c23285c93f2a8826b625221d3c7b190028e692d171605bcf",
+      "frames": 264,
+      "exact": 264,
+      "geometryExact": 264,
+      "bytesIdentical": 264,
+      "differences": [],
+      "observed": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 264,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 264,
+        "panels": 2,
+        "filters": 0,
+        "effects": "standard",
+        "companionFrames": 67,
+        "shadows": true
+      },
+      "orderedImagesSHA256": {
+        "before": "a7c113f7f477e0188c04cef2031a7a7dbb54aa60442927e98df8f1f958e98987",
+        "after": "a7c113f7f477e0188c04cef2031a7a7dbb54aa60442927e98df8f1f958e98987"
+      },
+      "geometrySHA256": {
+        "before": "e029945caf774018c2f09bf2ca76e03147763eb5c87eff0a21251d576abbf95c",
+        "after": "e029945caf774018c2f09bf2ca76e03147763eb5c87eff0a21251d576abbf95c"
+      }
+    }
+  ],
+  "frames": 13112,
+  "exact": 13112,
+  "geometryExact": 13112,
+  "changedPixels": 0,
+  "bytesIdentical": 13112,
+  "scope": "Regression against archived Rust pixels and geometry. No claim of screen delivery or identity with WebView2.",
+  "end": "2026-12-26T13:34:19.295Z"
+}

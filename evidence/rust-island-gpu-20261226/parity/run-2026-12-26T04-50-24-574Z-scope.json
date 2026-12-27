@@ -1,0 +1,245 @@
+{
+  "run": "run-2026-12-26T04-50-24-574Z",
+  "comparisonSha256": "64a4b6bbd77117491f5ce44fe1fd6542f2417c2335d657870bce1f64af739bbb",
+  "rawStatus": "RED",
+  "raw": {
+    "frames": 2354,
+    "exact": 1639,
+    "changed": 5475967,
+    "alpha": 7100,
+    "rgb": 5471215,
+    "visible": 136854818,
+    "maxDelta": 255,
+    "absoluteError": 716000664,
+    "sizeMismatches": 0,
+    "maxWidthError": 0,
+    "maxHeightError": 0,
+    "motionMismatches": {}
+  },
+  "status": "RED",
+  "required": {
+    "frames": 2279,
+    "exact": 1639,
+    "visible": 119468288,
+    "changed": 270949,
+    "alpha": 6303,
+    "rgb": 266197,
+    "absoluteError": 1423934,
+    "maxDelta": 255
+  },
+  "accepted": {
+    "frames": 75,
+    "exact": 0,
+    "visible": 17386530,
+    "changed": 5205018,
+    "alpha": 797,
+    "rgb": 5205018,
+    "absoluteError": 714576730,
+    "maxDelta": 255
+  },
+  "exceptions": [
+    {
+      "name": "lab",
+      "step": "burn",
+      "frames": 70,
+      "last": "0407-burn"
+    },
+    {
+      "name": "reduced",
+      "step": "burn",
+      "frames": 5,
+      "last": "0080-burn"
+    }
+  ],
+  "geometry": {
+    "frames": 2354,
+    "sizeMismatches": 0,
+    "motionMismatches": {}
+  },
+  "tracks": [
+    {
+      "name": "activity",
+      "required": {
+        "frames": 529,
+        "exact": 385,
+        "visible": 9771141,
+        "changed": 38532,
+        "alpha": 740,
+        "rgb": 37991,
+        "absoluteError": 229091,
+        "maxDelta": 184
+      },
+      "accepted": {
+        "frames": 0,
+        "exact": 0,
+        "visible": 0,
+        "changed": 0,
+        "alpha": 0,
+        "rgb": 0,
+        "absoluteError": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "name": "reverse",
+      "required": {
+        "frames": 156,
+        "exact": 142,
+        "visible": 8672892,
+        "changed": 1890,
+        "alpha": 99,
+        "rgb": 1864,
+        "absoluteError": 5995,
+        "maxDelta": 66
+      },
+      "accepted": {
+        "frames": 0,
+        "exact": 0,
+        "visible": 0,
+        "changed": 0,
+        "alpha": 0,
+        "rgb": 0,
+        "absoluteError": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "name": "lab",
+      "required": {
+        "frames": 522,
+        "exact": 343,
+        "visible": 42407398,
+        "changed": 96630,
+        "alpha": 1405,
+        "rgb": 95522,
+        "absoluteError": 480642,
+        "maxDelta": 255
+      },
+      "accepted": {
+        "frames": 70,
+        "exact": 0,
+        "visible": 16227430,
+        "changed": 5052528,
+        "alpha": 797,
+        "rgb": 5052528,
+        "absoluteError": 683580630,
+        "maxDelta": 255
+      }
+    },
+    {
+      "name": "timer",
+      "required": {
+        "frames": 367,
+        "exact": 314,
+        "visible": 8812143,
+        "changed": 16920,
+        "alpha": 97,
+        "rgb": 16868,
+        "absoluteError": 146693,
+        "maxDelta": 255
+      },
+      "accepted": {
+        "frames": 0,
+        "exact": 0,
+        "visible": 0,
+        "changed": 0,
+        "alpha": 0,
+        "rgb": 0,
+        "absoluteError": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "name": "swipe",
+      "required": {
+        "frames": 156,
+        "exact": 78,
+        "visible": 3086578,
+        "changed": 16041,
+        "alpha": 768,
+        "rgb": 15452,
+        "absoluteError": 120119,
+        "maxDelta": 255
+      },
+      "accepted": {
+        "frames": 0,
+        "exact": 0,
+        "visible": 0,
+        "changed": 0,
+        "alpha": 0,
+        "rgb": 0,
+        "absoluteError": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "name": "reduced",
+      "required": {
+        "frames": 108,
+        "exact": 108,
+        "visible": 6022530,
+        "changed": 0,
+        "alpha": 0,
+        "rgb": 0,
+        "absoluteError": 0,
+        "maxDelta": 0
+      },
+      "accepted": {
+        "frames": 5,
+        "exact": 0,
+        "visible": 1159100,
+        "changed": 152490,
+        "alpha": 0,
+        "rgb": 152490,
+        "absoluteError": 30996100,
+        "maxDelta": 255
+      }
+    },
+    {
+      "name": "dock",
+      "required": {
+        "frames": 200,
+        "exact": 145,
+        "visible": 18579661,
+        "changed": 15613,
+        "alpha": 2552,
+        "rgb": 13630,
+        "absoluteError": 142793,
+        "maxDelta": 255
+      },
+      "accepted": {
+        "frames": 0,
+        "exact": 0,
+        "visible": 0,
+        "changed": 0,
+        "alpha": 0,
+        "rgb": 0,
+        "absoluteError": 0,
+        "maxDelta": 0
+      }
+    },
+    {
+      "name": "stack",
+      "required": {
+        "frames": 241,
+        "exact": 124,
+        "visible": 22115945,
+        "changed": 85323,
+        "alpha": 642,
+        "rgb": 84870,
+        "absoluteError": 298601,
+        "maxDelta": 255
+      },
+      "accepted": {
+        "frames": 0,
+        "exact": 0,
+        "visible": 0,
+        "changed": 0,
+        "alpha": 0,
+        "rgb": 0,
+        "absoluteError": 0,
+        "maxDelta": 0
+      }
+    }
+  ]
+}

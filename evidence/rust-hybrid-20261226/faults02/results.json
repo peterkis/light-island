@@ -1,0 +1,342 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "c3a606dc1693ecf8c3adf3234dc187a9882266b6b406d0a8c603172d2dce29e2",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=650",
+        "--qa-business-no-device"
+      ],
+      "preference": "full",
+      "pid": 23004,
+      "created": 1798290646.4240823,
+      "parent": 28736,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "c3a606dc1693ecf8c3adf3234dc187a9882266b6b406d0a8c603172d2dce29e2",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=400",
+        "--qa-business-loss"
+      ],
+      "preference": "full",
+      "pid": 12908,
+      "created": 1798290651.741528,
+      "parent": 28736,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "c3a606dc1693ecf8c3adf3234dc187a9882266b6b406d0a8c603172d2dce29e2",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=0"
+      ],
+      "preference": "full",
+      "pid": 16132,
+      "created": 1798290653.5809677,
+      "parent": 28736,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "c3a606dc1693ecf8c3adf3234dc187a9882266b6b406d0a8c603172d2dce29e2",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=30000"
+      ],
+      "preference": "reduced",
+      "pid": 26700,
+      "created": 1798290656.657124,
+      "parent": 28736,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "shutdown": "forced parent loss",
+      "exitCode": 15
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "c3a606dc1693ecf8c3adf3234dc187a9882266b6b406d0a8c603172d2dce29e2",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=350"
+      ],
+      "preference": "full",
+      "pid": 17088,
+      "created": 1798290658.402121,
+      "parent": 28736,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 2299854,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=650",
+        "--qa-business-no-device"
+      ]
+    },
+    {
+      "name": "Ctrl+Alt+Space still expands only the island"
+    },
+    {
+      "name": "GPU creation fault injected, recovered on native controls",
+      "starts": 2
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 2
+    },
+    {
+      "name": "CPU island alone",
+      "hwnd": 4134842,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=400",
+        "--qa-business-loss"
+      ]
+    },
+    {
+      "name": "live device loss injected, only pending route retried in fresh software host"
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 2
+    },
+    {
+      "name": "CPU island alone",
+      "hwnd": 4200378,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=0"
+      ]
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 5
+    },
+    {
+      "name": "simultaneous first wake, duplicate coalescing, crash recovery and immediate retirement"
+    },
+    {
+      "name": "CPU island alone",
+      "hwnd": 4265914,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=30000"
+      ]
+    },
+    {
+      "name": "reduced motion stays in effect during interaction"
+    },
+    {
+      "name": "owned parent crash retired its own job and all tool windows"
+    },
+    {
+      "name": "CPU island alone",
+      "hwnd": 855870,
+      "renderer": 2,
+      "hotkeys": 5,
+      "flags": [
+        "--business-idle-ms=350"
+      ]
+    },
+    {
+      "name": "Q registration conflict, physical menu click and independent L shortcut",
+      "mask": 5
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-26T21:10:45+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-hybrid.py",
+    "--island-sha",
+    "C3A606DC1693ECF8C3ADF3234DC187A9882266B6B406D0A8C603172D2DCE29E2",
+    "--business-sha",
+    "2C1189A27FB462214EDB1E7B64E9D346B3A16D829354DFCFB57732F4F9EC12C2",
+    "--output",
+    "evidence/rust-hybrid-20261226/faults02",
+    "--backend",
+    "gpu",
+    "--suite",
+    "faults"
+  ],
+  "scriptSHA256": "b54a5b642355684715172e93f7492de5878e2afa537b5f0619a579db7cd6f8c9",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "721dcb60ed446d058f06b1720cb9a095bf67fa8bb1ddac36f0ef65dca14009d1",
+  "suite": "faults",
+  "businessSHA256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+  "helpers": [
+    {
+      "pid": 9768,
+      "created": 1798290648.2716863,
+      "parent": 23004,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 23372,
+      "created": 1798290651.8461647,
+      "parent": 12908,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 30936,
+      "created": 1798290652.5571291,
+      "parent": 12908,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 18532,
+      "created": 1798290653.68512,
+      "parent": 16132,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 9716,
+      "created": 1798290654.391813,
+      "parent": 16132,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 24124,
+      "created": 1798290655.0291538,
+      "parent": 16132,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 28000,
+      "created": 1798290655.5920708,
+      "parent": 16132,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 7052,
+      "created": 1798290656.076996,
+      "parent": 16132,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 28876,
+      "created": 1798290656.76015,
+      "parent": 26700,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 15064,
+      "created": 1798290658.9289286,
+      "parent": 17088,
+      "sha256": "2c1189a27fb462214edb1e7b64e9d346b3a16d829354dfcfb57732f4f9ec12c2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 79.719,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "e7f185c542a6b25ff170f4414c6b040af8210864ecf54686f131444d75f98df7",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "721dcb60ed446d058f06b1720cb9a095bf67fa8bb1ddac36f0ef65dca14009d1",
+    "scripts\\hybrid-qa\\reader.py": "4e854c42070746cad574d929150273f87c0c2fcf30aa7392937990a7c502b947",
+    "scripts\\compare-island-performance.py": "4ff8d79395f90950a2c3462d0b0b2384f74614d62c9f9731ae26458d799fc122",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "b54a5b642355684715172e93f7492de5878e2afa537b5f0619a579db7cd6f8c9"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "gpu",
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 14.54
+}

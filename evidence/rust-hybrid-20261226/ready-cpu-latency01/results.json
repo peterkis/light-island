@@ -1,0 +1,2468 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=1200",
+        "--business-renderer=cpu"
+      ],
+      "preference": "full",
+      "pid": 28188,
+      "created": 1798298813.296258,
+      "parent": 25940,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 2559724,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=1200",
+        "--business-renderer=cpu"
+      ]
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 2
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 3
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 4
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 5
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 6
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 7
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 8
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 9
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 10
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 11
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 12
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 13
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 14
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 15
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 16
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 17
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 18
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 19
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 20
+    },
+    {
+      "name": "cold, warm, sibling and existing window to first committed character",
+      "n": 200,
+      "renderer": 2,
+      "smoke": false
+    }
+  ],
+  "time": "2026-12-26T23:25:55+0800",
+  "windows": 26300,
+  "command": [
+    "D:\\worktrees\\7568\\island-protype\\scripts\\qa-hybrid.py",
+    "--output",
+    "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\ready-cpu-latency01",
+    "--backend",
+    "cpu",
+    "--suite",
+    "latency",
+    "--island-sha",
+    "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+    "--business-sha",
+    "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "latency",
+  "businessSHA256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+  "helpers": [
+    {
+      "pid": 5108,
+      "created": 1798298813.395154,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 25608,
+      "created": 1798298816.7197783,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 12480,
+      "created": 1798298819.7154016,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 22736,
+      "created": 1798298822.6738915,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 12420,
+      "created": 1798298825.7949128,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 17308,
+      "created": 1798298828.6830575,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 20304,
+      "created": 1798298831.5941536,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 27364,
+      "created": 1798298834.5503118,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 29072,
+      "created": 1798298837.452813,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 24256,
+      "created": 1798298840.722455,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 5872,
+      "created": 1798298844.2321675,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 30384,
+      "created": 1798298847.4416275,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 28796,
+      "created": 1798298851.2029724,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 22504,
+      "created": 1798298855.0235324,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 5156,
+      "created": 1798298858.3390727,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 19860,
+      "created": 1798298861.7323356,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 18148,
+      "created": 1798298866.2414677,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 17988,
+      "created": 1798298870.4979932,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 12804,
+      "created": 1798298873.685172,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    },
+    {
+      "pid": 23216,
+      "created": 1798298877.7550108,
+      "parent": 28188,
+      "sha256": "dd3290a568e6870039549aa0a855a642fa7f552a96abbd4b661ecf614ec23c04",
+      "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-hybrid-20261226\\temp\\ready-controls\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 5108,
+      "hwnd": 7210878,
+      "renderer": 2,
+      "generation": 1,
+      "focusedMs": 156.701,
+      "committedMs": 165.461
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 5108,
+      "hwnd": 6756778,
+      "renderer": 2,
+      "generation": 2,
+      "focusedMs": 111.138,
+      "committedMs": 163.138
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 5108,
+      "hwnd": 7210878,
+      "renderer": 2,
+      "generation": 1,
+      "focusedMs": 23.222,
+      "committedMs": 47.7
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 5108,
+      "hwnd": 6756778,
+      "renderer": 2,
+      "generation": 2,
+      "focusedMs": 22.152,
+      "committedMs": 51.411
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5108,
+      "hwnd": 7276414,
+      "renderer": 2,
+      "generation": 5,
+      "focusedMs": 61.289,
+      "committedMs": 86.625
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5108,
+      "hwnd": 7341950,
+      "renderer": 2,
+      "generation": 6,
+      "focusedMs": 64.458,
+      "committedMs": 69.443
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5108,
+      "hwnd": 7407486,
+      "renderer": 2,
+      "generation": 7,
+      "focusedMs": 53.151,
+      "committedMs": 79.861
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5108,
+      "hwnd": 7473022,
+      "renderer": 2,
+      "generation": 8,
+      "focusedMs": 56.649,
+      "committedMs": 64.9
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5108,
+      "hwnd": 7538558,
+      "renderer": 2,
+      "generation": 9,
+      "focusedMs": 58.65,
+      "committedMs": 87.65
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5108,
+      "hwnd": 7604094,
+      "renderer": 2,
+      "generation": 10,
+      "focusedMs": 62.076,
+      "committedMs": 66.448
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 25608,
+      "hwnd": 8589290,
+      "renderer": 2,
+      "generation": 11,
+      "focusedMs": 135.426,
+      "committedMs": 153.365
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 25608,
+      "hwnd": 9112992,
+      "renderer": 2,
+      "generation": 12,
+      "focusedMs": 56.299,
+      "committedMs": 81.906
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 25608,
+      "hwnd": 8589290,
+      "renderer": 2,
+      "generation": 11,
+      "focusedMs": 16.13,
+      "committedMs": 38.304
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 25608,
+      "hwnd": 9112992,
+      "renderer": 2,
+      "generation": 12,
+      "focusedMs": 17.333,
+      "committedMs": 39.467
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 25608,
+      "hwnd": 8654826,
+      "renderer": 2,
+      "generation": 15,
+      "focusedMs": 46.134,
+      "committedMs": 50.543
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 25608,
+      "hwnd": 8720362,
+      "renderer": 2,
+      "generation": 16,
+      "focusedMs": 46.13,
+      "committedMs": 62.713
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 25608,
+      "hwnd": 8785898,
+      "renderer": 2,
+      "generation": 17,
+      "focusedMs": 43.655,
+      "committedMs": 46.013
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 25608,
+      "hwnd": 8851434,
+      "renderer": 2,
+      "generation": 18,
+      "focusedMs": 37.243,
+      "committedMs": 53.204
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 25608,
+      "hwnd": 8916970,
+      "renderer": 2,
+      "generation": 19,
+      "focusedMs": 40.504,
+      "committedMs": 46.081
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 25608,
+      "hwnd": 8982506,
+      "renderer": 2,
+      "generation": 20,
+      "focusedMs": 42.902,
+      "committedMs": 58.798
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 12480,
+      "hwnd": 2232940,
+      "renderer": 2,
+      "generation": 21,
+      "focusedMs": 105.208,
+      "committedMs": 109.184
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 12480,
+      "hwnd": 16586290,
+      "renderer": 2,
+      "generation": 22,
+      "focusedMs": 62.985,
+      "committedMs": 94.77
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 12480,
+      "hwnd": 2232940,
+      "renderer": 2,
+      "generation": 21,
+      "focusedMs": 14.9,
+      "committedMs": 28.862
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 12480,
+      "hwnd": 16586290,
+      "renderer": 2,
+      "generation": 22,
+      "focusedMs": 17.237,
+      "committedMs": 34.137
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12480,
+      "hwnd": 2298476,
+      "renderer": 2,
+      "generation": 25,
+      "focusedMs": 36.468,
+      "committedMs": 53.749
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12480,
+      "hwnd": 2364012,
+      "renderer": 2,
+      "generation": 26,
+      "focusedMs": 37.007,
+      "committedMs": 48.881
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12480,
+      "hwnd": 2429548,
+      "renderer": 2,
+      "generation": 27,
+      "focusedMs": 50.842,
+      "committedMs": 74.083
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12480,
+      "hwnd": 2495084,
+      "renderer": 2,
+      "generation": 28,
+      "focusedMs": 39.669,
+      "committedMs": 45.403
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12480,
+      "hwnd": 2560620,
+      "renderer": 2,
+      "generation": 29,
+      "focusedMs": 49.828,
+      "committedMs": 64.797
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12480,
+      "hwnd": 2626156,
+      "renderer": 2,
+      "generation": 30,
+      "focusedMs": 64.786,
+      "committedMs": 69.791
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 22736,
+      "hwnd": 3018022,
+      "renderer": 2,
+      "generation": 31,
+      "focusedMs": 126.762,
+      "committedMs": 141.108
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 22736,
+      "hwnd": 14159134,
+      "renderer": 2,
+      "generation": 32,
+      "focusedMs": 48.636,
+      "committedMs": 66.165
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 22736,
+      "hwnd": 3018022,
+      "renderer": 2,
+      "generation": 31,
+      "focusedMs": 15.913,
+      "committedMs": 33.866
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 22736,
+      "hwnd": 14159134,
+      "renderer": 2,
+      "generation": 32,
+      "focusedMs": 17.23,
+      "committedMs": 33.788
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 22736,
+      "hwnd": 3083558,
+      "renderer": 2,
+      "generation": 35,
+      "focusedMs": 40.577,
+      "committedMs": 47.302
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 22736,
+      "hwnd": 3149094,
+      "renderer": 2,
+      "generation": 36,
+      "focusedMs": 56.645,
+      "committedMs": 71.653
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 22736,
+      "hwnd": 3214630,
+      "renderer": 2,
+      "generation": 37,
+      "focusedMs": 54.751,
+      "committedMs": 63.541
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 22736,
+      "hwnd": 3280166,
+      "renderer": 2,
+      "generation": 38,
+      "focusedMs": 51.397,
+      "committedMs": 75.039
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 22736,
+      "hwnd": 3345702,
+      "renderer": 2,
+      "generation": 39,
+      "focusedMs": 65.583,
+      "committedMs": 79.515
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 22736,
+      "hwnd": 3411238,
+      "renderer": 2,
+      "generation": 40,
+      "focusedMs": 54.134,
+      "committedMs": 69.648
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 12420,
+      "hwnd": 10883104,
+      "renderer": 2,
+      "generation": 41,
+      "focusedMs": 98.913,
+      "committedMs": 101.621
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 12420,
+      "hwnd": 12586348,
+      "renderer": 2,
+      "generation": 42,
+      "focusedMs": 65.13,
+      "committedMs": 93.354
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 12420,
+      "hwnd": 10883104,
+      "renderer": 2,
+      "generation": 41,
+      "focusedMs": 15.491,
+      "committedMs": 29.491
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 12420,
+      "hwnd": 12586348,
+      "renderer": 2,
+      "generation": 42,
+      "focusedMs": 15.585,
+      "committedMs": 35.454
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12420,
+      "hwnd": 10948640,
+      "renderer": 2,
+      "generation": 45,
+      "focusedMs": 40.439,
+      "committedMs": 57.614
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12420,
+      "hwnd": 11014176,
+      "renderer": 2,
+      "generation": 46,
+      "focusedMs": 37.313,
+      "committedMs": 45.844
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12420,
+      "hwnd": 11079712,
+      "renderer": 2,
+      "generation": 47,
+      "focusedMs": 43.472,
+      "committedMs": 59.42
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12420,
+      "hwnd": 11145248,
+      "renderer": 2,
+      "generation": 48,
+      "focusedMs": 40.668,
+      "committedMs": 48.729
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12420,
+      "hwnd": 11210784,
+      "renderer": 2,
+      "generation": 49,
+      "focusedMs": 42.212,
+      "committedMs": 56.714
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12420,
+      "hwnd": 11276320,
+      "renderer": 2,
+      "generation": 50,
+      "focusedMs": 40.518,
+      "committedMs": 46.464
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 17308,
+      "hwnd": 8067498,
+      "renderer": 2,
+      "generation": 51,
+      "focusedMs": 108.988,
+      "committedMs": 122.875
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 17308,
+      "hwnd": 7149754,
+      "renderer": 2,
+      "generation": 52,
+      "focusedMs": 47.766,
+      "committedMs": 64.891
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 17308,
+      "hwnd": 8067498,
+      "renderer": 2,
+      "generation": 51,
+      "focusedMs": 13.484,
+      "committedMs": 35.619
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 17308,
+      "hwnd": 7149754,
+      "renderer": 2,
+      "generation": 52,
+      "focusedMs": 13.752,
+      "committedMs": 27.837
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 17308,
+      "hwnd": 8133034,
+      "renderer": 2,
+      "generation": 55,
+      "focusedMs": 53.252,
+      "committedMs": 55.662
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 17308,
+      "hwnd": 8198570,
+      "renderer": 2,
+      "generation": 56,
+      "focusedMs": 39.81,
+      "committedMs": 54.418
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 17308,
+      "hwnd": 8264106,
+      "renderer": 2,
+      "generation": 57,
+      "focusedMs": 39.639,
+      "committedMs": 42.332
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 17308,
+      "hwnd": 8329642,
+      "renderer": 2,
+      "generation": 58,
+      "focusedMs": 44.478,
+      "committedMs": 58.429
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 17308,
+      "hwnd": 8395178,
+      "renderer": 2,
+      "generation": 59,
+      "focusedMs": 42.808,
+      "committedMs": 48.779
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 17308,
+      "hwnd": 8460714,
+      "renderer": 2,
+      "generation": 60,
+      "focusedMs": 41.749,
+      "committedMs": 53.56
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 20304,
+      "hwnd": 9373566,
+      "renderer": 2,
+      "generation": 61,
+      "focusedMs": 104.704,
+      "committedMs": 108.976
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 20304,
+      "hwnd": 8917016,
+      "renderer": 2,
+      "generation": 62,
+      "focusedMs": 66.295,
+      "committedMs": 98.913
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 20304,
+      "hwnd": 9373566,
+      "renderer": 2,
+      "generation": 61,
+      "focusedMs": 16.339,
+      "committedMs": 30.935
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 20304,
+      "hwnd": 8917016,
+      "renderer": 2,
+      "generation": 62,
+      "focusedMs": 16.784,
+      "committedMs": 33.404
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 20304,
+      "hwnd": 9439102,
+      "renderer": 2,
+      "generation": 65,
+      "focusedMs": 63.197,
+      "committedMs": 86.652
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 20304,
+      "hwnd": 9504638,
+      "renderer": 2,
+      "generation": 66,
+      "focusedMs": 44.202,
+      "committedMs": 47.464
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 20304,
+      "hwnd": 9570174,
+      "renderer": 2,
+      "generation": 67,
+      "focusedMs": 41.911,
+      "committedMs": 58.284
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 20304,
+      "hwnd": 9635710,
+      "renderer": 2,
+      "generation": 68,
+      "focusedMs": 37.722,
+      "committedMs": 47.625
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 20304,
+      "hwnd": 9701246,
+      "renderer": 2,
+      "generation": 69,
+      "focusedMs": 47.212,
+      "committedMs": 62.263
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 20304,
+      "hwnd": 9766782,
+      "renderer": 2,
+      "generation": 70,
+      "focusedMs": 44.786,
+      "committedMs": 47.859
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 27364,
+      "hwnd": 7673856,
+      "renderer": 2,
+      "generation": 71,
+      "focusedMs": 115.267,
+      "committedMs": 128.001
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 27364,
+      "hwnd": 5706196,
+      "renderer": 2,
+      "generation": 72,
+      "focusedMs": 45.972,
+      "committedMs": 64.281
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 27364,
+      "hwnd": 7673856,
+      "renderer": 2,
+      "generation": 71,
+      "focusedMs": 16.269,
+      "committedMs": 35.445
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 27364,
+      "hwnd": 5706196,
+      "renderer": 2,
+      "generation": 72,
+      "focusedMs": 14.594,
+      "committedMs": 29.504
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 27364,
+      "hwnd": 7739392,
+      "renderer": 2,
+      "generation": 75,
+      "focusedMs": 56.219,
+      "committedMs": 58.866
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 27364,
+      "hwnd": 7804928,
+      "renderer": 2,
+      "generation": 76,
+      "focusedMs": 38.783,
+      "committedMs": 52.938
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 27364,
+      "hwnd": 7870464,
+      "renderer": 2,
+      "generation": 77,
+      "focusedMs": 37.883,
+      "committedMs": 46.975
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 27364,
+      "hwnd": 7936000,
+      "renderer": 2,
+      "generation": 78,
+      "focusedMs": 40.503,
+      "committedMs": 56.58
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 27364,
+      "hwnd": 8001536,
+      "renderer": 2,
+      "generation": 79,
+      "focusedMs": 41.205,
+      "committedMs": 43.468
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 27364,
+      "hwnd": 8067072,
+      "renderer": 2,
+      "generation": 80,
+      "focusedMs": 40.92,
+      "committedMs": 55.715
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 29072,
+      "hwnd": 18748978,
+      "renderer": 2,
+      "generation": 81,
+      "focusedMs": 121.659,
+      "committedMs": 126.103
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 29072,
+      "hwnd": 10361240,
+      "renderer": 2,
+      "generation": 82,
+      "focusedMs": 84.771,
+      "committedMs": 121.499
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 29072,
+      "hwnd": 18748978,
+      "renderer": 2,
+      "generation": 81,
+      "focusedMs": 18.042,
+      "committedMs": 37.852
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 29072,
+      "hwnd": 10361240,
+      "renderer": 2,
+      "generation": 82,
+      "focusedMs": 22.093,
+      "committedMs": 51.682
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 29072,
+      "hwnd": 18814514,
+      "renderer": 2,
+      "generation": 85,
+      "focusedMs": 53.386,
+      "committedMs": 74.378
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 29072,
+      "hwnd": 18880050,
+      "renderer": 2,
+      "generation": 86,
+      "focusedMs": 60.884,
+      "committedMs": 64.12
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 29072,
+      "hwnd": 18945586,
+      "renderer": 2,
+      "generation": 87,
+      "focusedMs": 57.145,
+      "committedMs": 77.426
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 29072,
+      "hwnd": 19011122,
+      "renderer": 2,
+      "generation": 88,
+      "focusedMs": 65.268,
+      "committedMs": 69.51
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 29072,
+      "hwnd": 19076658,
+      "renderer": 2,
+      "generation": 89,
+      "focusedMs": 71.584,
+      "committedMs": 88.024
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 29072,
+      "hwnd": 19142194,
+      "renderer": 2,
+      "generation": 90,
+      "focusedMs": 72.795,
+      "committedMs": 78.592
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 24256,
+      "hwnd": 15535390,
+      "renderer": 2,
+      "generation": 91,
+      "focusedMs": 148.002,
+      "committedMs": 164.383
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 24256,
+      "hwnd": 10096664,
+      "renderer": 2,
+      "generation": 92,
+      "focusedMs": 74.686,
+      "committedMs": 116.519
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 24256,
+      "hwnd": 15535390,
+      "renderer": 2,
+      "generation": 91,
+      "focusedMs": 27.802,
+      "committedMs": 67.562
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 24256,
+      "hwnd": 10096664,
+      "renderer": 2,
+      "generation": 92,
+      "focusedMs": 32.612,
+      "committedMs": 63.434
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 24256,
+      "hwnd": 15600926,
+      "renderer": 2,
+      "generation": 95,
+      "focusedMs": 61.384,
+      "committedMs": 71.1
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 24256,
+      "hwnd": 15666462,
+      "renderer": 2,
+      "generation": 96,
+      "focusedMs": 62.878,
+      "committedMs": 84.503
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 24256,
+      "hwnd": 15731998,
+      "renderer": 2,
+      "generation": 97,
+      "focusedMs": 68.76,
+      "committedMs": 73.871
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 24256,
+      "hwnd": 15797534,
+      "renderer": 2,
+      "generation": 98,
+      "focusedMs": 58.637,
+      "committedMs": 81.638
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 24256,
+      "hwnd": 15863070,
+      "renderer": 2,
+      "generation": 99,
+      "focusedMs": 73.815,
+      "committedMs": 84.949
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 24256,
+      "hwnd": 15928606,
+      "renderer": 2,
+      "generation": 100,
+      "focusedMs": 105.904,
+      "committedMs": 133.151
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 5872,
+      "hwnd": 5378668,
+      "renderer": 2,
+      "generation": 101,
+      "focusedMs": 111.301,
+      "committedMs": 115.004
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 5872,
+      "hwnd": 9115834,
+      "renderer": 2,
+      "generation": 102,
+      "focusedMs": 76.881,
+      "committedMs": 114.917
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 5872,
+      "hwnd": 5378668,
+      "renderer": 2,
+      "generation": 101,
+      "focusedMs": 18.265,
+      "committedMs": 35.957
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 5872,
+      "hwnd": 9115834,
+      "renderer": 2,
+      "generation": 102,
+      "focusedMs": 18.13,
+      "committedMs": 42.411
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5872,
+      "hwnd": 5444204,
+      "renderer": 2,
+      "generation": 105,
+      "focusedMs": 52.437,
+      "committedMs": 76.492
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5872,
+      "hwnd": 5509740,
+      "renderer": 2,
+      "generation": 106,
+      "focusedMs": 56.944,
+      "committedMs": 62.77
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5872,
+      "hwnd": 5575276,
+      "renderer": 2,
+      "generation": 107,
+      "focusedMs": 53.041,
+      "committedMs": 61.621
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5872,
+      "hwnd": 5640812,
+      "renderer": 2,
+      "generation": 108,
+      "focusedMs": 60.245,
+      "committedMs": 65.22
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5872,
+      "hwnd": 5706348,
+      "renderer": 2,
+      "generation": 109,
+      "focusedMs": 65.558,
+      "committedMs": 81.979
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5872,
+      "hwnd": 5771884,
+      "renderer": 2,
+      "generation": 110,
+      "focusedMs": 63.458,
+      "committedMs": 69.365
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 30384,
+      "hwnd": 7999082,
+      "renderer": 2,
+      "generation": 111,
+      "focusedMs": 199.524,
+      "committedMs": 221.935
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 30384,
+      "hwnd": 15273324,
+      "renderer": 2,
+      "generation": 112,
+      "focusedMs": 102.535,
+      "committedMs": 140.374
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 30384,
+      "hwnd": 7999082,
+      "renderer": 2,
+      "generation": 111,
+      "focusedMs": 31.194,
+      "committedMs": 68.418
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 30384,
+      "hwnd": 15273324,
+      "renderer": 2,
+      "generation": 112,
+      "focusedMs": 33.094,
+      "committedMs": 64.609
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 30384,
+      "hwnd": 8064618,
+      "renderer": 2,
+      "generation": 115,
+      "focusedMs": 72.011,
+      "committedMs": 87.5
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 30384,
+      "hwnd": 8130154,
+      "renderer": 2,
+      "generation": 116,
+      "focusedMs": 70.751,
+      "committedMs": 109.943
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 30384,
+      "hwnd": 8195690,
+      "renderer": 2,
+      "generation": 117,
+      "focusedMs": 87.424,
+      "committedMs": 96.643
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 30384,
+      "hwnd": 8261226,
+      "renderer": 2,
+      "generation": 118,
+      "focusedMs": 79.523,
+      "committedMs": 108.129
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 30384,
+      "hwnd": 8326762,
+      "renderer": 2,
+      "generation": 119,
+      "focusedMs": 72.393,
+      "committedMs": 89.205
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 30384,
+      "hwnd": 8392298,
+      "renderer": 2,
+      "generation": 120,
+      "focusedMs": 67.266,
+      "committedMs": 99.882
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 28796,
+      "hwnd": 14028832,
+      "renderer": 2,
+      "generation": 121,
+      "focusedMs": 196.27,
+      "committedMs": 204.681
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 28796,
+      "hwnd": 7672276,
+      "renderer": 2,
+      "generation": 122,
+      "focusedMs": 154.083,
+      "committedMs": 219.847
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 28796,
+      "hwnd": 14028832,
+      "renderer": 2,
+      "generation": 121,
+      "focusedMs": 34.332,
+      "committedMs": 67.821
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 28796,
+      "hwnd": 7672276,
+      "renderer": 2,
+      "generation": 122,
+      "focusedMs": 30.692,
+      "committedMs": 73.474
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 28796,
+      "hwnd": 14094368,
+      "renderer": 2,
+      "generation": 125,
+      "focusedMs": 90.338,
+      "committedMs": 113.565
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 28796,
+      "hwnd": 14159904,
+      "renderer": 2,
+      "generation": 126,
+      "focusedMs": 69.467,
+      "committedMs": 89.967
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 28796,
+      "hwnd": 14225440,
+      "renderer": 2,
+      "generation": 127,
+      "focusedMs": 108.508,
+      "committedMs": 140.777
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 28796,
+      "hwnd": 14290976,
+      "renderer": 2,
+      "generation": 128,
+      "focusedMs": 82.447,
+      "committedMs": 95.667
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 28796,
+      "hwnd": 14356512,
+      "renderer": 2,
+      "generation": 129,
+      "focusedMs": 76.331,
+      "committedMs": 115.723
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 28796,
+      "hwnd": 14422048,
+      "renderer": 2,
+      "generation": 130,
+      "focusedMs": 73.47,
+      "committedMs": 87.371
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 22504,
+      "hwnd": 10099114,
+      "renderer": 2,
+      "generation": 131,
+      "focusedMs": 133.967,
+      "committedMs": 148.957
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 22504,
+      "hwnd": 10686172,
+      "renderer": 2,
+      "generation": 132,
+      "focusedMs": 78.93,
+      "committedMs": 110.656
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 22504,
+      "hwnd": 10099114,
+      "renderer": 2,
+      "generation": 131,
+      "focusedMs": 19.798,
+      "committedMs": 50.498
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 22504,
+      "hwnd": 10686172,
+      "renderer": 2,
+      "generation": 132,
+      "focusedMs": 37.092,
+      "committedMs": 45.626
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 22504,
+      "hwnd": 10164650,
+      "renderer": 2,
+      "generation": 135,
+      "focusedMs": 59.24,
+      "committedMs": 66.308
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 22504,
+      "hwnd": 10230186,
+      "renderer": 2,
+      "generation": 136,
+      "focusedMs": 63.756,
+      "committedMs": 82.227
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 22504,
+      "hwnd": 10295722,
+      "renderer": 2,
+      "generation": 137,
+      "focusedMs": 51.991,
+      "committedMs": 63.235
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 22504,
+      "hwnd": 10361258,
+      "renderer": 2,
+      "generation": 138,
+      "focusedMs": 68.676,
+      "committedMs": 89.132
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 22504,
+      "hwnd": 10426794,
+      "renderer": 2,
+      "generation": 139,
+      "focusedMs": 69.244,
+      "committedMs": 74.391
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 22504,
+      "hwnd": 10492330,
+      "renderer": 2,
+      "generation": 140,
+      "focusedMs": 59.082,
+      "committedMs": 83.771
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 5156,
+      "hwnd": 6558316,
+      "renderer": 2,
+      "generation": 141,
+      "focusedMs": 144.125,
+      "committedMs": 153.508
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 5156,
+      "hwnd": 6557676,
+      "renderer": 2,
+      "generation": 142,
+      "focusedMs": 102.419,
+      "committedMs": 149.996
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 5156,
+      "hwnd": 6558316,
+      "renderer": 2,
+      "generation": 141,
+      "focusedMs": 21.329,
+      "committedMs": 41.099
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 5156,
+      "hwnd": 6557676,
+      "renderer": 2,
+      "generation": 142,
+      "focusedMs": 20.737,
+      "committedMs": 71.059
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5156,
+      "hwnd": 6623852,
+      "renderer": 2,
+      "generation": 145,
+      "focusedMs": 70.115,
+      "committedMs": 88.952
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5156,
+      "hwnd": 6689388,
+      "renderer": 2,
+      "generation": 146,
+      "focusedMs": 56.277,
+      "committedMs": 70.794
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5156,
+      "hwnd": 6754924,
+      "renderer": 2,
+      "generation": 147,
+      "focusedMs": 60.612,
+      "committedMs": 83.872
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5156,
+      "hwnd": 6820460,
+      "renderer": 2,
+      "generation": 148,
+      "focusedMs": 54.512,
+      "committedMs": 64.869
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 5156,
+      "hwnd": 6885996,
+      "renderer": 2,
+      "generation": 149,
+      "focusedMs": 52.044,
+      "committedMs": 72.243
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 5156,
+      "hwnd": 6951532,
+      "renderer": 2,
+      "generation": 150,
+      "focusedMs": 52.552,
+      "committedMs": 62.458
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 19860,
+      "hwnd": 12718104,
+      "renderer": 2,
+      "generation": 151,
+      "focusedMs": 325.434,
+      "committedMs": 363.747
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 19860,
+      "hwnd": 3807558,
+      "renderer": 2,
+      "generation": 152,
+      "focusedMs": 104.367,
+      "committedMs": 149.337
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 19860,
+      "hwnd": 12718104,
+      "renderer": 2,
+      "generation": 151,
+      "focusedMs": 31.031,
+      "committedMs": 75.598
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 19860,
+      "hwnd": 3807558,
+      "renderer": 2,
+      "generation": 152,
+      "focusedMs": 35.057,
+      "committedMs": 65.552
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 19860,
+      "hwnd": 12783640,
+      "renderer": 2,
+      "generation": 155,
+      "focusedMs": 185.199,
+      "committedMs": 194.336
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 19860,
+      "hwnd": 12849176,
+      "renderer": 2,
+      "generation": 156,
+      "focusedMs": 155.16,
+      "committedMs": 210.481
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 19860,
+      "hwnd": 12914712,
+      "renderer": 2,
+      "generation": 157,
+      "focusedMs": 96.495,
+      "committedMs": 113.005
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 19860,
+      "hwnd": 12980248,
+      "renderer": 2,
+      "generation": 158,
+      "focusedMs": 84.737,
+      "committedMs": 134.472
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 19860,
+      "hwnd": 13045784,
+      "renderer": 2,
+      "generation": 159,
+      "focusedMs": 92.005,
+      "committedMs": 115.324
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 19860,
+      "hwnd": 13111320,
+      "renderer": 2,
+      "generation": 160,
+      "focusedMs": 168.855,
+      "committedMs": 221.043
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 18148,
+      "hwnd": 7148140,
+      "renderer": 2,
+      "generation": 161,
+      "focusedMs": 169.585,
+      "committedMs": 184.932
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 18148,
+      "hwnd": 12849130,
+      "renderer": 2,
+      "generation": 162,
+      "focusedMs": 125.353,
+      "committedMs": 257.11
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 18148,
+      "hwnd": 7148140,
+      "renderer": 2,
+      "generation": 161,
+      "focusedMs": 47.312,
+      "committedMs": 115.391
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 18148,
+      "hwnd": 12849130,
+      "renderer": 2,
+      "generation": 162,
+      "focusedMs": 53.043,
+      "committedMs": 153.99
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 18148,
+      "hwnd": 7213676,
+      "renderer": 2,
+      "generation": 165,
+      "focusedMs": 139.857,
+      "committedMs": 185.551
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 18148,
+      "hwnd": 7279212,
+      "renderer": 2,
+      "generation": 166,
+      "focusedMs": 68.076,
+      "committedMs": 95.082
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 18148,
+      "hwnd": 7344748,
+      "renderer": 2,
+      "generation": 167,
+      "focusedMs": 52.222,
+      "committedMs": 89.344
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 18148,
+      "hwnd": 7410284,
+      "renderer": 2,
+      "generation": 168,
+      "focusedMs": 94.9,
+      "committedMs": 113.702
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 18148,
+      "hwnd": 7475820,
+      "renderer": 2,
+      "generation": 169,
+      "focusedMs": 89.885,
+      "committedMs": 117.021
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 18148,
+      "hwnd": 7541356,
+      "renderer": 2,
+      "generation": 170,
+      "focusedMs": 74.123,
+      "committedMs": 80.791
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 17988,
+      "hwnd": 2627808,
+      "renderer": 2,
+      "generation": 171,
+      "focusedMs": 117.84,
+      "committedMs": 131.136
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 17988,
+      "hwnd": 3344264,
+      "renderer": 2,
+      "generation": 172,
+      "focusedMs": 52.325,
+      "committedMs": 70.666
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 17988,
+      "hwnd": 2627808,
+      "renderer": 2,
+      "generation": 171,
+      "focusedMs": 13.908,
+      "committedMs": 38.515
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 17988,
+      "hwnd": 3344264,
+      "renderer": 2,
+      "generation": 172,
+      "focusedMs": 15.239,
+      "committedMs": 30.426
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 17988,
+      "hwnd": 2693344,
+      "renderer": 2,
+      "generation": 175,
+      "focusedMs": 57.247,
+      "committedMs": 80.394
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 17988,
+      "hwnd": 2758880,
+      "renderer": 2,
+      "generation": 176,
+      "focusedMs": 46.545,
+      "committedMs": 72.322
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 17988,
+      "hwnd": 2824416,
+      "renderer": 2,
+      "generation": 177,
+      "focusedMs": 46.403,
+      "committedMs": 58.794
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 17988,
+      "hwnd": 2889952,
+      "renderer": 2,
+      "generation": 178,
+      "focusedMs": 48.442,
+      "committedMs": 71.773
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 17988,
+      "hwnd": 11933882,
+      "renderer": 2,
+      "generation": 179,
+      "focusedMs": 59.988,
+      "committedMs": 75.162
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 17988,
+      "hwnd": 11999418,
+      "renderer": 2,
+      "generation": 180,
+      "focusedMs": 47.082,
+      "committedMs": 75.028
+    },
+    {
+      "tool": "ask",
+      "phase": "cold",
+      "pid": 12804,
+      "hwnd": 12387964,
+      "renderer": 2,
+      "generation": 181,
+      "focusedMs": 262.187,
+      "committedMs": 271.598
+    },
+    {
+      "tool": "reports",
+      "phase": "sibling",
+      "pid": 12804,
+      "hwnd": 8131180,
+      "renderer": 2,
+      "generation": 182,
+      "focusedMs": 144.777,
+      "committedMs": 209.591
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 12804,
+      "hwnd": 12387964,
+      "renderer": 2,
+      "generation": 181,
+      "focusedMs": 29.768,
+      "committedMs": 60.244
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 12804,
+      "hwnd": 8131180,
+      "renderer": 2,
+      "generation": 182,
+      "focusedMs": 27.648,
+      "committedMs": 65.65
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12804,
+      "hwnd": 12453500,
+      "renderer": 2,
+      "generation": 185,
+      "focusedMs": 89.049,
+      "committedMs": 151.188
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12804,
+      "hwnd": 12519036,
+      "renderer": 2,
+      "generation": 186,
+      "focusedMs": 93.964,
+      "committedMs": 109.808
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12804,
+      "hwnd": 12584572,
+      "renderer": 2,
+      "generation": 187,
+      "focusedMs": 53.302,
+      "committedMs": 85.01
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12804,
+      "hwnd": 12650108,
+      "renderer": 2,
+      "generation": 188,
+      "focusedMs": 49.42,
+      "committedMs": 58.379
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 12804,
+      "hwnd": 12715644,
+      "renderer": 2,
+      "generation": 189,
+      "focusedMs": 50.842,
+      "committedMs": 75.69
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 12804,
+      "hwnd": 12781180,
+      "renderer": 2,
+      "generation": 190,
+      "focusedMs": 102.824,
+      "committedMs": 124.637
+    },
+    {
+      "tool": "reports",
+      "phase": "cold",
+      "pid": 23216,
+      "hwnd": 8652634,
+      "renderer": 2,
+      "generation": 191,
+      "focusedMs": 244.046,
+      "committedMs": 281.413
+    },
+    {
+      "tool": "ask",
+      "phase": "sibling",
+      "pid": 23216,
+      "hwnd": 2033628,
+      "renderer": 2,
+      "generation": 192,
+      "focusedMs": 172.778,
+      "committedMs": 228.095
+    },
+    {
+      "tool": "reports",
+      "phase": "reuse",
+      "pid": 23216,
+      "hwnd": 8652634,
+      "renderer": 2,
+      "generation": 191,
+      "focusedMs": 42.084,
+      "committedMs": 86.779
+    },
+    {
+      "tool": "ask",
+      "phase": "reuse",
+      "pid": 23216,
+      "hwnd": 2033628,
+      "renderer": 2,
+      "generation": 192,
+      "focusedMs": 37.489,
+      "committedMs": 65.5
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 23216,
+      "hwnd": 8718170,
+      "renderer": 2,
+      "generation": 195,
+      "focusedMs": 70.582,
+      "committedMs": 87.933
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 23216,
+      "hwnd": 8783706,
+      "renderer": 2,
+      "generation": 196,
+      "focusedMs": 88.783,
+      "committedMs": 114.659
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 23216,
+      "hwnd": 8849242,
+      "renderer": 2,
+      "generation": 197,
+      "focusedMs": 51.936,
+      "committedMs": 71.68
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 23216,
+      "hwnd": 8914778,
+      "renderer": 2,
+      "generation": 198,
+      "focusedMs": 96.276,
+      "committedMs": 126.195
+    },
+    {
+      "tool": "ask",
+      "phase": "warm",
+      "pid": 23216,
+      "hwnd": 8980314,
+      "renderer": 2,
+      "generation": 199,
+      "focusedMs": 107.822,
+      "committedMs": 135.301
+    },
+    {
+      "tool": "reports",
+      "phase": "warm",
+      "pid": 23216,
+      "hwnd": 2558148,
+      "renderer": 2,
+      "generation": 200,
+      "focusedMs": 86.962,
+      "committedMs": 112.414
+    }
+  ],
+  "resources": {},
+  "initialIdleSeconds": 3.641,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "5c859cd6a89b0dd6a6a2aa2bf461a84021c481def9ef5c793f8651a49f4bc73c",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+    "scripts\\hybrid-qa\\reader.py": "85156d74f80b8bb0017b9463801508abfce2d268a0ce3cbeef2006dd05b27188",
+    "scripts\\compare-island-performance.py": "59249d723d9682111e31813efbf2a37fb90afe620a959884110db273f39c6b13",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "cpu",
+  "quietWaitSeconds": 57.04,
+  "summary": {
+    "cold": {
+      "ask": {
+        "committedMs": {
+          "n": 10,
+          "min": 101.621,
+          "median": 139.805,
+          "p95": 271.598,
+          "max": 271.598
+        },
+        "focusedMs": {
+          "n": 10,
+          "min": 98.913,
+          "median": 132.892,
+          "p95": 262.187,
+          "max": 262.187
+        }
+      },
+      "reports": {
+        "committedMs": {
+          "n": 10,
+          "min": 122.875,
+          "median": 151.161,
+          "p95": 363.747,
+          "max": 363.747
+        },
+        "focusedMs": {
+          "n": 10,
+          "min": 108.988,
+          "median": 134.697,
+          "p95": 325.434,
+          "max": 325.434
+        }
+      }
+    },
+    "warm": {
+      "ask": {
+        "committedMs": {
+          "n": 60,
+          "min": 42.332,
+          "median": 67.906,
+          "p95": 115.324,
+          "max": 194.336
+        },
+        "focusedMs": {
+          "n": 60,
+          "min": 37.007,
+          "median": 59.614,
+          "p95": 96.495,
+          "max": 185.199
+        }
+      },
+      "reports": {
+        "committedMs": {
+          "n": 60,
+          "min": 52.938,
+          "median": 80.75,
+          "p95": 151.188,
+          "max": 221.043
+        },
+        "focusedMs": {
+          "n": 60,
+          "min": 36.468,
+          "median": 55.389,
+          "p95": 108.508,
+          "max": 168.855
+        }
+      }
+    },
+    "sibling": {
+      "ask": {
+        "committedMs": {
+          "n": 10,
+          "min": 64.281,
+          "median": 96.281,
+          "p95": 228.095,
+          "max": 228.095
+        },
+        "focusedMs": {
+          "n": 10,
+          "min": 45.972,
+          "median": 65.493,
+          "p95": 172.778,
+          "max": 172.778
+        }
+      },
+      "reports": {
+        "committedMs": {
+          "n": 10,
+          "min": 93.354,
+          "median": 135.748,
+          "p95": 257.11,
+          "max": 257.11
+        },
+        "focusedMs": {
+          "n": 10,
+          "min": 62.985,
+          "median": 93.595,
+          "p95": 154.083,
+          "max": 154.083
+        }
+      }
+    },
+    "reuse": {
+      "ask": {
+        "committedMs": {
+          "n": 20,
+          "min": 27.837,
+          "median": 40.283,
+          "p95": 67.821,
+          "max": 115.391
+        },
+        "focusedMs": {
+          "n": 20,
+          "min": 13.752,
+          "median": 19.797,
+          "p95": 37.489,
+          "max": 47.312
+        }
+      },
+      "reports": {
+        "committedMs": {
+          "n": 20,
+          "min": 33.404,
+          "median": 50.954,
+          "p95": 86.779,
+          "max": 153.99
+        },
+        "focusedMs": {
+          "n": 20,
+          "min": 13.484,
+          "median": 20.267,
+          "p95": 42.084,
+          "max": 53.043
+        }
+      }
+    }
+  },
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 126.49
+}

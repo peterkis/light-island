@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "rule": "First attempt with unchanged Windows last-input marker and cursor at each scheduled position. Any numerical or setup failure without input aborts. No changes to acceptance checks. Any failed cleanup aborts.",
+  "attempts": 19,
+  "selected": 18,
+  "excluded": [
+    [
+      10,
+      10,
+      "original",
+      "PASS",
+      null
+    ]
+  ],
+  "order": [
+    "original",
+    "cpu",
+    "gpu",
+    "gpu",
+    "cpu",
+    "original",
+    "cpu",
+    "gpu",
+    "original",
+    "original",
+    "gpu",
+    "cpu",
+    "gpu",
+    "original",
+    "cpu",
+    "cpu",
+    "original",
+    "gpu"
+  ],
+  "quietLogSha256": "f6747f692a8804a0f7cb8630d7eaf28afc0a2054ccf5e5081a0eb91a5ce6df0e",
+  "dataSha256": "bfe195f4c3614dd4e2b7fd12213e3809d1f62769d91b56b8585685e8fd028c1d"
+}

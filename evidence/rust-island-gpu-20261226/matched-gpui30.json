@@ -1,0 +1,254 @@
+{
+  "cpu": "run-2026-12-26T04-46-17-331Z",
+  "gpu": "run-2026-12-26T04-50-24-574Z",
+  "status": "PASS",
+  "compared": 2354,
+  "identical": 2354,
+  "differingPixels": 0,
+  "peak": 0,
+  "absoluteError": 0,
+  "tracks": [
+    {
+      "name": "activity",
+      "c": {
+        "renderer": "cpu",
+        "frames": 529,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 529,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 529,
+        "panels": 122,
+        "filters": 83,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "7f5710cd261a121b0ed2dd6f0dc85ea33591c1c8095cd6d14cf99f639f08bb09",
+      "gpuSHA": "7f5710cd261a121b0ed2dd6f0dc85ea33591c1c8095cd6d14cf99f639f08bb09",
+      "identical": 529,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    },
+    {
+      "name": "reverse",
+      "c": {
+        "renderer": "cpu",
+        "frames": 156,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 156,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 156,
+        "panels": 13,
+        "filters": 12,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b",
+      "gpuSHA": "b3eed284d8e657977ff0279b1d48285561f46a54f3b34f81b56c1733e8f5bf3b",
+      "identical": 156,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    },
+    {
+      "name": "lab",
+      "c": {
+        "renderer": "cpu",
+        "frames": 592,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 592,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 592,
+        "panels": 122,
+        "filters": 86,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "900bf51b9acdb117b3707a03cf97e9f7185507a4b4c4688054ac69879565e5ea",
+      "gpuSHA": "900bf51b9acdb117b3707a03cf97e9f7185507a4b4c4688054ac69879565e5ea",
+      "identical": 592,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    },
+    {
+      "name": "timer",
+      "c": {
+        "renderer": "cpu",
+        "frames": 367,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 367,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 367,
+        "panels": 77,
+        "filters": 54,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "7ae98ab9ef486f59756ee8e0433d51167803e0f0940e7cd37d1cb5e45a589f6c",
+      "gpuSHA": "7ae98ab9ef486f59756ee8e0433d51167803e0f0940e7cd37d1cb5e45a589f6c",
+      "identical": 367,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    },
+    {
+      "name": "swipe",
+      "c": {
+        "renderer": "cpu",
+        "frames": 156,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 156,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 156,
+        "panels": 26,
+        "filters": 18,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "58b16ac2d8c22ddef731115946dfd4b6b2ea97f70d05d3063b2eb399cb264345",
+      "gpuSHA": "58b16ac2d8c22ddef731115946dfd4b6b2ea97f70d05d3063b2eb399cb264345",
+      "identical": 156,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    },
+    {
+      "name": "reduced",
+      "c": {
+        "renderer": "cpu",
+        "frames": 113,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 113,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 113,
+        "panels": 54,
+        "filters": 0,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "e250078c0942e825e7902b5b20e5468233bf7a0d01dd772766ee5ec96a720a69",
+      "gpuSHA": "e250078c0942e825e7902b5b20e5468233bf7a0d01dd772766ee5ec96a720a69",
+      "identical": 113,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    },
+    {
+      "name": "dock",
+      "c": {
+        "renderer": "cpu",
+        "frames": 200,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 200,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 200,
+        "panels": 24,
+        "filters": 16,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "ee8fd27a253aaf7f542e441951b2589aee7cf9391fb6d58ab2facfbb9309e16f",
+      "gpuSHA": "ee8fd27a253aaf7f542e441951b2589aee7cf9391fb6d58ab2facfbb9309e16f",
+      "identical": 200,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    },
+    {
+      "name": "stack",
+      "c": {
+        "renderer": "cpu",
+        "frames": 241,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "g": {
+        "renderer": "gpu",
+        "engine": "gpui_renderer_d3d11",
+        "gpuiFrames": 241,
+        "adapter": "Intel(R) Iris(R) Xe Graphics",
+        "frames": 241,
+        "panels": 98,
+        "filters": 67,
+        "effects": "classic",
+        "companionFrames": 0,
+        "shadows": false
+      },
+      "geometryEqual": true,
+      "cpuSHA": "553b2faee3362045b6dabf8781105dec7fdb4b35c33f711ac8d6a25e7b36f992",
+      "gpuSHA": "553b2faee3362045b6dabf8781105dec7fdb4b35c33f711ac8d6a25e7b36f992",
+      "identical": 241,
+      "changed": 0,
+      "abs": 0,
+      "peak": 0,
+      "byFrame": []
+    }
+  ],
+  "filters": 336,
+  "gpui": 2354
+}

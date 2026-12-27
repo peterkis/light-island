@@ -1,0 +1,439 @@
+{
+  "version": "hybrid36",
+  "executables": {
+    "samewave-island.exe": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+    "samewave-business.exe": "a92b1fbaf8a6fa686c19a5f210c251d697cb3ee233e7099b30858266cbe672d2",
+    "samewave-workbench.exe": "0cb0352e7ac5a607a07571b740f3ff8616ed2b3c6875ffb5c833285a812f91f2"
+  },
+  "verificationDriverDelta": [
+    "scripts/qa-native-rust.py"
+  ],
+  "measurements": {
+    "island-units05": {
+      "status": "PASS",
+      "passed": 189
+    },
+    "island-devices05": {
+      "status": "PASS",
+      "passed": 2
+    },
+    "kit-units04": {
+      "status": "PASS",
+      "passed": 11
+    },
+    "legacy-test01": {
+      "status": "PASS",
+      "passed": 21
+    },
+    "workbench-test01": {
+      "status": "PASS",
+      "passed": 15
+    },
+    "kit-clippy03": {
+      "status": "PASS"
+    },
+    "island-clippy03": {
+      "status": "PASS"
+    },
+    "legacy-clippy01": {
+      "status": "PASS"
+    },
+    "workbench-clippy01": {
+      "status": "PASS"
+    },
+    "qa-parity-build03": {
+      "status": "PASS"
+    },
+    "island-product03": {
+      "status": "PASS"
+    },
+    "native-island-fmt": {
+      "status": "PASS"
+    },
+    "business-host-fmt": {
+      "status": "PASS"
+    },
+    "npmCheck": {
+      "status": "PASS",
+      "tests": 260,
+      "sourceCases": 95
+    },
+    "comparisonTests": {
+      "status": "PASS",
+      "passed": 4
+    },
+    "chrome": {
+      "startTime": "2026-12-26T13:14:08.079Z",
+      "duration": 651227.378,
+      "expected": 109,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cpu-expiry02": {
+      "status": "PASS",
+      "assertionGroups": 4,
+      "helpers": 1,
+      "launchCount": 1,
+      "backend": "cpu",
+      "timings": [
+        8.037,
+        60.034
+      ]
+    },
+    "gpu-expiry02": {
+      "status": "PASS",
+      "assertionGroups": 4,
+      "helpers": 1,
+      "launchCount": 1,
+      "backend": "gpu",
+      "timings": [
+        8.03,
+        60.024
+      ]
+    },
+    "gpu-functional06": {
+      "status": "PASS",
+      "assertionGroups": 6,
+      "helpers": 1,
+      "launchCount": 1,
+      "backend": "gpu"
+    },
+    "cpu-functional04": {
+      "status": "PASS",
+      "assertionGroups": 6,
+      "helpers": 1,
+      "launchCount": 1,
+      "backend": "cpu"
+    },
+    "gpu-readers03": {
+      "status": "PASS",
+      "assertionGroups": 14,
+      "helpers": 2,
+      "launchCount": 1,
+      "backend": "gpu",
+      "observedCloseMs": {
+        "min": 37.0,
+        "max": 84.65
+      }
+    },
+    "cpu-readers03": {
+      "status": "PASS",
+      "assertionGroups": 14,
+      "helpers": 2,
+      "launchCount": 1,
+      "backend": "cpu",
+      "observedCloseMs": {
+        "min": 15.38,
+        "max": 31.09
+      }
+    },
+    "faults04": {
+      "status": "PASS",
+      "assertionGroups": 20,
+      "helpers": 11,
+      "launchCount": 6,
+      "backend": "gpu"
+    },
+    "workbench03": {
+      "status": "PASS",
+      "assertionGroups": 4,
+      "helpers": 1,
+      "launchCount": 2,
+      "backend": "gpu"
+    },
+    "mask-before": {
+      "status": "RED",
+      "observedSeconds": [
+        8.035,
+        11.592
+      ]
+    },
+    "mask-after": {
+      "status": "PASS",
+      "observedSeconds": [
+        8.021,
+        8.013
+      ]
+    },
+    "portable01": {
+      "status": "PASS",
+      "groups": 3
+    },
+    "native-default02": {
+      "status": "PASS",
+      "groups": 20,
+      "mode": "default"
+    },
+    "native-gpu01": {
+      "status": "PASS",
+      "groups": 21,
+      "mode": "gpu"
+    },
+    "drag-cpu02": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "cpu"
+    },
+    "drag-cpu04": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "cpu"
+    },
+    "drag-gpu02": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "gpu"
+    },
+    "drag-loss01": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "host-loss"
+    },
+    "drag-pill01": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "pill-loss"
+    },
+    "paths01/auto": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "auto"
+    },
+    "paths01/cpu": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "cpu"
+    },
+    "paths01/device-loss": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "device-loss"
+    },
+    "paths01/liquid": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "gpu"
+    },
+    "paths01/no-device": {
+      "status": "PASS",
+      "groups": 4,
+      "mode": "no-device"
+    },
+    "still01": {
+      "status": "PASS",
+      "pairs": 15
+    }
+  },
+  "frames": {
+    "regression": "PASS",
+    "rawOriginal": {
+      "classic": "RED",
+      "standard": "RED"
+    },
+    "qaSHA256": "1b65ddd8cfdca56916b1bddf4717904eaef7eb2af21cf97cd435cfa69fa55b67",
+    "byteEqualToPrevious": 13112,
+    "geometryEqualToPrevious": 13112,
+    "newChangedPixels": 0,
+    "cpuGpuPairs": 6556,
+    "sameBytesWithinPair": 6556,
+    "liquidPoses": [
+      {
+        "name": "gpui35-activity",
+        "pairs": 264,
+        "scale": 1,
+        "effects": "standard",
+        "shadows": true,
+        "companionFrames": 69
+      },
+      {
+        "name": "gpui35-drag",
+        "pairs": 264,
+        "scale": 1,
+        "effects": "standard",
+        "shadows": true,
+        "companionFrames": 69
+      },
+      {
+        "name": "gpui35-light",
+        "pairs": 264,
+        "scale": 1.25,
+        "effects": "liquid",
+        "shadows": true,
+        "companionFrames": 69
+      },
+      {
+        "name": "gpui35-pair2",
+        "pairs": 264,
+        "scale": 2,
+        "effects": "standard",
+        "shadows": true,
+        "companionFrames": 69
+      },
+      {
+        "name": "gpui35-reduced",
+        "pairs": 264,
+        "scale": 1.5,
+        "effects": "standard",
+        "shadows": true,
+        "companionFrames": 68
+      },
+      {
+        "name": "gpui35-solo",
+        "pairs": 264,
+        "scale": 1,
+        "effects": "standard",
+        "shadows": true,
+        "companionFrames": 67
+      },
+      {
+        "name": "gpui35-solo2",
+        "pairs": 264,
+        "scale": 2,
+        "effects": "standard",
+        "shadows": true,
+        "companionFrames": 67
+      }
+    ],
+    "appearance": {
+      "classic": {
+        "original": {
+          "run": "run-2026-12-26T13-45-35-585Z",
+          "rawStatus": "RED",
+          "compareExit": 1,
+          "scopeStatus": "RED",
+          "scopeExit": 1,
+          "required": {
+            "frames": 2279,
+            "exact": 1665,
+            "visible": 119468288,
+            "changed": 178444,
+            "alpha": 6274,
+            "rgb": 173699,
+            "absoluteError": 657198,
+            "maxDelta": 255
+          },
+          "accepted": {
+            "frames": 75,
+            "exact": 0,
+            "visible": 17386530,
+            "changed": 5205017,
+            "alpha": 797,
+            "rgb": 5205017,
+            "absoluteError": 714576728,
+            "maxDelta": 255
+          },
+          "geometry": {
+            "frames": 2354,
+            "sizeMismatches": 0,
+            "motionMismatches": {}
+          }
+        },
+        "viewer": "original/temp/run-2026-12-26T13-45-35-585Z/viewer.html",
+        "differencePct": 0.149365,
+        "equalToPriorSummary": true
+      },
+      "standard": {
+        "original": {
+          "run": "run-2026-12-26T13-48-18-931Z",
+          "rawStatus": "RED",
+          "compareExit": 1,
+          "scopeStatus": "RED",
+          "scopeExit": 1,
+          "required": {
+            "frames": 2279,
+            "exact": 1591,
+            "visible": 119569265,
+            "changed": 359298,
+            "alpha": 160306,
+            "rgb": 212030,
+            "absoluteError": 51027043,
+            "maxDelta": 255
+          },
+          "accepted": {
+            "frames": 75,
+            "exact": 0,
+            "visible": 17386530,
+            "changed": 5205017,
+            "alpha": 797,
+            "rgb": 5205017,
+            "absoluteError": 714576728,
+            "maxDelta": 255
+          },
+          "geometry": {
+            "frames": 2354,
+            "sizeMismatches": 102,
+            "motionMismatches": {
+              "velocityX": 88,
+              "neck": 22
+            }
+          }
+        },
+        "viewer": "original/temp/run-2026-12-26T13-48-18-931Z/viewer.html",
+        "differencePct": 0.300494,
+        "equalToPriorSummary": true
+      }
+    },
+    "sources": {
+      "evidence/rust-hybrid-20261226/frames03/results.json": "dd00ce33201708a0fabf57a864e96feeb2d81ea4191749cf99b2b8f251d8b3c9",
+      "evidence/rust-hybrid-20261226/original/scope-final.json": "742c3eaa9fef5748f6c11d48e51532e345f7a60a72fb7d01b890ecf2e4fe73c6",
+      "evidence/rust-island-gpu-20261226/gpui35-modes.json": "1ab16d50cd0a4ee732d197bfe6532b635c8d94827a881cccb55dd3f907e04bed",
+      "evidence/rust-hybrid-20261226/original/run-2026-12-26T13-45-35-585Z.json": "5cc21251861219ba0c7465a08e590b18a097aade2c5e2f20488cbb613820cee0",
+      "evidence/rust-hybrid-20261226/original/temp/run-2026-12-26T13-45-35-585Z/viewer-check.json": "f4164fd29c0d8f48aece618ecfb5dec2467124559828d499e4cd32cbe16a9bf9",
+      "evidence/rust-hybrid-20261226/original/run-2026-12-26T13-48-18-931Z.json": "562e8ec4502b71c2faf81f179359f00ffb6e629bea3c9a390382d2a0e2444d06",
+      "evidence/rust-hybrid-20261226/original/temp/run-2026-12-26T13-48-18-931Z/viewer-check.json": "e37082457197cccb3ac4852c5250bbe623571cb5bbceafab9c7dbe8a5b149050"
+    }
+  },
+  "archive": "4f8b56b4963444a08599744b9ae3e4e3fc1fc38f7a837e54590f6bd2907205d8",
+  "artifacts": {
+    "evidence/rust-hybrid-20261226/hybrid36-delivery.json": "ab24aa690b2b957bf2bea9d1b6aa3a2f39aa5b75390090622ff1de4eeef5f8c5",
+    "evidence/rust-hybrid-20261226/hybrid36-tree.json": "a70169ae8a790ae0f5acfc0a9f4074fa4970ccd07b99864115a799406545766d",
+    "evidence/rust-hybrid-20261226/hybrid36-qa2-tree.json": "b2f76d0c8a61235304639e2358dabaaf58321cdb5ae1f680ec2128d146280087",
+    "evidence/rust-hybrid-20261226/before.json": "070212cff91b3f4e6e97488ee4ab91da8e5b029ac33894dd47c1ee2d432e6dc6",
+    "evidence/rust-hybrid-20261226/hybrid36-handshake.json": "6ee178765cb0b54227a89aef6131b714134a694b0fc708ad5128afb7bdb728f2",
+    "evidence/rust-hybrid-20261226/temp/island-units05.log": "e12b3038d434f50934fbedfd43358311bf3f05ce07d447a2aabf6926fd166a54",
+    "evidence/rust-hybrid-20261226/temp/island-devices05.log": "1ebbebbe20ef7ecacbf11f14fb2ae3d3ccddc0ceaba405f0c8a581ad07870ac6",
+    "evidence/rust-hybrid-20261226/temp/kit-units04.log": "257786ad5398b82e9bf6023e3dc308037058039ede7474de675b6cdd4e25157a",
+    "evidence/rust-hybrid-20261226/temp/legacy-test01.log": "055730547cba3bd64e0569e3b21f7fd86f20ca84fc9a1cd75fd0f1c326e41785",
+    "evidence/rust-hybrid-20261226/temp/workbench-test01.log": "a255becfc6f362c4325b702fb73a775607a36bcdd43fb5df204770535c7c1604",
+    "evidence/rust-hybrid-20261226/temp/kit-clippy03.log": "844cf3f06420a5ed199caa3974093794c28dd0e61815d63cef9bf442a854cdeb",
+    "evidence/rust-hybrid-20261226/temp/island-clippy03.log": "5247316214a8ccb563fd473725903aaadcad2782129680cf6151b0509af9e936",
+    "evidence/rust-hybrid-20261226/temp/legacy-clippy01.log": "f5576a51fe1a3f605cfed71a4d62260a683750e138afc5d9db1a4c93757ffa9d",
+    "evidence/rust-hybrid-20261226/temp/workbench-clippy01.log": "93b7e8d0cfdeddd43277f4324780904197be86a5d8e30d98a79e583ac9b6e292",
+    "evidence/rust-hybrid-20261226/temp/qa-parity-build03.log": "4fa31f5acbe5d876a69bf422cc7374ab8e349460872a915e218e91ed6bf9718a",
+    "evidence/rust-hybrid-20261226/temp/island-product03.log": "8fae483e40c85f0f643bde3849421176adc234cc2aa18c6ed88df1514f0d7220",
+    "evidence/rust-hybrid-20261226/temp/native-island-fmt02.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/rust-hybrid-20261226/temp/business-host-fmt02.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/rust-hybrid-20261226/temp/npm-check02.log": "68d905142d137e290ca3f904ac10a401471f847b1f82e0169868c076aefa69d0",
+    "evidence/rust-hybrid-20261226/temp/parity-tests02.log": "19e5075df8f3561f89e47c65e1bd918529bf1d5d4076421a983aa01532fd0d39",
+    "evidence/rust-hybrid-20261226/temp/browser-full01.log": "fdb3cd48de28c643de6fd6f15d52847fee3589d52c1bcec7884528224ba85230",
+    "evidence/rust-hybrid-20261226/browser-full01/playwright-results.json": "8559c0a4c53ccc4c67918b2576c409985514d53767cafaa95317b47bc90cde5b",
+    "evidence/rust-hybrid-20261226/generation-integrity.json": "6982b486a0ee7e82923b8f88a2291a2428898102bc699f9882487d810e9839a2",
+    "evidence/rust-hybrid-20261226/frame-summary.json": "e3baede9d7c517428cde0197e587b3be70907af152d667f09789b9f6cae7b161",
+    "evidence/rust-hybrid-20261226/temp/frames03.log": "d1b66cd04e08afa518dac00038415e34f598070cd03c9aef941b237f5e259c05",
+    "evidence/rust-hybrid-20261226/cpu-expiry02/results.json": "23af78cd3334ddcc0df577deea16ff778e6c89598a0f301e5dcfdf2cf522e127",
+    "evidence/rust-hybrid-20261226/gpu-expiry02/results.json": "664621d13f619d7671782ca5f7a1a4e89aa7d5838d9504696a2ff472b2e90b59",
+    "evidence/rust-hybrid-20261226/gpu-functional06/results.json": "132ad44e4e01f2d9af0b1110c6eb76a65b1225436ee7776c1dd0c0be5d95c28c",
+    "evidence/rust-hybrid-20261226/cpu-functional04/results.json": "4754ac02d1157402f887ae36076ed20409c8387e8299ec6bf923424eef9f03e7",
+    "evidence/rust-hybrid-20261226/gpu-readers03/results.json": "8bf1c55b9ef37026590bd368afb28fab4652cf030514d3cb515b4cfcc71856a2",
+    "evidence/rust-hybrid-20261226/cpu-readers03/results.json": "c02c2f4a040e7433215ded96b0fd5e4d10326161a65c023c4789e2f9edbd2c7b",
+    "evidence/rust-hybrid-20261226/faults04/results.json": "4a69c463adc1084bbed4fca986d635bac85c569d298ccac00ed5b8a5cd19439d",
+    "evidence/rust-hybrid-20261226/workbench03/results.json": "0467bd724e493b6669b1c6ca53ee1fd7d8a8ed6c2152dd4747ea9c486b3a84bc",
+    "evidence/rust-hybrid-20261226/mask-before/results.json": "bf2171bd363df7604bba5190535baa33671d1c2de3195e887c8d5135ce65fc9c",
+    "evidence/rust-hybrid-20261226/mask-after/results.json": "b6154c5ab328df6c4be67913810466b337581c356b4908fd732cde6eb3df84b5",
+    "evidence/rust-hybrid-20261226/portable01/results.json": "37e02ff73100d57f646f92cc21e30a1017eb3e9d6413140b3a3332057342b0d5",
+    "evidence/rust-hybrid-20261226/native-default02/results.json": "5374d9d20a6ccf83f865c7d576c22ced0265eb646450a372be2e816a2a0bb515",
+    "evidence/rust-hybrid-20261226/native-gpu01/results.json": "43410d63cdef3cae160dd1ccdf66e59c67ec3cc1610c98290d5f92de25c49aaa",
+    "evidence/rust-hybrid-20261226/drag-cpu02/results.json": "2134cecbcaf1df036b077b6d298fbc539542ffc194cb74092ad5867b6037b1b3",
+    "evidence/rust-hybrid-20261226/drag-cpu04/results.json": "6a9d3ec6edb295d3168744578bcca2012e3ef042d8b7a0c64fa4e448510543c7",
+    "evidence/rust-hybrid-20261226/drag-gpu02/results.json": "d3cfdc64cc14b0700a62cf36391103f1ac32b2b302d2b1158537ee9332c5ba87",
+    "evidence/rust-hybrid-20261226/drag-loss01/results.json": "709344889532caca2829640c7f351e7645466acfd87047522dfe224774ff3d88",
+    "evidence/rust-hybrid-20261226/drag-pill01/results.json": "04b2d834c3cebfc303379147facd35f45c039c0a21ef7d7488a8fadebfa99b8b",
+    "evidence/rust-hybrid-20261226/paths01/auto/results.json": "e235656c09f7cf084947feea6f3e7bf2ad62b4773d1685b7ea296a95b7551cf3",
+    "evidence/rust-hybrid-20261226/paths01/cpu/results.json": "f579fd2ead5c577f3883c516e72bd4b121b83dade7f22acfca70be87ab1cd538",
+    "evidence/rust-hybrid-20261226/paths01/device-loss/results.json": "8a3b52ae5a7839368c872cdf2dbcb44baa07bf9a8bab58c8dd1220214d96515a",
+    "evidence/rust-hybrid-20261226/paths01/liquid/results.json": "8ee9d9aaf6ce9f29ac9da3bab42e943a82b726de6836d9a0f9ecd2449363025a",
+    "evidence/rust-hybrid-20261226/paths01/no-device/results.json": "e43450c652b6ba2415e8ec5490e57d705f737c7f0ba6ca29e492d408d356fb6b",
+    "evidence/rust-hybrid-20261226/still01/pairs.json": "5b4d9577c52c9d3b3a4f033378ed01ee872033c092280ae3d1681e54ffec9e1f"
+  }
+}

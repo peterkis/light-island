@@ -1,0 +1,37 @@
+--- a/native-island/src/silhouette.rs
++++ b/native-island/src/silhouette.rs
+@@ -424,17 +424,23 @@
+         if inside {
+             opaque = total - opaque;
+         }
+-        // The midpoint of an axis-aligned cross edge belongs to the
+-        // inner half for both adjacent triangles. Their winding can
+-        // differ; the sample must not depend on which was drawn last.
+-        let shared_midpoint = 2 * opaque == total && bc == 0. && (b.x == c.x || b.y == c.y);
+-        let inclusive = a.x == b.x
+-            || a.y == b.y
+-            || shared_midpoint
+-            || (bc == 0. && rising(b, c))
+-            || (ca == 0. && rising(c, a))
+-            || (2 * opaque == total
+-                && (dot(c - b, c - b) > 1. || (area > 0. && dot(c - b, c - b) == 1.)));
++        let half = 2 * opaque == total;
++        let along = dot(b - a, c - b);
++        let span2 = dot(c - b, c - b);
++        // At half coverage, an axis-aligned or perpendicular connector
++        // owns its midpoint. For a sample strictly inside the inner
++        // triangle, include the medians, non-obtuse joins and short ramps.
++        let shared = bc == 0. && (b.x == c.x || b.y == c.y || along == 0.);
++        let interior = inside && bc != 0. && ca != 0. && (bc == ca || along <= 0. || span2 < 1.);
++        // If AC is shorter than the rail AB on a reverse sweep, the
++        // common diagonal belongs to the lower half of the strip.
++        let short_diagonal = half && ca == 0. && area < 0. && dot(c - a, c - a) < dot(b - a, b - a);
++        let inclusive = !short_diagonal
++            && (a.x == b.x
++                || a.y == b.y
++                || (bc == 0. && rising(b, c))
++                || (ca == 0. && rising(c, a))
++                || (half && (shared || interior || span2 > 1. || (area > 0. && span2 == 1.))));
+         let alpha = (opaque * 510 + total - u64::from(!inclusive)) / (2 * total);
+         alpha as u8
+     });

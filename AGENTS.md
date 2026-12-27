@@ -1,32 +1,27 @@
-# Samewave Island prototype
+# Samewave Island · Windows prototype
 
-## Always
+Use synthetic data and read-only clinical sources. No hospital endpoints, clinical acknowledgements, treatment decisions or production delivery claims.
 
-- Synthetic Windows Tauri 2 + React + TypeScript prototype. Use synthetic data; clinical sources stay read-only. No hospital endpoints, treatment decisions, clinical acknowledgements, or production/lossless delivery claims.
-- Preserve user-authored design inputs, historical evidence and unrelated work. Write new evidence to a new task directory. Publish, merge or delete only within the user's authorized scope.
-- `samewave-island.exe` owns personal tools, native windows and source readers; `samewave-workbench.exe` owns simulation and independent preview. Keep their state, connections and lifecycles independent.
-- Keep the stable HWND, single animated SVG owner, ordered silhouette handoff and immediate authorization/reading cleanup. Notifications must preserve keyboard focus.
+## Application boundaries
 
-## Read when relevant
+- `samewave-island.exe` owns timers, native windows and source reads. It starts one shared `samewave-business.exe` on demand for AI Q&A and report search.
+- `samewave-workbench.exe` owns simulation and independent preview. Keep its state, connections and lifetime separate. WebView2 belongs to the workbench and historical reference.
+- Preserve design inputs, historical evidence and unrelated work. Write new results under a fresh `evidence/<task>-<date>/`. Publish, merge or delete only within the authorized scope.
 
-| Task | Read before editing |
+## Working in this repo
+
+Install with `npm ci`. Run and repeat the affected local synthetic checks without asking. Choose by impact and report failures, skips and device limits.
+
+| Change | Guidance and verification |
 | --- | --- |
-| Ownership, protocol, timers, source/report lifecycle, launch or packaging | [Architecture and state](docs/agents/architecture.md), then [app split](docs/APP-SPLIT-20261014.md) |
-| UI, motion, SVG, native geometry, focus or click-through | [UI and native invariants](docs/agents/ui-native.md) |
-| Tests, performance, browser/native QA or evidence | [Validation](docs/agents/validation.md) |
-| Commit, push, PR review, merge, process or disk cleanup | [Publication and cleanup](docs/agents/publication-cleanup.md) |
-| Review | [CODING_STANDARDS.md](CODING_STANDARDS.md) |
-| Prior incidents or document selection | [Retrospective index](docs/retrospectives/README.md), [document index](docs/README.md) |
-
-## Build and verify
-
-- Install with `npm ci`; use [package.json](package.json) for per-app development/build commands.
-- `npm run check` runs guidance/input checks, unit tests, the Node protocol fixture check, both frontend builds/typechecks and bundle boundaries.
-- `npm run test:e2e` uses installed Chrome with an isolated profile; `npm run desktop:build` builds both EXEs into `dist/desktop`.
-- Select checks from [validation](docs/agents/validation.md) for the changed layer. Native changes also need both applicable Rust checks and owned native QA. Report failures, skipped checks and device limits explicitly.
+| Guidance and indexes | [Docs](docs/README.md) · `npm run instructions:check` |
+| Frontend or protocol | [Ownership and invalidation](docs/agents/architecture.md) · `npm run check` · isolated Chrome `npm run test:e2e` for interactions |
+| Desktop or packaging | [App split](docs/APP-SPLIT-20261014.md) · [shortcuts and fallback](docs/RUST-HYBRID.md) · `npm run desktop:build` · affected Cargo checks and [owned native QA](docs/agents/validation.md) |
+| Motion or input | [UI and native invariants](docs/agents/ui-native.md) · check effective motion mode, focus and hit testing on Windows |
+| Publication or cleanup | [Review, ownership and receipts](docs/agents/publication-cleanup.md) |
 
 ## Code Review Rules
 
-- Flag stale reports after deletion/revision/revocation/disconnect, preview/desktop state leakage, and source operations that change a personal timer deadline. Check all reader entry points.
-- Flag native geometry/focus regressions and motion-policy changes without evidence for the effective mode. Browser/rAF success does not establish desktop continuity or full-device acceptance.
-- Apply [review standards](CODING_STANDARDS.md) for cross-file judgment; mechanical checks belong in `npm run check`/CI.
+- Check every reader for stale content or late replies after revision, deletion, revocation or disconnect. Source updates must preserve personal timer deadlines.
+- Flag preview state leaking into the desktop, notifications stealing focus, unstable HWNDs, competing silhouette owners or unordered handoff. Keep one SVG animation owner in the reference.
+- Use [review standards](CODING_STANDARDS.md) for cross-file concerns. Browser timing alone cannot establish desktop continuity.

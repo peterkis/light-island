@@ -1,0 +1,243 @@
+{
+  "status": "PASS",
+  "port": 17325,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "0ff1166adc6adf843d35c660ebbefd0f2faba8c5b767c02bdb84f561f8185b9d",
+      "flags": [
+        "--qa-native",
+        "--qa-host-loss"
+      ],
+      "preference": "full",
+      "pid": 25828,
+      "created": 1798265497.4506133,
+      "parent": 18384,
+      "initialRenderer": 1,
+      "initialGpuFrames": 1,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 3,
+      "gpuFrames": 214,
+      "gpuiBodies": 214,
+      "filterFrames": 12,
+      "gpuFailure": 2289696773,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "f36a5bc8ce2e7a8f34ae374ee7e5a22e34440ae4e3fb22ef794bb8e507075906",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 19332,
+      "created": 1798265497.7686803,
+      "parent": 18384,
+      "hwnd": 2759094,
+      "children": [],
+      "listenerPid": 19332,
+      "beforeShutdown": [
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 19332,
+          "create_time": 1798265498.0065997,
+          "pid": 18224
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 18224,
+          "create_time": 1798265498.090623,
+          "pid": 7632
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 18224,
+          "create_time": 1798265498.5121496,
+          "pid": 2024
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 18224,
+          "create_time": 1798265498.5199335,
+          "pid": 14652
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 18224,
+          "create_time": 1798265498.593626,
+          "pid": 21728
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 18224,
+          "create_time": 1798265498.7863152,
+          "pid": 20768
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "single joined host does not take notification focus",
+      "deadline": 1798265800406,
+      "dpi": 96.0
+    },
+    {
+      "name": "separate timer is visible, active and click-through outside the capsule",
+      "popup": [
+        1057,
+        167,
+        1157,
+        213
+      ],
+      "style": "0x8280088",
+      "renderer": 3
+    },
+    {
+      "name": "second grab forwards to the same stable HWND, reconnects and merges"
+    },
+    {
+      "name": "second tear, tray return and click-to-open preserve deadline"
+    }
+  ],
+  "time": "2026-12-26T14:11:37+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-island-gpu-20261226/probes/tether_native.py",
+    "evidence/rust-island-gpu-20261226/tether33-host",
+    "--renderer",
+    "host-loss"
+  ],
+  "scriptSHA256": "aab8389e12fe748a654ea568d6a7b54afd06e525234212ec850291237ec8afc9",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "bounded synthetic witness",
+  "renderer": "host-loss",
+  "liquid": false,
+  "driverSHA256": "e2d6948804dea2b1f29c786b8cbfd75aac56a860b68293fad0c55f11d48e5d6f",
+  "frames": [
+    {
+      "frame": "01-joined",
+      "renderer": 1,
+      "tether": 2,
+      "deadline": 1798265800406,
+      "box": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "popup": null,
+      "gpui": 88,
+      "popupGpui": 0,
+      "sha256": "c05a7038c6a54e69e273067a439706db4af80260591ef417bb9ac674343a3f4c"
+    },
+    {
+      "frame": "02-draw",
+      "renderer": 1,
+      "tether": 3,
+      "deadline": 1798265800406,
+      "box": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "popup": null,
+      "gpui": 155,
+      "popupGpui": 0,
+      "sha256": "96fa95c8ed4f4c04a2a96dc7f7ff8ee6c3696c98fdcfbec2c77fb9c8c2756624"
+    },
+    {
+      "frame": "03-off",
+      "renderer": 1,
+      "tether": 4,
+      "deadline": 1798265800406,
+      "box": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "popup": null,
+      "gpui": 191,
+      "popupGpui": 0,
+      "sha256": "62a2bd080196912cbd769c204b8aa86ee437660a9c5569bc08f7e4da76ce227a"
+    },
+    {
+      "frame": "04-parked",
+      "renderer": 3,
+      "tether": 5,
+      "deadline": 1798265800406,
+      "box": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "popup": [
+        1057,
+        167,
+        1157,
+        213
+      ],
+      "gpui": 214,
+      "popupGpui": 1,
+      "sha256": "0a3ce1ad43cea284e5077e03ce7f2e6950091d65d7f7cd25bb7a566eae2ee156"
+    },
+    {
+      "frame": "05-bridge",
+      "renderer": 3,
+      "tether": 3,
+      "deadline": 1798265800406,
+      "box": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "popup": null,
+      "gpui": 214,
+      "popupGpui": 1,
+      "sha256": "45ee4360791c0db75aded0766022b7981b4a9b72abee475a8e922df97c5d9b0b"
+    },
+    {
+      "frame": "06-merged",
+      "renderer": 3,
+      "tether": 2,
+      "deadline": 1798265800406,
+      "box": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "popup": null,
+      "gpui": 214,
+      "popupGpui": 1,
+      "sha256": "490af62ed7649ae742b6e8b85400e7a238c3dd6cecb6a5fcb2fcfa8c6f776c0d"
+    }
+  ],
+  "remainingApps": [],
+  "remainingListeners": []
+}

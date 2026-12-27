@@ -6,13 +6,16 @@
 
 | 任务 | 入口 |
 | --- | --- |
+| 当前桌面基线、合并与清理 | [本地 main 记录](../evidence/main-baseline-20261227/README.md) · [快速开始](../README.md) |
 | 应用职责、协议、个人状态、阅读失效 | [状态与架构](agents/architecture.md) → [两应用拆分](APP-SPLIT-20261014.md) |
+| 当前 Windows 灵动岛、快捷键、业务窗口 | [混合架构与操作](RUST-HYBRID.md) · [原生岛和动效](RUST-ISLAND.md) · [术语](../GLOSSARY.md) · [ADR 0001](adr/0001-resident-island-on-demand-windows.md) |
+| 动效回归、窗口验证和性能 | [混合版实测](../evidence/rust-hybrid-20261226/README.md) · [四版与业务窗口对照](../evidence/rust-hybrid-20261226/performance/README.md) · [复测命令](../evidence/rust-hybrid-20261226/REPRODUCE.md) · [第 35 轮原生岛](../evidence/rust-island-gpu-20261226/README.md) |
 | UI、动效、透明窗口、轮廓、焦点 | [UI 与原生约束](agents/ui-native.md) |
 | 检查、回归、性能、证据口径 | [验证指南](agents/validation.md) → [脚本入口](../scripts/README.md) |
 | 提交、审查、合并、分支/缓存清理 | [发布与清理](agents/publication-cleanup.md) |
 | 代码审查的跨文件判断 | [CODING_STANDARDS.md](../CODING_STANDARDS.md) |
 | 常见错误、经验、原始会话定位 | [复盘主题索引](retrospectives/README.md) → [跨会话深度复盘](retrospectives/2026-10-16-cross-session.md) |
-| AGENTS 精简依据、规则迁移与维护 | [迁移对照](retrospectives/2026-10-16-instruction-migration.md) |
+| AGENTS 精简依据、规则迁移与维护 | [Astra 与 Codex 指令维护](agents/guidance.md) · [首次迁移对照](retrospectives/2026-10-16-instruction-migration.md) |
 
 ## 当前权威与专项说明
 

@@ -1,0 +1,3253 @@
+{
+  "scope": "stack only, all 241 timeline frames, original Chrome PNG compared to isolated Rust build. No pixel tolerance. No shared source modification.",
+  "baseline": "QA12 run-2026-12-12T21-31-51-021Z",
+  "baselinePixelsSha256": "93c92cef113000c69ef2bf7d8ed20d9af484451ac7f6088bd43240aece21e3f9",
+  "inputSha256": "a0265d5271c75d0ddd627480ab474e06c38e6f63232d18bdfda164a04d401b6c",
+  "standaloneExecutableSha256": "60028d39af16f8dbd69abf2c3edffd8b3fd8635fcc1d6befaa67d47221e50df1",
+  "experiment": "clip(view) first. Move drawing and hit coordinates by the same offset. Only snap the transformed origin of a scaled stack scroll plane. No change to the parent geometry, size, shadow or clipping path.",
+  "all": {
+    "frames": 241,
+    "beforeChanged": 895529,
+    "beforeAbsoluteError": 10500873,
+    "afterChanged": 597734,
+    "afterAbsoluteError": 3554333,
+    "beforePeak": 255,
+    "afterPeak": 255,
+    "lowerError": 55,
+    "higherError": 7,
+    "unchanged": 179
+  },
+  "steps": {
+    "rich": {
+      "frames": 1,
+      "beforeChanged": 98,
+      "beforeAbsoluteError": 2551,
+      "afterChanged": 98,
+      "afterAbsoluteError": 2551,
+      "beforePeak": 54,
+      "afterPeak": 54,
+      "lowerError": 0,
+      "higherError": 0,
+      "unchanged": 1
+    },
+    "tray": {
+      "frames": 61,
+      "beforeChanged": 258250,
+      "beforeAbsoluteError": 2652775,
+      "afterChanged": 160326,
+      "afterAbsoluteError": 678464,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 17,
+      "higherError": 2,
+      "unchanged": 42
+    },
+    "back": {
+      "frames": 76,
+      "beforeChanged": 71385,
+      "beforeAbsoluteError": 326204,
+      "afterChanged": 71385,
+      "afterAbsoluteError": 326204,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 0,
+      "higherError": 0,
+      "unchanged": 76
+    },
+    "details": {
+      "frames": 61,
+      "beforeChanged": 255985,
+      "beforeAbsoluteError": 2870084,
+      "afterChanged": 180465,
+      "afterAbsoluteError": 1017024,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 18,
+      "higherError": 1,
+      "unchanged": 42
+    },
+    "failed": {
+      "frames": 11,
+      "beforeChanged": 3950,
+      "beforeAbsoluteError": 222067,
+      "afterChanged": 3950,
+      "afterAbsoluteError": 222067,
+      "beforePeak": 95,
+      "afterPeak": 95,
+      "lowerError": 0,
+      "higherError": 0,
+      "unchanged": 11
+    },
+    "settings": {
+      "frames": 31,
+      "beforeChanged": 305861,
+      "beforeAbsoluteError": 4427192,
+      "afterChanged": 181510,
+      "afterAbsoluteError": 1308023,
+      "beforePeak": 134,
+      "afterPeak": 134,
+      "lowerError": 20,
+      "higherError": 4,
+      "unchanged": 7
+    }
+  },
+  "combinations": {
+    "combined": {
+      "frames": 241,
+      "beforeChanged": 895529,
+      "beforeAbsoluteError": 10500873,
+      "afterChanged": 496323,
+      "afterAbsoluteError": 3240501,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 58,
+      "higherError": 4,
+      "unchanged": 179
+    },
+    "mode0": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 772281,
+      "afterAbsoluteError": 9572844,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 0,
+      "higherError": 0,
+      "unchanged": 65
+    },
+    "mode1": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 887221,
+      "afterAbsoluteError": 9495819,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 23,
+      "higherError": 39,
+      "unchanged": 3
+    },
+    "snap112": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 637989,
+      "afterAbsoluteError": 6031397,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 40,
+      "higherError": 22,
+      "unchanged": 3
+    },
+    "snap11t1": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 474486,
+      "afterAbsoluteError": 2626304,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 55,
+      "higherError": 7,
+      "unchanged": 3
+    },
+    "snap11t2": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 493418,
+      "afterAbsoluteError": 2756573,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 55,
+      "higherError": 7,
+      "unchanged": 3
+    },
+    "snap11t3": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 494647,
+      "afterAbsoluteError": 2801558,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 55,
+      "higherError": 7,
+      "unchanged": 3
+    },
+    "snap10t1": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 647759,
+      "afterAbsoluteError": 5193618,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 54,
+      "higherError": 7,
+      "unchanged": 4
+    },
+    "snap01t1": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 630597,
+      "afterAbsoluteError": 7300651,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 49,
+      "higherError": 12,
+      "unchanged": 3
+    },
+    "all": {
+      "frames": 241,
+      "beforeChanged": 895529,
+      "beforeAbsoluteError": 10500873,
+      "afterChanged": 598089,
+      "afterAbsoluteError": 3568774,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 70,
+      "higherError": 20,
+      "unchanged": 151
+    },
+    "modeR": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 373075,
+      "afterAbsoluteError": 2312472,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 58,
+      "higherError": 4,
+      "unchanged": 3
+    },
+    "modeOR": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 425796,
+      "afterAbsoluteError": 2404528,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 59,
+      "higherError": 3,
+      "unchanged": 3
+    },
+    "modeRF": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 374397,
+      "afterAbsoluteError": 2314765,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 59,
+      "higherError": 3,
+      "unchanged": 3
+    },
+    "modeO": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 524942,
+      "afterAbsoluteError": 2713850,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 56,
+      "higherError": 6,
+      "unchanged": 3
+    },
+    "modeORF": {
+      "frames": 65,
+      "beforeChanged": 772281,
+      "beforeAbsoluteError": 9572844,
+      "afterChanged": 427125,
+      "afterAbsoluteError": 2406830,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 59,
+      "higherError": 3,
+      "unchanged": 3
+    }
+  },
+  "combinedExecutableSha256": "27fa1d534e035a5150e1d2aeee9eb79a133f9ed00744b0370c0a69ae498c5410",
+  "stepsCombined": {
+    "rich": {
+      "frames": 1,
+      "beforeChanged": 98,
+      "beforeAbsoluteError": 2551,
+      "afterChanged": 98,
+      "afterAbsoluteError": 2551,
+      "beforePeak": 54,
+      "afterPeak": 54,
+      "lowerError": 0,
+      "higherError": 0,
+      "unchanged": 1
+    },
+    "tray": {
+      "frames": 61,
+      "beforeChanged": 258250,
+      "beforeAbsoluteError": 2652775,
+      "afterChanged": 129938,
+      "afterAbsoluteError": 595280,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 18,
+      "higherError": 1,
+      "unchanged": 42
+    },
+    "back": {
+      "frames": 76,
+      "beforeChanged": 71385,
+      "beforeAbsoluteError": 326204,
+      "afterChanged": 71385,
+      "afterAbsoluteError": 326204,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 0,
+      "higherError": 0,
+      "unchanged": 76
+    },
+    "details": {
+      "frames": 61,
+      "beforeChanged": 255985,
+      "beforeAbsoluteError": 2870084,
+      "afterChanged": 154144,
+      "afterAbsoluteError": 908799,
+      "beforePeak": 255,
+      "afterPeak": 255,
+      "lowerError": 18,
+      "higherError": 1,
+      "unchanged": 42
+    },
+    "failed": {
+      "frames": 11,
+      "beforeChanged": 3950,
+      "beforeAbsoluteError": 222067,
+      "afterChanged": 3950,
+      "afterAbsoluteError": 222067,
+      "beforePeak": 95,
+      "afterPeak": 95,
+      "lowerError": 0,
+      "higherError": 0,
+      "unchanged": 11
+    },
+    "settings": {
+      "frames": 31,
+      "beforeChanged": 305861,
+      "beforeAbsoluteError": 4427192,
+      "afterChanged": 136808,
+      "afterAbsoluteError": 1185600,
+      "beforePeak": 134,
+      "afterPeak": 134,
+      "lowerError": 22,
+      "higherError": 2,
+      "unchanged": 7
+    }
+  },
+  "combinedChanges": "Snap scroll content origin, then use analytic signed distance coverage for rounded rectangles under uniform animated scale.",
+  "allSnapNote": "The all field refers to the 241-frame first experiment, snap only. combinations.combined is the complete 241-frame result after adding signed-distance coverage. Other combinations include 65 scaled frames only except combinations.all (unconditional snap, 241 frames).",
+  "metric": "Compare every decoded RGBA byte of each full 768x900 image. Any byte difference marks one changed pixel. Absolute error is summed over all pixels and all channels.",
+  "perFrame": {
+    "0000-rich": {
+      "before": [
+        98,
+        2551,
+        54
+      ],
+      "combined": [
+        98,
+        2551,
+        54
+      ]
+    },
+    "0001-tray": {
+      "before": [
+        98,
+        2551,
+        54
+      ],
+      "combined": [
+        98,
+        2551,
+        54
+      ]
+    },
+    "0002-tray": {
+      "before": [
+        1543,
+        45993,
+        90
+      ],
+      "combined": [
+        1543,
+        45993,
+        90
+      ]
+    },
+    "0003-tray": {
+      "before": [
+        4297,
+        25733,
+        37
+      ],
+      "combined": [
+        4297,
+        25733,
+        37
+      ]
+    },
+    "0004-tray": {
+      "before": [
+        2975,
+        16104,
+        18
+      ],
+      "combined": [
+        2975,
+        16104,
+        18
+      ]
+    },
+    "0005-tray": {
+      "before": [
+        2986,
+        6839,
+        4
+      ],
+      "combined": [
+        2986,
+        6839,
+        4
+      ]
+    },
+    "0006-tray": {
+      "before": [
+        4779,
+        13357,
+        5
+      ],
+      "combined": [
+        4779,
+        13357,
+        5
+      ]
+    },
+    "0007-tray": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0008-tray": {
+      "before": [
+        21502,
+        54137,
+        32
+      ],
+      "combined": [
+        16158,
+        41520,
+        32
+      ]
+    },
+    "0009-tray": {
+      "before": [
+        25581,
+        59205,
+        255
+      ],
+      "combined": [
+        21627,
+        45028,
+        255
+      ]
+    },
+    "0010-tray": {
+      "before": [
+        29090,
+        71213,
+        53
+      ],
+      "combined": [
+        21619,
+        71384,
+        53
+      ]
+    },
+    "0011-tray": {
+      "before": [
+        23309,
+        62341,
+        31
+      ],
+      "combined": [
+        4745,
+        13185,
+        31
+      ]
+    },
+    "0012-tray": {
+      "before": [
+        24421,
+        109550,
+        19
+      ],
+      "combined": [
+        4375,
+        10029,
+        18
+      ]
+    },
+    "0013-tray": {
+      "before": [
+        13382,
+        67270,
+        17
+      ],
+      "combined": [
+        5253,
+        23394,
+        13
+      ]
+    },
+    "0014-tray": {
+      "before": [
+        15412,
+        125452,
+        42
+      ],
+      "combined": [
+        3306,
+        8372,
+        9
+      ]
+    },
+    "0015-tray": {
+      "before": [
+        18548,
+        314556,
+        62
+      ],
+      "combined": [
+        3540,
+        25646,
+        29
+      ]
+    },
+    "0016-tray": {
+      "before": [
+        14626,
+        276255,
+        64
+      ],
+      "combined": [
+        4713,
+        41589,
+        45
+      ]
+    },
+    "0017-tray": {
+      "before": [
+        12814,
+        303732,
+        79
+      ],
+      "combined": [
+        5200,
+        66021,
+        37
+      ]
+    },
+    "0018-tray": {
+      "before": [
+        10430,
+        281542,
+        94
+      ],
+      "combined": [
+        2810,
+        29638,
+        46
+      ]
+    },
+    "0019-tray": {
+      "before": [
+        6215,
+        273464,
+        88
+      ],
+      "combined": [
+        2278,
+        15075,
+        60
+      ]
+    },
+    "0020-tray": {
+      "before": [
+        3579,
+        126696,
+        84
+      ],
+      "combined": [
+        1530,
+        11101,
+        55
+      ]
+    },
+    "0021-tray": {
+      "before": [
+        6189,
+        123765,
+        81
+      ],
+      "combined": [
+        4125,
+        24806,
+        65
+      ]
+    },
+    "0022-tray": {
+      "before": [
+        3500,
+        95694,
+        82
+      ],
+      "combined": [
+        1310,
+        6526,
+        30
+      ]
+    },
+    "0023-tray": {
+      "before": [
+        2881,
+        94747,
+        93
+      ],
+      "combined": [
+        1447,
+        18818,
+        93
+      ]
+    },
+    "0024-tray": {
+      "before": [
+        2327,
+        74022,
+        83
+      ],
+      "combined": [
+        1683,
+        5268,
+        16
+      ]
+    },
+    "0025-tray": {
+      "before": [
+        802,
+        4808,
+        45
+      ],
+      "combined": [
+        710,
+        3943,
+        29
+      ]
+    },
+    "0026-tray": {
+      "before": [
+        545,
+        2993,
+        31
+      ],
+      "combined": [
+        412,
+        2604,
+        31
+      ]
+    },
+    "0027-tray": {
+      "before": [
+        224,
+        765,
+        4
+      ],
+      "combined": [
+        224,
+        765,
+        4
+      ]
+    },
+    "0028-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0029-tray": {
+      "before": [
+        224,
+        765,
+        4
+      ],
+      "combined": [
+        224,
+        765,
+        4
+      ]
+    },
+    "0030-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0031-tray": {
+      "before": [
+        223,
+        764,
+        4
+      ],
+      "combined": [
+        223,
+        764,
+        4
+      ]
+    },
+    "0032-tray": {
+      "before": [
+        163,
+        495,
+        2
+      ],
+      "combined": [
+        163,
+        495,
+        2
+      ]
+    },
+    "0033-tray": {
+      "before": [
+        161,
+        493,
+        2
+      ],
+      "combined": [
+        161,
+        493,
+        2
+      ]
+    },
+    "0034-tray": {
+      "before": [
+        161,
+        493,
+        2
+      ],
+      "combined": [
+        161,
+        493,
+        2
+      ]
+    },
+    "0035-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0036-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0037-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0038-tray": {
+      "before": [
+        161,
+        493,
+        2
+      ],
+      "combined": [
+        161,
+        493,
+        2
+      ]
+    },
+    "0039-tray": {
+      "before": [
+        223,
+        764,
+        4
+      ],
+      "combined": [
+        223,
+        764,
+        4
+      ]
+    },
+    "0040-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0041-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0042-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0043-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0044-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0045-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0046-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0047-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0048-tray": {
+      "before": [
+        222,
+        763,
+        4
+      ],
+      "combined": [
+        222,
+        763,
+        4
+      ]
+    },
+    "0049-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0050-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0051-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0052-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0053-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0054-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0055-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0056-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0057-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0058-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0059-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0060-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0061-tray": {
+      "before": [
+        160,
+        492,
+        2
+      ],
+      "combined": [
+        160,
+        492,
+        2
+      ]
+    },
+    "0062-back": {
+      "before": [
+        66,
+        251,
+        7
+      ],
+      "combined": [
+        66,
+        251,
+        7
+      ]
+    },
+    "0063-back": {
+      "before": [
+        78,
+        284,
+        7
+      ],
+      "combined": [
+        78,
+        284,
+        7
+      ]
+    },
+    "0064-back": {
+      "before": [
+        2100,
+        3816,
+        3
+      ],
+      "combined": [
+        2100,
+        3816,
+        3
+      ]
+    },
+    "0065-back": {
+      "before": [
+        1131,
+        1912,
+        1
+      ],
+      "combined": [
+        1131,
+        1912,
+        1
+      ]
+    },
+    "0066-back": {
+      "before": [
+        560,
+        982,
+        4
+      ],
+      "combined": [
+        560,
+        982,
+        4
+      ]
+    },
+    "0067-back": {
+      "before": [
+        12042,
+        23893,
+        10
+      ],
+      "combined": [
+        12042,
+        23893,
+        10
+      ]
+    },
+    "0068-back": {
+      "before": [
+        12911,
+        35563,
+        255
+      ],
+      "combined": [
+        12911,
+        35563,
+        255
+      ]
+    },
+    "0069-back": {
+      "before": [
+        8386,
+        16838,
+        3
+      ],
+      "combined": [
+        8386,
+        16838,
+        3
+      ]
+    },
+    "0070-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0071-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0072-back": {
+      "before": [
+        2,
+        6,
+        5
+      ],
+      "combined": [
+        2,
+        6,
+        5
+      ]
+    },
+    "0073-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0074-back": {
+      "before": [
+        5,
+        5,
+        1
+      ],
+      "combined": [
+        5,
+        5,
+        1
+      ]
+    },
+    "0075-back": {
+      "before": [
+        6,
+        6,
+        1
+      ],
+      "combined": [
+        6,
+        6,
+        1
+      ]
+    },
+    "0076-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0077-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0078-back": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0079-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0080-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0081-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0082-back": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0083-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0084-back": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0085-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0086-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0087-back": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0088-back": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0089-back": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0090-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0091-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0092-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0093-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0094-back": {
+      "before": [
+        4,
+        8,
+        5
+      ],
+      "combined": [
+        4,
+        8,
+        5
+      ]
+    },
+    "0095-back": {
+      "before": [
+        4,
+        8,
+        5
+      ],
+      "combined": [
+        4,
+        8,
+        5
+      ]
+    },
+    "0096-back": {
+      "before": [
+        7,
+        11,
+        5
+      ],
+      "combined": [
+        7,
+        11,
+        5
+      ]
+    },
+    "0097-back": {
+      "before": [
+        6,
+        6,
+        1
+      ],
+      "combined": [
+        6,
+        6,
+        1
+      ]
+    },
+    "0098-back": {
+      "before": [
+        5,
+        5,
+        1
+      ],
+      "combined": [
+        5,
+        5,
+        1
+      ]
+    },
+    "0099-back": {
+      "before": [
+        5,
+        5,
+        1
+      ],
+      "combined": [
+        5,
+        5,
+        1
+      ]
+    },
+    "0100-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0101-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0102-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0103-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0104-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0105-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0106-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0107-back": {
+      "before": [
+        2,
+        2,
+        1
+      ],
+      "combined": [
+        2,
+        2,
+        1
+      ]
+    },
+    "0108-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0109-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0110-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0111-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0112-back": {
+      "before": [
+        3,
+        3,
+        1
+      ],
+      "combined": [
+        3,
+        3,
+        1
+      ]
+    },
+    "0113-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0114-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0115-back": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0116-back": {
+      "before": [
+        344,
+        419,
+        1
+      ],
+      "combined": [
+        344,
+        419,
+        1
+      ]
+    },
+    "0117-back": {
+      "before": [
+        1110,
+        2015,
+        1
+      ],
+      "combined": [
+        1110,
+        2015,
+        1
+      ]
+    },
+    "0118-back": {
+      "before": [
+        3398,
+        6941,
+        1
+      ],
+      "combined": [
+        3398,
+        6941,
+        1
+      ]
+    },
+    "0119-back": {
+      "before": [
+        2118,
+        4213,
+        3
+      ],
+      "combined": [
+        2118,
+        4213,
+        3
+      ]
+    },
+    "0120-back": {
+      "before": [
+        2308,
+        7133,
+        6
+      ],
+      "combined": [
+        2308,
+        7133,
+        6
+      ]
+    },
+    "0121-back": {
+      "before": [
+        2818,
+        9853,
+        10
+      ],
+      "combined": [
+        2818,
+        9853,
+        10
+      ]
+    },
+    "0122-back": {
+      "before": [
+        3570,
+        17312,
+        15
+      ],
+      "combined": [
+        3570,
+        17312,
+        15
+      ]
+    },
+    "0123-back": {
+      "before": [
+        2087,
+        8511,
+        13
+      ],
+      "combined": [
+        2087,
+        8511,
+        13
+      ]
+    },
+    "0124-back": {
+      "before": [
+        2613,
+        17547,
+        27
+      ],
+      "combined": [
+        2613,
+        17547,
+        27
+      ]
+    },
+    "0125-back": {
+      "before": [
+        3081,
+        37881,
+        39
+      ],
+      "combined": [
+        3081,
+        37881,
+        39
+      ]
+    },
+    "0126-back": {
+      "before": [
+        2756,
+        53220,
+        56
+      ],
+      "combined": [
+        2756,
+        53220,
+        56
+      ]
+    },
+    "0127-back": {
+      "before": [
+        1292,
+        15055,
+        37
+      ],
+      "combined": [
+        1292,
+        15055,
+        37
+      ]
+    },
+    "0128-back": {
+      "before": [
+        831,
+        10373,
+        80
+      ],
+      "combined": [
+        831,
+        10373,
+        80
+      ]
+    },
+    "0129-back": {
+      "before": [
+        1308,
+        7111,
+        46
+      ],
+      "combined": [
+        1308,
+        7111,
+        46
+      ]
+    },
+    "0130-back": {
+      "before": [
+        1060,
+        21443,
+        92
+      ],
+      "combined": [
+        1060,
+        21443,
+        92
+      ]
+    },
+    "0131-back": {
+      "before": [
+        703,
+        4075,
+        85
+      ],
+      "combined": [
+        703,
+        4075,
+        85
+      ]
+    },
+    "0132-back": {
+      "before": [
+        781,
+        4198,
+        85
+      ],
+      "combined": [
+        781,
+        4198,
+        85
+      ]
+    },
+    "0133-back": {
+      "before": [
+        840,
+        3820,
+        32
+      ],
+      "combined": [
+        840,
+        3820,
+        32
+      ]
+    },
+    "0134-back": {
+      "before": [
+        670,
+        3411,
+        31
+      ],
+      "combined": [
+        670,
+        3411,
+        31
+      ]
+    },
+    "0135-back": {
+      "before": [
+        108,
+        2673,
+        54
+      ],
+      "combined": [
+        108,
+        2673,
+        54
+      ]
+    },
+    "0136-back": {
+      "before": [
+        108,
+        2673,
+        54
+      ],
+      "combined": [
+        108,
+        2673,
+        54
+      ]
+    },
+    "0137-back": {
+      "before": [
+        108,
+        2673,
+        54
+      ],
+      "combined": [
+        108,
+        2673,
+        54
+      ]
+    },
+    "0138-details": {
+      "before": [
+        108,
+        2673,
+        54
+      ],
+      "combined": [
+        108,
+        2673,
+        54
+      ]
+    },
+    "0139-details": {
+      "before": [
+        1543,
+        45993,
+        90
+      ],
+      "combined": [
+        1543,
+        45993,
+        90
+      ]
+    },
+    "0140-details": {
+      "before": [
+        4297,
+        25733,
+        37
+      ],
+      "combined": [
+        4297,
+        25733,
+        37
+      ]
+    },
+    "0141-details": {
+      "before": [
+        3076,
+        16329,
+        18
+      ],
+      "combined": [
+        3076,
+        16329,
+        18
+      ]
+    },
+    "0142-details": {
+      "before": [
+        4543,
+        9519,
+        4
+      ],
+      "combined": [
+        4543,
+        9519,
+        4
+      ]
+    },
+    "0143-details": {
+      "before": [
+        4779,
+        13357,
+        5
+      ],
+      "combined": [
+        4779,
+        13357,
+        5
+      ]
+    },
+    "0144-details": {
+      "before": [
+        1,
+        1,
+        1
+      ],
+      "combined": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0145-details": {
+      "before": [
+        21588,
+        51884,
+        20
+      ],
+      "combined": [
+        19569,
+        45890,
+        20
+      ]
+    },
+    "0146-details": {
+      "before": [
+        24346,
+        58381,
+        255
+      ],
+      "combined": [
+        22624,
+        52576,
+        255
+      ]
+    },
+    "0147-details": {
+      "before": [
+        27731,
+        84933,
+        255
+      ],
+      "combined": [
+        22255,
+        50331,
+        255
+      ]
+    },
+    "0148-details": {
+      "before": [
+        19227,
+        79210,
+        255
+      ],
+      "combined": [
+        6717,
+        34788,
+        255
+      ]
+    },
+    "0149-details": {
+      "before": [
+        20708,
+        108565,
+        95
+      ],
+      "combined": [
+        4499,
+        25586,
+        95
+      ]
+    },
+    "0150-details": {
+      "before": [
+        14530,
+        60568,
+        18
+      ],
+      "combined": [
+        6826,
+        27062,
+        18
+      ]
+    },
+    "0151-details": {
+      "before": [
+        13218,
+        89713,
+        34
+      ],
+      "combined": [
+        6015,
+        19256,
+        10
+      ]
+    },
+    "0152-details": {
+      "before": [
+        18841,
+        384175,
+        65
+      ],
+      "combined": [
+        4470,
+        29906,
+        18
+      ]
+    },
+    "0153-details": {
+      "before": [
+        15448,
+        279010,
+        63
+      ],
+      "combined": [
+        5989,
+        68620,
+        37
+      ]
+    },
+    "0154-details": {
+      "before": [
+        13394,
+        312392,
+        68
+      ],
+      "combined": [
+        6379,
+        76645,
+        44
+      ]
+    },
+    "0155-details": {
+      "before": [
+        13369,
+        314209,
+        83
+      ],
+      "combined": [
+        7229,
+        80042,
+        42
+      ]
+    },
+    "0156-details": {
+      "before": [
+        8072,
+        353609,
+        79
+      ],
+      "combined": [
+        4289,
+        81284,
+        51
+      ]
+    },
+    "0157-details": {
+      "before": [
+        5439,
+        309129,
+        82
+      ],
+      "combined": [
+        2353,
+        58469,
+        53
+      ]
+    },
+    "0158-details": {
+      "before": [
+        5208,
+        99611,
+        65
+      ],
+      "combined": [
+        3988,
+        52050,
+        65
+      ]
+    },
+    "0159-details": {
+      "before": [
+        2910,
+        44443,
+        65
+      ],
+      "combined": [
+        914,
+        4436,
+        24
+      ]
+    },
+    "0160-details": {
+      "before": [
+        3555,
+        52923,
+        93
+      ],
+      "combined": [
+        2116,
+        21177,
+        93
+      ]
+    },
+    "0161-details": {
+      "before": [
+        3167,
+        27130,
+        66
+      ],
+      "combined": [
+        2360,
+        20755,
+        66
+      ]
+    },
+    "0162-details": {
+      "before": [
+        1727,
+        25454,
+        66
+      ],
+      "combined": [
+        1705,
+        24559,
+        66
+      ]
+    },
+    "0163-details": {
+      "before": [
+        485,
+        2455,
+        25
+      ],
+      "combined": [
+        825,
+        3077,
+        25
+      ]
+    },
+    "0164-details": {
+      "before": [
+        249,
+        1017,
+        12
+      ],
+      "combined": [
+        249,
+        1017,
+        12
+      ]
+    },
+    "0165-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0166-details": {
+      "before": [
+        249,
+        1017,
+        12
+      ],
+      "combined": [
+        249,
+        1017,
+        12
+      ]
+    },
+    "0167-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0168-details": {
+      "before": [
+        248,
+        1016,
+        12
+      ],
+      "combined": [
+        248,
+        1016,
+        12
+      ]
+    },
+    "0169-details": {
+      "before": [
+        69,
+        252,
+        7
+      ],
+      "combined": [
+        69,
+        252,
+        7
+      ]
+    },
+    "0170-details": {
+      "before": [
+        67,
+        250,
+        7
+      ],
+      "combined": [
+        67,
+        250,
+        7
+      ]
+    },
+    "0171-details": {
+      "before": [
+        67,
+        250,
+        7
+      ],
+      "combined": [
+        67,
+        250,
+        7
+      ]
+    },
+    "0172-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0173-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0174-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0175-details": {
+      "before": [
+        67,
+        250,
+        7
+      ],
+      "combined": [
+        67,
+        250,
+        7
+      ]
+    },
+    "0176-details": {
+      "before": [
+        248,
+        1016,
+        12
+      ],
+      "combined": [
+        248,
+        1016,
+        12
+      ]
+    },
+    "0177-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0178-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0179-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0180-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0181-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0182-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0183-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0184-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0185-details": {
+      "before": [
+        247,
+        1015,
+        12
+      ],
+      "combined": [
+        247,
+        1015,
+        12
+      ]
+    },
+    "0186-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0187-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0188-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0189-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0190-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0191-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0192-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0193-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0194-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0195-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0196-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0197-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0198-details": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0199-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0200-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0201-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0202-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0203-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0204-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0205-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0206-failed": {
+      "before": [
+        469,
+        27665,
+        95
+      ],
+      "combined": [
+        469,
+        27665,
+        95
+      ]
+    },
+    "0207-failed": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0208-failed": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0209-failed": {
+      "before": [
+        66,
+        249,
+        7
+      ],
+      "combined": [
+        66,
+        249,
+        7
+      ]
+    },
+    "0210-settings": {
+      "before": [
+        283,
+        18931,
+        133
+      ],
+      "combined": [
+        283,
+        18931,
+        133
+      ]
+    },
+    "0211-settings": {
+      "before": [
+        5370,
+        396530,
+        128
+      ],
+      "combined": [
+        1386,
+        86615,
+        104
+      ]
+    },
+    "0212-settings": {
+      "before": [
+        12306,
+        360325,
+        121
+      ],
+      "combined": [
+        2473,
+        40400,
+        46
+      ]
+    },
+    "0213-settings": {
+      "before": [
+        20930,
+        247863,
+        46
+      ],
+      "combined": [
+        4733,
+        27138,
+        22
+      ]
+    },
+    "0214-settings": {
+      "before": [
+        14572,
+        61001,
+        11
+      ],
+      "combined": [
+        5003,
+        20411,
+        10
+      ]
+    },
+    "0215-settings": {
+      "before": [
+        17739,
+        63254,
+        10
+      ],
+      "combined": [
+        4192,
+        10540,
+        6
+      ]
+    },
+    "0216-settings": {
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "combined": [
+        0,
+        0,
+        0
+      ]
+    },
+    "0217-settings": {
+      "before": [
+        14899,
+        28370,
+        2
+      ],
+      "combined": [
+        8756,
+        15248,
+        1
+      ]
+    },
+    "0218-settings": {
+      "before": [
+        28364,
+        76132,
+        4
+      ],
+      "combined": [
+        28094,
+        85689,
+        4
+      ]
+    },
+    "0219-settings": {
+      "before": [
+        31595,
+        119360,
+        8
+      ],
+      "combined": [
+        24876,
+        68370,
+        4
+      ]
+    },
+    "0220-settings": {
+      "before": [
+        18920,
+        54070,
+        6
+      ],
+      "combined": [
+        7343,
+        20394,
+        6
+      ]
+    },
+    "0221-settings": {
+      "before": [
+        24249,
+        86687,
+        10
+      ],
+      "combined": [
+        5085,
+        17355,
+        10
+      ]
+    },
+    "0222-settings": {
+      "before": [
+        11940,
+        64914,
+        14
+      ],
+      "combined": [
+        5987,
+        30016,
+        10
+      ]
+    },
+    "0223-settings": {
+      "before": [
+        17117,
+        196560,
+        44
+      ],
+      "combined": [
+        5644,
+        30638,
+        18
+      ]
+    },
+    "0224-settings": {
+      "before": [
+        19178,
+        407057,
+        63
+      ],
+      "combined": [
+        4212,
+        31029,
+        37
+      ]
+    },
+    "0225-settings": {
+      "before": [
+        15177,
+        337527,
+        59
+      ],
+      "combined": [
+        4634,
+        54419,
+        34
+      ]
+    },
+    "0226-settings": {
+      "before": [
+        13909,
+        400551,
+        83
+      ],
+      "combined": [
+        4815,
+        62305,
+        54
+      ]
+    },
+    "0227-settings": {
+      "before": [
+        11219,
+        411772,
+        106
+      ],
+      "combined": [
+        3741,
+        106733,
+        77
+      ]
+    },
+    "0228-settings": {
+      "before": [
+        7198,
+        352476,
+        134
+      ],
+      "combined": [
+        2410,
+        74989,
+        108
+      ]
+    },
+    "0229-settings": {
+      "before": [
+        4990,
+        334461,
+        129
+      ],
+      "combined": [
+        1277,
+        64452,
+        104
+      ]
+    },
+    "0230-settings": {
+      "before": [
+        5915,
+        118667,
+        120
+      ],
+      "combined": [
+        4048,
+        57042,
+        107
+      ]
+    },
+    "0231-settings": {
+      "before": [
+        2957,
+        69241,
+        109
+      ],
+      "combined": [
+        1460,
+        47567,
+        111
+      ]
+    },
+    "0232-settings": {
+      "before": [
+        2106,
+        52481,
+        122
+      ],
+      "combined": [
+        1651,
+        46601,
+        130
+      ]
+    },
+    "0233-settings": {
+      "before": [
+        2062,
+        28862,
+        122
+      ],
+      "combined": [
+        1960,
+        28610,
+        131
+      ]
+    },
+    "0234-settings": {
+      "before": [
+        1058,
+        26001,
+        125
+      ],
+      "combined": [
+        1017,
+        25952,
+        134
+      ]
+    },
+    "0235-settings": {
+      "before": [
+        393,
+        19444,
+        122
+      ],
+      "combined": [
+        313,
+        19501,
+        132
+      ]
+    },
+    "0236-settings": {
+      "before": [
+        283,
+        18931,
+        133
+      ],
+      "combined": [
+        283,
+        18931,
+        133
+      ]
+    },
+    "0237-settings": {
+      "before": [
+        283,
+        18931,
+        133
+      ],
+      "combined": [
+        283,
+        18931,
+        133
+      ]
+    },
+    "0238-settings": {
+      "before": [
+        283,
+        18931,
+        133
+      ],
+      "combined": [
+        283,
+        18931,
+        133
+      ]
+    },
+    "0239-settings": {
+      "before": [
+        283,
+        18931,
+        133
+      ],
+      "combined": [
+        283,
+        18931,
+        133
+      ]
+    },
+    "0240-settings": {
+      "before": [
+        283,
+        18931,
+        133
+      ],
+      "combined": [
+        283,
+        18931,
+        133
+      ]
+    }
+  },
+  "perFrameColumns": [
+    "changed",
+    "absoluteError",
+    "maxChannelDelta"
+  ]
+}

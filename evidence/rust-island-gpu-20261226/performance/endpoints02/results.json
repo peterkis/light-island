@@ -1,0 +1,6288 @@
+{
+  "status": "PASS",
+  "port": 17328,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "0ff1166adc6adf843d35c660ebbefd0f2faba8c5b767c02bdb84f561f8185b9d",
+      "flags": [
+        "--qa-native",
+        "--renderer=gpu"
+      ],
+      "preference": "full",
+      "pid": 24212,
+      "created": 1798266217.318529,
+      "parent": 17036,
+      "initialRenderer": 1,
+      "initialGpuFrames": 1,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 1,
+      "gpuFrames": 818,
+      "gpuiBodies": 818,
+      "filterFrames": 205,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "f36a5bc8ce2e7a8f34ae374ee7e5a22e34440ae4e3fb22ef794bb8e507075906",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 9056,
+      "created": 1798266217.4212425,
+      "parent": 17036,
+      "hwnd": 3477340,
+      "children": [],
+      "listenerPid": 9056,
+      "beforeShutdown": [
+        {
+          "ppid": 9056,
+          "create_time": 1798266217.5157824,
+          "name": "msedgewebview2.exe",
+          "pid": 28352
+        },
+        {
+          "ppid": 28352,
+          "create_time": 1798266217.5468466,
+          "name": "msedgewebview2.exe",
+          "pid": 30008
+        },
+        {
+          "ppid": 28352,
+          "create_time": 1798266217.6711366,
+          "name": "msedgewebview2.exe",
+          "pid": 30176
+        },
+        {
+          "ppid": 28352,
+          "create_time": 1798266217.6733682,
+          "name": "msedgewebview2.exe",
+          "pid": 23404
+        },
+        {
+          "ppid": 28352,
+          "create_time": 1798266217.7079751,
+          "name": "msedgewebview2.exe",
+          "pid": 25792
+        },
+        {
+          "ppid": 28352,
+          "create_time": 1798266217.7879,
+          "name": "msedgewebview2.exe",
+          "pid": 21396
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [],
+  "time": "2026-12-26T14:23:37+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-island-gpu-20261226/probes/endpoints.py",
+    "endpoints02",
+    "gpu",
+    "8",
+    "--no-pump"
+  ],
+  "scriptSHA256": "aab8389e12fe748a654ea568d6a7b54afd06e525234212ec850291237ec8afc9",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "synthetic screen plate",
+  "renderer": "gpu",
+  "liquid": false,
+  "driver": "026db1af62deb8d65baaf2469b7b730e11ec7d6d2abbff8ed8db18b52ddd11c0",
+  "observer": "72309bf1b9c7618cea47e3870a1fd313f5b4571815cb5de408242a1a961fdaca",
+  "pump": false,
+  "traces": [
+    {
+      "i": 0,
+      "opening": true,
+      "preceding": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 277,
+        "GpuiFrames": 277,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 277,
+        "GpuiFrames": 277,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 277,
+            "GpuiFrames": 277,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          47.0,
+          {
+            "region": [
+              166,
+              50,
+              3561012737
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 280,
+            "GpuiFrames": 280,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          109.0,
+          {
+            "region": [
+              238,
+              92,
+              1691549810
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 283,
+            "GpuiFrames": 283,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          156.0,
+          {
+            "region": [
+              304,
+              129,
+              2213579376
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 286,
+            "GpuiFrames": 286,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          203.0,
+          {
+            "region": [
+              350,
+              154,
+              2639323929
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 289,
+            "GpuiFrames": 289,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          250.0,
+          {
+            "region": [
+              376,
+              167,
+              164193718
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 292,
+            "GpuiFrames": 292,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          312.0,
+          {
+            "region": [
+              388,
+              172,
+              1167162237
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 295,
+            "GpuiFrames": 295,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          359.0,
+          {
+            "region": [
+              392,
+              174,
+              1129152566
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 298,
+            "GpuiFrames": 298,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          406.0,
+          {
+            "region": [
+              394,
+              174,
+              1651278414
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 301,
+            "GpuiFrames": 301,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          453.0,
+          {
+            "region": [
+              392,
+              173,
+              568715562
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 304,
+            "GpuiFrames": 304,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          516.0,
+          {
+            "region": [
+              392,
+              173,
+              2798585537
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 307,
+            "GpuiFrames": 307,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          562.0,
+          {
+            "region": [
+              390,
+              172,
+              3783800765
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 310,
+            "GpuiFrames": 310,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          609.0,
+          {
+            "region": [
+              390,
+              172,
+              2849408164
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 313,
+            "GpuiFrames": 313,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          656.0,
+          {
+            "region": [
+              390,
+              172,
+              4027008180
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 316,
+            "GpuiFrames": 316,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 319,
+            "GpuiFrames": 319,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 322,
+            "GpuiFrames": 322,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          812.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 325,
+            "GpuiFrames": 325,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          859.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 328,
+            "GpuiFrames": 328,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          906.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 331,
+            "GpuiFrames": 331,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 334,
+            "GpuiFrames": 334,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1016.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 337,
+            "GpuiFrames": 337,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1062.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 340,
+            "GpuiFrames": 340,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1109.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 342,
+            "GpuiFrames": 342,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 342,
+            "GpuiFrames": 342,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1219.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 342,
+            "GpuiFrames": 342,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1266.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 342,
+            "GpuiFrames": 342,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 342,
+        "GpuiFrames": 342,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 126,
+        "final": 374,
+        "dpi": 96,
+        "desktopUpdates": 77,
+        "mergedUpdates": 1,
+        "changesUsWidthAccumulated": [
+          [
+            54743,
+            150,
+            2
+          ],
+          [
+            70482,
+            172,
+            1
+          ],
+          [
+            87474,
+            196,
+            1
+          ],
+          [
+            103623,
+            221,
+            1
+          ],
+          [
+            121013,
+            245,
+            1
+          ],
+          [
+            137581,
+            267,
+            1
+          ],
+          [
+            154184,
+            287,
+            1
+          ],
+          [
+            171104,
+            287,
+            1
+          ],
+          [
+            187284,
+            321,
+            1
+          ],
+          [
+            203496,
+            334,
+            1
+          ],
+          [
+            220939,
+            334,
+            1
+          ],
+          [
+            237280,
+            353,
+            1
+          ],
+          [
+            254040,
+            360,
+            1
+          ],
+          [
+            270468,
+            360,
+            1
+          ],
+          [
+            287989,
+            365,
+            1
+          ],
+          [
+            305092,
+            369,
+            1
+          ],
+          [
+            321783,
+            372,
+            1
+          ],
+          [
+            337500,
+            374,
+            1
+          ],
+          [
+            353906,
+            375,
+            1
+          ],
+          [
+            371192,
+            376,
+            1
+          ],
+          [
+            387681,
+            377,
+            1
+          ],
+          [
+            403711,
+            377,
+            1
+          ],
+          [
+            420377,
+            377,
+            1
+          ],
+          [
+            436961,
+            377,
+            1
+          ],
+          [
+            453573,
+            376,
+            1
+          ],
+          [
+            471100,
+            376,
+            1
+          ],
+          [
+            486781,
+            376,
+            1
+          ],
+          [
+            503795,
+            376,
+            1
+          ],
+          [
+            521179,
+            375,
+            1
+          ],
+          [
+            537887,
+            375,
+            1
+          ],
+          [
+            553944,
+            375,
+            1
+          ],
+          [
+            570072,
+            375,
+            1
+          ],
+          [
+            587262,
+            374,
+            1
+          ],
+          [
+            604302,
+            374,
+            1
+          ],
+          [
+            620338,
+            374,
+            1
+          ],
+          [
+            637617,
+            374,
+            1
+          ],
+          [
+            653434,
+            374,
+            1
+          ],
+          [
+            670560,
+            374,
+            1
+          ],
+          [
+            687435,
+            374,
+            1
+          ],
+          [
+            703591,
+            374,
+            1
+          ],
+          [
+            720212,
+            374,
+            1
+          ],
+          [
+            736242,
+            374,
+            1
+          ],
+          [
+            753317,
+            374,
+            1
+          ],
+          [
+            787107,
+            374,
+            1
+          ],
+          [
+            819802,
+            374,
+            1
+          ],
+          [
+            836745,
+            374,
+            1
+          ],
+          [
+            919670,
+            374,
+            1
+          ],
+          [
+            970213,
+            374,
+            1
+          ],
+          [
+            1053071,
+            374,
+            1
+          ],
+          [
+            1103665,
+            374,
+            1
+          ],
+          [
+            1120719,
+            374,
+            1
+          ]
+        ],
+        "qpc": 798932581818,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 342,
+        "GpuiFrames": 342,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 374,
+      "ok": true
+    },
+    {
+      "i": 1,
+      "opening": false,
+      "preceding": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 342,
+        "GpuiFrames": 342,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 342,
+        "GpuiFrames": 342,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 342,
+            "GpuiFrames": 342,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          63.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 345,
+            "GpuiFrames": 345,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          110.0,
+          {
+            "region": [
+              334,
+              141,
+              3910117907
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 348,
+            "GpuiFrames": 348,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          157.0,
+          {
+            "region": [
+              254,
+              97,
+              91702140
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 351,
+            "GpuiFrames": 351,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          203.0,
+          {
+            "region": [
+              198,
+              66,
+              934034896
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 354,
+            "GpuiFrames": 354,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          266.0,
+          {
+            "region": [
+              166,
+              49,
+              1414440571
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 357,
+            "GpuiFrames": 357,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          313.0,
+          {
+            "region": [
+              150,
+              40,
+              3491593893
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 360,
+            "GpuiFrames": 360,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          360.0,
+          {
+            "region": [
+              144,
+              37,
+              685461791
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 363,
+            "GpuiFrames": 363,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          407.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 366,
+            "GpuiFrames": 366,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          469.0,
+          {
+            "region": [
+              142,
+              36,
+              3803355846
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 369,
+            "GpuiFrames": 369,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          516.0,
+          {
+            "region": [
+              142,
+              36,
+              2516195835
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 372,
+            "GpuiFrames": 372,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          563.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 375,
+            "GpuiFrames": 375,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          610.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 378,
+            "GpuiFrames": 378,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          672.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 381,
+            "GpuiFrames": 381,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 384,
+            "GpuiFrames": 384,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 387,
+            "GpuiFrames": 387,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          813.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 390,
+            "GpuiFrames": 390,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          875.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 393,
+            "GpuiFrames": 393,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          922.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 396,
+            "GpuiFrames": 396,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 399,
+            "GpuiFrames": 399,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1016.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 402,
+            "GpuiFrames": 402,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1078.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 405,
+            "GpuiFrames": 405,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1125.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 407,
+            "GpuiFrames": 407,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 410,
+            "GpuiFrames": 410,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1219.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 413,
+            "GpuiFrames": 413,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1282.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 413,
+            "GpuiFrames": 413,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 413,
+        "GpuiFrames": 413,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 374,
+        "final": 126,
+        "dpi": 96,
+        "desktopUpdates": 78,
+        "mergedUpdates": 0,
+        "changesUsWidthAccumulated": [
+          [
+            22008,
+            374,
+            1
+          ],
+          [
+            37523,
+            374,
+            1
+          ],
+          [
+            54536,
+            374,
+            1
+          ],
+          [
+            71542,
+            364,
+            1
+          ],
+          [
+            88045,
+            343,
+            1
+          ],
+          [
+            104741,
+            317,
+            1
+          ],
+          [
+            121215,
+            289,
+            1
+          ],
+          [
+            138266,
+            262,
+            1
+          ],
+          [
+            154615,
+            238,
+            1
+          ],
+          [
+            170972,
+            215,
+            1
+          ],
+          [
+            189231,
+            196,
+            1
+          ],
+          [
+            204958,
+            181,
+            1
+          ],
+          [
+            221534,
+            168,
+            1
+          ],
+          [
+            237767,
+            157,
+            1
+          ],
+          [
+            254539,
+            149,
+            1
+          ],
+          [
+            271491,
+            142,
+            1
+          ],
+          [
+            287590,
+            137,
+            1
+          ],
+          [
+            304184,
+            134,
+            1
+          ],
+          [
+            320620,
+            131,
+            1
+          ],
+          [
+            337540,
+            129,
+            1
+          ],
+          [
+            353700,
+            128,
+            1
+          ],
+          [
+            370640,
+            127,
+            1
+          ],
+          [
+            387450,
+            126,
+            1
+          ],
+          [
+            403681,
+            126,
+            1
+          ],
+          [
+            420397,
+            126,
+            1
+          ],
+          [
+            454018,
+            125,
+            1
+          ],
+          [
+            470577,
+            125,
+            1
+          ],
+          [
+            504319,
+            125,
+            1
+          ],
+          [
+            520800,
+            125,
+            1
+          ],
+          [
+            538574,
+            126,
+            1
+          ],
+          [
+            554370,
+            126,
+            1
+          ],
+          [
+            570528,
+            126,
+            1
+          ],
+          [
+            604222,
+            126,
+            1
+          ],
+          [
+            620879,
+            126,
+            1
+          ],
+          [
+            637157,
+            126,
+            1
+          ],
+          [
+            653819,
+            126,
+            1
+          ],
+          [
+            670652,
+            126,
+            1
+          ],
+          [
+            720648,
+            126,
+            1
+          ]
+        ],
+        "qpc": 798951242454,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 413,
+        "GpuiFrames": 413,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 126,
+      "ok": true
+    },
+    {
+      "i": 2,
+      "opening": true,
+      "preceding": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 413,
+        "GpuiFrames": 413,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 413,
+        "GpuiFrames": 413,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 413,
+            "GpuiFrames": 413,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          47.0,
+          {
+            "region": [
+              166,
+              50,
+              1527488239
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 416,
+            "GpuiFrames": 416,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          109.0,
+          {
+            "region": [
+              238,
+              92,
+              1635150830
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 419,
+            "GpuiFrames": 419,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          156.0,
+          {
+            "region": [
+              304,
+              130,
+              590012317
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 422,
+            "GpuiFrames": 422,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          203.0,
+          {
+            "region": [
+              350,
+              154,
+              3404431408
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 425,
+            "GpuiFrames": 425,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          250.0,
+          {
+            "region": [
+              376,
+              167,
+              164193718
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 428,
+            "GpuiFrames": 428,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          297.0,
+          {
+            "region": [
+              388,
+              172,
+              2381884478
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 431,
+            "GpuiFrames": 431,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          359.0,
+          {
+            "region": [
+              392,
+              174,
+              1129152566
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 434,
+            "GpuiFrames": 434,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          406.0,
+          {
+            "region": [
+              394,
+              174,
+              1659237211
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 437,
+            "GpuiFrames": 437,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          453.0,
+          {
+            "region": [
+              392,
+              173,
+              75232748
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 440,
+            "GpuiFrames": 440,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          500.0,
+          {
+            "region": [
+              392,
+              173,
+              441043794
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 443,
+            "GpuiFrames": 443,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          562.0,
+          {
+            "region": [
+              390,
+              172,
+              3783800765
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 446,
+            "GpuiFrames": 446,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          609.0,
+          {
+            "region": [
+              390,
+              172,
+              2849408164
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 449,
+            "GpuiFrames": 449,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          656.0,
+          {
+            "region": [
+              390,
+              172,
+              4027008180
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 452,
+            "GpuiFrames": 452,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 455,
+            "GpuiFrames": 455,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 458,
+            "GpuiFrames": 458,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          812.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 461,
+            "GpuiFrames": 461,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          859.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 464,
+            "GpuiFrames": 464,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          922.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 467,
+            "GpuiFrames": 467,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 470,
+            "GpuiFrames": 470,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1016.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 473,
+            "GpuiFrames": 473,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1062.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 474,
+            "GpuiFrames": 474,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1125.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 474,
+            "GpuiFrames": 474,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 474,
+            "GpuiFrames": 474,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1219.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 474,
+            "GpuiFrames": 474,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1266.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 474,
+            "GpuiFrames": 474,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 474,
+        "GpuiFrames": 474,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 126,
+        "final": 374,
+        "dpi": 96,
+        "desktopUpdates": 78,
+        "mergedUpdates": 0,
+        "changesUsWidthAccumulated": [
+          [
+            38702,
+            133,
+            1
+          ],
+          [
+            55177,
+            150,
+            1
+          ],
+          [
+            74288,
+            172,
+            1
+          ],
+          [
+            89644,
+            196,
+            1
+          ],
+          [
+            106700,
+            222,
+            1
+          ],
+          [
+            122958,
+            246,
+            1
+          ],
+          [
+            139002,
+            268,
+            1
+          ],
+          [
+            156524,
+            268,
+            1
+          ],
+          [
+            172234,
+            306,
+            1
+          ],
+          [
+            188906,
+            321,
+            1
+          ],
+          [
+            205354,
+            334,
+            1
+          ],
+          [
+            222278,
+            345,
+            1
+          ],
+          [
+            239085,
+            353,
+            1
+          ],
+          [
+            255237,
+            360,
+            1
+          ],
+          [
+            272737,
+            365,
+            1
+          ],
+          [
+            289250,
+            369,
+            1
+          ],
+          [
+            305100,
+            372,
+            1
+          ],
+          [
+            322067,
+            372,
+            1
+          ],
+          [
+            338831,
+            375,
+            1
+          ],
+          [
+            354783,
+            376,
+            1
+          ],
+          [
+            372324,
+            376,
+            1
+          ],
+          [
+            388887,
+            377,
+            1
+          ],
+          [
+            405364,
+            377,
+            1
+          ],
+          [
+            421295,
+            377,
+            1
+          ],
+          [
+            438316,
+            377,
+            1
+          ],
+          [
+            455351,
+            377,
+            1
+          ],
+          [
+            471768,
+            376,
+            1
+          ],
+          [
+            488455,
+            376,
+            1
+          ],
+          [
+            504681,
+            376,
+            1
+          ],
+          [
+            522158,
+            375,
+            1
+          ],
+          [
+            538937,
+            375,
+            1
+          ],
+          [
+            555708,
+            375,
+            1
+          ],
+          [
+            571998,
+            375,
+            1
+          ],
+          [
+            588486,
+            374,
+            1
+          ],
+          [
+            605896,
+            374,
+            1
+          ],
+          [
+            622441,
+            374,
+            1
+          ],
+          [
+            638435,
+            374,
+            1
+          ],
+          [
+            655237,
+            374,
+            1
+          ],
+          [
+            671392,
+            374,
+            1
+          ],
+          [
+            689605,
+            374,
+            1
+          ],
+          [
+            704947,
+            374,
+            1
+          ],
+          [
+            721585,
+            374,
+            1
+          ],
+          [
+            738255,
+            374,
+            1
+          ],
+          [
+            754913,
+            374,
+            1
+          ],
+          [
+            788259,
+            374,
+            1
+          ],
+          [
+            821325,
+            374,
+            1
+          ],
+          [
+            905064,
+            374,
+            1
+          ],
+          [
+            1054982,
+            374,
+            1
+          ]
+        ],
+        "qpc": 798970067451,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 474,
+        "GpuiFrames": 474,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 374,
+      "ok": true
+    },
+    {
+      "i": 3,
+      "opening": false,
+      "preceding": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 474,
+        "GpuiFrames": 474,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 474,
+        "GpuiFrames": 474,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 474,
+            "GpuiFrames": 474,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          63.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 477,
+            "GpuiFrames": 477,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          110.0,
+          {
+            "region": [
+              332,
+              141,
+              251583629
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 480,
+            "GpuiFrames": 480,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          157.0,
+          {
+            "region": [
+              254,
+              97,
+              3860885492
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 483,
+            "GpuiFrames": 483,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          219.0,
+          {
+            "region": [
+              196,
+              66,
+              1750075074
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 486,
+            "GpuiFrames": 486,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          266.0,
+          {
+            "region": [
+              166,
+              49,
+              3984497422
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 489,
+            "GpuiFrames": 489,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          313.0,
+          {
+            "region": [
+              150,
+              40,
+              3633165557
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 492,
+            "GpuiFrames": 492,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          360.0,
+          {
+            "region": [
+              144,
+              37,
+              685461791
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 495,
+            "GpuiFrames": 495,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          407.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 498,
+            "GpuiFrames": 498,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          469.0,
+          {
+            "region": [
+              142,
+              36,
+              3803355846
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 501,
+            "GpuiFrames": 501,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          516.0,
+          {
+            "region": [
+              142,
+              36,
+              2516195835
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 504,
+            "GpuiFrames": 504,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          563.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 507,
+            "GpuiFrames": 507,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          610.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 510,
+            "GpuiFrames": 510,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          672.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 513,
+            "GpuiFrames": 513,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 516,
+            "GpuiFrames": 516,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 519,
+            "GpuiFrames": 519,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          813.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 522,
+            "GpuiFrames": 522,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          875.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 525,
+            "GpuiFrames": 525,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          922.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 528,
+            "GpuiFrames": 528,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 531,
+            "GpuiFrames": 531,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1016.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 534,
+            "GpuiFrames": 534,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1078.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 536,
+            "GpuiFrames": 536,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1125.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 539,
+            "GpuiFrames": 539,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 542,
+            "GpuiFrames": 542,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1219.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 545,
+            "GpuiFrames": 545,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1282.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 545,
+            "GpuiFrames": 545,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 545,
+        "GpuiFrames": 545,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 374,
+        "final": 126,
+        "dpi": 96,
+        "desktopUpdates": 78,
+        "mergedUpdates": 0,
+        "changesUsWidthAccumulated": [
+          [
+            20840,
+            374,
+            1
+          ],
+          [
+            37277,
+            374,
+            1
+          ],
+          [
+            53586,
+            374,
+            1
+          ],
+          [
+            70984,
+            364,
+            1
+          ],
+          [
+            87785,
+            343,
+            1
+          ],
+          [
+            104253,
+            316,
+            1
+          ],
+          [
+            121251,
+            289,
+            1
+          ],
+          [
+            137775,
+            262,
+            1
+          ],
+          [
+            154326,
+            237,
+            1
+          ],
+          [
+            171124,
+            215,
+            1
+          ],
+          [
+            187509,
+            197,
+            1
+          ],
+          [
+            204630,
+            181,
+            1
+          ],
+          [
+            220722,
+            168,
+            1
+          ],
+          [
+            237244,
+            157,
+            1
+          ],
+          [
+            254072,
+            149,
+            1
+          ],
+          [
+            271101,
+            142,
+            1
+          ],
+          [
+            287594,
+            138,
+            1
+          ],
+          [
+            303834,
+            134,
+            1
+          ],
+          [
+            320639,
+            131,
+            1
+          ],
+          [
+            337051,
+            129,
+            1
+          ],
+          [
+            353317,
+            128,
+            1
+          ],
+          [
+            370396,
+            128,
+            1
+          ],
+          [
+            386795,
+            127,
+            1
+          ],
+          [
+            403756,
+            126,
+            1
+          ],
+          [
+            420457,
+            126,
+            1
+          ],
+          [
+            437277,
+            126,
+            1
+          ],
+          [
+            453954,
+            125,
+            1
+          ],
+          [
+            470666,
+            125,
+            1
+          ],
+          [
+            503692,
+            125,
+            1
+          ],
+          [
+            520271,
+            125,
+            1
+          ],
+          [
+            537042,
+            126,
+            1
+          ],
+          [
+            553592,
+            126,
+            1
+          ],
+          [
+            570699,
+            126,
+            1
+          ],
+          [
+            587128,
+            126,
+            1
+          ],
+          [
+            603690,
+            126,
+            1
+          ],
+          [
+            620387,
+            126,
+            1
+          ],
+          [
+            636777,
+            126,
+            1
+          ],
+          [
+            653291,
+            126,
+            1
+          ],
+          [
+            670271,
+            126,
+            1
+          ],
+          [
+            703705,
+            126,
+            1
+          ]
+        ],
+        "qpc": 798988745795,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 545,
+        "GpuiFrames": 545,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 126,
+      "ok": true
+    },
+    {
+      "i": 4,
+      "opening": true,
+      "preceding": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 545,
+        "GpuiFrames": 545,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 545,
+        "GpuiFrames": 545,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 545,
+            "GpuiFrames": 545,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          47.0,
+          {
+            "region": [
+              166,
+              50,
+              3098454786
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 548,
+            "GpuiFrames": 548,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          109.0,
+          {
+            "region": [
+              236,
+              92,
+              3968625942
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 551,
+            "GpuiFrames": 551,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          156.0,
+          {
+            "region": [
+              304,
+              129,
+              480176567
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 554,
+            "GpuiFrames": 554,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          203.0,
+          {
+            "region": [
+              350,
+              154,
+              3599405252
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 557,
+            "GpuiFrames": 557,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          250.0,
+          {
+            "region": [
+              376,
+              167,
+              3591989446
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 560,
+            "GpuiFrames": 560,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          312.0,
+          {
+            "region": [
+              388,
+              172,
+              3108228371
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 563,
+            "GpuiFrames": 563,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          359.0,
+          {
+            "region": [
+              392,
+              174,
+              1129152566
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 566,
+            "GpuiFrames": 566,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          406.0,
+          {
+            "region": [
+              394,
+              174,
+              1651278414
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 569,
+            "GpuiFrames": 569,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          453.0,
+          {
+            "region": [
+              392,
+              173,
+              75232748
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 572,
+            "GpuiFrames": 572,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          516.0,
+          {
+            "region": [
+              392,
+              173,
+              2798585537
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 575,
+            "GpuiFrames": 575,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          562.0,
+          {
+            "region": [
+              390,
+              172,
+              3783800765
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 578,
+            "GpuiFrames": 578,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          609.0,
+          {
+            "region": [
+              390,
+              172,
+              2849408164
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 581,
+            "GpuiFrames": 581,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          656.0,
+          {
+            "region": [
+              390,
+              172,
+              1450633690
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 584,
+            "GpuiFrames": 584,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 587,
+            "GpuiFrames": 587,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 590,
+            "GpuiFrames": 590,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          812.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 593,
+            "GpuiFrames": 593,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          859.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 596,
+            "GpuiFrames": 596,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          922.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 599,
+            "GpuiFrames": 599,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 602,
+            "GpuiFrames": 602,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1016.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 604,
+            "GpuiFrames": 604,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1062.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 607,
+            "GpuiFrames": 607,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1125.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 610,
+            "GpuiFrames": 610,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 610,
+            "GpuiFrames": 610,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1219.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 610,
+            "GpuiFrames": 610,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1266.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 610,
+            "GpuiFrames": 610,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 610,
+        "GpuiFrames": 610,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 126,
+        "final": 374,
+        "dpi": 96,
+        "desktopUpdates": 78,
+        "mergedUpdates": 0,
+        "changesUsWidthAccumulated": [
+          [
+            54674,
+            133,
+            1
+          ],
+          [
+            71725,
+            149,
+            1
+          ],
+          [
+            88658,
+            171,
+            1
+          ],
+          [
+            105269,
+            195,
+            1
+          ],
+          [
+            121791,
+            221,
+            1
+          ],
+          [
+            138373,
+            245,
+            1
+          ],
+          [
+            154994,
+            267,
+            1
+          ],
+          [
+            171625,
+            288,
+            1
+          ],
+          [
+            188440,
+            306,
+            1
+          ],
+          [
+            205125,
+            321,
+            1
+          ],
+          [
+            222060,
+            334,
+            1
+          ],
+          [
+            238220,
+            345,
+            1
+          ],
+          [
+            255280,
+            353,
+            1
+          ],
+          [
+            271453,
+            360,
+            1
+          ],
+          [
+            288353,
+            365,
+            1
+          ],
+          [
+            305116,
+            365,
+            1
+          ],
+          [
+            322336,
+            369,
+            1
+          ],
+          [
+            338535,
+            372,
+            1
+          ],
+          [
+            355734,
+            374,
+            1
+          ],
+          [
+            371964,
+            375,
+            1
+          ],
+          [
+            388688,
+            376,
+            1
+          ],
+          [
+            404934,
+            377,
+            1
+          ],
+          [
+            421198,
+            377,
+            1
+          ],
+          [
+            438023,
+            377,
+            1
+          ],
+          [
+            455402,
+            377,
+            1
+          ],
+          [
+            471687,
+            376,
+            1
+          ],
+          [
+            488401,
+            376,
+            1
+          ],
+          [
+            505386,
+            376,
+            1
+          ],
+          [
+            522250,
+            376,
+            1
+          ],
+          [
+            538860,
+            375,
+            1
+          ],
+          [
+            555628,
+            375,
+            1
+          ],
+          [
+            571701,
+            375,
+            1
+          ],
+          [
+            587816,
+            375,
+            1
+          ],
+          [
+            604800,
+            374,
+            1
+          ],
+          [
+            621434,
+            374,
+            1
+          ],
+          [
+            638356,
+            374,
+            1
+          ],
+          [
+            654588,
+            374,
+            1
+          ],
+          [
+            671298,
+            374,
+            1
+          ],
+          [
+            687621,
+            374,
+            1
+          ],
+          [
+            704792,
+            374,
+            1
+          ],
+          [
+            721179,
+            374,
+            1
+          ],
+          [
+            737924,
+            374,
+            1
+          ],
+          [
+            754593,
+            374,
+            1
+          ],
+          [
+            771295,
+            374,
+            1
+          ],
+          [
+            804536,
+            374,
+            1
+          ],
+          [
+            838062,
+            374,
+            1
+          ],
+          [
+            854482,
+            374,
+            1
+          ],
+          [
+            937905,
+            374,
+            1
+          ],
+          [
+            1004856,
+            374,
+            1
+          ],
+          [
+            1054871,
+            374,
+            1
+          ],
+          [
+            1121303,
+            374,
+            1
+          ],
+          [
+            1138311,
+            374,
+            1
+          ]
+        ],
+        "qpc": 799007404588,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 610,
+        "GpuiFrames": 610,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 374,
+      "ok": true
+    },
+    {
+      "i": 5,
+      "opening": false,
+      "preceding": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 610,
+        "GpuiFrames": 610,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 610,
+        "GpuiFrames": 610,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 610,
+            "GpuiFrames": 610,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          62.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 613,
+            "GpuiFrames": 613,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          109.0,
+          {
+            "region": [
+              334,
+              141,
+              1911509837
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 616,
+            "GpuiFrames": 616,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          156.0,
+          {
+            "region": [
+              254,
+              98,
+              2753490482
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 619,
+            "GpuiFrames": 619,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          203.0,
+          {
+            "region": [
+              196,
+              66,
+              1083567068
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 622,
+            "GpuiFrames": 622,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          266.0,
+          {
+            "region": [
+              164,
+              48,
+              1131347979
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 625,
+            "GpuiFrames": 625,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          312.0,
+          {
+            "region": [
+              150,
+              40,
+              2266578782
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 628,
+            "GpuiFrames": 628,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          359.0,
+          {
+            "region": [
+              144,
+              37,
+              143019024
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 631,
+            "GpuiFrames": 631,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          406.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 634,
+            "GpuiFrames": 634,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          469.0,
+          {
+            "region": [
+              142,
+              36,
+              3803355846
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 637,
+            "GpuiFrames": 637,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          516.0,
+          {
+            "region": [
+              142,
+              36,
+              1943175699
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 640,
+            "GpuiFrames": 640,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          562.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 643,
+            "GpuiFrames": 643,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          609.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 646,
+            "GpuiFrames": 646,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          672.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 649,
+            "GpuiFrames": 649,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 652,
+            "GpuiFrames": 652,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 655,
+            "GpuiFrames": 655,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          812.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 658,
+            "GpuiFrames": 658,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          875.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 661,
+            "GpuiFrames": 661,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          922.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 664,
+            "GpuiFrames": 664,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 667,
+            "GpuiFrames": 667,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1016.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 669,
+            "GpuiFrames": 669,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1078.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 672,
+            "GpuiFrames": 672,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1125.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 675,
+            "GpuiFrames": 675,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 678,
+            "GpuiFrames": 678,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1219.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 681,
+            "GpuiFrames": 681,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1281.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 681,
+            "GpuiFrames": 681,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 681,
+        "GpuiFrames": 681,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 374,
+        "final": 126,
+        "dpi": 96,
+        "desktopUpdates": 78,
+        "mergedUpdates": 0,
+        "changesUsWidthAccumulated": [
+          [
+            38634,
+            374,
+            1
+          ],
+          [
+            54454,
+            374,
+            1
+          ],
+          [
+            70952,
+            374,
+            1
+          ],
+          [
+            88334,
+            364,
+            1
+          ],
+          [
+            105086,
+            343,
+            1
+          ],
+          [
+            121507,
+            317,
+            1
+          ],
+          [
+            138414,
+            290,
+            1
+          ],
+          [
+            154887,
+            263,
+            1
+          ],
+          [
+            171737,
+            238,
+            1
+          ],
+          [
+            188868,
+            216,
+            1
+          ],
+          [
+            204936,
+            197,
+            1
+          ],
+          [
+            221641,
+            180,
+            1
+          ],
+          [
+            237982,
+            167,
+            1
+          ],
+          [
+            254866,
+            157,
+            1
+          ],
+          [
+            271789,
+            149,
+            1
+          ],
+          [
+            288588,
+            142,
+            1
+          ],
+          [
+            305053,
+            137,
+            1
+          ],
+          [
+            321169,
+            134,
+            1
+          ],
+          [
+            338038,
+            131,
+            1
+          ],
+          [
+            354838,
+            129,
+            1
+          ],
+          [
+            370528,
+            128,
+            1
+          ],
+          [
+            387440,
+            127,
+            1
+          ],
+          [
+            420903,
+            126,
+            1
+          ],
+          [
+            436790,
+            126,
+            1
+          ],
+          [
+            453687,
+            126,
+            1
+          ],
+          [
+            470851,
+            125,
+            1
+          ],
+          [
+            504514,
+            125,
+            1
+          ],
+          [
+            521024,
+            125,
+            1
+          ],
+          [
+            537740,
+            125,
+            1
+          ],
+          [
+            554506,
+            126,
+            1
+          ],
+          [
+            571143,
+            126,
+            1
+          ],
+          [
+            587994,
+            126,
+            1
+          ],
+          [
+            604379,
+            126,
+            1
+          ],
+          [
+            621228,
+            126,
+            1
+          ],
+          [
+            637563,
+            126,
+            1
+          ],
+          [
+            654117,
+            126,
+            1
+          ],
+          [
+            670953,
+            126,
+            1
+          ],
+          [
+            687359,
+            126,
+            1
+          ],
+          [
+            720805,
+            126,
+            1
+          ]
+        ],
+        "qpc": 799026239769,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 681,
+        "GpuiFrames": 681,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 126,
+      "ok": true
+    },
+    {
+      "i": 6,
+      "opening": true,
+      "preceding": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 681,
+        "GpuiFrames": 681,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 681,
+        "GpuiFrames": 681,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 681,
+            "GpuiFrames": 681,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          47.0,
+          {
+            "region": [
+              166,
+              50,
+              1201019124
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 684,
+            "GpuiFrames": 684,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          109.0,
+          {
+            "region": [
+              236,
+              92,
+              2795940892
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 687,
+            "GpuiFrames": 687,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          156.0,
+          {
+            "region": [
+              304,
+              129,
+              1527630907
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 690,
+            "GpuiFrames": 690,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          203.0,
+          {
+            "region": [
+              350,
+              154,
+              494285456
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 693,
+            "GpuiFrames": 693,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          250.0,
+          {
+            "region": [
+              376,
+              167,
+              164052598
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 696,
+            "GpuiFrames": 696,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          312.0,
+          {
+            "region": [
+              388,
+              172,
+              1505157992
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 699,
+            "GpuiFrames": 699,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          359.0,
+          {
+            "region": [
+              392,
+              174,
+              1129152566
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 702,
+            "GpuiFrames": 702,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          406.0,
+          {
+            "region": [
+              394,
+              174,
+              3868122326
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 705,
+            "GpuiFrames": 705,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          453.0,
+          {
+            "region": [
+              392,
+              173,
+              568715562
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 708,
+            "GpuiFrames": 708,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          516.0,
+          {
+            "region": [
+              392,
+              173,
+              2798585537
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 711,
+            "GpuiFrames": 711,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          562.0,
+          {
+            "region": [
+              390,
+              172,
+              3783800765
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 714,
+            "GpuiFrames": 714,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          609.0,
+          {
+            "region": [
+              390,
+              172,
+              2849408164
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 717,
+            "GpuiFrames": 717,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          656.0,
+          {
+            "region": [
+              390,
+              172,
+              1450633690
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 720,
+            "GpuiFrames": 720,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 723,
+            "GpuiFrames": 723,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 726,
+            "GpuiFrames": 726,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          812.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 729,
+            "GpuiFrames": 729,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          859.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 732,
+            "GpuiFrames": 732,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          922.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 734,
+            "GpuiFrames": 734,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 737,
+            "GpuiFrames": 737,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1016.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 740,
+            "GpuiFrames": 740,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1062.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 743,
+            "GpuiFrames": 743,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1125.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 746,
+            "GpuiFrames": 746,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 746,
+            "GpuiFrames": 746,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1219.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 746,
+            "GpuiFrames": 746,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1266.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 746,
+            "GpuiFrames": 746,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 746,
+        "GpuiFrames": 746,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 126,
+        "final": 374,
+        "dpi": 96,
+        "desktopUpdates": 78,
+        "mergedUpdates": 0,
+        "changesUsWidthAccumulated": [
+          [
+            39342,
+            133,
+            1
+          ],
+          [
+            55970,
+            150,
+            1
+          ],
+          [
+            72815,
+            172,
+            1
+          ],
+          [
+            90177,
+            196,
+            1
+          ],
+          [
+            106426,
+            221,
+            1
+          ],
+          [
+            123285,
+            245,
+            1
+          ],
+          [
+            139779,
+            268,
+            1
+          ],
+          [
+            156118,
+            288,
+            1
+          ],
+          [
+            173270,
+            306,
+            1
+          ],
+          [
+            189724,
+            321,
+            1
+          ],
+          [
+            206436,
+            334,
+            1
+          ],
+          [
+            222554,
+            334,
+            1
+          ],
+          [
+            239698,
+            353,
+            1
+          ],
+          [
+            255710,
+            353,
+            1
+          ],
+          [
+            273710,
+            360,
+            1
+          ],
+          [
+            290417,
+            365,
+            1
+          ],
+          [
+            307203,
+            369,
+            1
+          ],
+          [
+            323483,
+            372,
+            1
+          ],
+          [
+            339488,
+            374,
+            1
+          ],
+          [
+            356107,
+            376,
+            1
+          ],
+          [
+            372294,
+            376,
+            1
+          ],
+          [
+            389363,
+            377,
+            1
+          ],
+          [
+            406164,
+            377,
+            1
+          ],
+          [
+            422731,
+            377,
+            1
+          ],
+          [
+            440085,
+            377,
+            1
+          ],
+          [
+            455846,
+            376,
+            1
+          ],
+          [
+            473751,
+            376,
+            1
+          ],
+          [
+            490385,
+            376,
+            1
+          ],
+          [
+            506141,
+            376,
+            1
+          ],
+          [
+            523227,
+            375,
+            1
+          ],
+          [
+            539624,
+            375,
+            1
+          ],
+          [
+            555822,
+            375,
+            1
+          ],
+          [
+            572881,
+            375,
+            1
+          ],
+          [
+            588989,
+            374,
+            1
+          ],
+          [
+            606654,
+            374,
+            1
+          ],
+          [
+            622418,
+            374,
+            1
+          ],
+          [
+            639320,
+            374,
+            1
+          ],
+          [
+            655926,
+            374,
+            1
+          ],
+          [
+            672590,
+            374,
+            1
+          ],
+          [
+            689077,
+            374,
+            1
+          ],
+          [
+            705819,
+            374,
+            1
+          ],
+          [
+            722370,
+            374,
+            1
+          ],
+          [
+            739407,
+            374,
+            1
+          ],
+          [
+            755385,
+            374,
+            1
+          ],
+          [
+            788455,
+            374,
+            1
+          ],
+          [
+            821692,
+            374,
+            1
+          ],
+          [
+            839400,
+            374,
+            1
+          ],
+          [
+            922158,
+            374,
+            1
+          ],
+          [
+            989280,
+            374,
+            1
+          ],
+          [
+            1039110,
+            374,
+            1
+          ],
+          [
+            1105696,
+            374,
+            1
+          ],
+          [
+            1122713,
+            374,
+            1
+          ]
+        ],
+        "qpc": 799045057563,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 746,
+        "GpuiFrames": 746,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 374,
+      "ok": true
+    },
+    {
+      "i": 7,
+      "opening": false,
+      "preceding": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 746,
+        "GpuiFrames": 746,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "before": {
+        "region": [
+          390,
+          172,
+          343116868
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 4,
+        "GpuFrames": 746,
+        "GpuiFrames": 746,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "samples": [
+        [
+          0.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 746,
+            "GpuiFrames": 746,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          62.0,
+          {
+            "region": [
+              390,
+              172,
+              343116868
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 749,
+            "GpuiFrames": 749,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          109.0,
+          {
+            "region": [
+              334,
+              141,
+              2602249358
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 752,
+            "GpuiFrames": 752,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          156.0,
+          {
+            "region": [
+              254,
+              98,
+              3133219489
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 755,
+            "GpuiFrames": 755,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          203.0,
+          {
+            "region": [
+              198,
+              67,
+              4281548252
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 758,
+            "GpuiFrames": 758,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          266.0,
+          {
+            "region": [
+              166,
+              49,
+              2446983030
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 761,
+            "GpuiFrames": 761,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          312.0,
+          {
+            "region": [
+              150,
+              40,
+              956161755
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 764,
+            "GpuiFrames": 764,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          359.0,
+          {
+            "region": [
+              144,
+              37,
+              685461791
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 767,
+            "GpuiFrames": 767,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          422.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 770,
+            "GpuiFrames": 770,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          469.0,
+          {
+            "region": [
+              142,
+              36,
+              3803355846
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 773,
+            "GpuiFrames": 773,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          516.0,
+          {
+            "region": [
+              142,
+              36,
+              2516195835
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 776,
+            "GpuiFrames": 776,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          562.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 779,
+            "GpuiFrames": 779,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          625.0,
+          {
+            "region": [
+              142,
+              36,
+              122076411
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 782,
+            "GpuiFrames": 782,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          672.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 785,
+            "GpuiFrames": 785,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          719.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 788,
+            "GpuiFrames": 788,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          766.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 791,
+            "GpuiFrames": 791,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          828.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 4,
+            "GpuFrames": 794,
+            "GpuiFrames": 794,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          875.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 797,
+            "GpuiFrames": 797,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          922.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 800,
+            "GpuiFrames": 800,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          969.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 803,
+            "GpuiFrames": 803,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1031.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 806,
+            "GpuiFrames": 806,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1078.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 809,
+            "GpuiFrames": 809,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1125.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 812,
+            "GpuiFrames": 812,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1172.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 815,
+            "GpuiFrames": 815,
+            "Settled": 2,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1234.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 817,
+            "GpuiFrames": 817,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ],
+        [
+          1281.0,
+          {
+            "region": [
+              142,
+              36,
+              1744131485
+            ],
+            "visible": true,
+            "Renderer": 1,
+            "Scene": 1,
+            "GpuFrames": 817,
+            "GpuiFrames": 817,
+            "Settled": 1,
+            "Motion": 1,
+            "Online": 1
+          }
+        ]
+      ],
+      "after": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 817,
+        "GpuiFrames": 817,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "dxgi": {
+        "initial": 374,
+        "final": 126,
+        "dpi": 96,
+        "desktopUpdates": 81,
+        "mergedUpdates": 0,
+        "changesUsWidthAccumulated": [
+          [
+            36695,
+            374,
+            1
+          ],
+          [
+            53178,
+            374,
+            1
+          ],
+          [
+            70192,
+            374,
+            1
+          ],
+          [
+            87514,
+            364,
+            1
+          ],
+          [
+            104340,
+            343,
+            1
+          ],
+          [
+            120773,
+            318,
+            1
+          ],
+          [
+            137930,
+            290,
+            1
+          ],
+          [
+            153036,
+            263,
+            1
+          ],
+          [
+            170671,
+            238,
+            1
+          ],
+          [
+            187588,
+            217,
+            1
+          ],
+          [
+            203790,
+            198,
+            1
+          ],
+          [
+            220303,
+            182,
+            1
+          ],
+          [
+            237666,
+            169,
+            1
+          ],
+          [
+            253671,
+            158,
+            1
+          ],
+          [
+            270019,
+            149,
+            1
+          ],
+          [
+            287556,
+            143,
+            1
+          ],
+          [
+            304549,
+            138,
+            1
+          ],
+          [
+            320941,
+            134,
+            1
+          ],
+          [
+            337019,
+            131,
+            1
+          ],
+          [
+            352901,
+            129,
+            1
+          ],
+          [
+            369811,
+            128,
+            1
+          ],
+          [
+            383186,
+            127,
+            1
+          ],
+          [
+            403143,
+            126,
+            1
+          ],
+          [
+            419616,
+            126,
+            1
+          ],
+          [
+            436594,
+            126,
+            1
+          ],
+          [
+            453207,
+            125,
+            1
+          ],
+          [
+            486256,
+            125,
+            1
+          ],
+          [
+            519755,
+            125,
+            1
+          ],
+          [
+            537589,
+            125,
+            1
+          ],
+          [
+            553348,
+            126,
+            1
+          ],
+          [
+            569902,
+            126,
+            1
+          ],
+          [
+            586879,
+            126,
+            1
+          ],
+          [
+            619956,
+            126,
+            1
+          ],
+          [
+            636899,
+            126,
+            1
+          ],
+          [
+            653401,
+            126,
+            1
+          ],
+          [
+            670181,
+            126,
+            1
+          ],
+          [
+            686753,
+            126,
+            1
+          ],
+          [
+            736158,
+            126,
+            1
+          ]
+        ],
+        "qpc": 799063751768,
+        "frequency": 10000000
+      },
+      "tail": {
+        "region": [
+          142,
+          36,
+          1744131485
+        ],
+        "visible": true,
+        "Renderer": 1,
+        "Scene": 1,
+        "GpuFrames": 817,
+        "GpuiFrames": 817,
+        "Settled": 1,
+        "Motion": 1,
+        "Online": 1
+      },
+      "gdi": 126,
+      "ok": true
+    }
+  ],
+  "remainingApps": [],
+  "remainingListeners": []
+}

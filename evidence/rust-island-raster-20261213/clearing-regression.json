@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "scope": "Rust v21 vs Rust v22, not Chrome vs Rust. Compare all outputs and ensure every change is confined to the two disposal steps.",
+  "prior": "run-2026-12-12T23-39-02-150Z",
+  "run": "run-2026-12-12T23-53-17-472Z",
+  "capture": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+  "before": "937a806a7c994ca64290141bd366b2c88b888295721da60c03b14250b3032109",
+  "after": "51a83fa9a95d31ed2d257323fce8634e3539a9aa381173e8bfce0175f2ccd846",
+  "required": {
+    "frames": 2279,
+    "identical": 2279
+  },
+  "accepted": {
+    "frames": 75,
+    "identical": 5
+  },
+  "tracks": [
+    {
+      "name": "activity",
+      "required": {
+        "frames": 529,
+        "identical": 529
+      },
+      "accepted": {
+        "frames": 0,
+        "identical": 0
+      }
+    },
+    {
+      "name": "reverse",
+      "required": {
+        "frames": 156,
+        "identical": 156
+      },
+      "accepted": {
+        "frames": 0,
+        "identical": 0
+      }
+    },
+    {
+      "name": "lab",
+      "required": {
+        "frames": 522,
+        "identical": 522
+      },
+      "accepted": {
+        "frames": 70,
+        "identical": 0
+      }
+    },
+    {
+      "name": "timer",
+      "required": {
+        "frames": 367,
+        "identical": 367
+      },
+      "accepted": {
+        "frames": 0,
+        "identical": 0
+      }
+    },
+    {
+      "name": "swipe",
+      "required": {
+        "frames": 156,
+        "identical": 156
+      },
+      "accepted": {
+        "frames": 0,
+        "identical": 0
+      }
+    },
+    {
+      "name": "reduced",
+      "required": {
+        "frames": 108,
+        "identical": 108
+      },
+      "accepted": {
+        "frames": 5,
+        "identical": 5
+      }
+    },
+    {
+      "name": "dock",
+      "required": {
+        "frames": 200,
+        "identical": 200
+      },
+      "accepted": {
+        "frames": 0,
+        "identical": 0
+      }
+    },
+    {
+      "name": "stack",
+      "required": {
+        "frames": 241,
+        "identical": 241
+      },
+      "accepted": {
+        "frames": 0,
+        "identical": 0
+      }
+    }
+  ]
+}

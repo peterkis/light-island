@@ -39,8 +39,9 @@ function anchors(source){
 export function checkProjectGuidance(directory){
  const root=resolve(directory);
  /** @type {string[]} */ const issues=[];
- const required=['AGENTS.md','CODING_STANDARDS.md','docs/README.md','scripts/README.md'];
- const files=[...required.map(path=>resolve(root,path)),...markdownFiles(resolve(root,'docs/agents')),...markdownFiles(resolve(root,'docs/retrospectives'))];
+ const required=['AGENTS.md','CODING_STANDARDS.md','README.md','GLOSSARY.md','docs/README.md','scripts/README.md',
+  'docs/RUST-HYBRID.md','docs/RUST-ISLAND.md','docs/APP-SPLIT-20261014.md'];
+ const files=[...required.map(path=>resolve(root,path)),...['docs/agents','docs/retrospectives','docs/adr'].flatMap(path=>markdownFiles(resolve(root,path)))];
  const packagePath=resolve(root,'package.json');
  const scripts=existsSync(packagePath)?JSON.parse(readFileSync(packagePath,'utf8')).scripts??{}:{};
  const rootPath=resolve(root,'AGENTS.md'),rootBytes=existsSync(rootPath)?statSync(rootPath).size:0;

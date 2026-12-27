@@ -1,0 +1,5622 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=30000",
+        "--business-renderer=cpu"
+      ],
+      "preference": "full",
+      "pid": 13756,
+      "created": 1798296697.2465444,
+      "parent": 19176,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 3937024,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=30000",
+        "--business-renderer=cpu"
+      ]
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    },
+    {
+      "name": "one island, one shared host, measured helpers gone on idle",
+      "backend": 2
+    }
+  ],
+  "time": "2026-12-26T22:51:14+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-hybrid.py",
+    "--island-sha",
+    "F962CFD999D5ED7882E0FF216D2BA8596AA5F297FB95924ED114BEC51A4A1F6C",
+    "--business-sha",
+    "A92B1FBAF8A6FA686C19A5F210C251D697CB3EE233E7099B30858266CBE672D2",
+    "--output",
+    "evidence/rust-hybrid-20261226/resources-cpu01",
+    "--backend",
+    "cpu",
+    "--suite",
+    "resources"
+  ],
+  "scriptSHA256": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "resources",
+  "businessSHA256": "a92b1fbaf8a6fa686c19a5f210c251d697cb3ee233e7099b30858266cbe672d2",
+  "helpers": [
+    {
+      "pid": 20188,
+      "created": 1798296703.759807,
+      "parent": 13756,
+      "sha256": "a92b1fbaf8a6fa686c19a5f210c251d697cb3ee233e7099b30858266cbe672d2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {
+    "resident": {
+      "seconds": 5.003,
+      "samples": [
+        {
+          "ms": 5.831,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20492288,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 257.3,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20492288,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 508.429,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20492288,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 757.498,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20512768,
+              "private": 4452352
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1007.635,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20512768,
+              "private": 4452352
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1256.841,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1508.46,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1757.366,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2008.463,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2256.694,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2509.063,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2756.284,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3008.478,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3257.0,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20516864,
+              "private": 4452352
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3508.284,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20516864,
+              "private": 4452352
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3758.2,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20516864,
+              "private": 4452352
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4008.675,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20516864,
+              "private": 4452352
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4257.446,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20516864,
+              "private": 4452352
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4508.49,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4757.343,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 5008.469,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.03125,
+              "ws": 20520960,
+              "private": 4456448
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 1,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.249,
+            "median": 4.25,
+            "p95": 4.25,
+            "min": 4.246,
+            "max": 4.25
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.565,
+            "median": 19.57,
+            "p95": 19.57,
+            "min": 19.543,
+            "max": 19.57
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.249,
+            "median": 4.25,
+            "p95": 4.25,
+            "min": 4.246,
+            "max": 4.25
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.565,
+            "median": 19.57,
+            "p95": 19.57,
+            "min": 19.543,
+            "max": 19.57
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 0,
+      "islandBackend": 2,
+      "windowsMask": 0
+    },
+    "questionIdle": {
+      "seconds": 4.997,
+      "samples": [
+        {
+          "ms": 18.512,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20508672,
+              "private": 4571136
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 269.562,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20508672,
+              "private": 4571136
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 515.577,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 765.287,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1015.455,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1266.058,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1521.283,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1765.329,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2014.837,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2267.008,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20819968,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2515.71,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2762.805,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3014.712,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3268.607,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3516.634,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3764.8,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4020.075,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4263.614,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.046875,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4516.181,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4765.016,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 5015.74,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17707008,
+              "private": 3108864
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 2,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.015625,
+          "cpuOneCorePct": 0.3127,
+          "cpuMachinePct": 0.0195,
+          "privateMiB": {
+            "n": 21,
+            "mean": 7.338,
+            "median": 7.34,
+            "p95": 7.34,
+            "min": 7.324,
+            "max": 7.34
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 36.716,
+            "median": 36.746,
+            "p95": 36.746,
+            "min": 36.445,
+            "max": 36.746
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.015625,
+          "cpuOneCorePct": 0.3127,
+          "cpuMachinePct": 0.0195,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.374,
+            "median": 4.375,
+            "p95": 4.375,
+            "min": 4.359,
+            "max": 4.375
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.829,
+            "median": 19.859,
+            "p95": 19.859,
+            "min": 19.559,
+            "max": 19.859
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 20188,
+      "islandBackend": 2,
+      "windowsMask": 1
+    },
+    "stream": {
+      "seconds": 3.3,
+      "samples": [
+        {
+          "ms": 15.178,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.125,
+              "ws": 17825792,
+              "private": 3137536
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 264.121,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.140625,
+              "ws": 17956864,
+              "private": 3170304
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 516.462,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.171875,
+              "ws": 17956864,
+              "private": 3170304
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 785.312,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.171875,
+              "ws": 17960960,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1016.14,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.1875,
+              "ws": 17965056,
+              "private": 3170304
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1265.063,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.203125,
+              "ws": 17973248,
+              "private": 3178496
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1516.458,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.234375,
+              "ws": 17977344,
+              "private": 3182592
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1769.235,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.25,
+              "ws": 17977344,
+              "private": 3182592
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2017.672,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.265625,
+              "ws": 17969152,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2272.193,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.28125,
+              "ws": 17969152,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2522.255,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.3125,
+              "ws": 17973248,
+              "private": 3178496
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2769.822,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.34375,
+              "ws": 17989632,
+              "private": 3194880
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3016.932,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.34375,
+              "ws": 18006016,
+              "private": 3211264
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3270.719,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.359375,
+              "ws": 18006016,
+              "private": 3203072
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3315.519,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20824064,
+              "private": 4587520
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.359375,
+              "ws": 18006016,
+              "private": 3203072
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 2,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.234375,
+          "cpuOneCorePct": 7.1015,
+          "cpuMachinePct": 0.4438,
+          "privateMiB": {
+            "n": 15,
+            "mean": 7.408,
+            "median": 7.406,
+            "p95": 7.438,
+            "min": 7.367,
+            "max": 7.438
+          },
+          "workingSetMiB": {
+            "n": 15,
+            "mean": 36.995,
+            "median": 37.0,
+            "p95": 37.031,
+            "min": 36.859,
+            "max": 37.031
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 15,
+            "mean": 4.375,
+            "median": 4.375,
+            "p95": 4.375,
+            "min": 4.375,
+            "max": 4.375
+          },
+          "workingSetMiB": {
+            "n": 15,
+            "mean": 19.859,
+            "median": 19.859,
+            "p95": 19.859,
+            "min": 19.859,
+            "max": 19.859
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 15,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 15,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 14,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 14,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 14,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 20188,
+      "islandBackend": 2,
+      "windowsMask": 1,
+      "checkpoints": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          2,
+          50
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          2,
+          68
+        ],
+        [
+          2,
+          76
+        ],
+        [
+          2,
+          86
+        ],
+        [
+          2,
+          94
+        ],
+        [
+          2,
+          104
+        ],
+        [
+          2,
+          114
+        ],
+        [
+          2,
+          122
+        ],
+        [
+          2,
+          132
+        ],
+        [
+          2,
+          140
+        ],
+        [
+          2,
+          148
+        ],
+        [
+          2,
+          158
+        ],
+        [
+          2,
+          166
+        ],
+        [
+          2,
+          178
+        ]
+      ]
+    },
+    "reportsIdle": {
+      "seconds": 5.002,
+      "samples": [
+        {
+          "ms": 13.361,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20537344,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 265.171,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20537344,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 515.87,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20537344,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 763.956,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20537344,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1016.135,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20537344,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1263.349,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1516.045,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1764.97,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2016.076,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2264.338,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2522.064,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2768.577,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3016.334,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20844544,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3267.053,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3516.208,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3771.101,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4017.312,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4270.269,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4519.838,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4772.214,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 5015.268,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.0625,
+              "ws": 20848640,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.53125,
+              "ws": 19316736,
+              "private": 3919872
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 2,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 8.113,
+            "median": 8.117,
+            "p95": 8.117,
+            "min": 8.102,
+            "max": 8.117
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 38.233,
+            "median": 38.301,
+            "p95": 38.305,
+            "min": 38.008,
+            "max": 38.305
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.375,
+            "median": 4.379,
+            "p95": 4.379,
+            "min": 4.363,
+            "max": 4.379
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.811,
+            "median": 19.879,
+            "p95": 19.883,
+            "min": 19.586,
+            "max": 19.883
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 20188,
+      "islandBackend": 2,
+      "windowsMask": 2
+    },
+    "bothIdle": {
+      "seconds": 5.001,
+      "samples": [
+        {
+          "ms": 13.77,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20545536,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19390464,
+              "private": 3969024
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 269.013,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20545536,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 514.075,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20545536,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 764.55,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20545536,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1016.972,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20545536,
+              "private": 4575232
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1265.388,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1513.563,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1765.95,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2013.019,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2266.332,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2537.997,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2768.267,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3016.47,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20856832,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3267.095,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3516.944,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3771.638,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4016.017,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4264.438,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4515.906,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4769.38,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 5014.865,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.578125,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 2,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 8.127,
+            "median": 8.129,
+            "p95": 8.129,
+            "min": 8.113,
+            "max": 8.148
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 38.284,
+            "median": 38.352,
+            "p95": 38.355,
+            "min": 38.055,
+            "max": 38.355
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.375,
+            "median": 4.379,
+            "p95": 4.379,
+            "min": 4.363,
+            "max": 4.379
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.821,
+            "median": 19.891,
+            "p95": 19.895,
+            "min": 19.594,
+            "max": 19.895
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 20188,
+      "islandBackend": 2,
+      "windowsMask": 3
+    },
+    "scrollBoth": {
+      "seconds": 25.779,
+      "samples": [
+        {
+          "ms": 14.196,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20860928,
+              "private": 4591616
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.59375,
+              "ws": 19357696,
+              "private": 3932160
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 25793.653,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.953125,
+              "ws": 19349504,
+              "private": 3891200
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 2,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.359375,
+          "cpuOneCorePct": 1.394,
+          "cpuMachinePct": 0.0871,
+          "privateMiB": {
+            "n": 2,
+            "mean": 8.059,
+            "median": 8.059,
+            "p95": 8.129,
+            "min": 7.988,
+            "max": 8.129
+          },
+          "workingSetMiB": {
+            "n": 2,
+            "mean": 38.324,
+            "median": 38.324,
+            "p95": 38.355,
+            "min": 38.293,
+            "max": 38.355
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 2,
+            "mean": 4.328,
+            "median": 4.328,
+            "p95": 4.379,
+            "min": 4.277,
+            "max": 4.379
+          },
+          "workingSetMiB": {
+            "n": 2,
+            "mean": 19.867,
+            "median": 19.867,
+            "p95": 19.895,
+            "min": 19.84,
+            "max": 19.895
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 2,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 2,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 1,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 1,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 1,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 20188,
+      "islandBackend": 2,
+      "windowsMask": 3,
+      "first": 1,
+      "last": 301,
+      "observed": [
+        1,
+        4,
+        7,
+        7,
+        10,
+        10,
+        16,
+        19,
+        22,
+        25,
+        28,
+        31,
+        34,
+        37,
+        40,
+        43,
+        43,
+        49,
+        49,
+        55,
+        58,
+        61,
+        64,
+        67,
+        70,
+        73,
+        76,
+        79,
+        82,
+        82,
+        88,
+        91,
+        91,
+        97,
+        100,
+        100,
+        106,
+        109,
+        112,
+        115,
+        115,
+        121,
+        121,
+        127,
+        130,
+        133,
+        136,
+        139,
+        142,
+        145,
+        148,
+        151,
+        154,
+        154,
+        160,
+        163,
+        166,
+        169,
+        172,
+        172,
+        178,
+        181,
+        184,
+        184,
+        190,
+        193,
+        196,
+        199,
+        199,
+        205,
+        208,
+        211,
+        214,
+        217,
+        220,
+        223,
+        226,
+        226,
+        232,
+        235,
+        235,
+        241,
+        244,
+        247,
+        250,
+        253,
+        256,
+        259,
+        259,
+        265,
+        268,
+        271,
+        274,
+        274,
+        280,
+        280,
+        286,
+        289,
+        292,
+        295
+      ]
+    },
+    "warmWithoutWindows": {
+      "seconds": 4.997,
+      "samples": [
+        {
+          "ms": 15.98,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20496384,
+              "private": 4468736
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 19365888,
+              "private": 3911680
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 265.598,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20496384,
+              "private": 4468736
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 19365888,
+              "private": 3911680
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 514.38,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20496384,
+              "private": 4468736
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 19365888,
+              "private": 3911680
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 765.236,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20496384,
+              "private": 4468736
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1014.708,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20496384,
+              "private": 4468736
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1264.18,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1513.029,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1764.162,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2014.302,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2264.39,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2513.804,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2764.277,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3012.576,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3264.455,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3514.274,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3765.389,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4014.548,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4264.464,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4513.186,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4763.329,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 5013.02,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.078125,
+              "ws": 20803584,
+              "private": 4485120
+            },
+            "20188:1798296703.759807": {
+              "pid": 20188,
+              "ppid": 13756,
+              "name": "samewave-business.exe",
+              "created": 1798296703.759807,
+              "cpu": 0.96875,
+              "ws": 18636800,
+              "private": 3174400
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 2,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 7.401,
+            "median": 7.305,
+            "p95": 7.992,
+            "min": 7.289,
+            "max": 7.992
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 37.643,
+            "median": 37.613,
+            "p95": 38.016,
+            "min": 37.32,
+            "max": 38.016
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.274,
+            "median": 4.277,
+            "p95": 4.277,
+            "min": 4.262,
+            "max": 4.277
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.77,
+            "median": 19.84,
+            "p95": 19.84,
+            "min": 19.547,
+            "max": 19.84
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 20188,
+      "islandBackend": 2,
+      "windowsMask": 0
+    },
+    "afterExit": {
+      "seconds": 5.0,
+      "samples": [
+        {
+          "ms": 6.315,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20774912,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 257.818,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20774912,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 506.932,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20774912,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 757.536,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20774912,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1007.212,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20774912,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1260.08,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1506.548,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 1758.033,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2008.424,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2258.991,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2506.93,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 2757.954,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3007.198,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3257.66,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3507.018,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 3757.762,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4006.794,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4258.158,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4506.84,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 4757.478,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        },
+        {
+          "ms": 5006.271,
+          "processes": {
+            "13756:1798296697.246544": {
+              "pid": 13756,
+              "ppid": 19176,
+              "name": "samewave-island.exe",
+              "created": 1798296697.2465444,
+              "cpu": 0.09375,
+              "ws": 20779008,
+              "private": 4370432
+            }
+          },
+          "gpu": {
+            "engineInstances": 0,
+            "sharedMiB": 0.0,
+            "sharedInstances": 0,
+            "dedicatedMiB": 0.0,
+            "dedicatedInstances": 0,
+            "committedMiB": 0.0,
+            "committedInstances": 0,
+            "busiestEnginePct": 0.0,
+            "engineTotalsPct": {}
+          }
+        }
+      ],
+      "churn": false,
+      "maxProcesses": 1,
+      "metrics": {
+        "tree": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.168,
+            "median": 4.168,
+            "p95": 4.168,
+            "min": 4.168,
+            "max": 4.168
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.815,
+            "median": 19.816,
+            "p95": 19.816,
+            "min": 19.812,
+            "max": 19.816
+          }
+        },
+        "host": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 4.168,
+            "median": 4.168,
+            "p95": 4.168,
+            "min": 4.168,
+            "max": 4.168
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 19.815,
+            "median": 19.816,
+            "p95": 19.816,
+            "min": 19.812,
+            "max": 19.816
+          }
+        },
+        "webview": {
+          "cpuSeconds": 0.0,
+          "cpuOneCorePct": 0.0,
+          "cpuMachinePct": 0.0,
+          "privateMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "workingSetMiB": {
+            "n": 21,
+            "mean": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "gpu": {
+        "busiestEnginePct": 0.0,
+        "samplesWithEngines": 0,
+        "samplesWithMemory": 0,
+        "committedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dedicatedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "sharedMiB": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "hostPid": 0,
+      "islandBackend": 2,
+      "windowsMask": 0
+    }
+  },
+  "initialIdleSeconds": 38.437,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "5c859cd6a89b0dd6a6a2aa2bf461a84021c481def9ef5c793f8651a49f4bc73c",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+    "scripts\\hybrid-qa\\reader.py": "85156d74f80b8bb0017b9463801508abfce2d268a0ce3cbeef2006dd05b27188",
+    "scripts\\compare-island-performance.py": "59249d723d9682111e31813efbf2a37fb90afe620a959884110db273f39c6b13",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "5fbf57ba9a548b10914c048991d4a7f49bac027cbfa4df452d1933118312926f"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "cpu",
+  "quietWaitSeconds": 22.02,
+  "retiredAfterSeconds": 30.023,
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 112.49
+}

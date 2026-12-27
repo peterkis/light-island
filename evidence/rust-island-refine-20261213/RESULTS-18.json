@@ -1,0 +1,851 @@
+{
+  "date": "2026-12-13",
+  "status": "PARTIAL",
+  "commit": "685f09aa1b38f182c466334b336433b8598eb067",
+  "branch": "codex/rust-island",
+  "tree": "D:\\worktrees\\7568\\island-protype",
+  "workingTree": "uncommitted",
+  "signed": false,
+  "environment": {
+    "windows": 26300,
+    "physical": [
+      1920,
+      1080
+    ],
+    "dpi": 96,
+    "refreshHz": 60,
+    "node": "v24.18.0",
+    "rust": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+    "chrome": "158.0.8127.109"
+  },
+  "sourceFiles": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "07a4e9704665104fec2052d53ae4712c4ce4a0f50ad9f840a3989b2e928c841c",
+      "bytes": 1260
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5917beed2b62bc3016a0a057b4d4bfb4cae80fb8857a2907e2c25060da5b9d32",
+      "bytes": 353
+    },
+    {
+      "path": "README.md",
+      "sha256": "02b9675b57ac29a5330e00b58e853a9d88035fcb5eb854812a834557701c6fd7",
+      "bytes": 12140
+    },
+    {
+      "path": "docs/RUST-ISLAND.md",
+      "sha256": "c91de0938acf7b34689e83ad8107e8ba1c7b5b2f1067f6b34c8f1f586c8bff63",
+      "bytes": 9251
+    },
+    {
+      "path": "docs/agents/architecture.md",
+      "sha256": "924905defd8becff748a8a2ce6565687f9d3af3a0101337b595387f45aec0057",
+      "bytes": 4801
+    },
+    {
+      "path": "docs/agents/ui-native.md",
+      "sha256": "ba14123fbc64a98d819ae0f31c4db0f53a59788b1b8a9904e1e0df95876f4bb6",
+      "bytes": 5781
+    },
+    {
+      "path": "docs/agents/validation.md",
+      "sha256": "6aa739df6d99f2f9a9939bc7f3e7190a6a311619802f589579325ba9398d9b53",
+      "bytes": 5801
+    },
+    {
+      "path": "native-island/Cargo.lock",
+      "sha256": "d970d1b7ce706978da6c9f472fdfd1c809c4e013b7659dbb1aa1d7295947b0dc",
+      "bytes": 27331
+    },
+    {
+      "path": "native-island/Cargo.toml",
+      "sha256": "c63db544d622ff339465daaca654e6a4cf17cf64a687256968884ec2d5d27fce",
+      "bytes": 1193
+    },
+    {
+      "path": "native-island/LUCIDE-LICENSE",
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+      "bytes": 880
+    },
+    {
+      "path": "native-island/assets/countdown-ring-36.png",
+      "sha256": "286f458885e7731945465497fb5461101289d3b4a464e03606a788f3718fc2f5",
+      "bytes": 1127
+    },
+    {
+      "path": "native-island/assets/lucide.json",
+      "sha256": "bc1c887305ad8f4a5301728ab820f5eec27fb602492a43d0e44f7741ccfd24c6",
+      "bytes": 18731
+    },
+    {
+      "path": "native-island/assets/lucide.png",
+      "sha256": "850bd6aa4eaa7c5a8170f2ffce18995673492d7877786ed83e80f4ffa2be0565",
+      "bytes": 195283
+    },
+    {
+      "path": "native-island/assets/timer-ring-24.png",
+      "sha256": "037480893f2cb0fd437315a96f6028cdbf279026595317f40cb25ad8886abae8",
+      "bytes": 961
+    },
+    {
+      "path": "native-island/assets/timer-ring-52.png",
+      "sha256": "e4650ff76831bd6bbbf36f232625205448d76f3f834295a48d773d09dbff8ec3",
+      "bytes": 2244
+    },
+    {
+      "path": "native-island/build.rs",
+      "sha256": "db799f6366e93a464103ff11db8e0ea37928ba576630d191d28fd72450fa9a5c",
+      "bytes": 192
+    },
+    {
+      "path": "native-island/icon.rc",
+      "sha256": "ae029128d2801e29dba532f658d897c293233c1aebf0786c00747368797683aa",
+      "bytes": 38
+    },
+    {
+      "path": "native-island/src/blur.rs",
+      "sha256": "8507f2cea51b1119e2594dda7cff20cfa92acdb6f3f8028bc0921eccf70d6575",
+      "bytes": 12089
+    },
+    {
+      "path": "native-island/src/blur/texture.rs",
+      "sha256": "3c4ad68c8ec07679142013308749793af654d04a826c2978830de25ac9224981",
+      "bytes": 3233
+    },
+    {
+      "path": "native-island/src/content.rs",
+      "sha256": "c481253096c4f8ce84796cb53f093492d5c47ccf5008935b3fb15c666eda5197",
+      "bytes": 18987
+    },
+    {
+      "path": "native-island/src/content/feedback.rs",
+      "sha256": "2e359bf37ff21e988d9bd5c01e83d1503c38f66609adf746c30581c867833462",
+      "bytes": 20099
+    },
+    {
+      "path": "native-island/src/content/island.rs",
+      "sha256": "5bb08b2975992f356538203a0fe4e4edd709b64a98b3539980677e7649ac0459",
+      "bytes": 13454
+    },
+    {
+      "path": "native-island/src/content/lab.rs",
+      "sha256": "7a3d248ac2395e5ba9abea7ef55f337c63b4ee5b47691e02d578fd8f52466822",
+      "bytes": 43670
+    },
+    {
+      "path": "native-island/src/content/panels.rs",
+      "sha256": "5714c390a14eb888a24d8ab4a21bac586704890280ca6949042cf927184a4824",
+      "bytes": 14955
+    },
+    {
+      "path": "native-island/src/content/source.rs",
+      "sha256": "cdbb8f256e80c02c6a72e7b3894d81b4253a24ff4bc39f1d718aaf595cda05c8",
+      "bytes": 5346
+    },
+    {
+      "path": "native-island/src/draw.rs",
+      "sha256": "aa9ef68459c96c89073fb04a848a89b1f2f045be06036abbf66c6f9ca1bf21b4",
+      "bytes": 44062
+    },
+    {
+      "path": "native-island/src/icon_atlas.rs",
+      "sha256": "dbb5fe2a60f50c9e88985d1a36c7c34a6c7d9ae1613a137daec488e93d46ecbc",
+      "bytes": 4372
+    },
+    {
+      "path": "native-island/src/icons.json",
+      "sha256": "5484185fdbd8340d86d42ff2b8673001925f1f410a374d7ab7044e800bf96677",
+      "bytes": 4450
+    },
+    {
+      "path": "native-island/src/input.rs",
+      "sha256": "12518520b9c38e0fa22fa861d390a5946b2b7be4a9cd416f23e566e9c4962ce2",
+      "bytes": 15143
+    },
+    {
+      "path": "native-island/src/main.rs",
+      "sha256": "0d02e4fd2243a71bca0ddf7511a078b7742da6e1418a1c9a0b4126f829ea3f7f",
+      "bytes": 11454
+    },
+    {
+      "path": "native-island/src/motion.rs",
+      "sha256": "a7bbb50e40e8de3d4e1fc6961191ea4c4d3370eed1495a5eca197aa545484a1d",
+      "bytes": 19056
+    },
+    {
+      "path": "native-island/src/motion/easing.rs",
+      "sha256": "75d5c31c568b8469e1f05f5e3798095531db2bd89b4e6f9b41a65942b658b719",
+      "bytes": 3701
+    },
+    {
+      "path": "native-island/src/motion/geometry.rs",
+      "sha256": "3e32f3bb19df913db86d121b2830637c3c5a3d858079eeb0fdefd25872f8a53e",
+      "bytes": 10589
+    },
+    {
+      "path": "native-island/src/motion/tests.rs",
+      "sha256": "bfaa4162df766d371c1789d045a0ddb9dfdaddbae1dbe8af56afe1c675e35846",
+      "bytes": 11609
+    },
+    {
+      "path": "native-island/src/network.rs",
+      "sha256": "e41fec3ee3ea8baf71de7320964a921acbc06ff230c6834cacdf501ae6262f3f",
+      "bytes": 14769
+    },
+    {
+      "path": "native-island/src/network/tests.rs",
+      "sha256": "f446cb5552e6565bd9dee310a04900722a6a36c6cd9738caf1aae74d1448d1c7",
+      "bytes": 9109
+    },
+    {
+      "path": "native-island/src/parity.rs",
+      "sha256": "79534bfce91d15e39811d9553242124b62a74e6455aac0839369c591da37b8af",
+      "bytes": 3185
+    },
+    {
+      "path": "native-island/src/reader_window.rs",
+      "sha256": "2de24a9cb5d9ab2d198d2275b12b8b6b960bf4a85773a69a17e9cffc80b0874c",
+      "bytes": 15817
+    },
+    {
+      "path": "native-island/src/scene.rs",
+      "sha256": "4df901ccff79a5d6c0c3b63b1ee34c7d3bff6cb368fc327aab96479ed125cb85",
+      "bytes": 13807
+    },
+    {
+      "path": "native-island/src/silhouette.rs",
+      "sha256": "aec9521699edabb19b816d273e67a082b56bfae18df7ebb7e2702c4da79e5e45",
+      "bytes": 37800
+    },
+    {
+      "path": "native-island/src/state.rs",
+      "sha256": "e6c9892a876b33447c351b0c8553a0985c437631f835b694787eb123bbc5bfba",
+      "bytes": 21391
+    },
+    {
+      "path": "native-island/src/state/contract.rs",
+      "sha256": "ea342dde66113d71bdce21c03c028173dd62218469ab12e03db69c8b8c20aaf5",
+      "bytes": 7164
+    },
+    {
+      "path": "native-island/src/state/events.rs",
+      "sha256": "2356e07f0cc8754c259ddb3a1a9103a9452012add24e5b3f9e68e7861605a6f7",
+      "bytes": 12103
+    },
+    {
+      "path": "native-island/src/state/fixture.rs",
+      "sha256": "e18a7fd6621d3ecb6f7a905720d1c35029f03da0d234d68ec0b0853c331154d1",
+      "bytes": 4328
+    },
+    {
+      "path": "native-island/src/state/reader.rs",
+      "sha256": "0f890815af4809e2bbd7b842f7d9b0f727151332d4e7d4443d468de5b3240b1b",
+      "bytes": 17951
+    },
+    {
+      "path": "native-island/src/state/tests.rs",
+      "sha256": "b08fe437b7938bc1a3dc439f754f52920d3fd0c0a91f795e1c29b757aa4cb6aa",
+      "bytes": 12494
+    },
+    {
+      "path": "native-island/src/strokes.rs",
+      "sha256": "27df9e9fae3eb6d95d6b30535653b0279ccc313002bb7fa1d65796f7e115708b",
+      "bytes": 23711
+    },
+    {
+      "path": "native-island/src/strokes/arc_length.rs",
+      "sha256": "0075f5fc56fd662d6514bf18d08e8d39063ff720663d231fe8ee78b7d7217bfc",
+      "bytes": 4197
+    },
+    {
+      "path": "native-island/src/typeface.rs",
+      "sha256": "147a6f2b6b07eaa746173944627d36a77e0a700b9296d964fe89449be0eac80b",
+      "bytes": 8960
+    },
+    {
+      "path": "native-island/src/typeface/glyphs.rs",
+      "sha256": "b73c199d0474cd5bad8e312f87459a69047bc6be51dc2932594be99b924afbe2",
+      "bytes": 6964
+    },
+    {
+      "path": "native-island/src/window.rs",
+      "sha256": "91edfb241ac6f63feff8845a78e7cf495467301433cf37b4be4e51852d79bf2b",
+      "bytes": 19036
+    },
+    {
+      "path": "native-island/src/window/desktop.rs",
+      "sha256": "c5ca1e7d53e44f8b969d8e3c3ef16a734156e1454181aebcb2dc80955cf2786f",
+      "bytes": 10058
+    },
+    {
+      "path": "native-island/src/window/surface.rs",
+      "sha256": "764e47321656a9bef26302ad9358943a42d8eb732be92b9c0ddee92e75845251",
+      "bytes": 18126
+    },
+    {
+      "path": "package.json",
+      "sha256": "c81ef9d6b95a096a912e4309d609e7d16ef8047b162a0f0e6b9e44f47b4c841f",
+      "bytes": 2740
+    },
+    {
+      "path": "scripts/README.md",
+      "sha256": "c98fa6573949e192a7b0d4958a4c54457ec8cea1624a6906abb750fc3e3d2a7f",
+      "bytes": 2532
+    },
+    {
+      "path": "scripts/desktop-app.mjs",
+      "sha256": "b77ebb8af3771c25f350f986d257c2d76f58bb5307e641cf3bbe767198ff28e5",
+      "bytes": 1435
+    },
+    {
+      "path": "scripts/generate-native-icons.mjs",
+      "sha256": "02b8074337a3f81dbf08abbefc156a8dd81151b2b807f326cd974eecfb3e79aa",
+      "bytes": 5916
+    },
+    {
+      "path": "scripts/qa-native-rust.py",
+      "sha256": "6b0b4301617c0efa92ef826c72b4fb691290d276f8b15650608823a70588171f",
+      "bytes": 42830
+    },
+    {
+      "path": "scripts/rust-parity.mjs",
+      "sha256": "df6abf183432c0f7a20a4309237ac11ef24b905d10b31dd8300061dc99e6680e",
+      "bytes": 1455
+    },
+    {
+      "path": "scripts/rust-parity/capture.mjs",
+      "sha256": "6fa144c9a2303b0a72bb0c858dc32a3902d1089fb02f2ab68377b6efbc7314f4",
+      "bytes": 6799
+    },
+    {
+      "path": "scripts/rust-parity/compare.mjs",
+      "sha256": "32bcdcbca96115f185f4cc041dc78530f9ba0f2f18fa7d2c58cc58b9ed0f5dc5",
+      "bytes": 9373
+    },
+    {
+      "path": "scripts/rust-parity/compare.test.mjs",
+      "sha256": "dff7209ee03b2b108c0a36d1d5083621cfec40e5e506ff705ca9dc69bc5979b0",
+      "bytes": 729
+    },
+    {
+      "path": "scripts/rust-parity/index.html",
+      "sha256": "0d9479555eed8bd30613042c78159369fc5058138a46c45b70b5f238e1bfdd3f",
+      "bytes": 193
+    },
+    {
+      "path": "scripts/rust-parity/page.mjs",
+      "sha256": "374b52baf80f15105d1326443980b71719c41ec6a997192f5c781b07048d7492",
+      "bytes": 7151
+    },
+    {
+      "path": "scripts/rust-parity/portable.mjs",
+      "sha256": "64ea869e878bf4c5042309a7db24c20aca87729edc1baede59982771271964e1",
+      "bytes": 1966
+    },
+    {
+      "path": "scripts/rust-parity/review.mjs",
+      "sha256": "fc08c0de4a82e954e40838f47307e9de7b96e5fc6d071f28d81b00d320b9cf72",
+      "bytes": 5657
+    },
+    {
+      "path": "scripts/rust-parity/tracks.mjs",
+      "sha256": "c3f2f847f971fd2b82aa90a09d31e2fe0af1ae70056f32fe7a648948f1de1b2f",
+      "bytes": 4439
+    },
+    {
+      "path": "scripts/rust-parity/verify-portable.mjs",
+      "sha256": "9a19e6fef169b1bcbfd013b14c8ca295637c02b7dc2c39a153a4a6974afea411",
+      "bytes": 3096
+    },
+    {
+      "path": "scripts/rust-parity/viewer.html",
+      "sha256": "d4f75a486ad17810543a67c138057b90ff751457b905ec00c71f876cae633c2c",
+      "bytes": 7560
+    },
+    {
+      "path": "scripts/rust-parity/viewer.mjs",
+      "sha256": "b85488597e7f1f8340e4a92611657f895d391856280ffb36b30f8cddf63c601c",
+      "bytes": 1573
+    },
+    {
+      "path": "scripts/rust-performance-reference.rs",
+      "sha256": "3088875cf05b9aaeace766e91ad679609f61ca4f29b7a0286f5dd9ba3ea35cf9",
+      "bytes": 3942
+    },
+    {
+      "path": "scripts/start-prototype.ps1",
+      "sha256": "b7096715a140cd35a4b01e48889138104493a1ffe79f396f5c8734fb54cbb94c",
+      "bytes": 1275
+    },
+    {
+      "path": "src-tauri/icons/32x32.png",
+      "sha256": "41e0dc59c15ea95ee21c70b728d717aaa3f429a073b523bb805ae8794f5c99db",
+      "bytes": 1451
+    },
+    {
+      "path": "src-tauri/icons/icon.ico",
+      "sha256": "6efbbb09fc854cc835c7bb7f3d946fbf0f162158ad5979350cfb1be0eb3637da",
+      "bytes": 15496
+    },
+    {
+      "path": "src-tauri/src/clinical_region.rs",
+      "sha256": "4ee424d035fe5f72f509d60b850e793d944cdcd3cdd2be6586ca18bd6f41e457",
+      "bytes": 5185
+    },
+    {
+      "path": "src-tauri/src/platform_motion.rs",
+      "sha256": "fd0bb85ef83364de896a2667e163e0ad797ff6d68c096be6071b0a5a1f4ebfe0",
+      "bytes": 1520
+    },
+    {
+      "path": "src-tauri/src/shadow_raster.rs",
+      "sha256": "84f8f21ddfdcf35dea6f8fb7e2423bc1a545f6184c3fc40ae0bea8786a079f58",
+      "bytes": 6967
+    },
+    {
+      "path": "tests/motion-interruption-cleanup.spec.ts",
+      "sha256": "0613877f9ed0ac93a52ce4b065f5d7a1ed1a8f90236014c1c6d9fec7d026d3ad",
+      "bytes": 3346
+    },
+    {
+      "path": "tests/native-reader-failure.spec.ts",
+      "sha256": "07a8e5a71c78c031ec80f420217a8fccce4d1762a7edc20855a0c78334cead9a",
+      "bytes": 5299
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "e45579440f3e701803d87b3c54e62b18b9fd7d8de839c35607956e30f77b8d83",
+      "bytes": 980
+    },
+    {
+      "path": "workbench/src-tauri/src/lib.rs",
+      "sha256": "c1e00be6e78b11404d0dd026d2b52d1f8df0a9641c1af69375ca7bc8766cd663",
+      "bytes": 6959
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "dist/samewave-island-v18/samewave-island.exe",
+      "sha256": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13",
+      "bytes": 2074624
+    },
+    {
+      "path": "dist/samewave-island-v18-windows-x64.zip",
+      "sha256": "60f7548688382eb4c7fbdd220a394c7c414fba750bee53996d91660a3953c382",
+      "bytes": 1112965
+    },
+    {
+      "path": "dist/samewave-island-comparison-v18.html",
+      "sha256": "a3525c1425af84baccfb15697b6bff31c307c4b318a609446ff99b22839dbee6",
+      "bytes": 128964418
+    },
+    {
+      "path": "dist/samewave-island-motion-v18.mp4",
+      "sha256": "879d83aa27583e3020f083719622208712125209720796f699ecf645f9b7e1a1",
+      "bytes": 1954427
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/movie/movie.json",
+      "sha256": "897947d5a48f0b62932aa408955de561aaf17a64348ace0f82346776e05c5b65",
+      "bytes": 8294
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/movie/compose.py",
+      "sha256": "05ee361b14cb124f0525c691a24ab2b3ab5fa0cc3789313f3a0d681bc13daa58",
+      "bytes": 12949
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/temp/qa18.exe",
+      "sha256": "838e2607105e8ffb1cf0838270755f778e06ec597181b249f014adb05df0ccff",
+      "bytes": 2172928
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/capture.json",
+      "sha256": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+      "bytes": 18440
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/run-2026-12-12T22-37-00-337Z.json",
+      "sha256": "d8eeb5bd24cef90bf53f87eb33c425734c1183e664d64a86003251bc64d1b573",
+      "bytes": 34384
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/run-2026-12-12T22-37-00-337Z-exact.json",
+      "sha256": "8f75482741a0fb2b944a3a224bc4462e4837638d3a43cc92330e7d6e8fd14bed",
+      "bytes": 1609
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/run-2026-12-12T22-37-00-337Z-histogram.json",
+      "sha256": "99187f19c79f4fbb5a547d99a923f8598bc0d4d56eeef8a9247a9661dbe78659",
+      "bytes": 100193
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/run-2026-12-12T22-37-00-337Z-motion.json",
+      "sha256": "64d356219693b5c6eca6458e195355d7e973053053f2f9516541b6c638e82ced",
+      "bytes": 3626
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/run-2026-12-12T22-37-00-337Z-roll.json",
+      "sha256": "d824d6242c36d4b6b158717bdf92dfb8ef80ee5de537a4a3d60eeac48ef1d293",
+      "bytes": 17858
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/run-2026-12-12T22-37-00-337Z-viewer.json",
+      "sha256": "9bc8901ba44682f6c17f51f0a34564bdc1f88caafb9d3104837fb0b2616e0edd",
+      "bytes": 1555
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/parity/run-2026-12-12T22-37-00-337Z-comparison.png",
+      "sha256": "ff83d27d179aa7789d9e529809dfdd33a7d999ef5b2ab9a6e63dda22dcd6e3cc",
+      "bytes": 69425
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/portable18-strict.json",
+      "sha256": "fd64e6fd538844a973319f3c8f7ed7cc8939c8f037a2cb3374aef834831dfa17",
+      "bytes": 1390
+    },
+    {
+      "path": "evidence/rust-island-pixel-20261213/histogram.mjs",
+      "sha256": "5e67c5f73b904816f0b22618ea5580d96d69e5ba6ab93a012c4c424f440020ab",
+      "bytes": 6579
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/standalone.py",
+      "sha256": "6a590694bc7efa4cef6f714607dda917a43b688e6598db9a3505d1c8acf6f9b2",
+      "bytes": 8724
+    }
+  ],
+  "priorTestFailure": {
+    "command": "cargo test --release --all-features --locked --manifest-path native-island/Cargo.toml",
+    "exit": 101,
+    "revision": "QA18 first probe",
+    "failed": [
+      "draw::tests::channel_conversion_preserves_bytes_and_truncates_before_rounding"
+    ],
+    "path": "evidence/rust-island-refine-20261213/temp/test18.log",
+    "sha256": "663f34b77f201010ad10c0e07a48c1521a9c5ffdba4dcffd317623409a346ed6",
+    "bytes": 10824
+  },
+  "preview": {
+    "frames": "2194",
+    "seconds": "36.566667",
+    "fps": "60/1",
+    "lossy": true
+  },
+  "archive": {
+    "contents": [
+      "samewave-island.exe",
+      "LUCIDE-LICENSE.txt",
+      "使用说明.txt"
+    ],
+    "memberHashesCompared": true
+  },
+  "checks": [
+    {
+      "command": "cargo test --manifest-path native-island/Cargo.toml --release --all-features --locked",
+      "exit": 0,
+      "path": "evidence/rust-island-refine-20261213/temp/test18-final.log",
+      "sha256": "8672ee733ae366221b11a58129f335e52b1250842565198fd637341302531c82",
+      "bytes": 10461
+    },
+    {
+      "command": "cargo clippy --manifest-path native-island/Cargo.toml --all-features --all-targets --locked -- -D warnings -D clippy::perf",
+      "exit": 0,
+      "path": "evidence/rust-island-refine-20261213/temp/clippy18-final.log",
+      "sha256": "ce87f33811efd8eb99d69f6695b7d44447b3cdf4b9e3a723e2fc5f4e518cbc0f",
+      "bytes": 147
+    },
+    {
+      "command": "npm run desktop:build:island",
+      "exit": 0,
+      "path": "evidence/rust-island-refine-20261213/temp/release18.log",
+      "sha256": "89136758a1cbae3f869b089f0769479674035a4e7fd9b3e3584a555b90f895d5",
+      "bytes": 255
+    },
+    {
+      "command": "cargo build --locked --release --features qa --manifest-path native-island/Cargo.toml",
+      "exit": 0,
+      "path": "evidence/rust-island-refine-20261213/temp/qa18.log",
+      "sha256": "1888c4c77cc2e1d138f6f963ba9f560c851d0a42a32045ad29f624b8017ac5e8",
+      "bytes": 150
+    },
+    {
+      "command": "node scripts/rust-parity.mjs compare evidence/rust-island-refine-20261213/parity/ evidence/rust-island-refine-20261213/temp/qa18.exe",
+      "exit": 1,
+      "path": "evidence/rust-island-refine-20261213/temp/pixels18.log",
+      "sha256": "ff070c65ec2000837cb6ef40c34c577f8ffa65ea19e618cb4c70c161ae7512a0",
+      "bytes": 2347
+    },
+    {
+      "command": "node --test scripts/rust-parity/compare.test.mjs",
+      "exit": 0
+    },
+    {
+      "command": "cargo fmt --check --manifest-path native-island/Cargo.toml",
+      "exit": 0
+    },
+    {
+      "command": "node scripts/rust-parity/verify-portable.mjs dist/samewave-island-comparison-v18.html evidence/rust-island-refine-20261213/portable18-strict.json",
+      "exit": 0
+    },
+    {
+      "command": "node evidence/rust-island-pixel-20261213/histogram.mjs evidence/rust-island-refine-20261213/parity/ run-2026-12-12T22-37-00-337Z",
+      "exit": 0
+    },
+    {
+      "command": "uv run --offline scripts/qa-native-rust.py --output evidence/rust-island-refine-20261213/native-01 --owned-hwnd --port 17323",
+      "exit": 0
+    },
+    {
+      "command": "uv run --offline evidence/rust-island-refine-20261213/standalone.py 01 443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13 --foreground-launcher",
+      "exit": 0
+    }
+  ],
+  "retries": [
+    {
+      "path": "evidence/rust-island-refine-20261213/native-01/results.json",
+      "sha256": "b93ea4e70973d6c42814e8b41ddb54c585dd6d9e2a7978599dc7a8101016f4f3",
+      "bytes": 14197,
+      "status": "PASS",
+      "error": null,
+      "build": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13",
+      "checks": 20
+    },
+    {
+      "path": "evidence/rust-island-refine-20261213/standalone-01/results.json",
+      "sha256": "2e225decbc6c1464d04c356718496902e6fe907482ddad8da229e7c7cb0879a2",
+      "bytes": 937,
+      "status": "PASS",
+      "error": null,
+      "build": "443ba1675e5e015688f76d2883a0f08ed775864ab21a9aabe7281e3e81d4bd13"
+    }
+  ],
+  "previousChecks": [
+    {
+      "command": "npm run check",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/check-final.log",
+      "sha256": "1c6bcefb1ab31419b21eade47fddc71e84eff7f7dc1b0b150973bdd87b9b78eb"
+    },
+    {
+      "command": "npm run test:e2e",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/e2e5.log",
+      "sha256": "36ba42388f0f0445aebc42a30de49fdc76594114bac9b4b59f26056d35e6347d"
+    },
+    {
+      "command": "cargo test --lib --locked --manifest-path src-tauri/Cargo.toml",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/original-test.log",
+      "sha256": "1a1b594f131e93f0d133386011ea4a62b9708718b60c76b7f772b987f4ca5848"
+    },
+    {
+      "command": "cargo clippy --locked --all-features --all-targets --manifest-path src-tauri/Cargo.toml -- -D warnings -D clippy::perf",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/original-clippy.log",
+      "sha256": "3a595b919f90b2ce3ac6b188e3ed3581759f6227c4f72e8bb6bbe3bcacbf69c0"
+    },
+    {
+      "command": "cargo test --lib --locked --manifest-path workbench/src-tauri/Cargo.toml",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/workbench-test.log",
+      "sha256": "fc19c01f6b1fb27ffee4c07ad6cbbbb121540cfa367f826092302b8762c9a78f"
+    },
+    {
+      "command": "cargo clippy --locked --all-features --all-targets --manifest-path workbench/src-tauri/Cargo.toml -- -D warnings -D clippy::perf",
+      "exit": 0,
+      "log": "evidence/rust-island-20261213/temp/workbench-clippy.log",
+      "sha256": "ecb7f3122ee25c1a240a241e10308f62ed8154eef76ad29e6b8cb54996e84ed0"
+    }
+  ],
+  "reference": {
+    "scope": "Original ClinicalIsland in offline Chrome, synthetic inputs, fixed virtual time. Rust scene rendered by the independent QA binary with the same presentation code as the desktop. Shadow HWND excluded.",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "scale": 1,
+    "prior": {
+      "frames": 2354,
+      "exact": 168,
+      "changed": 8873785,
+      "alpha": 25336,
+      "rgb": 8859830,
+      "visible": 136858146,
+      "maxDelta": 255,
+      "absoluteError": 656227268,
+      "sizeMismatches": 0,
+      "maxWidthError": 0,
+      "maxHeightError": 0,
+      "motionMismatches": {}
+    },
+    "priorRun": "run-2026-12-12T17-45-22-858Z",
+    "latestRun": "run-2026-12-12T22-37-00-337Z"
+  },
+  "motion": {
+    "frames": 2354,
+    "mismatched": 0,
+    "fields": [
+      "width",
+      "height",
+      "velocityX",
+      "velocityY",
+      "x",
+      "top",
+      "opacity",
+      "scale",
+      "y",
+      "blur",
+      "hostOpacity",
+      "satelliteProgress",
+      "neck",
+      "surface",
+      "settled",
+      "reduced"
+    ],
+    "precision": "Numeric properties compared to 4 decimal places, x and top within 0.00005 DIP due to DOMRect float32. Other properties exact."
+  },
+  "pixelStatus": "RED",
+  "rgba": {
+    "frames": 2354,
+    "exact": 917,
+    "changed": 1181321,
+    "alpha": 10080,
+    "rgb": 1175943,
+    "visible": 136854838,
+    "maxDelta": 255,
+    "absoluteError": 40163356,
+    "sizeMismatches": 0,
+    "maxWidthError": 0,
+    "maxHeightError": 0,
+    "motionMismatches": {}
+  },
+  "tracks": [
+    {
+      "name": "activity",
+      "frames": 529,
+      "changed": 108930,
+      "visible": 9771146,
+      "exact": 295,
+      "alpha": 867,
+      "absoluteError": 1280601
+    },
+    {
+      "name": "reverse",
+      "frames": 156,
+      "changed": 10873,
+      "visible": 8672892,
+      "exact": 53,
+      "alpha": 151,
+      "absoluteError": 55203
+    },
+    {
+      "name": "lab",
+      "frames": 592,
+      "changed": 472120,
+      "visible": 58634829,
+      "exact": 194,
+      "alpha": 4354,
+      "absoluteError": 4393798
+    },
+    {
+      "name": "timer",
+      "frames": 367,
+      "changed": 39804,
+      "visible": 8812143,
+      "exact": 210,
+      "alpha": 271,
+      "absoluteError": 527782
+    },
+    {
+      "name": "swipe",
+      "frames": 156,
+      "changed": 23110,
+      "visible": 3086578,
+      "exact": 40,
+      "alpha": 803,
+      "absoluteError": 153673
+    },
+    {
+      "name": "reduced",
+      "frames": 113,
+      "changed": 155254,
+      "visible": 7181630,
+      "exact": 73,
+      "alpha": 0,
+      "absoluteError": 31031415
+    },
+    {
+      "name": "dock",
+      "frames": 200,
+      "changed": 44860,
+      "visible": 18579675,
+      "exact": 38,
+      "alpha": 2798,
+      "absoluteError": 618296
+    },
+    {
+      "name": "stack",
+      "frames": 241,
+      "changed": 326370,
+      "visible": 22115945,
+      "exact": 14,
+      "alpha": 836,
+      "absoluteError": 2102588
+    }
+  ],
+  "distribution": {
+    "singleStep": 675289,
+    "alphaExactFrames": 1754,
+    "transparent": 1,
+    "blackOnly": 321,
+    "visibleColor": 595,
+    "distinctExactPngs": 369,
+    "worst": {
+      "name": "reduced",
+      "id": "0076-burn",
+      "changed": 30515
+    }
+  },
+  "reducedBurn": {
+    "included": true,
+    "frames": 5,
+    "changed": 152575,
+    "absoluteError": 30996195
+  },
+  "timerRoll": {
+    "frames": 16,
+    "absoluteError": 0,
+    "region": [
+      [
+        282,
+        45,
+        366,
+        85
+      ]
+    ]
+  },
+  "native": {
+    "checks": 20,
+    "capture": "PrintWindow + GetWindowRgn",
+    "desktopPixels": "NOT_RUN; PrintWindow loses alpha",
+    "standalone": "PASS",
+    "standaloneModules": 52,
+    "workbenchIncluded": false
+  },
+  "notRun": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources",
+    "desktop RGB",
+    "desktop hover and edge pixels",
+    "displayed transition widths",
+    "Windows 10",
+    "remote CI",
+    "installation or signing"
+  ]
+}

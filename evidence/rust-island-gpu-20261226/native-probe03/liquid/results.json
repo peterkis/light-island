@@ -1,0 +1,475 @@
+{
+  "status": "PASS",
+  "port": 17324,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "05a03fd59e6d17a6e64e9ace9cf87ce44cef0207aecb045d8672e2b18a162870",
+      "flags": [
+        "--qa-native",
+        "--effects=liquid",
+        "--renderer=gpu"
+      ],
+      "preference": "full",
+      "pid": 25776,
+      "created": 1798252226.139402,
+      "parent": 6384,
+      "initialRenderer": 1,
+      "initialGpuFrames": 1,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 1,
+      "gpuFrames": 293,
+      "gpuiBodies": 293,
+      "filterFrames": 64,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "e362ed6bb8a77bb4e9f156fe119cee7fa22fe387d0dcc605c8cb47eb15d3d3a2",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 14512,
+      "created": 1798252226.2337136,
+      "parent": 6384,
+      "hwnd": 9504288,
+      "children": [],
+      "listenerPid": 14512,
+      "beforeShutdown": [
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 14512,
+          "pid": 9360,
+          "create_time": 1798252226.293238
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 9360,
+          "pid": 19660,
+          "create_time": 1798252226.3109188
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 9360,
+          "pid": 25164,
+          "create_time": 1798252226.4122558
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 9360,
+          "pid": 19832,
+          "create_time": 1798252226.4359512
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 9360,
+          "pid": 23228,
+          "create_time": 1798252226.46151
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "ppid": 9360,
+          "pid": 18848,
+          "create_time": 1798252226.53588
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "same HWND and native renderer",
+      "hwnd": 9180340,
+      "box": [
+        608,
+        0,
+        1312,
+        622
+      ],
+      "initial": [
+        142,
+        36,
+        1744131485
+      ],
+      "expanded": [
+        390,
+        172,
+        343116868
+      ],
+      "beforeGpuFrames": 4,
+      "afterGpuFrames": 65,
+      "renderer": 1,
+      "style": "0x8200088"
+    },
+    {
+      "name": "full and reduced policies applied"
+    },
+    {
+      "name": "compact timer and report revocation",
+      "compact": [
+        286,
+        40,
+        461571032
+      ]
+    },
+    {
+      "name": "no timer or window loss after disconnect"
+    }
+  ],
+  "time": "2026-12-26T10:30:26+0800",
+  "windows": 26300,
+  "command": [
+    "evidence/rust-island-gpu-20261226/probes/backends.py",
+    "evidence/rust-island-gpu-20261226/native-probe03",
+    "--modes",
+    "cpu",
+    "device-loss",
+    "no-device",
+    "liquid"
+  ],
+  "scriptSHA256": "ede0a81d9096077b3f73a3e71b99b03faf2177d77702680d86b46194843b3808",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "screen pixels",
+    "DWM delivery",
+    "focus and physical input",
+    "other machines",
+    "real clinical data"
+  ],
+  "capture": "none",
+  "renderer": "gpu",
+  "liquid": true,
+  "driverSHA256": "33087937dd6afd0f84c50e6460ec3e94478d2615858a620e8a8aeea526876a78",
+  "boundsHistory": [
+    {
+      "name": "idle",
+      "observations": [
+        [
+          1,
+          1,
+          1,
+          true,
+          [
+            142,
+            36,
+            1744131485
+          ],
+          true
+        ]
+      ]
+    },
+    {
+      "name": "rich",
+      "observations": [
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            302,
+            128,
+            1177011000
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            336,
+            146,
+            2937481029
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            360,
+            159,
+            2532422795
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            376,
+            167,
+            4136662619
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            386,
+            171,
+            1681684041
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            390,
+            173,
+            3763684697
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            392,
+            174,
+            2229442545
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            394,
+            174,
+            1942840083
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            392,
+            173,
+            2004638533
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            392,
+            173,
+            130016857
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            392,
+            173,
+            3120892891
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            392,
+            172,
+            1146021666
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            390,
+            172,
+            663161136
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            390,
+            172,
+            2849408164
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            390,
+            172,
+            2279422680
+          ],
+          true
+        ],
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            390,
+            172,
+            343116868
+          ],
+          true
+        ],
+        [
+          4,
+          1,
+          1,
+          true,
+          [
+            390,
+            172,
+            343116868
+          ],
+          true
+        ]
+      ]
+    },
+    {
+      "name": "idle",
+      "observations": [
+        [
+          1,
+          2,
+          1,
+          true,
+          [
+            142,
+            36,
+            1744131485
+          ],
+          true
+        ],
+        [
+          1,
+          1,
+          1,
+          true,
+          [
+            142,
+            36,
+            1744131485
+          ],
+          true
+        ]
+      ]
+    },
+    {
+      "name": "rich",
+      "observations": [
+        [
+          4,
+          2,
+          1,
+          true,
+          [
+            390,
+            172,
+            343116868
+          ],
+          true
+        ],
+        [
+          4,
+          1,
+          1,
+          true,
+          [
+            390,
+            172,
+            343116868
+          ],
+          true
+        ]
+      ]
+    },
+    {
+      "name": "compact",
+      "observations": [
+        [
+          2,
+          2,
+          1,
+          true,
+          [
+            286,
+            40,
+            461571032
+          ],
+          true
+        ],
+        [
+          2,
+          1,
+          1,
+          true,
+          [
+            286,
+            40,
+            461571032
+          ],
+          true
+        ]
+      ]
+    }
+  ],
+  "remainingApps": [],
+  "remainingListeners": []
+}

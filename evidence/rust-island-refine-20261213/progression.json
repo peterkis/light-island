@@ -1,0 +1,2772 @@
+{
+  "before": {
+    "id": "run-2026-12-12T22-12-37-992Z",
+    "exe": "538d2d1936d68bba1754abf5cddf953fac92ebc5dfc04094ba7036b50c6ff469",
+    "capture": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+    "report": "c789d2500091e4bc67baabe2c5f0141d2dec5568b074ee21ea0d70cca53d2dc4"
+  },
+  "after": {
+    "id": "run-2026-12-12T22-37-00-337Z",
+    "exe": "838e2607105e8ffb1cf0838270755f778e06ec597181b249f014adb05df0ccff",
+    "capture": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+    "report": "d8eeb5bd24cef90bf53f87eb33c425734c1183e664d64a86003251bc64d1b573"
+  },
+  "summary": {
+    "before": {
+      "frames": 2354,
+      "exact": 752,
+      "changed": 1686961,
+      "visible": 136854834,
+      "alpha": 10053,
+      "absoluteError": 41683719
+    },
+    "after": {
+      "frames": 2354,
+      "exact": 917,
+      "changed": 1181321,
+      "visible": 136854838,
+      "alpha": 10080,
+      "absoluteError": 40163356
+    },
+    "newExact": [
+      "activity/0002-alert",
+      "activity/0004-alert",
+      "activity/0135-badge",
+      "activity/0157-badge",
+      "reverse/0002-expand",
+      "reverse/0004-expand",
+      "reverse/0035-resume",
+      "reverse/0038-resume",
+      "reverse/0077-finished",
+      "reverse/0102-finished",
+      "reverse/0127-finished",
+      "reverse/0152-finished",
+      "reverse/0153-finished",
+      "reverse/0154-finished",
+      "reverse/0155-finished",
+      "lab/0040-alert",
+      "lab/0041-alert",
+      "lab/0042-alert",
+      "lab/0043-alert",
+      "lab/0044-alert",
+      "lab/0045-alert",
+      "lab/0046-alert",
+      "lab/0047-alert",
+      "lab/0048-alert",
+      "lab/0049-alert",
+      "lab/0050-alert",
+      "lab/0051-alert",
+      "lab/0052-alert",
+      "lab/0053-alert",
+      "lab/0054-alert",
+      "lab/0055-alert",
+      "lab/0056-alert",
+      "lab/0057-alert",
+      "lab/0058-alert",
+      "lab/0059-alert",
+      "lab/0060-alert",
+      "lab/0061-alert",
+      "lab/0062-peek",
+      "lab/0063-peek",
+      "lab/0064-peek",
+      "lab/0065-peek",
+      "lab/0066-peek",
+      "lab/0067-peek",
+      "lab/0068-peek",
+      "lab/0069-peek",
+      "lab/0070-peek",
+      "lab/0071-peek",
+      "lab/0073-peek",
+      "lab/0075-peek",
+      "lab/0077-peek",
+      "lab/0078-peek",
+      "lab/0079-peek",
+      "lab/0081-peek",
+      "lab/0082-peek",
+      "lab/0087-peek",
+      "lab/0089-peek",
+      "lab/0090-peek",
+      "lab/0091-peek",
+      "lab/0092-peek",
+      "lab/0093-peek",
+      "lab/0094-peek",
+      "lab/0095-peek",
+      "lab/0096-peek",
+      "lab/0097-peek",
+      "lab/0098-peek",
+      "lab/0099-peek",
+      "lab/0100-peek",
+      "lab/0101-leave",
+      "lab/0102-leave",
+      "lab/0103-leave",
+      "lab/0104-leave",
+      "lab/0105-leave",
+      "lab/0106-leave",
+      "lab/0107-leave",
+      "lab/0108-leave",
+      "lab/0109-leave",
+      "lab/0110-leave",
+      "lab/0111-leave",
+      "lab/0112-leave",
+      "lab/0113-leave",
+      "lab/0114-leave",
+      "lab/0115-leave",
+      "lab/0117-leave",
+      "lab/0118-leave",
+      "lab/0119-leave",
+      "lab/0121-leave",
+      "lab/0126-leave",
+      "lab/0127-leave",
+      "lab/0128-leave",
+      "lab/0129-leave",
+      "lab/0130-leave",
+      "lab/0131-leave",
+      "lab/0132-leave",
+      "lab/0133-leave",
+      "lab/0134-leave",
+      "lab/0135-leave",
+      "lab/0136-leave",
+      "lab/0137-leave",
+      "lab/0138-leave",
+      "lab/0139-leave",
+      "lab/0140-leave",
+      "lab/0141-leave",
+      "lab/0142-summary",
+      "lab/0418-done",
+      "lab/0420-done",
+      "lab/0422-done",
+      "lab/0423-done",
+      "lab/0426-done",
+      "lab/0428-done",
+      "lab/0433-done",
+      "timer/0002-expand",
+      "timer/0004-expand",
+      "timer/0092-roll",
+      "timer/0093-roll",
+      "timer/0094-roll",
+      "timer/0095-roll",
+      "timer/0096-roll",
+      "timer/0097-roll",
+      "timer/0098-roll",
+      "timer/0099-roll",
+      "timer/0100-roll",
+      "timer/0101-roll",
+      "timer/0102-roll",
+      "timer/0103-roll",
+      "timer/0104-roll",
+      "timer/0105-roll",
+      "timer/0106-roll",
+      "timer/0107-roll",
+      "timer/0108-compact",
+      "timer/0120-compact",
+      "timer/0142-compact",
+      "timer/0191-peek",
+      "timer/0201-peek",
+      "timer/0202-peek",
+      "timer/0228-press",
+      "timer/0229-release",
+      "timer/0233-release",
+      "timer/0238-release",
+      "timer/0245-release",
+      "timer/0258-leave",
+      "timer/0270-leave",
+      "timer/0271-leave",
+      "timer/0303-collapse",
+      "timer/0308-collapse",
+      "timer/0316-collapse",
+      "timer/0317-collapse",
+      "timer/0323-collapse",
+      "timer/0324-collapse",
+      "timer/0325-collapse",
+      "timer/0326-collapse",
+      "timer/0327-collapse",
+      "swipe/0092-undo",
+      "swipe/0095-undo",
+      "swipe/0098-undo",
+      "swipe/0104-undo",
+      "swipe/0111-undo",
+      "swipe/0112-undo",
+      "swipe/0113-undo",
+      "reduced/0001-expand",
+      "reduced/0005-expand",
+      "reduced/0012-expand",
+      "reduced/0013-expand",
+      "reduced/0014-expand",
+      "reduced/0015-expand",
+      "dock/0003-floating"
+    ],
+    "lostExact": [],
+    "pixelIncreases": [
+      [
+        "activity/0011-alert",
+        1
+      ],
+      [
+        "activity/0013-alert",
+        2
+      ],
+      [
+        "activity/0014-alert",
+        5
+      ],
+      [
+        "activity/0015-alert",
+        9
+      ],
+      [
+        "activity/0019-alert",
+        1
+      ],
+      [
+        "activity/0022-alert",
+        6
+      ],
+      [
+        "activity/0065-details",
+        2
+      ],
+      [
+        "activity/0067-details",
+        1
+      ],
+      [
+        "activity/0069-details",
+        234
+      ],
+      [
+        "activity/0070-details",
+        116
+      ],
+      [
+        "activity/0076-details",
+        6
+      ],
+      [
+        "activity/0081-details",
+        2
+      ],
+      [
+        "activity/0086-details",
+        4
+      ],
+      [
+        "lab/0006-alert",
+        4
+      ],
+      [
+        "lab/0008-alert",
+        13
+      ],
+      [
+        "lab/0009-alert",
+        115
+      ],
+      [
+        "lab/0011-alert",
+        1
+      ],
+      [
+        "lab/0012-alert",
+        140
+      ],
+      [
+        "lab/0013-alert",
+        177
+      ],
+      [
+        "lab/0017-alert",
+        1
+      ],
+      [
+        "lab/0018-alert",
+        1
+      ],
+      [
+        "lab/0025-alert",
+        1
+      ],
+      [
+        "lab/0027-alert",
+        1
+      ],
+      [
+        "lab/0028-alert",
+        2
+      ],
+      [
+        "lab/0029-alert",
+        3
+      ],
+      [
+        "lab/0030-alert",
+        3
+      ],
+      [
+        "lab/0031-alert",
+        2
+      ],
+      [
+        "lab/0032-alert",
+        1
+      ],
+      [
+        "lab/0033-alert",
+        1
+      ],
+      [
+        "lab/0149-summary",
+        71
+      ],
+      [
+        "lab/0151-summary",
+        136
+      ],
+      [
+        "lab/0158-summary",
+        1
+      ],
+      [
+        "lab/0210-read",
+        530
+      ],
+      [
+        "lab/0211-read",
+        1205
+      ],
+      [
+        "lab/0212-read",
+        770
+      ],
+      [
+        "lab/0414-done",
+        1
+      ],
+      [
+        "lab/0480-done",
+        105
+      ],
+      [
+        "lab/0481-done",
+        414
+      ],
+      [
+        "lab/0482-done",
+        1231
+      ],
+      [
+        "lab/0483-done",
+        349
+      ],
+      [
+        "lab/0484-done",
+        106
+      ],
+      [
+        "dock/0055-enlarged",
+        179
+      ],
+      [
+        "dock/0062-enlarged",
+        2
+      ],
+      [
+        "stack/0005-tray",
+        2
+      ],
+      [
+        "stack/0015-tray",
+        2
+      ],
+      [
+        "stack/0018-tray",
+        1
+      ],
+      [
+        "stack/0116-back",
+        114
+      ],
+      [
+        "stack/0117-back",
+        117
+      ],
+      [
+        "stack/0123-back",
+        6
+      ],
+      [
+        "stack/0128-back",
+        2
+      ],
+      [
+        "stack/0133-back",
+        4
+      ],
+      [
+        "stack/0142-details",
+        2
+      ],
+      [
+        "stack/0227-settings",
+        37
+      ],
+      [
+        "stack/0235-settings",
+        218
+      ]
+    ],
+    "errorIncreases": [
+      [
+        "activity/0011-alert",
+        1
+      ],
+      [
+        "activity/0013-alert",
+        2
+      ],
+      [
+        "activity/0014-alert",
+        15
+      ],
+      [
+        "activity/0015-alert",
+        19
+      ],
+      [
+        "activity/0019-alert",
+        31
+      ],
+      [
+        "activity/0022-alert",
+        20
+      ],
+      [
+        "activity/0023-alert",
+        1
+      ],
+      [
+        "activity/0065-details",
+        11
+      ],
+      [
+        "activity/0069-details",
+        525
+      ],
+      [
+        "activity/0070-details",
+        107
+      ],
+      [
+        "activity/0076-details",
+        20
+      ],
+      [
+        "activity/0080-details",
+        1
+      ],
+      [
+        "activity/0081-details",
+        7
+      ],
+      [
+        "activity/0086-details",
+        14
+      ],
+      [
+        "lab/0006-alert",
+        4
+      ],
+      [
+        "lab/0008-alert",
+        13
+      ],
+      [
+        "lab/0009-alert",
+        286
+      ],
+      [
+        "lab/0011-alert",
+        159
+      ],
+      [
+        "lab/0012-alert",
+        512
+      ],
+      [
+        "lab/0013-alert",
+        138
+      ],
+      [
+        "lab/0017-alert",
+        3
+      ],
+      [
+        "lab/0022-alert",
+        2
+      ],
+      [
+        "lab/0027-alert",
+        2
+      ],
+      [
+        "lab/0029-alert",
+        2
+      ],
+      [
+        "lab/0030-alert",
+        2
+      ],
+      [
+        "lab/0031-alert",
+        2
+      ],
+      [
+        "lab/0032-alert",
+        2
+      ],
+      [
+        "lab/0033-alert",
+        2
+      ],
+      [
+        "lab/0145-summary",
+        1
+      ],
+      [
+        "lab/0149-summary",
+        33
+      ],
+      [
+        "lab/0151-summary",
+        463
+      ],
+      [
+        "lab/0152-summary",
+        85
+      ],
+      [
+        "lab/0155-summary",
+        1
+      ],
+      [
+        "lab/0157-summary",
+        1
+      ],
+      [
+        "lab/0210-read",
+        1031
+      ],
+      [
+        "lab/0211-read",
+        3793
+      ],
+      [
+        "lab/0212-read",
+        4537
+      ],
+      [
+        "lab/0213-read",
+        18543
+      ],
+      [
+        "lab/0414-done",
+        1
+      ],
+      [
+        "lab/0480-done",
+        426
+      ],
+      [
+        "lab/0481-done",
+        2439
+      ],
+      [
+        "lab/0482-done",
+        10311
+      ],
+      [
+        "lab/0483-done",
+        2271
+      ],
+      [
+        "lab/0484-done",
+        1404
+      ],
+      [
+        "timer/0019-expand",
+        9
+      ],
+      [
+        "timer/0021-expand",
+        3
+      ],
+      [
+        "swipe/0085-undo",
+        199
+      ],
+      [
+        "dock/0055-enlarged",
+        287
+      ],
+      [
+        "dock/0063-enlarged",
+        3
+      ],
+      [
+        "dock/0064-enlarged",
+        3
+      ],
+      [
+        "dock/0065-enlarged",
+        15
+      ],
+      [
+        "dock/0069-enlarged",
+        5
+      ],
+      [
+        "dock/0070-enlarged",
+        20
+      ],
+      [
+        "stack/0002-tray",
+        19
+      ],
+      [
+        "stack/0005-tray",
+        6
+      ],
+      [
+        "stack/0015-tray",
+        4
+      ],
+      [
+        "stack/0019-tray",
+        12
+      ],
+      [
+        "stack/0022-tray",
+        4
+      ],
+      [
+        "stack/0116-back",
+        282
+      ],
+      [
+        "stack/0117-back",
+        93
+      ],
+      [
+        "stack/0123-back",
+        20
+      ],
+      [
+        "stack/0127-back",
+        1
+      ],
+      [
+        "stack/0128-back",
+        7
+      ],
+      [
+        "stack/0133-back",
+        14
+      ],
+      [
+        "stack/0139-details",
+        19
+      ],
+      [
+        "stack/0142-details",
+        6
+      ],
+      [
+        "stack/0153-details",
+        3
+      ]
+    ]
+  },
+  "tracks": [
+    {
+      "name": "activity",
+      "before": {
+        "frames": 529,
+        "exact": 291,
+        "changed": 139681,
+        "visible": 9771145,
+        "alpha": 887,
+        "absoluteError": 1355736
+      },
+      "after": {
+        "frames": 529,
+        "exact": 295,
+        "changed": 108930,
+        "visible": 9771146,
+        "alpha": 867,
+        "absoluteError": 1280601
+      },
+      "newExact": [
+        "0002-alert",
+        "0004-alert",
+        "0135-badge",
+        "0157-badge"
+      ],
+      "lostExact": [],
+      "pixelIncreases": [
+        [
+          "0011-alert",
+          1
+        ],
+        [
+          "0013-alert",
+          2
+        ],
+        [
+          "0014-alert",
+          5
+        ],
+        [
+          "0015-alert",
+          9
+        ],
+        [
+          "0019-alert",
+          1
+        ],
+        [
+          "0022-alert",
+          6
+        ],
+        [
+          "0065-details",
+          2
+        ],
+        [
+          "0067-details",
+          1
+        ],
+        [
+          "0069-details",
+          234
+        ],
+        [
+          "0070-details",
+          116
+        ],
+        [
+          "0076-details",
+          6
+        ],
+        [
+          "0081-details",
+          2
+        ],
+        [
+          "0086-details",
+          4
+        ]
+      ],
+      "errorIncreases": [
+        [
+          "0011-alert",
+          1
+        ],
+        [
+          "0013-alert",
+          2
+        ],
+        [
+          "0014-alert",
+          15
+        ],
+        [
+          "0015-alert",
+          19
+        ],
+        [
+          "0019-alert",
+          31
+        ],
+        [
+          "0022-alert",
+          20
+        ],
+        [
+          "0023-alert",
+          1
+        ],
+        [
+          "0065-details",
+          11
+        ],
+        [
+          "0069-details",
+          525
+        ],
+        [
+          "0070-details",
+          107
+        ],
+        [
+          "0076-details",
+          20
+        ],
+        [
+          "0080-details",
+          1
+        ],
+        [
+          "0081-details",
+          7
+        ],
+        [
+          "0086-details",
+          14
+        ]
+      ],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "alert",
+          "before": {
+            "frames": 61,
+            "exact": 2,
+            "changed": 34179,
+            "visible": 1752787,
+            "alpha": 177,
+            "absoluteError": 275351
+          },
+          "after": {
+            "frames": 61,
+            "exact": 4,
+            "changed": 31454,
+            "visible": 1752788,
+            "alpha": 168,
+            "absoluteError": 267961
+          }
+        },
+        {
+          "step": "details",
+          "before": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 45406,
+            "visible": 3593912,
+            "alpha": 49,
+            "absoluteError": 334146
+          },
+          "after": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 42419,
+            "visible": 3593912,
+            "alpha": 49,
+            "absoluteError": 327218
+          }
+        },
+        {
+          "step": "badge",
+          "before": {
+            "frames": 76,
+            "exact": 32,
+            "changed": 28708,
+            "visible": 1186554,
+            "alpha": 142,
+            "absoluteError": 242943
+          },
+          "after": {
+            "frames": 76,
+            "exact": 34,
+            "changed": 12301,
+            "visible": 1186554,
+            "alpha": 131,
+            "absoluteError": 210314
+          }
+        },
+        {
+          "step": "split",
+          "before": {
+            "frames": 41,
+            "exact": 27,
+            "changed": 2879,
+            "visible": 432896,
+            "alpha": 337,
+            "absoluteError": 221473
+          },
+          "after": {
+            "frames": 41,
+            "exact": 27,
+            "changed": 2879,
+            "visible": 432896,
+            "alpha": 337,
+            "absoluteError": 221473
+          }
+        },
+        {
+          "step": "join",
+          "before": {
+            "frames": 41,
+            "exact": 29,
+            "changed": 695,
+            "visible": 401342,
+            "alpha": 164,
+            "absoluteError": 76195
+          },
+          "after": {
+            "frames": 41,
+            "exact": 29,
+            "changed": 695,
+            "visible": 401342,
+            "alpha": 164,
+            "absoluteError": 76195
+          }
+        },
+        {
+          "step": "same-size",
+          "before": {
+            "frames": 31,
+            "exact": 7,
+            "changed": 4718,
+            "visible": 299956,
+            "alpha": 7,
+            "absoluteError": 18214
+          },
+          "after": {
+            "frames": 31,
+            "exact": 7,
+            "changed": 2630,
+            "visible": 299956,
+            "alpha": 6,
+            "absoluteError": 13372
+          }
+        },
+        {
+          "step": "marquee",
+          "before": {
+            "frames": 217,
+            "exact": 193,
+            "changed": 23096,
+            "visible": 2099692,
+            "alpha": 11,
+            "absoluteError": 187414
+          },
+          "after": {
+            "frames": 217,
+            "exact": 193,
+            "changed": 16552,
+            "visible": 2099692,
+            "alpha": 12,
+            "absoluteError": 164068
+          }
+        }
+      ]
+    },
+    {
+      "name": "reverse",
+      "before": {
+        "frames": 156,
+        "exact": 42,
+        "changed": 12563,
+        "visible": 8672892,
+        "alpha": 163,
+        "absoluteError": 60173
+      },
+      "after": {
+        "frames": 156,
+        "exact": 53,
+        "changed": 10873,
+        "visible": 8672892,
+        "alpha": 151,
+        "absoluteError": 55203
+      },
+      "newExact": [
+        "0002-expand",
+        "0004-expand",
+        "0035-resume",
+        "0038-resume",
+        "0077-finished",
+        "0102-finished",
+        "0127-finished",
+        "0152-finished",
+        "0153-finished",
+        "0154-finished",
+        "0155-finished"
+      ],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "expand",
+          "before": {
+            "frames": 8,
+            "exact": 3,
+            "changed": 362,
+            "visible": 106343,
+            "alpha": 6,
+            "absoluteError": 787
+          },
+          "after": {
+            "frames": 8,
+            "exact": 5,
+            "changed": 248,
+            "visible": 106343,
+            "alpha": 3,
+            "absoluteError": 439
+          }
+        },
+        {
+          "step": "reverse",
+          "before": {
+            "frames": 7,
+            "exact": 0,
+            "changed": 2995,
+            "visible": 197399,
+            "alpha": 34,
+            "absoluteError": 7158
+          },
+          "after": {
+            "frames": 7,
+            "exact": 0,
+            "changed": 1586,
+            "visible": 197399,
+            "alpha": 34,
+            "absoluteError": 2960
+          }
+        },
+        {
+          "step": "resume",
+          "before": {
+            "frames": 61,
+            "exact": 38,
+            "changed": 132,
+            "visible": 3438257,
+            "alpha": 123,
+            "absoluteError": 3398
+          },
+          "after": {
+            "frames": 61,
+            "exact": 40,
+            "changed": 123,
+            "visible": 3438257,
+            "alpha": 114,
+            "absoluteError": 3369
+          }
+        },
+        {
+          "step": "finished",
+          "before": {
+            "frames": 79,
+            "exact": 0,
+            "changed": 9074,
+            "visible": 4926887,
+            "alpha": 0,
+            "absoluteError": 48830
+          },
+          "after": {
+            "frames": 79,
+            "exact": 7,
+            "changed": 8916,
+            "visible": 4926887,
+            "alpha": 0,
+            "absoluteError": 48435
+          }
+        }
+      ]
+    },
+    {
+      "name": "lab",
+      "before": {
+        "frames": 592,
+        "exact": 99,
+        "changed": 755306,
+        "visible": 58634829,
+        "alpha": 4171,
+        "absoluteError": 4722663
+      },
+      "after": {
+        "frames": 592,
+        "exact": 194,
+        "changed": 472120,
+        "visible": 58634829,
+        "alpha": 4354,
+        "absoluteError": 4393798
+      },
+      "newExact": [
+        "0040-alert",
+        "0041-alert",
+        "0042-alert",
+        "0043-alert",
+        "0044-alert",
+        "0045-alert",
+        "0046-alert",
+        "0047-alert",
+        "0048-alert",
+        "0049-alert",
+        "0050-alert",
+        "0051-alert",
+        "0052-alert",
+        "0053-alert",
+        "0054-alert",
+        "0055-alert",
+        "0056-alert",
+        "0057-alert",
+        "0058-alert",
+        "0059-alert",
+        "0060-alert",
+        "0061-alert",
+        "0062-peek",
+        "0063-peek",
+        "0064-peek",
+        "0065-peek",
+        "0066-peek",
+        "0067-peek",
+        "0068-peek",
+        "0069-peek",
+        "0070-peek",
+        "0071-peek",
+        "0073-peek",
+        "0075-peek",
+        "0077-peek",
+        "0078-peek",
+        "0079-peek",
+        "0081-peek",
+        "0082-peek",
+        "0087-peek",
+        "0089-peek",
+        "0090-peek",
+        "0091-peek",
+        "0092-peek",
+        "0093-peek",
+        "0094-peek",
+        "0095-peek",
+        "0096-peek",
+        "0097-peek",
+        "0098-peek",
+        "0099-peek",
+        "0100-peek",
+        "0101-leave",
+        "0102-leave",
+        "0103-leave",
+        "0104-leave",
+        "0105-leave",
+        "0106-leave",
+        "0107-leave",
+        "0108-leave",
+        "0109-leave",
+        "0110-leave",
+        "0111-leave",
+        "0112-leave",
+        "0113-leave",
+        "0114-leave",
+        "0115-leave",
+        "0117-leave",
+        "0118-leave",
+        "0119-leave",
+        "0121-leave",
+        "0126-leave",
+        "0127-leave",
+        "0128-leave",
+        "0129-leave",
+        "0130-leave",
+        "0131-leave",
+        "0132-leave",
+        "0133-leave",
+        "0134-leave",
+        "0135-leave",
+        "0136-leave",
+        "0137-leave",
+        "0138-leave",
+        "0139-leave",
+        "0140-leave",
+        "0141-leave",
+        "0142-summary",
+        "0418-done",
+        "0420-done",
+        "0422-done",
+        "0423-done",
+        "0426-done",
+        "0428-done",
+        "0433-done"
+      ],
+      "lostExact": [],
+      "pixelIncreases": [
+        [
+          "0006-alert",
+          4
+        ],
+        [
+          "0008-alert",
+          13
+        ],
+        [
+          "0009-alert",
+          115
+        ],
+        [
+          "0011-alert",
+          1
+        ],
+        [
+          "0012-alert",
+          140
+        ],
+        [
+          "0013-alert",
+          177
+        ],
+        [
+          "0017-alert",
+          1
+        ],
+        [
+          "0018-alert",
+          1
+        ],
+        [
+          "0025-alert",
+          1
+        ],
+        [
+          "0027-alert",
+          1
+        ],
+        [
+          "0028-alert",
+          2
+        ],
+        [
+          "0029-alert",
+          3
+        ],
+        [
+          "0030-alert",
+          3
+        ],
+        [
+          "0031-alert",
+          2
+        ],
+        [
+          "0032-alert",
+          1
+        ],
+        [
+          "0033-alert",
+          1
+        ],
+        [
+          "0149-summary",
+          71
+        ],
+        [
+          "0151-summary",
+          136
+        ],
+        [
+          "0158-summary",
+          1
+        ],
+        [
+          "0210-read",
+          530
+        ],
+        [
+          "0211-read",
+          1205
+        ],
+        [
+          "0212-read",
+          770
+        ],
+        [
+          "0414-done",
+          1
+        ],
+        [
+          "0480-done",
+          105
+        ],
+        [
+          "0481-done",
+          414
+        ],
+        [
+          "0482-done",
+          1231
+        ],
+        [
+          "0483-done",
+          349
+        ],
+        [
+          "0484-done",
+          106
+        ]
+      ],
+      "errorIncreases": [
+        [
+          "0006-alert",
+          4
+        ],
+        [
+          "0008-alert",
+          13
+        ],
+        [
+          "0009-alert",
+          286
+        ],
+        [
+          "0011-alert",
+          159
+        ],
+        [
+          "0012-alert",
+          512
+        ],
+        [
+          "0013-alert",
+          138
+        ],
+        [
+          "0017-alert",
+          3
+        ],
+        [
+          "0022-alert",
+          2
+        ],
+        [
+          "0027-alert",
+          2
+        ],
+        [
+          "0029-alert",
+          2
+        ],
+        [
+          "0030-alert",
+          2
+        ],
+        [
+          "0031-alert",
+          2
+        ],
+        [
+          "0032-alert",
+          2
+        ],
+        [
+          "0033-alert",
+          2
+        ],
+        [
+          "0145-summary",
+          1
+        ],
+        [
+          "0149-summary",
+          33
+        ],
+        [
+          "0151-summary",
+          463
+        ],
+        [
+          "0152-summary",
+          85
+        ],
+        [
+          "0155-summary",
+          1
+        ],
+        [
+          "0157-summary",
+          1
+        ],
+        [
+          "0210-read",
+          1031
+        ],
+        [
+          "0211-read",
+          3793
+        ],
+        [
+          "0212-read",
+          4537
+        ],
+        [
+          "0213-read",
+          18543
+        ],
+        [
+          "0414-done",
+          1
+        ],
+        [
+          "0480-done",
+          426
+        ],
+        [
+          "0481-done",
+          2439
+        ],
+        [
+          "0482-done",
+          10311
+        ],
+        [
+          "0483-done",
+          2271
+        ],
+        [
+          "0484-done",
+          1404
+        ]
+      ],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "alert",
+          "before": {
+            "frames": 61,
+            "exact": 1,
+            "changed": 44316,
+            "visible": 1752869,
+            "alpha": 133,
+            "absoluteError": 822942
+          },
+          "after": {
+            "frames": 61,
+            "exact": 23,
+            "changed": 44197,
+            "visible": 1752869,
+            "alpha": 123,
+            "absoluteError": 823600
+          }
+        },
+        {
+          "step": "peek",
+          "before": {
+            "frames": 39,
+            "exact": 0,
+            "changed": 334,
+            "visible": 1344371,
+            "alpha": 22,
+            "absoluteError": 350
+          },
+          "after": {
+            "frames": 39,
+            "exact": 30,
+            "changed": 14,
+            "visible": 1344371,
+            "alpha": 14,
+            "absoluteError": 14
+          }
+        },
+        {
+          "step": "leave",
+          "before": {
+            "frames": 41,
+            "exact": 0,
+            "changed": 357,
+            "visible": 1384362,
+            "alpha": 29,
+            "absoluteError": 425
+          },
+          "after": {
+            "frames": 41,
+            "exact": 35,
+            "changed": 11,
+            "visible": 1384362,
+            "alpha": 11,
+            "absoluteError": 11
+          }
+        },
+        {
+          "step": "summary",
+          "before": {
+            "frames": 61,
+            "exact": 1,
+            "changed": 58669,
+            "visible": 4235058,
+            "alpha": 104,
+            "absoluteError": 640276
+          },
+          "after": {
+            "frames": 61,
+            "exact": 2,
+            "changed": 56510,
+            "visible": 4235058,
+            "alpha": 104,
+            "absoluteError": 635846
+          }
+        },
+        {
+          "step": "read",
+          "before": {
+            "frames": 111,
+            "exact": 0,
+            "changed": 345259,
+            "visible": 24580208,
+            "alpha": 3180,
+            "absoluteError": 2212842
+          },
+          "after": {
+            "frames": 111,
+            "exact": 0,
+            "changed": 327227,
+            "visible": 24580208,
+            "alpha": 3420,
+            "absoluteError": 2185234
+          }
+        },
+        {
+          "step": "warning",
+          "before": {
+            "frames": 10,
+            "exact": 0,
+            "changed": 3286,
+            "visible": 2318200,
+            "alpha": 0,
+            "absoluteError": 43326
+          },
+          "after": {
+            "frames": 10,
+            "exact": 0,
+            "changed": 3116,
+            "visible": 2318200,
+            "alpha": 0,
+            "absoluteError": 42996
+          }
+        },
+        {
+          "step": "mask",
+          "before": {
+            "frames": 3,
+            "exact": 0,
+            "changed": 267,
+            "visible": 695460,
+            "alpha": 0,
+            "absoluteError": 1386
+          },
+          "after": {
+            "frames": 3,
+            "exact": 0,
+            "changed": 255,
+            "visible": 695460,
+            "alpha": 0,
+            "absoluteError": 1356
+          }
+        },
+        {
+          "step": "reveal",
+          "before": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 2893,
+            "visible": 2550020,
+            "alpha": 0,
+            "absoluteError": 43175
+          },
+          "after": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 2706,
+            "visible": 2550020,
+            "alpha": 0,
+            "absoluteError": 42812
+          }
+        },
+        {
+          "step": "burn",
+          "before": {
+            "frames": 70,
+            "exact": 4,
+            "changed": 274121,
+            "visible": 16227431,
+            "alpha": 508,
+            "absoluteError": 531994
+          },
+          "after": {
+            "frames": 70,
+            "exact": 4,
+            "changed": 14608,
+            "visible": 16227431,
+            "alpha": 510,
+            "absoluteError": 227533
+          }
+        },
+        {
+          "step": "done",
+          "before": {
+            "frames": 108,
+            "exact": 55,
+            "changed": 14074,
+            "visible": 2818659,
+            "alpha": 170,
+            "absoluteError": 48500
+          },
+          "after": {
+            "frames": 108,
+            "exact": 62,
+            "changed": 12700,
+            "visible": 2818659,
+            "alpha": 150,
+            "absoluteError": 58303
+          }
+        },
+        {
+          "step": "collapse",
+          "before": {
+            "frames": 76,
+            "exact": 37,
+            "changed": 11730,
+            "visible": 724185,
+            "alpha": 25,
+            "absoluteError": 377447
+          },
+          "after": {
+            "frames": 76,
+            "exact": 37,
+            "changed": 10776,
+            "visible": 724185,
+            "alpha": 22,
+            "absoluteError": 376093
+          }
+        }
+      ]
+    },
+    {
+      "name": "timer",
+      "before": {
+        "frames": 367,
+        "exact": 169,
+        "changed": 58132,
+        "visible": 8812141,
+        "alpha": 323,
+        "absoluteError": 564390
+      },
+      "after": {
+        "frames": 367,
+        "exact": 210,
+        "changed": 39804,
+        "visible": 8812143,
+        "alpha": 271,
+        "absoluteError": 527782
+      },
+      "newExact": [
+        "0002-expand",
+        "0004-expand",
+        "0092-roll",
+        "0093-roll",
+        "0094-roll",
+        "0095-roll",
+        "0096-roll",
+        "0097-roll",
+        "0098-roll",
+        "0099-roll",
+        "0100-roll",
+        "0101-roll",
+        "0102-roll",
+        "0103-roll",
+        "0104-roll",
+        "0105-roll",
+        "0106-roll",
+        "0107-roll",
+        "0108-compact",
+        "0120-compact",
+        "0142-compact",
+        "0191-peek",
+        "0201-peek",
+        "0202-peek",
+        "0228-press",
+        "0229-release",
+        "0233-release",
+        "0238-release",
+        "0245-release",
+        "0258-leave",
+        "0270-leave",
+        "0271-leave",
+        "0303-collapse",
+        "0308-collapse",
+        "0316-collapse",
+        "0317-collapse",
+        "0323-collapse",
+        "0324-collapse",
+        "0325-collapse",
+        "0326-collapse",
+        "0327-collapse"
+      ],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [
+        [
+          "0019-expand",
+          9
+        ],
+        [
+          "0021-expand",
+          3
+        ]
+      ],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "expand",
+          "before": {
+            "frames": 61,
+            "exact": 3,
+            "changed": 29695,
+            "visible": 3303867,
+            "alpha": 114,
+            "absoluteError": 228555
+          },
+          "after": {
+            "frames": 61,
+            "exact": 5,
+            "changed": 24792,
+            "visible": 3303867,
+            "alpha": 104,
+            "absoluteError": 217312
+          }
+        },
+        {
+          "step": "button-down",
+          "before": {
+            "frames": 9,
+            "exact": 0,
+            "changed": 736,
+            "visible": 561266,
+            "alpha": 8,
+            "absoluteError": 2255
+          },
+          "after": {
+            "frames": 9,
+            "exact": 0,
+            "changed": 619,
+            "visible": 561266,
+            "alpha": 8,
+            "absoluteError": 1922
+          }
+        },
+        {
+          "step": "button-up",
+          "before": {
+            "frames": 21,
+            "exact": 0,
+            "changed": 1781,
+            "visible": 1309686,
+            "alpha": 0,
+            "absoluteError": 5490
+          },
+          "after": {
+            "frames": 21,
+            "exact": 0,
+            "changed": 1487,
+            "visible": 1309686,
+            "alpha": 0,
+            "absoluteError": 4650
+          }
+        },
+        {
+          "step": "roll",
+          "before": {
+            "frames": 16,
+            "exact": 0,
+            "changed": 224,
+            "visible": 997856,
+            "alpha": 0,
+            "absoluteError": 640
+          },
+          "after": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 997856,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "compact",
+          "before": {
+            "frames": 71,
+            "exact": 32,
+            "changed": 20647,
+            "visible": 1138181,
+            "alpha": 93,
+            "absoluteError": 58146
+          },
+          "after": {
+            "frames": 71,
+            "exact": 35,
+            "changed": 8637,
+            "visible": 1138183,
+            "alpha": 85,
+            "absoluteError": 35870
+          }
+        },
+        {
+          "step": "peek",
+          "before": {
+            "frames": 39,
+            "exact": 26,
+            "changed": 707,
+            "visible": 403358,
+            "alpha": 11,
+            "absoluteError": 2615
+          },
+          "after": {
+            "frames": 39,
+            "exact": 29,
+            "changed": 702,
+            "visible": 403358,
+            "alpha": 6,
+            "absoluteError": 2594
+          }
+        },
+        {
+          "step": "press",
+          "before": {
+            "frames": 11,
+            "exact": 6,
+            "changed": 8,
+            "visible": 111491,
+            "alpha": 8,
+            "absoluteError": 12
+          },
+          "after": {
+            "frames": 11,
+            "exact": 7,
+            "changed": 4,
+            "visible": 111491,
+            "alpha": 4,
+            "absoluteError": 4
+          }
+        },
+        {
+          "step": "release",
+          "before": {
+            "frames": 21,
+            "exact": 9,
+            "changed": 15,
+            "visible": 214176,
+            "alpha": 15,
+            "absoluteError": 27
+          },
+          "after": {
+            "frames": 21,
+            "exact": 13,
+            "changed": 9,
+            "visible": 214176,
+            "alpha": 9,
+            "absoluteError": 9
+          }
+        },
+        {
+          "step": "leave",
+          "before": {
+            "frames": 41,
+            "exact": 33,
+            "changed": 9,
+            "visible": 412207,
+            "alpha": 9,
+            "absoluteError": 21
+          },
+          "after": {
+            "frames": 41,
+            "exact": 36,
+            "changed": 5,
+            "visible": 412207,
+            "alpha": 5,
+            "absoluteError": 5
+          }
+        },
+        {
+          "step": "collapse",
+          "before": {
+            "frames": 76,
+            "exact": 59,
+            "changed": 4310,
+            "visible": 356047,
+            "alpha": 65,
+            "absoluteError": 266629
+          },
+          "after": {
+            "frames": 76,
+            "exact": 68,
+            "changed": 3549,
+            "visible": 356047,
+            "alpha": 50,
+            "absoluteError": 265416
+          }
+        }
+      ]
+    },
+    {
+      "name": "swipe",
+      "before": {
+        "frames": 156,
+        "exact": 33,
+        "changed": 26728,
+        "visible": 3086578,
+        "alpha": 845,
+        "absoluteError": 163603
+      },
+      "after": {
+        "frames": 156,
+        "exact": 40,
+        "changed": 23110,
+        "visible": 3086578,
+        "alpha": 803,
+        "absoluteError": 153673
+      },
+      "newExact": [
+        "0092-undo",
+        "0095-undo",
+        "0098-undo",
+        "0104-undo",
+        "0111-undo",
+        "0112-undo",
+        "0113-undo"
+      ],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [
+        [
+          "0085-undo",
+          199
+        ]
+      ],
+      "steps": [
+        {
+          "step": "alert",
+          "before": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 74,
+            "visible": 32638,
+            "alpha": 0,
+            "absoluteError": 241
+          },
+          "after": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 45,
+            "visible": 32638,
+            "alpha": 0,
+            "absoluteError": 157
+          }
+        },
+        {
+          "step": "down",
+          "before": {
+            "frames": 2,
+            "exact": 0,
+            "changed": 148,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 482
+          },
+          "after": {
+            "frames": 2,
+            "exact": 0,
+            "changed": 90,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 314
+          }
+        },
+        {
+          "step": "drag",
+          "before": {
+            "frames": 10,
+            "exact": 0,
+            "changed": 632,
+            "visible": 326380,
+            "alpha": 0,
+            "absoluteError": 2086
+          },
+          "after": {
+            "frames": 10,
+            "exact": 0,
+            "changed": 450,
+            "visible": 326380,
+            "alpha": 0,
+            "absoluteError": 1570
+          }
+        },
+        {
+          "step": "return",
+          "before": {
+            "frames": 46,
+            "exact": 0,
+            "changed": 10746,
+            "visible": 1502715,
+            "alpha": 386,
+            "absoluteError": 97940
+          },
+          "after": {
+            "frames": 46,
+            "exact": 0,
+            "changed": 10183,
+            "visible": 1502715,
+            "alpha": 378,
+            "absoluteError": 96407
+          }
+        },
+        {
+          "step": "again",
+          "before": {
+            "frames": 2,
+            "exact": 0,
+            "changed": 143,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 460
+          },
+          "after": {
+            "frames": 2,
+            "exact": 0,
+            "changed": 105,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 352
+          }
+        },
+        {
+          "step": "pull",
+          "before": {
+            "frames": 4,
+            "exact": 0,
+            "changed": 255,
+            "visible": 130552,
+            "alpha": 0,
+            "absoluteError": 839
+          },
+          "after": {
+            "frames": 4,
+            "exact": 0,
+            "changed": 185,
+            "visible": 130552,
+            "alpha": 0,
+            "absoluteError": 641
+          }
+        },
+        {
+          "step": "dismiss",
+          "before": {
+            "frames": 14,
+            "exact": 0,
+            "changed": 847,
+            "visible": 456932,
+            "alpha": 4,
+            "absoluteError": 3740
+          },
+          "after": {
+            "frames": 14,
+            "exact": 0,
+            "changed": 672,
+            "visible": 456932,
+            "alpha": 4,
+            "absoluteError": 2875
+          }
+        },
+        {
+          "step": "undo",
+          "before": {
+            "frames": 77,
+            "exact": 33,
+            "changed": 13883,
+            "visible": 506809,
+            "alpha": 455,
+            "absoluteError": 57815
+          },
+          "after": {
+            "frames": 77,
+            "exact": 40,
+            "changed": 11380,
+            "visible": 506809,
+            "alpha": 421,
+            "absoluteError": 51357
+          }
+        }
+      ]
+    },
+    {
+      "name": "reduced",
+      "before": {
+        "frames": 113,
+        "exact": 67,
+        "changed": 155619,
+        "visible": 7181630,
+        "alpha": 0,
+        "absoluteError": 31032202
+      },
+      "after": {
+        "frames": 113,
+        "exact": 73,
+        "changed": 155254,
+        "visible": 7181630,
+        "alpha": 0,
+        "absoluteError": 31031415
+      },
+      "newExact": [
+        "0001-expand",
+        "0005-expand",
+        "0012-expand",
+        "0013-expand",
+        "0014-expand",
+        "0015-expand"
+      ],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "expand",
+          "before": {
+            "frames": 15,
+            "exact": 2,
+            "changed": 212,
+            "visible": 935490,
+            "alpha": 0,
+            "absoluteError": 612
+          },
+          "after": {
+            "frames": 15,
+            "exact": 8,
+            "changed": 80,
+            "visible": 935490,
+            "alpha": 0,
+            "absoluteError": 240
+          }
+        },
+        {
+          "step": "compact",
+          "before": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 145140,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 145140,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "split",
+          "before": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 161040,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 161040,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "summary",
+          "before": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 407,
+            "visible": 1114050,
+            "alpha": 0,
+            "absoluteError": 527
+          },
+          "after": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 354,
+            "visible": 1114050,
+            "alpha": 0,
+            "absoluteError": 444
+          }
+        },
+        {
+          "step": "read",
+          "before": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 2415,
+            "visible": 3477300,
+            "alpha": 0,
+            "absoluteError": 34848
+          },
+          "after": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 2245,
+            "visible": 3477300,
+            "alpha": 0,
+            "absoluteError": 34536
+          }
+        },
+        {
+          "step": "burn",
+          "before": {
+            "frames": 5,
+            "exact": 0,
+            "changed": 152585,
+            "visible": 1159100,
+            "alpha": 0,
+            "absoluteError": 30996215
+          },
+          "after": {
+            "frames": 5,
+            "exact": 0,
+            "changed": 152575,
+            "visible": 1159100,
+            "alpha": 0,
+            "absoluteError": 30996195
+          }
+        },
+        {
+          "step": "done",
+          "before": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 121408,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 121408,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "collapse",
+          "before": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 64096,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 64096,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "dock",
+      "before": {
+        "frames": 200,
+        "exact": 37,
+        "changed": 53614,
+        "visible": 18579675,
+        "alpha": 2839,
+        "absoluteError": 639567
+      },
+      "after": {
+        "frames": 200,
+        "exact": 38,
+        "changed": 44860,
+        "visible": 18579675,
+        "alpha": 2798,
+        "absoluteError": 618296
+      },
+      "newExact": [
+        "0003-floating"
+      ],
+      "lostExact": [],
+      "pixelIncreases": [
+        [
+          "0055-enlarged",
+          179
+        ],
+        [
+          "0062-enlarged",
+          2
+        ]
+      ],
+      "errorIncreases": [
+        [
+          "0055-enlarged",
+          287
+        ],
+        [
+          "0063-enlarged",
+          3
+        ],
+        [
+          "0064-enlarged",
+          3
+        ],
+        [
+          "0065-enlarged",
+          15
+        ],
+        [
+          "0069-enlarged",
+          5
+        ],
+        [
+          "0070-enlarged",
+          20
+        ]
+      ],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "floating",
+          "before": {
+            "frames": 46,
+            "exact": 36,
+            "changed": 163,
+            "visible": 182657,
+            "alpha": 163,
+            "absoluteError": 742
+          },
+          "after": {
+            "frames": 46,
+            "exact": 37,
+            "changed": 155,
+            "visible": 182657,
+            "alpha": 155,
+            "absoluteError": 720
+          }
+        },
+        {
+          "step": "rim",
+          "before": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 4,
+            "visible": 4192,
+            "alpha": 0,
+            "absoluteError": 12
+          },
+          "after": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 4,
+            "visible": 4192,
+            "alpha": 0,
+            "absoluteError": 12
+          }
+        },
+        {
+          "step": "enlarged",
+          "before": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 50488,
+            "visible": 12566256,
+            "alpha": 2605,
+            "absoluteError": 629894
+          },
+          "after": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 42742,
+            "visible": 12566256,
+            "alpha": 2584,
+            "absoluteError": 611501
+          }
+        },
+        {
+          "step": "normal",
+          "before": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 2959,
+            "visible": 5822564,
+            "alpha": 71,
+            "absoluteError": 8919
+          },
+          "after": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 1959,
+            "visible": 5822564,
+            "alpha": 59,
+            "absoluteError": 6063
+          }
+        }
+      ]
+    },
+    {
+      "name": "stack",
+      "before": {
+        "frames": 241,
+        "exact": 14,
+        "changed": 485318,
+        "visible": 22115944,
+        "alpha": 825,
+        "absoluteError": 3145385
+      },
+      "after": {
+        "frames": 241,
+        "exact": 14,
+        "changed": 326370,
+        "visible": 22115945,
+        "alpha": 836,
+        "absoluteError": 2102588
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [
+        [
+          "0005-tray",
+          2
+        ],
+        [
+          "0015-tray",
+          2
+        ],
+        [
+          "0018-tray",
+          1
+        ],
+        [
+          "0116-back",
+          114
+        ],
+        [
+          "0117-back",
+          117
+        ],
+        [
+          "0123-back",
+          6
+        ],
+        [
+          "0128-back",
+          2
+        ],
+        [
+          "0133-back",
+          4
+        ],
+        [
+          "0142-details",
+          2
+        ],
+        [
+          "0227-settings",
+          37
+        ],
+        [
+          "0235-settings",
+          218
+        ]
+      ],
+      "errorIncreases": [
+        [
+          "0002-tray",
+          19
+        ],
+        [
+          "0005-tray",
+          6
+        ],
+        [
+          "0015-tray",
+          4
+        ],
+        [
+          "0019-tray",
+          12
+        ],
+        [
+          "0022-tray",
+          4
+        ],
+        [
+          "0116-back",
+          282
+        ],
+        [
+          "0117-back",
+          93
+        ],
+        [
+          "0123-back",
+          20
+        ],
+        [
+          "0127-back",
+          1
+        ],
+        [
+          "0128-back",
+          7
+        ],
+        [
+          "0133-back",
+          14
+        ],
+        [
+          "0139-details",
+          19
+        ],
+        [
+          "0142-details",
+          6
+        ],
+        [
+          "0153-details",
+          3
+        ]
+      ],
+      "steps": [
+        {
+          "step": "rich",
+          "before": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 66,
+            "visible": 62366,
+            "alpha": 0,
+            "absoluteError": 341
+          },
+          "after": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 52,
+            "visible": 62366,
+            "alpha": 0,
+            "absoluteError": 301
+          }
+        },
+        {
+          "step": "tray",
+          "before": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 124253,
+            "visible": 6205283,
+            "alpha": 432,
+            "absoluteError": 569957
+          },
+          "after": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 81210,
+            "visible": 6205284,
+            "alpha": 442,
+            "absoluteError": 463082
+          }
+        },
+        {
+          "step": "back",
+          "before": {
+            "frames": 76,
+            "exact": 13,
+            "changed": 70928,
+            "visible": 5147855,
+            "alpha": 139,
+            "absoluteError": 311519
+          },
+          "after": {
+            "frames": 76,
+            "exact": 13,
+            "changed": 43560,
+            "visible": 5147855,
+            "alpha": 128,
+            "absoluteError": 254801
+          }
+        },
+        {
+          "step": "details",
+          "before": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 150606,
+            "visible": 6205288,
+            "alpha": 254,
+            "absoluteError": 862226
+          },
+          "after": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 101248,
+            "visible": 6205288,
+            "alpha": 266,
+            "absoluteError": 740775
+          }
+        },
+        {
+          "step": "failed",
+          "before": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 3510,
+            "visible": 1177284,
+            "alpha": 0,
+            "absoluteError": 220527
+          },
+          "after": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 2343,
+            "visible": 1177284,
+            "alpha": 0,
+            "absoluteError": 10263
+          }
+        },
+        {
+          "step": "settings",
+          "before": {
+            "frames": 31,
+            "exact": 1,
+            "changed": 135955,
+            "visible": 3317868,
+            "alpha": 0,
+            "absoluteError": 1180815
+          },
+          "after": {
+            "frames": 31,
+            "exact": 1,
+            "changed": 97957,
+            "visible": 3317868,
+            "alpha": 0,
+            "absoluteError": 633366
+          }
+        }
+      ]
+    }
+  ]
+}

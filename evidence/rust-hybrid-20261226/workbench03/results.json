@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "port": 17330,
+  "launches": [
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "f962cfd999d5ed7882e0ff216d2ba8596aa5f297fb95924ed114bec51a4a1f6c",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=900"
+      ],
+      "preference": "full",
+      "pid": 4796,
+      "created": 1798293195.6008697,
+      "parent": 27684,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    },
+    {
+      "executable": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-workbench.exe",
+      "sha256": "0cb0352e7ac5a607a07571b740f3ff8616ed2b3c6875ffb5c833285a812f91f2",
+      "flags": [
+        "--qa-control"
+      ],
+      "pid": 23112,
+      "created": 1798293196.5101972,
+      "parent": 27684,
+      "hwnd": 1775336,
+      "children": [],
+      "listenerPid": 23112,
+      "beforeShutdown": [
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798293196.7676547,
+          "pid": 21296,
+          "ppid": 23112
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798293196.822912,
+          "pid": 22236,
+          "ppid": 21296
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798293197.1102438,
+          "pid": 30352,
+          "ppid": 21296
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798293197.1146004,
+          "pid": 12404,
+          "ppid": 21296
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798293197.165482,
+          "pid": 28436,
+          "ppid": 21296
+        },
+        {
+          "name": "msedgewebview2.exe",
+          "create_time": 1798293197.3252401,
+          "pid": 6028,
+          "ppid": 21296
+        }
+      ],
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 2823662,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=900"
+      ]
+    },
+    {
+      "name": "same shipped workbench, separate primary and search reads, single desktop source client",
+      "clients": 2,
+      "protected": 1,
+      "items": 8
+    },
+    {
+      "name": "both real readers cleared on workbench privacy, unrelated draft intact"
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-26T21:52:17+0800",
+  "windows": 26300,
+  "command": [
+    "scripts/qa-hybrid.py",
+    "--island-sha",
+    "F962CFD999D5ED7882E0FF216D2BA8596AA5F297FB95924ED114BEC51A4A1F6C",
+    "--business-sha",
+    "A92B1FBAF8A6FA686C19A5F210C251D697CB3EE233E7099B30858266CBE672D2",
+    "--output",
+    "evidence/rust-hybrid-20261226/workbench03",
+    "--backend",
+    "gpu",
+    "--suite",
+    "workbench"
+  ],
+  "scriptSHA256": "0aec0891c795ac80cb78025e4b397cd417c97da0303d06463362b27a8029f025",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources"
+  ],
+  "capture": "Owned, foreground, local sample clients only",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+  "suite": "workbench",
+  "businessSHA256": "a92b1fbaf8a6fa686c19a5f210c251d697cb3ee233e7099b30858266cbe672d2",
+  "helpers": [
+    {
+      "pid": 11616,
+      "created": 1798293198.196874,
+      "parent": 4796,
+      "sha256": "a92b1fbaf8a6fa686c19a5f210c251d697cb3ee233e7099b30858266cbe672d2",
+      "exe": "D:\\worktrees\\7568\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 3.86,
+  "testHarness": {
+    "scripts\\qa-hybrid.py": "e02d6b80899e2d4982a6a4a49db1dee147534b9f24bbe1f47323fc477f12b003",
+    "scripts\\hybrid-qa\\behavior.py": "5c859cd6a89b0dd6a6a2aa2bf461a84021c481def9ef5c793f8651a49f4bc73c",
+    "scripts\\hybrid-qa\\benchmark.py": "2e350dacb1130834c08411958587580457dcb21c5d1c8da426135af96fec7500",
+    "scripts\\hybrid-qa\\desktop.py": "67aab539fde50636e0bfe5dde2f9373a8760910f9b31356af5f325b6a69c08be",
+    "scripts\\hybrid-qa\\reader.py": "85156d74f80b8bb0017b9463801508abfce2d268a0ce3cbeef2006dd05b27188",
+    "scripts\\compare-island-performance.py": "59249d723d9682111e31813efbf2a37fb90afe620a959884110db273f39c6b13",
+    "scripts\\island_gpu_counters.py": "9672f5b551f99071f26a51743a106fd5fd285e3bf9441294f258a43ca0d3b891",
+    "scripts\\qa-native-rust.py": "0aec0891c795ac80cb78025e4b397cd417c97da0303d06463362b27a8029f025"
+  },
+  "smoke": false,
+  "expectedBusinessBackend": "gpu",
+  "quietWaitSeconds": 57.05,
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 63.31
+}

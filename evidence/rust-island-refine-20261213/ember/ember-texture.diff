@@ -1,0 +1,314 @@
+--- a/native-island/src/blur.rs
++++ b/native-island/src/blur.rs
+@@ -43,7 +43,7 @@
+ // R,G and B,A are independent 32-bit lanes. A complete channel sum
+ // including its rounding bias cannot exceed 255.5 * 2^24, so a multiply
+ // (or a symmetric pair of taps added before multiplication) cannot carry.
+-fn pass(src: &[u8], dst: &mut [u8], w: usize, h: usize, k: &[u64]) {
++fn pass<const TEXTURE: bool>(src: &[u8], dst: &mut [u8], w: usize, h: usize, k: &[u64]) {
+     let r = k.len() - 1;
+     let mut samples = vec![Pixel::default(); w + 2 * r];
+     for (y, row) in src.chunks_exact(w * 4).enumerate() {
+@@ -67,12 +67,25 @@
+             .take(stop)
+             .skip(start)
+         {
+-            let mut out = Pixel(ROUND + strip[r].0 * k[0], ROUND + strip[r].1 * k[0]);
++            let bias = if TEXTURE { 0 } else { ROUND };
++            let mut out = Pixel(bias + strip[r].0 * k[0], bias + strip[r].1 * k[0]);
+             for ((a, b), &weight) in strip[..r].iter().rev().zip(&strip[r + 1..]).zip(&k[1..]) {
+                 out.0 += (a.0 + b.0) * weight;
+                 out.1 += (a.1 + b.1) * weight;
+             }
+-            out.store(&mut dst[(x * h + y) * 4..][..4]);
++            let target = &mut dst[(x * h + y) * 4..][..4];
++            if TEXTURE {
++                let quant =
++                    |v: u64| crate::draw::quantize_channel(f64::from(v as u32) / ONE as f64);
++                target.copy_from_slice(&[
++                    quant(out.0),
++                    quant(out.0 >> 32),
++                    quant(out.1),
++                    quant(out.1 >> 32),
++                ]);
++            } else {
++                out.store(target);
++            }
+         }
+     }
+ }
+@@ -156,12 +169,32 @@
+         compact(p, &weights(sigma, 1 << 12));
+         return;
+     }
+-    let filter = weights(sigma, ONE);
++    convolve::<false>(p, &weights(sigma, ONE));
++}
++
++/// A separately rasterized gradient uses the texture sampler and
++/// normalized intermediate channels. Keep ordinary layer blur unchanged.
++pub(crate) fn texture(p: &mut Pixmap, sigma: f64) {
++    let mut filter = weights(sigma, ONE);
++    // Each neighbouring pair shares one linearly filtered sample.
++    // Use the same eight fractional bits as the texture sampler.
++    for pair in filter[1..].chunks_exact_mut(2) {
++        let mass = pair[0] + pair[1];
++        if mass > 0 {
++            let fraction = (pair[1] * 256 + mass / 2) / mass;
++            pair[1] = (fraction * mass + 128) / 256;
++            pair[0] = mass - pair[1];
++        }
++    }
++    convolve::<true>(p, &filter);
++}
++
++fn convolve<const TEXTURE: bool>(p: &mut Pixmap, filter: &[u64]) {
+     let (w, h) = (p.width() as usize, p.height() as usize);
+     let mut temp = vec![0u8; 4 * w * h];
+-    pass(p.data(), &mut temp, w, h, &filter);
++    pass::<TEXTURE>(p.data(), &mut temp, w, h, filter);
+     p.data_mut().fill(0);
+-    pass(&temp, p.data_mut(), h, w, &filter);
++    pass::<TEXTURE>(&temp, p.data_mut(), h, w, filter);
+ }
+ 
+ #[cfg(test)]
+--- a/native-island/src/content/lab.rs
++++ b/native-island/src/content/lab.rs
+@@ -399,13 +399,15 @@
+     let bottom = layout_px((b - 0.07) * f.height);
+     // Keep the fractional bounds until both sampling grids are known.
+     let strip = rect(0., f.height - bottom - 40., f.width, 40.);
+-    ember(c, strip);
++    ember(c, strip, f.height);
+     c.feedback.active |= t < 1.;
+ }
+ 
+ // Premultiply the two CSS stops before interpolation. The dither origin
+ // sits one sample inside the transparent texture border.
+ fn heat(t: f64, dither: f64) -> [u8; 4] {
++    // Match the tiny forward bias of the gradient texture at a stop.
++    let t = (t + 1e-5).min(1.);
+     let orange = if t < 0.45 {
+         t / 0.45
+     } else {
+@@ -420,12 +422,12 @@
+     let a = orange.clamp(0., 1.) * 230.;
+     let b = red.clamp(0., 1.) * 140.;
+     let alpha = a + b;
+-    let quantize = |c: f64| (c + dither).clamp(0., alpha).round_ties_even() as u8;
++    let quantize = |c: f64| crate::draw::quantize_channel((c + dither).clamp(0., alpha));
+     [
+         quantize(alpha),
+         quantize((159. * a + 69. * b) / 255.),
+         quantize((10. * a + 58. * b) / 255.),
+-        alpha.round_ties_even() as u8,
++        crate::draw::quantize_channel(alpha),
+     ]
+ }
+ 
+@@ -444,11 +446,11 @@
+         let upper = (256 - dx) * a[i] as u32 + dx * b[i] as u32;
+         let lower = (256 - dx) * c[i] as u32 + dx * d[i] as u32;
+         let value = (256 - dy) * upper + dy * lower;
+-        ((value + 32767 + ((value >> 16) & 1)) >> 16) as u8
++        crate::draw::quantize_channel(value as f64 / 65536.)
+     })
+ }
+ 
+-fn ember(c: &mut Canvas, strip: Rect) {
++fn ember(c: &mut Canvas, strip: Rect, viewport_h: f64) {
+     const SIGMA: f64 = 5.;
+     c.layer(1., 1., 0., 0., inset(strip, -3. * SIGMA), |c| {
+         let r = c.physical(strip);
+@@ -467,56 +469,86 @@
+             let center = (start.floor() + (start + span).ceil()) * 0.5;
+             pad + scale * (start.round() + extent as f64 * 0.5 - center)
+         };
+-        let (ox, oy) = (offset(r.x, r.w, w), offset(r.y, r.h, h));
++        let ox = offset(r.x, r.w, w);
+         let Some(mut small) = tiny_skia::Pixmap::new(
+             (r.w * scale + pad * 2.).ceil() as u32,
+             (r.h * scale + pad * 2.).ceil() as u32,
+         ) else {
+             return;
+         };
+-        let origin = 1 + y0 - r.y.floor() as i32;
+-        let gradient: Vec<[[u8; 4]; 8]> = (0..h)
+-            .map(|y| {
+-                let t = 1. - (y as f64 + 0.5) / h as f64;
+-                std::array::from_fn(|x| {
+-                    heat(t, crate::draw::gradient_dither(x as i32 + 1, y + origin))
+-                })
+-            })
+-            .collect();
+-        let src = |x: i32, y: i32| {
+-            if x < 0 || x >= w || y < 0 || y >= h {
+-                [0; 4]
+-            } else {
+-                gradient[y as usize][x as usize & 7]
+-            }
+-        };
+-        let width = small.width() as usize;
+-        for (y, row) in small.data_mut().chunks_exact_mut(width * 4).enumerate() {
+-            let f = (y as f64 + 0.5 - oy) / scale - 0.5;
+-            if f < -1. || f >= h as f64 {
++        // A 256-pixel raster tile shares one texel with each neighbour.
++        // The viewport edges have no exterior neighbour. Each filtered
++        // band needs the source in its three-sigma halo before rescaling.
++        const TILE: i32 = 256;
++        const BORDER: i32 = 1;
++        let viewport = c.physical(rect(0., 0., strip.w, viewport_h));
++        let first = viewport.y.round() as i32;
++        let last = (viewport.y + viewport.h).round() as i32;
++        let radius = (3. * sigma).ceil() as i32;
++        let mut start = first;
++        while start < last {
++            let previous = start;
++            let leading = if start == first { 0 } else { BORDER };
++            let end = (start + TILE - BORDER - leading).min(last);
++            start = end;
++            let lo = (previous - leading - radius).max(r.y.floor() as i32);
++            let hi =
++                (end + if end < last { BORDER } else { 0 } + radius).min((r.y + r.h).ceil() as i32);
++            if hi <= lo {
+                 continue;
+             }
+-            for (x, pixel) in row.chunks_exact_mut(4).enumerate() {
+-                pixel.copy_from_slice(&bilinear((x as f64 + 0.5 - ox) / scale - 0.5, f, src));
++            // Reuse the same scratch surface for each band. Integer
++            // texel shifts cancel between downsampling and upsampling.
++            let phase = scale * (f64::from(y0) + f64::from(h - lo - hi) * 0.5);
++            let oy = pad + phase - phase.round();
++            let origin = 1 + y0 - lo;
++            small.fill(tiny_skia::Color::TRANSPARENT);
++            let gradient: Vec<[[u8; 4]; 8]> = (0..h)
++                .map(|y| {
++                    let t = 1. - (y as f64 + 0.5) / h as f64;
++                    std::array::from_fn(|x| {
++                        heat(t, crate::draw::gradient_dither(x as i32 + 1, y + origin))
++                    })
++                })
++                .collect();
++            let src = |x: i32, y: i32| {
++                if x < 0 || x >= w || y < 0 || y >= h {
++                    [0; 4]
++                } else {
++                    gradient[y as usize][x as usize & 7]
++                }
++            };
++            let width = small.width() as usize;
++            for (y, row) in small.data_mut().chunks_exact_mut(width * 4).enumerate() {
++                let f = (y as f64 + 0.5 - oy) / scale - 0.5;
++                if f < -1. || f >= h as f64 {
++                    continue;
++                }
++                for (x, pixel) in row.chunks_exact_mut(4).enumerate() {
++                    pixel.copy_from_slice(&bilinear((x as f64 + 0.5 - ox) / scale - 0.5, f, src));
++                }
+             }
+-        }
+-        crate::blur::gaussian(&mut small, sigma * scale);
+-        let tex = |x: i32, y: i32| {
+-            if x < 0 || x >= width as i32 || y < 0 || y >= small.height() as i32 {
+-                return [0; 4];
+-            }
+-            let i = 4 * (y as usize * width + x as usize);
+-            std::array::from_fn(|ch| small.data()[i + ch])
+-        };
+-        let stride = c.pixmap.width() as usize * 4;
+-        for (y, row) in c.pixmap.data_mut().chunks_exact_mut(stride).enumerate() {
+-            let f = (y as f64 + 0.5 - y0 as f64) * scale + oy - 0.5;
+-            for (x, pixel) in row.chunks_exact_mut(4).enumerate() {
+-                pixel.copy_from_slice(&bilinear(
+-                    (x as f64 + 0.5 - x0 as f64) * scale + ox - 0.5,
+-                    f,
+-                    tex,
+-                ));
++            crate::blur::texture(&mut small, sigma * scale);
++            let tex = |x: i32, y: i32| {
++                if x < 0 || x >= width as i32 || y < 0 || y >= small.height() as i32 {
++                    return [0; 4];
++                }
++                let i = 4 * (y as usize * width + x as usize);
++                std::array::from_fn(|ch| small.data()[i + ch])
++            };
++            let stride = c.pixmap.width() as usize * 4;
++            for (y, row) in c.pixmap.data_mut().chunks_exact_mut(stride).enumerate() {
++                if (y as i32) < previous || (y as i32) >= end {
++                    continue;
++                }
++                let f = (y as f64 + 0.5 - y0 as f64) * scale + oy - 0.5;
++                for (x, pixel) in row.chunks_exact_mut(4).enumerate() {
++                    pixel.copy_from_slice(&bilinear(
++                        (x as f64 + 0.5 - x0 as f64) * scale + ox - 0.5,
++                        f,
++                        tex,
++                    ));
++                }
+             }
+         }
+     });
+@@ -1088,7 +1120,7 @@
+     }
+ 
+     #[test]
+-    fn bilinear_rounds_midpoints_to_even_and_preserves_transparent_borders() {
++    fn bilinear_resolves_texture_midpoints_and_preserves_transparent_borders() {
+         let sample = |x: i32, y: i32| {
+             if x == 0 && y == 0 {
+                 [1, 3, 5, 7]
+@@ -1097,9 +1129,13 @@
+             }
+         };
+         assert_eq!(bilinear(0., 0., sample), [1, 3, 5, 7]);
+-        assert_eq!(bilinear(0.5, 0., sample), [0, 2, 2, 4]);
+-        assert_eq!(bilinear(0., -0.5, sample), [0, 2, 2, 4]);
++        assert_eq!(bilinear(0.5, 0., sample), [0, 1, 2, 3]);
++        assert_eq!(bilinear(0., -0.5, sample), [0, 1, 2, 3]);
+         assert_eq!(bilinear(-1., 0., sample), [0; 4]);
++        // The two-dimensional 8-bit sampler is quantized once, after
++        // interpolation, and keeps exact solid texels unchanged.
++        assert_eq!(bilinear(0.5, 0.5, sample), [0, 1, 1, 2]);
++        assert_eq!(bilinear(0.5, 0.5, |_, _| [1, 2, 3, 255]), [1, 2, 3, 255]);
+     }
+ 
+     #[test]
+@@ -1111,7 +1147,7 @@
+                 Ink::default(),
+                 Feedback::default(),
+             );
+-            ember(&mut c, rect(0., top, 100., 40.));
++            ember(&mut c, rect(0., top, 100., 40.), 100.);
+             let bytes = c.pixmap.data();
+             assert!(bytes
+                 .chunks_exact(4)
+@@ -1147,9 +1183,27 @@
+             Default::default(),
+             Feedback::default(),
+         );
+-        ember(&mut c, rect(0., -40., 100., 40.));
++        ember(&mut c, rect(0., -40., 100., 40.), 60.);
+         assert!(c.pixmap.pixel(50, 0).unwrap().alpha() > 0);
+         assert_eq!(c.pixmap.pixel(50, 15).unwrap().alpha(), 0);
++    }
++
++    #[test]
++    fn burn_filter_preserves_alpha_across_a_tile_seam() {
++        let mut c = Canvas::new(
++            tiny_skia::Pixmap::new(100, 400).unwrap(),
++            1.,
++            Default::default(),
++            Feedback::default(),
++        );
++        ember(&mut c, rect(0., 235.25, 100., 40.), 400.);
++        for y in 250..260 {
++            let pixel = c.pixmap.pixel(50, y).unwrap();
++            assert!(pixel.alpha() > 0);
++            assert!(pixel.red() <= pixel.alpha());
++        }
++        assert_eq!(c.pixmap.pixel(50, 210).unwrap().alpha(), 0);
++        assert_eq!(c.pixmap.pixel(50, 300).unwrap().alpha(), 0);
+     }
+ 
+     #[test]

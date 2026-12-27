@@ -1,0 +1,2588 @@
+{
+  "before": {
+    "id": "run-2026-12-12T23-39-02-150Z",
+    "exe": "c34ca15a1462eb5fbd80a8a9121662ea761648184863d3a6cebfa8971b1021f0",
+    "capture": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+    "report": "937a806a7c994ca64290141bd366b2c88b888295721da60c03b14250b3032109"
+  },
+  "after": {
+    "id": "run-2026-12-12T23-53-17-472Z",
+    "exe": "86aa01c5c3b03e4120d60e569739056c1197ebfcebe2c6e64152a54a9bcc7f1f",
+    "capture": "1b7888ecd53d7e37a77707563e6159a1930dc396e6a4cf00a748caf674b36826",
+    "report": "51a83fa9a95d31ed2d257323fce8634e3539a9aa381173e8bfce0175f2ccd846"
+  },
+  "summary": {
+    "before": {
+      "frames": 2354,
+      "exact": 1098,
+      "changed": 1001847,
+      "visible": 136854838,
+      "alpha": 9791,
+      "absoluteError": 37553696
+    },
+    "after": {
+      "frames": 2354,
+      "exact": 1094,
+      "changed": 6042702,
+      "visible": 136854837,
+      "alpha": 10078,
+      "absoluteError": 721106072
+    },
+    "newExact": [],
+    "lostExact": [
+      "lab/0404-burn",
+      "lab/0405-burn",
+      "lab/0406-burn",
+      "lab/0407-burn"
+    ],
+    "pixelIncreases": [
+      [
+        "lab/0338-burn",
+        30477
+      ],
+      [
+        "lab/0339-burn",
+        30477
+      ],
+      [
+        "lab/0340-burn",
+        30477
+      ],
+      [
+        "lab/0341-burn",
+        30477
+      ],
+      [
+        "lab/0342-burn",
+        30477
+      ],
+      [
+        "lab/0343-burn",
+        30477
+      ],
+      [
+        "lab/0344-burn",
+        30477
+      ],
+      [
+        "lab/0345-burn",
+        30477
+      ],
+      [
+        "lab/0346-burn",
+        30477
+      ],
+      [
+        "lab/0347-burn",
+        30477
+      ],
+      [
+        "lab/0348-burn",
+        30477
+      ],
+      [
+        "lab/0349-burn",
+        30477
+      ],
+      [
+        "lab/0350-burn",
+        30477
+      ],
+      [
+        "lab/0351-burn",
+        30477
+      ],
+      [
+        "lab/0352-burn",
+        30477
+      ],
+      [
+        "lab/0353-burn",
+        30477
+      ],
+      [
+        "lab/0354-burn",
+        30477
+      ],
+      [
+        "lab/0355-burn",
+        30477
+      ],
+      [
+        "lab/0356-burn",
+        30477
+      ],
+      [
+        "lab/0357-burn",
+        30477
+      ],
+      [
+        "lab/0358-burn",
+        30477
+      ],
+      [
+        "lab/0359-burn",
+        30477
+      ],
+      [
+        "lab/0360-burn",
+        30445
+      ],
+      [
+        "lab/0361-burn",
+        32279
+      ],
+      [
+        "lab/0362-burn",
+        34594
+      ],
+      [
+        "lab/0363-burn",
+        36546
+      ],
+      [
+        "lab/0364-burn",
+        38898
+      ],
+      [
+        "lab/0365-burn",
+        41673
+      ],
+      [
+        "lab/0366-burn",
+        44031
+      ],
+      [
+        "lab/0367-burn",
+        46824
+      ],
+      [
+        "lab/0368-burn",
+        49614
+      ],
+      [
+        "lab/0369-burn",
+        52759
+      ],
+      [
+        "lab/0370-burn",
+        53321
+      ],
+      [
+        "lab/0371-burn",
+        53481
+      ],
+      [
+        "lab/0372-burn",
+        54146
+      ],
+      [
+        "lab/0373-burn",
+        56366
+      ],
+      [
+        "lab/0374-burn",
+        58076
+      ],
+      [
+        "lab/0375-burn",
+        56195
+      ],
+      [
+        "lab/0376-burn",
+        56507
+      ],
+      [
+        "lab/0377-burn",
+        56985
+      ],
+      [
+        "lab/0378-burn",
+        59974
+      ],
+      [
+        "lab/0379-burn",
+        64372
+      ],
+      [
+        "lab/0380-burn",
+        68223
+      ],
+      [
+        "lab/0381-burn",
+        72946
+      ],
+      [
+        "lab/0382-burn",
+        73788
+      ],
+      [
+        "lab/0383-burn",
+        71903
+      ],
+      [
+        "lab/0384-burn",
+        76688
+      ],
+      [
+        "lab/0385-burn",
+        80880
+      ],
+      [
+        "lab/0386-burn",
+        86904
+      ],
+      [
+        "lab/0387-burn",
+        89544
+      ],
+      [
+        "lab/0388-burn",
+        95130
+      ],
+      [
+        "lab/0389-burn",
+        102161
+      ],
+      [
+        "lab/0390-burn",
+        107839
+      ],
+      [
+        "lab/0391-burn",
+        114258
+      ],
+      [
+        "lab/0392-burn",
+        117539
+      ],
+      [
+        "lab/0393-burn",
+        125307
+      ],
+      [
+        "lab/0394-burn",
+        132106
+      ],
+      [
+        "lab/0395-burn",
+        139518
+      ],
+      [
+        "lab/0396-burn",
+        144135
+      ],
+      [
+        "lab/0397-burn",
+        152378
+      ],
+      [
+        "lab/0398-burn",
+        161371
+      ],
+      [
+        "lab/0399-burn",
+        166363
+      ],
+      [
+        "lab/0400-burn",
+        165754
+      ],
+      [
+        "lab/0401-burn",
+        165147
+      ],
+      [
+        "lab/0402-burn",
+        158362
+      ],
+      [
+        "lab/0403-burn",
+        149167
+      ],
+      [
+        "lab/0404-burn",
+        143966
+      ],
+      [
+        "lab/0405-burn",
+        143966
+      ],
+      [
+        "lab/0406-burn",
+        143966
+      ],
+      [
+        "lab/0407-burn",
+        143966
+      ]
+    ],
+    "errorIncreases": [
+      [
+        "lab/0338-burn",
+        6219454
+      ],
+      [
+        "lab/0339-burn",
+        6219454
+      ],
+      [
+        "lab/0340-burn",
+        6219454
+      ],
+      [
+        "lab/0341-burn",
+        6219454
+      ],
+      [
+        "lab/0342-burn",
+        6219454
+      ],
+      [
+        "lab/0343-burn",
+        6219454
+      ],
+      [
+        "lab/0344-burn",
+        6219454
+      ],
+      [
+        "lab/0345-burn",
+        6219454
+      ],
+      [
+        "lab/0346-burn",
+        6219454
+      ],
+      [
+        "lab/0347-burn",
+        6219454
+      ],
+      [
+        "lab/0348-burn",
+        6219454
+      ],
+      [
+        "lab/0349-burn",
+        6219454
+      ],
+      [
+        "lab/0350-burn",
+        6219454
+      ],
+      [
+        "lab/0351-burn",
+        6219454
+      ],
+      [
+        "lab/0352-burn",
+        6219454
+      ],
+      [
+        "lab/0353-burn",
+        6219454
+      ],
+      [
+        "lab/0354-burn",
+        6219454
+      ],
+      [
+        "lab/0355-burn",
+        6219454
+      ],
+      [
+        "lab/0356-burn",
+        6219454
+      ],
+      [
+        "lab/0357-burn",
+        6219454
+      ],
+      [
+        "lab/0358-burn",
+        6219454
+      ],
+      [
+        "lab/0359-burn",
+        6219454
+      ],
+      [
+        "lab/0360-burn",
+        6216684
+      ],
+      [
+        "lab/0361-burn",
+        6222584
+      ],
+      [
+        "lab/0362-burn",
+        6274469
+      ],
+      [
+        "lab/0363-burn",
+        6405911
+      ],
+      [
+        "lab/0364-burn",
+        6721927
+      ],
+      [
+        "lab/0365-burn",
+        7361442
+      ],
+      [
+        "lab/0366-burn",
+        8008000
+      ],
+      [
+        "lab/0367-burn",
+        8573596
+      ],
+      [
+        "lab/0368-burn",
+        8789041
+      ],
+      [
+        "lab/0369-burn",
+        8797245
+      ],
+      [
+        "lab/0370-burn",
+        8800181
+      ],
+      [
+        "lab/0371-burn",
+        8846319
+      ],
+      [
+        "lab/0372-burn",
+        8948293
+      ],
+      [
+        "lab/0373-burn",
+        8776660
+      ],
+      [
+        "lab/0374-burn",
+        8653611
+      ],
+      [
+        "lab/0375-burn",
+        8710430
+      ],
+      [
+        "lab/0376-burn",
+        8760428
+      ],
+      [
+        "lab/0377-burn",
+        9073677
+      ],
+      [
+        "lab/0378-burn",
+        9375509
+      ],
+      [
+        "lab/0379-burn",
+        9784567
+      ],
+      [
+        "lab/0380-burn",
+        10034859
+      ],
+      [
+        "lab/0381-burn",
+        10044878
+      ],
+      [
+        "lab/0382-burn",
+        10095056
+      ],
+      [
+        "lab/0383-burn",
+        9982365
+      ],
+      [
+        "lab/0384-burn",
+        10152179
+      ],
+      [
+        "lab/0385-burn",
+        10894810
+      ],
+      [
+        "lab/0386-burn",
+        11306806
+      ],
+      [
+        "lab/0387-burn",
+        11343660
+      ],
+      [
+        "lab/0388-burn",
+        11468416
+      ],
+      [
+        "lab/0389-burn",
+        12148928
+      ],
+      [
+        "lab/0390-burn",
+        12679429
+      ],
+      [
+        "lab/0391-burn",
+        12986292
+      ],
+      [
+        "lab/0392-burn",
+        13191172
+      ],
+      [
+        "lab/0393-burn",
+        13738644
+      ],
+      [
+        "lab/0394-burn",
+        14482105
+      ],
+      [
+        "lab/0395-burn",
+        14811885
+      ],
+      [
+        "lab/0396-burn",
+        15048526
+      ],
+      [
+        "lab/0397-burn",
+        15882548
+      ],
+      [
+        "lab/0398-burn",
+        16904723
+      ],
+      [
+        "lab/0399-burn",
+        17483950
+      ],
+      [
+        "lab/0400-burn",
+        17708240
+      ],
+      [
+        "lab/0401-burn",
+        17415232
+      ],
+      [
+        "lab/0402-burn",
+        17429098
+      ],
+      [
+        "lab/0403-burn",
+        15366205
+      ],
+      [
+        "lab/0404-burn",
+        15255952
+      ],
+      [
+        "lab/0405-burn",
+        15255952
+      ],
+      [
+        "lab/0406-burn",
+        15255952
+      ],
+      [
+        "lab/0407-burn",
+        15255952
+      ]
+    ]
+  },
+  "tracks": [
+    {
+      "name": "activity",
+      "before": {
+        "frames": 529,
+        "exact": 303,
+        "changed": 99713,
+        "visible": 9771146,
+        "alpha": 827,
+        "absoluteError": 1255499
+      },
+      "after": {
+        "frames": 529,
+        "exact": 303,
+        "changed": 99713,
+        "visible": 9771146,
+        "alpha": 827,
+        "absoluteError": 1255499
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "alert",
+          "before": {
+            "frames": 61,
+            "exact": 6,
+            "changed": 24392,
+            "visible": 1752788,
+            "alpha": 158,
+            "absoluteError": 251647
+          },
+          "after": {
+            "frames": 61,
+            "exact": 6,
+            "changed": 24392,
+            "visible": 1752788,
+            "alpha": 158,
+            "absoluteError": 251647
+          }
+        },
+        {
+          "step": "details",
+          "before": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 40641,
+            "visible": 3593912,
+            "alpha": 33,
+            "absoluteError": 319292
+          },
+          "after": {
+            "frames": 61,
+            "exact": 0,
+            "changed": 40641,
+            "visible": 3593912,
+            "alpha": 33,
+            "absoluteError": 319292
+          }
+        },
+        {
+          "step": "badge",
+          "before": {
+            "frames": 76,
+            "exact": 40,
+            "changed": 11924,
+            "visible": 1186554,
+            "alpha": 117,
+            "absoluteError": 209452
+          },
+          "after": {
+            "frames": 76,
+            "exact": 40,
+            "changed": 11924,
+            "visible": 1186554,
+            "alpha": 117,
+            "absoluteError": 209452
+          }
+        },
+        {
+          "step": "split",
+          "before": {
+            "frames": 41,
+            "exact": 27,
+            "changed": 2879,
+            "visible": 432896,
+            "alpha": 337,
+            "absoluteError": 221473
+          },
+          "after": {
+            "frames": 41,
+            "exact": 27,
+            "changed": 2879,
+            "visible": 432896,
+            "alpha": 337,
+            "absoluteError": 221473
+          }
+        },
+        {
+          "step": "join",
+          "before": {
+            "frames": 41,
+            "exact": 29,
+            "changed": 695,
+            "visible": 401342,
+            "alpha": 164,
+            "absoluteError": 76195
+          },
+          "after": {
+            "frames": 41,
+            "exact": 29,
+            "changed": 695,
+            "visible": 401342,
+            "alpha": 164,
+            "absoluteError": 76195
+          }
+        },
+        {
+          "step": "same-size",
+          "before": {
+            "frames": 31,
+            "exact": 7,
+            "changed": 2630,
+            "visible": 299956,
+            "alpha": 6,
+            "absoluteError": 13372
+          },
+          "after": {
+            "frames": 31,
+            "exact": 7,
+            "changed": 2630,
+            "visible": 299956,
+            "alpha": 6,
+            "absoluteError": 13372
+          }
+        },
+        {
+          "step": "marquee",
+          "before": {
+            "frames": 217,
+            "exact": 193,
+            "changed": 16552,
+            "visible": 2099692,
+            "alpha": 12,
+            "absoluteError": 164068
+          },
+          "after": {
+            "frames": 217,
+            "exact": 193,
+            "changed": 16552,
+            "visible": 2099692,
+            "alpha": 12,
+            "absoluteError": 164068
+          }
+        }
+      ]
+    },
+    {
+      "name": "reverse",
+      "before": {
+        "frames": 156,
+        "exact": 126,
+        "changed": 2593,
+        "visible": 8672892,
+        "alpha": 129,
+        "absoluteError": 30365
+      },
+      "after": {
+        "frames": 156,
+        "exact": 126,
+        "changed": 2593,
+        "visible": 8672892,
+        "alpha": 129,
+        "absoluteError": 30365
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "expand",
+          "before": {
+            "frames": 8,
+            "exact": 6,
+            "changed": 246,
+            "visible": 106343,
+            "alpha": 1,
+            "absoluteError": 437
+          },
+          "after": {
+            "frames": 8,
+            "exact": 6,
+            "changed": 246,
+            "visible": 106343,
+            "alpha": 1,
+            "absoluteError": 437
+          }
+        },
+        {
+          "step": "reverse",
+          "before": {
+            "frames": 7,
+            "exact": 0,
+            "changed": 1583,
+            "visible": 197399,
+            "alpha": 31,
+            "absoluteError": 2957
+          },
+          "after": {
+            "frames": 7,
+            "exact": 0,
+            "changed": 1583,
+            "visible": 197399,
+            "alpha": 31,
+            "absoluteError": 2957
+          }
+        },
+        {
+          "step": "resume",
+          "before": {
+            "frames": 61,
+            "exact": 44,
+            "changed": 106,
+            "visible": 3438257,
+            "alpha": 97,
+            "absoluteError": 3352
+          },
+          "after": {
+            "frames": 61,
+            "exact": 44,
+            "changed": 106,
+            "visible": 3438257,
+            "alpha": 97,
+            "absoluteError": 3352
+          }
+        },
+        {
+          "step": "finished",
+          "before": {
+            "frames": 79,
+            "exact": 75,
+            "changed": 658,
+            "visible": 4926887,
+            "alpha": 0,
+            "absoluteError": 23619
+          },
+          "after": {
+            "frames": 79,
+            "exact": 75,
+            "changed": 658,
+            "visible": 4926887,
+            "alpha": 0,
+            "absoluteError": 23619
+          }
+        }
+      ]
+    },
+    {
+      "name": "lab",
+      "before": {
+        "frames": 592,
+        "exact": 207,
+        "changed": 318621,
+        "visible": 58634829,
+        "alpha": 4297,
+        "absoluteError": 2152082
+      },
+      "after": {
+        "frames": 592,
+        "exact": 203,
+        "changed": 5359476,
+        "visible": 58634828,
+        "alpha": 4584,
+        "absoluteError": 685704458
+      },
+      "newExact": [],
+      "lostExact": [
+        "0404-burn",
+        "0405-burn",
+        "0406-burn",
+        "0407-burn"
+      ],
+      "pixelIncreases": [
+        [
+          "0338-burn",
+          30477
+        ],
+        [
+          "0339-burn",
+          30477
+        ],
+        [
+          "0340-burn",
+          30477
+        ],
+        [
+          "0341-burn",
+          30477
+        ],
+        [
+          "0342-burn",
+          30477
+        ],
+        [
+          "0343-burn",
+          30477
+        ],
+        [
+          "0344-burn",
+          30477
+        ],
+        [
+          "0345-burn",
+          30477
+        ],
+        [
+          "0346-burn",
+          30477
+        ],
+        [
+          "0347-burn",
+          30477
+        ],
+        [
+          "0348-burn",
+          30477
+        ],
+        [
+          "0349-burn",
+          30477
+        ],
+        [
+          "0350-burn",
+          30477
+        ],
+        [
+          "0351-burn",
+          30477
+        ],
+        [
+          "0352-burn",
+          30477
+        ],
+        [
+          "0353-burn",
+          30477
+        ],
+        [
+          "0354-burn",
+          30477
+        ],
+        [
+          "0355-burn",
+          30477
+        ],
+        [
+          "0356-burn",
+          30477
+        ],
+        [
+          "0357-burn",
+          30477
+        ],
+        [
+          "0358-burn",
+          30477
+        ],
+        [
+          "0359-burn",
+          30477
+        ],
+        [
+          "0360-burn",
+          30445
+        ],
+        [
+          "0361-burn",
+          32279
+        ],
+        [
+          "0362-burn",
+          34594
+        ],
+        [
+          "0363-burn",
+          36546
+        ],
+        [
+          "0364-burn",
+          38898
+        ],
+        [
+          "0365-burn",
+          41673
+        ],
+        [
+          "0366-burn",
+          44031
+        ],
+        [
+          "0367-burn",
+          46824
+        ],
+        [
+          "0368-burn",
+          49614
+        ],
+        [
+          "0369-burn",
+          52759
+        ],
+        [
+          "0370-burn",
+          53321
+        ],
+        [
+          "0371-burn",
+          53481
+        ],
+        [
+          "0372-burn",
+          54146
+        ],
+        [
+          "0373-burn",
+          56366
+        ],
+        [
+          "0374-burn",
+          58076
+        ],
+        [
+          "0375-burn",
+          56195
+        ],
+        [
+          "0376-burn",
+          56507
+        ],
+        [
+          "0377-burn",
+          56985
+        ],
+        [
+          "0378-burn",
+          59974
+        ],
+        [
+          "0379-burn",
+          64372
+        ],
+        [
+          "0380-burn",
+          68223
+        ],
+        [
+          "0381-burn",
+          72946
+        ],
+        [
+          "0382-burn",
+          73788
+        ],
+        [
+          "0383-burn",
+          71903
+        ],
+        [
+          "0384-burn",
+          76688
+        ],
+        [
+          "0385-burn",
+          80880
+        ],
+        [
+          "0386-burn",
+          86904
+        ],
+        [
+          "0387-burn",
+          89544
+        ],
+        [
+          "0388-burn",
+          95130
+        ],
+        [
+          "0389-burn",
+          102161
+        ],
+        [
+          "0390-burn",
+          107839
+        ],
+        [
+          "0391-burn",
+          114258
+        ],
+        [
+          "0392-burn",
+          117539
+        ],
+        [
+          "0393-burn",
+          125307
+        ],
+        [
+          "0394-burn",
+          132106
+        ],
+        [
+          "0395-burn",
+          139518
+        ],
+        [
+          "0396-burn",
+          144135
+        ],
+        [
+          "0397-burn",
+          152378
+        ],
+        [
+          "0398-burn",
+          161371
+        ],
+        [
+          "0399-burn",
+          166363
+        ],
+        [
+          "0400-burn",
+          165754
+        ],
+        [
+          "0401-burn",
+          165147
+        ],
+        [
+          "0402-burn",
+          158362
+        ],
+        [
+          "0403-burn",
+          149167
+        ],
+        [
+          "0404-burn",
+          143966
+        ],
+        [
+          "0405-burn",
+          143966
+        ],
+        [
+          "0406-burn",
+          143966
+        ],
+        [
+          "0407-burn",
+          143966
+        ]
+      ],
+      "errorIncreases": [
+        [
+          "0338-burn",
+          6219454
+        ],
+        [
+          "0339-burn",
+          6219454
+        ],
+        [
+          "0340-burn",
+          6219454
+        ],
+        [
+          "0341-burn",
+          6219454
+        ],
+        [
+          "0342-burn",
+          6219454
+        ],
+        [
+          "0343-burn",
+          6219454
+        ],
+        [
+          "0344-burn",
+          6219454
+        ],
+        [
+          "0345-burn",
+          6219454
+        ],
+        [
+          "0346-burn",
+          6219454
+        ],
+        [
+          "0347-burn",
+          6219454
+        ],
+        [
+          "0348-burn",
+          6219454
+        ],
+        [
+          "0349-burn",
+          6219454
+        ],
+        [
+          "0350-burn",
+          6219454
+        ],
+        [
+          "0351-burn",
+          6219454
+        ],
+        [
+          "0352-burn",
+          6219454
+        ],
+        [
+          "0353-burn",
+          6219454
+        ],
+        [
+          "0354-burn",
+          6219454
+        ],
+        [
+          "0355-burn",
+          6219454
+        ],
+        [
+          "0356-burn",
+          6219454
+        ],
+        [
+          "0357-burn",
+          6219454
+        ],
+        [
+          "0358-burn",
+          6219454
+        ],
+        [
+          "0359-burn",
+          6219454
+        ],
+        [
+          "0360-burn",
+          6216684
+        ],
+        [
+          "0361-burn",
+          6222584
+        ],
+        [
+          "0362-burn",
+          6274469
+        ],
+        [
+          "0363-burn",
+          6405911
+        ],
+        [
+          "0364-burn",
+          6721927
+        ],
+        [
+          "0365-burn",
+          7361442
+        ],
+        [
+          "0366-burn",
+          8008000
+        ],
+        [
+          "0367-burn",
+          8573596
+        ],
+        [
+          "0368-burn",
+          8789041
+        ],
+        [
+          "0369-burn",
+          8797245
+        ],
+        [
+          "0370-burn",
+          8800181
+        ],
+        [
+          "0371-burn",
+          8846319
+        ],
+        [
+          "0372-burn",
+          8948293
+        ],
+        [
+          "0373-burn",
+          8776660
+        ],
+        [
+          "0374-burn",
+          8653611
+        ],
+        [
+          "0375-burn",
+          8710430
+        ],
+        [
+          "0376-burn",
+          8760428
+        ],
+        [
+          "0377-burn",
+          9073677
+        ],
+        [
+          "0378-burn",
+          9375509
+        ],
+        [
+          "0379-burn",
+          9784567
+        ],
+        [
+          "0380-burn",
+          10034859
+        ],
+        [
+          "0381-burn",
+          10044878
+        ],
+        [
+          "0382-burn",
+          10095056
+        ],
+        [
+          "0383-burn",
+          9982365
+        ],
+        [
+          "0384-burn",
+          10152179
+        ],
+        [
+          "0385-burn",
+          10894810
+        ],
+        [
+          "0386-burn",
+          11306806
+        ],
+        [
+          "0387-burn",
+          11343660
+        ],
+        [
+          "0388-burn",
+          11468416
+        ],
+        [
+          "0389-burn",
+          12148928
+        ],
+        [
+          "0390-burn",
+          12679429
+        ],
+        [
+          "0391-burn",
+          12986292
+        ],
+        [
+          "0392-burn",
+          13191172
+        ],
+        [
+          "0393-burn",
+          13738644
+        ],
+        [
+          "0394-burn",
+          14482105
+        ],
+        [
+          "0395-burn",
+          14811885
+        ],
+        [
+          "0396-burn",
+          15048526
+        ],
+        [
+          "0397-burn",
+          15882548
+        ],
+        [
+          "0398-burn",
+          16904723
+        ],
+        [
+          "0399-burn",
+          17483950
+        ],
+        [
+          "0400-burn",
+          17708240
+        ],
+        [
+          "0401-burn",
+          17415232
+        ],
+        [
+          "0402-burn",
+          17429098
+        ],
+        [
+          "0403-burn",
+          15366205
+        ],
+        [
+          "0404-burn",
+          15255952
+        ],
+        [
+          "0405-burn",
+          15255952
+        ],
+        [
+          "0406-burn",
+          15255952
+        ],
+        [
+          "0407-burn",
+          15255952
+        ]
+      ],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "alert",
+          "before": {
+            "frames": 61,
+            "exact": 24,
+            "changed": 41347,
+            "visible": 1752869,
+            "alpha": 116,
+            "absoluteError": 278591
+          },
+          "after": {
+            "frames": 61,
+            "exact": 24,
+            "changed": 41347,
+            "visible": 1752869,
+            "alpha": 116,
+            "absoluteError": 278591
+          }
+        },
+        {
+          "step": "peek",
+          "before": {
+            "frames": 39,
+            "exact": 32,
+            "changed": 10,
+            "visible": 1344371,
+            "alpha": 10,
+            "absoluteError": 10
+          },
+          "after": {
+            "frames": 39,
+            "exact": 32,
+            "changed": 10,
+            "visible": 1344371,
+            "alpha": 10,
+            "absoluteError": 10
+          }
+        },
+        {
+          "step": "leave",
+          "before": {
+            "frames": 41,
+            "exact": 35,
+            "changed": 7,
+            "visible": 1384362,
+            "alpha": 7,
+            "absoluteError": 7
+          },
+          "after": {
+            "frames": 41,
+            "exact": 35,
+            "changed": 7,
+            "visible": 1384362,
+            "alpha": 7,
+            "absoluteError": 7
+          }
+        },
+        {
+          "step": "summary",
+          "before": {
+            "frames": 61,
+            "exact": 2,
+            "changed": 56563,
+            "visible": 4235058,
+            "alpha": 90,
+            "absoluteError": 635953
+          },
+          "after": {
+            "frames": 61,
+            "exact": 2,
+            "changed": 56563,
+            "visible": 4235058,
+            "alpha": 90,
+            "absoluteError": 635953
+          }
+        },
+        {
+          "step": "read",
+          "before": {
+            "frames": 111,
+            "exact": 1,
+            "changed": 179488,
+            "visible": 24580208,
+            "alpha": 3416,
+            "absoluteError": 753362
+          },
+          "after": {
+            "frames": 111,
+            "exact": 1,
+            "changed": 179488,
+            "visible": 24580208,
+            "alpha": 3416,
+            "absoluteError": 753362
+          }
+        },
+        {
+          "step": "warning",
+          "before": {
+            "frames": 10,
+            "exact": 0,
+            "changed": 2766,
+            "visible": 2318200,
+            "alpha": 0,
+            "absoluteError": 10316
+          },
+          "after": {
+            "frames": 10,
+            "exact": 0,
+            "changed": 2766,
+            "visible": 2318200,
+            "alpha": 0,
+            "absoluteError": 10316
+          }
+        },
+        {
+          "step": "mask",
+          "before": {
+            "frames": 3,
+            "exact": 0,
+            "changed": 255,
+            "visible": 695460,
+            "alpha": 0,
+            "absoluteError": 1356
+          },
+          "after": {
+            "frames": 3,
+            "exact": 0,
+            "changed": 255,
+            "visible": 695460,
+            "alpha": 0,
+            "absoluteError": 1356
+          }
+        },
+        {
+          "step": "reveal",
+          "before": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 2321,
+            "visible": 2550020,
+            "alpha": 0,
+            "absoluteError": 6864
+          },
+          "after": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 2321,
+            "visible": 2550020,
+            "alpha": 0,
+            "absoluteError": 6864
+          }
+        },
+        {
+          "step": "burn",
+          "before": {
+            "frames": 70,
+            "exact": 4,
+            "changed": 12412,
+            "visible": 16227431,
+            "alpha": 510,
+            "absoluteError": 31251
+          },
+          "after": {
+            "frames": 70,
+            "exact": 0,
+            "changed": 5053267,
+            "visible": 16227430,
+            "alpha": 797,
+            "absoluteError": 683583627
+          }
+        },
+        {
+          "step": "done",
+          "before": {
+            "frames": 108,
+            "exact": 71,
+            "changed": 12687,
+            "visible": 2818659,
+            "alpha": 137,
+            "absoluteError": 58290
+          },
+          "after": {
+            "frames": 108,
+            "exact": 71,
+            "changed": 12687,
+            "visible": 2818659,
+            "alpha": 137,
+            "absoluteError": 58290
+          }
+        },
+        {
+          "step": "collapse",
+          "before": {
+            "frames": 76,
+            "exact": 37,
+            "changed": 10765,
+            "visible": 724185,
+            "alpha": 11,
+            "absoluteError": 376082
+          },
+          "after": {
+            "frames": 76,
+            "exact": 37,
+            "changed": 10765,
+            "visible": 724185,
+            "alpha": 11,
+            "absoluteError": 376082
+          }
+        }
+      ]
+    },
+    {
+      "name": "timer",
+      "before": {
+        "frames": 367,
+        "exact": 232,
+        "changed": 36545,
+        "visible": 8812143,
+        "alpha": 186,
+        "absoluteError": 263276
+      },
+      "after": {
+        "frames": 367,
+        "exact": 232,
+        "changed": 36545,
+        "visible": 8812143,
+        "alpha": 186,
+        "absoluteError": 263276
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "expand",
+          "before": {
+            "frames": 61,
+            "exact": 6,
+            "changed": 24762,
+            "visible": 3303867,
+            "alpha": 74,
+            "absoluteError": 217282
+          },
+          "after": {
+            "frames": 61,
+            "exact": 6,
+            "changed": 24762,
+            "visible": 3303867,
+            "alpha": 74,
+            "absoluteError": 217282
+          }
+        },
+        {
+          "step": "button-down",
+          "before": {
+            "frames": 9,
+            "exact": 0,
+            "changed": 615,
+            "visible": 561266,
+            "alpha": 4,
+            "absoluteError": 1918
+          },
+          "after": {
+            "frames": 9,
+            "exact": 0,
+            "changed": 615,
+            "visible": 561266,
+            "alpha": 4,
+            "absoluteError": 1918
+          }
+        },
+        {
+          "step": "button-up",
+          "before": {
+            "frames": 21,
+            "exact": 0,
+            "changed": 1487,
+            "visible": 1309686,
+            "alpha": 0,
+            "absoluteError": 4650
+          },
+          "after": {
+            "frames": 21,
+            "exact": 0,
+            "changed": 1487,
+            "visible": 1309686,
+            "alpha": 0,
+            "absoluteError": 4650
+          }
+        },
+        {
+          "step": "roll",
+          "before": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 997856,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 997856,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "compact",
+          "before": {
+            "frames": 71,
+            "exact": 41,
+            "changed": 8626,
+            "visible": 1138183,
+            "alpha": 74,
+            "absoluteError": 35859
+          },
+          "after": {
+            "frames": 71,
+            "exact": 41,
+            "changed": 8626,
+            "visible": 1138183,
+            "alpha": 74,
+            "absoluteError": 35859
+          }
+        },
+        {
+          "step": "peek",
+          "before": {
+            "frames": 39,
+            "exact": 30,
+            "changed": 701,
+            "visible": 403358,
+            "alpha": 5,
+            "absoluteError": 2593
+          },
+          "after": {
+            "frames": 39,
+            "exact": 30,
+            "changed": 701,
+            "visible": 403358,
+            "alpha": 5,
+            "absoluteError": 2593
+          }
+        },
+        {
+          "step": "press",
+          "before": {
+            "frames": 11,
+            "exact": 10,
+            "changed": 1,
+            "visible": 111491,
+            "alpha": 1,
+            "absoluteError": 1
+          },
+          "after": {
+            "frames": 11,
+            "exact": 10,
+            "changed": 1,
+            "visible": 111491,
+            "alpha": 1,
+            "absoluteError": 1
+          }
+        },
+        {
+          "step": "release",
+          "before": {
+            "frames": 21,
+            "exact": 19,
+            "changed": 2,
+            "visible": 214176,
+            "alpha": 2,
+            "absoluteError": 2
+          },
+          "after": {
+            "frames": 21,
+            "exact": 19,
+            "changed": 2,
+            "visible": 214176,
+            "alpha": 2,
+            "absoluteError": 2
+          }
+        },
+        {
+          "step": "leave",
+          "before": {
+            "frames": 41,
+            "exact": 41,
+            "changed": 0,
+            "visible": 412207,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 41,
+            "exact": 41,
+            "changed": 0,
+            "visible": 412207,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "collapse",
+          "before": {
+            "frames": 76,
+            "exact": 68,
+            "changed": 351,
+            "visible": 356047,
+            "alpha": 26,
+            "absoluteError": 971
+          },
+          "after": {
+            "frames": 76,
+            "exact": 68,
+            "changed": 351,
+            "visible": 356047,
+            "alpha": 26,
+            "absoluteError": 971
+          }
+        }
+      ]
+    },
+    {
+      "name": "swipe",
+      "before": {
+        "frames": 156,
+        "exact": 66,
+        "changed": 21502,
+        "visible": 3086578,
+        "alpha": 784,
+        "absoluteError": 147517
+      },
+      "after": {
+        "frames": 156,
+        "exact": 66,
+        "changed": 21502,
+        "visible": 3086578,
+        "alpha": 784,
+        "absoluteError": 147517
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "alert",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 32638,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 32638,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "down",
+          "before": {
+            "frames": 2,
+            "exact": 2,
+            "changed": 0,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 2,
+            "exact": 2,
+            "changed": 0,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "drag",
+          "before": {
+            "frames": 10,
+            "exact": 10,
+            "changed": 0,
+            "visible": 326380,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 10,
+            "exact": 10,
+            "changed": 0,
+            "visible": 326380,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "return",
+          "before": {
+            "frames": 46,
+            "exact": 1,
+            "changed": 9963,
+            "visible": 1502715,
+            "alpha": 363,
+            "absoluteError": 95550
+          },
+          "after": {
+            "frames": 46,
+            "exact": 1,
+            "changed": 9963,
+            "visible": 1502715,
+            "alpha": 363,
+            "absoluteError": 95550
+          }
+        },
+        {
+          "step": "again",
+          "before": {
+            "frames": 2,
+            "exact": 0,
+            "changed": 20,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 48
+          },
+          "after": {
+            "frames": 2,
+            "exact": 0,
+            "changed": 20,
+            "visible": 65276,
+            "alpha": 0,
+            "absoluteError": 48
+          }
+        },
+        {
+          "step": "pull",
+          "before": {
+            "frames": 4,
+            "exact": 3,
+            "changed": 9,
+            "visible": 130552,
+            "alpha": 0,
+            "absoluteError": 21
+          },
+          "after": {
+            "frames": 4,
+            "exact": 3,
+            "changed": 9,
+            "visible": 130552,
+            "alpha": 0,
+            "absoluteError": 21
+          }
+        },
+        {
+          "step": "dismiss",
+          "before": {
+            "frames": 14,
+            "exact": 4,
+            "changed": 221,
+            "visible": 456932,
+            "alpha": 4,
+            "absoluteError": 796
+          },
+          "after": {
+            "frames": 14,
+            "exact": 4,
+            "changed": 221,
+            "visible": 456932,
+            "alpha": 4,
+            "absoluteError": 796
+          }
+        },
+        {
+          "step": "undo",
+          "before": {
+            "frames": 77,
+            "exact": 45,
+            "changed": 11289,
+            "visible": 506809,
+            "alpha": 417,
+            "absoluteError": 51102
+          },
+          "after": {
+            "frames": 77,
+            "exact": 45,
+            "changed": 11289,
+            "visible": 506809,
+            "alpha": 417,
+            "absoluteError": 51102
+          }
+        }
+      ]
+    },
+    {
+      "name": "reduced",
+      "before": {
+        "frames": 113,
+        "exact": 73,
+        "changed": 154741,
+        "visible": 7181630,
+        "alpha": 0,
+        "absoluteError": 30999369
+      },
+      "after": {
+        "frames": 113,
+        "exact": 73,
+        "changed": 154741,
+        "visible": 7181630,
+        "alpha": 0,
+        "absoluteError": 30999369
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "expand",
+          "before": {
+            "frames": 15,
+            "exact": 8,
+            "changed": 80,
+            "visible": 935490,
+            "alpha": 0,
+            "absoluteError": 240
+          },
+          "after": {
+            "frames": 15,
+            "exact": 8,
+            "changed": 80,
+            "visible": 935490,
+            "alpha": 0,
+            "absoluteError": 240
+          }
+        },
+        {
+          "step": "compact",
+          "before": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 145140,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 145140,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "split",
+          "before": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 161040,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 15,
+            "exact": 15,
+            "changed": 0,
+            "visible": 161040,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "summary",
+          "before": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 354,
+            "visible": 1114050,
+            "alpha": 0,
+            "absoluteError": 444
+          },
+          "after": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 354,
+            "visible": 1114050,
+            "alpha": 0,
+            "absoluteError": 444
+          }
+        },
+        {
+          "step": "read",
+          "before": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 1732,
+            "visible": 3477300,
+            "alpha": 0,
+            "absoluteError": 2490
+          },
+          "after": {
+            "frames": 15,
+            "exact": 1,
+            "changed": 1732,
+            "visible": 3477300,
+            "alpha": 0,
+            "absoluteError": 2490
+          }
+        },
+        {
+          "step": "burn",
+          "before": {
+            "frames": 5,
+            "exact": 0,
+            "changed": 152575,
+            "visible": 1159100,
+            "alpha": 0,
+            "absoluteError": 30996195
+          },
+          "after": {
+            "frames": 5,
+            "exact": 0,
+            "changed": 152575,
+            "visible": 1159100,
+            "alpha": 0,
+            "absoluteError": 30996195
+          }
+        },
+        {
+          "step": "done",
+          "before": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 121408,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 121408,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "collapse",
+          "before": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 64096,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 16,
+            "exact": 16,
+            "changed": 0,
+            "visible": 64096,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "dock",
+      "before": {
+        "frames": 200,
+        "exact": 38,
+        "changed": 44842,
+        "visible": 18579675,
+        "alpha": 2780,
+        "absoluteError": 618275
+      },
+      "after": {
+        "frames": 200,
+        "exact": 38,
+        "changed": 44842,
+        "visible": 18579675,
+        "alpha": 2780,
+        "absoluteError": 618275
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "idle",
+          "before": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          },
+          "after": {
+            "frames": 1,
+            "exact": 1,
+            "changed": 0,
+            "visible": 4006,
+            "alpha": 0,
+            "absoluteError": 0
+          }
+        },
+        {
+          "step": "floating",
+          "before": {
+            "frames": 46,
+            "exact": 37,
+            "changed": 155,
+            "visible": 182657,
+            "alpha": 155,
+            "absoluteError": 720
+          },
+          "after": {
+            "frames": 46,
+            "exact": 37,
+            "changed": 155,
+            "visible": 182657,
+            "alpha": 155,
+            "absoluteError": 720
+          }
+        },
+        {
+          "step": "rim",
+          "before": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 4,
+            "visible": 4192,
+            "alpha": 0,
+            "absoluteError": 12
+          },
+          "after": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 4,
+            "visible": 4192,
+            "alpha": 0,
+            "absoluteError": 12
+          }
+        },
+        {
+          "step": "enlarged",
+          "before": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 42741,
+            "visible": 12566256,
+            "alpha": 2583,
+            "absoluteError": 611497
+          },
+          "after": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 42741,
+            "visible": 12566256,
+            "alpha": 2583,
+            "absoluteError": 611497
+          }
+        },
+        {
+          "step": "normal",
+          "before": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 1942,
+            "visible": 5822564,
+            "alpha": 42,
+            "absoluteError": 6046
+          },
+          "after": {
+            "frames": 76,
+            "exact": 0,
+            "changed": 1942,
+            "visible": 5822564,
+            "alpha": 42,
+            "absoluteError": 6046
+          }
+        }
+      ]
+    },
+    {
+      "name": "stack",
+      "before": {
+        "frames": 241,
+        "exact": 53,
+        "changed": 323290,
+        "visible": 22115945,
+        "alpha": 788,
+        "absoluteError": 2087313
+      },
+      "after": {
+        "frames": 241,
+        "exact": 53,
+        "changed": 323290,
+        "visible": 22115945,
+        "alpha": 788,
+        "absoluteError": 2087313
+      },
+      "newExact": [],
+      "lostExact": [],
+      "pixelIncreases": [],
+      "errorIncreases": [],
+      "steps": [
+        {
+          "step": "rich",
+          "before": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 2,
+            "visible": 62366,
+            "alpha": 0,
+            "absoluteError": 78
+          },
+          "after": {
+            "frames": 1,
+            "exact": 0,
+            "changed": 2,
+            "visible": 62366,
+            "alpha": 0,
+            "absoluteError": 78
+          }
+        },
+        {
+          "step": "tray",
+          "before": {
+            "frames": 61,
+            "exact": 34,
+            "changed": 81048,
+            "visible": 6205284,
+            "alpha": 436,
+            "absoluteError": 462678
+          },
+          "after": {
+            "frames": 61,
+            "exact": 34,
+            "changed": 81048,
+            "visible": 6205284,
+            "alpha": 436,
+            "absoluteError": 462678
+          }
+        },
+        {
+          "step": "back",
+          "before": {
+            "frames": 76,
+            "exact": 17,
+            "changed": 43378,
+            "visible": 5147855,
+            "alpha": 93,
+            "absoluteError": 254103
+          },
+          "after": {
+            "frames": 76,
+            "exact": 17,
+            "changed": 43378,
+            "visible": 5147855,
+            "alpha": 93,
+            "absoluteError": 254103
+          }
+        },
+        {
+          "step": "details",
+          "before": {
+            "frames": 61,
+            "exact": 1,
+            "changed": 100872,
+            "visible": 6205288,
+            "alpha": 259,
+            "absoluteError": 736527
+          },
+          "after": {
+            "frames": 61,
+            "exact": 1,
+            "changed": 100872,
+            "visible": 6205288,
+            "alpha": 259,
+            "absoluteError": 736527
+          }
+        },
+        {
+          "step": "failed",
+          "before": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 33,
+            "visible": 1177284,
+            "alpha": 0,
+            "absoluteError": 561
+          },
+          "after": {
+            "frames": 11,
+            "exact": 0,
+            "changed": 33,
+            "visible": 1177284,
+            "alpha": 0,
+            "absoluteError": 561
+          }
+        },
+        {
+          "step": "settings",
+          "before": {
+            "frames": 31,
+            "exact": 1,
+            "changed": 97957,
+            "visible": 3317868,
+            "alpha": 0,
+            "absoluteError": 633366
+          },
+          "after": {
+            "frames": 31,
+            "exact": 1,
+            "changed": 97957,
+            "visible": 3317868,
+            "alpha": 0,
+            "absoluteError": 633366
+          }
+        }
+      ]
+    }
+  ]
+}

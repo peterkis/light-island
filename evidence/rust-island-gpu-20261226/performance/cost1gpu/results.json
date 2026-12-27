@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "executable": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\cost1\\samewave-island.exe",
+  "sha256": "78bdc895f677a3a0398ea2d0d4c09c618119f84903a7576e5ed431b447fc6b7b",
+  "exe": "D:\\worktrees\\7568\\island-protype\\evidence\\rust-island-gpu-20261226\\temp\\cost1\\samewave-island.exe",
+  "steps": [
+    {
+      "cpu": 2.6953,
+      "private": 69.793,
+      "gpu": 2.94,
+      "commit": 29.957,
+      "frames": 136,
+      "filters": 34
+    },
+    {
+      "cpu": 2.6153,
+      "private": 72.758,
+      "gpu": 2.835,
+      "commit": 30.441,
+      "frames": 136,
+      "filters": 68
+    },
+    {
+      "cpu": 2.4993,
+      "private": 72.605,
+      "gpu": 2.819,
+      "commit": 30.441,
+      "frames": 132,
+      "filters": 103
+    },
+    {
+      "cpu": 2.4589,
+      "private": 72.379,
+      "gpu": 2.75,
+      "commit": 30.453,
+      "frames": 132,
+      "filters": 137
+    },
+    {
+      "cpu": 2.971,
+      "private": 73.898,
+      "gpu": 2.766,
+      "commit": 31.258,
+      "frames": 131,
+      "filters": 170
+    }
+  ],
+  "serverPid": 19140,
+  "createdServer": 1798272601.0399268,
+  "count": 5,
+  "renderer": "gpu",
+  "pid": 11308,
+  "created": 1798272601.4611695,
+  "parent": 14368,
+  "idle": {
+    "gpu": {
+      "busiestEnginePct": 0.0,
+      "samplesWithEngines": 12,
+      "samplesWithMemory": 12,
+      "committedMiB": {
+        "n": 12,
+        "mean": 31.258,
+        "median": 31.258,
+        "p95": 31.258,
+        "min": 31.258,
+        "max": 31.258
+      },
+      "dedicatedMiB": {
+        "n": 12,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "sharedMiB": {
+        "n": 12,
+        "mean": 30.449,
+        "median": 30.449,
+        "p95": 30.449,
+        "min": 30.449,
+        "max": 30.449
+      }
+    },
+    "tree": {
+      "cpuSeconds": 0.0,
+      "cpuOneCorePct": 0.0,
+      "cpuMachinePct": 0.0,
+      "privateMiB": {
+        "n": 13,
+        "mean": 72.242,
+        "median": 72.242,
+        "p95": 72.242,
+        "min": 72.242,
+        "max": 72.242
+      },
+      "workingSetMiB": {
+        "n": 13,
+        "mean": 79.047,
+        "median": 79.047,
+        "p95": 79.047,
+        "min": 79.047,
+        "max": 79.047
+      }
+    }
+  },
+  "exit": 0,
+  "remaining": [
+    [],
+    []
+  ]
+}
