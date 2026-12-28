@@ -10,7 +10,7 @@ const projects={
   legacy: {dir:'src-tauri',exe:'samewave-island',suffix:'-legacy'},
 };
 if(!['build','dev'].includes(action)||(target!=='all'&&!Object.hasOwn(projects,target))){
-  throw new Error('Expected build|dev island|workbench|legacy|all or build business');
+  throw new Error('Expected build all|island|business|workbench|legacy or dev island|workbench|legacy');
 }
 if(action==='dev'&&(target==='all'||target==='business')){
   throw new Error('Run dev island to start the on-demand tools or dev workbench for the independent simulator');

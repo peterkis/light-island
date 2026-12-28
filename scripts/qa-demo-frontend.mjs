@@ -1,10 +1,9 @@
 // An owned Node adapter, with HTTP-only checks against the generated bundles.
 import {spawn} from 'node:child_process';
-import {mkdir,writeFile} from 'node:fs/promises';
+import {writeFile} from 'node:fs/promises';
+import {createQaOutput} from './qa-output.mjs';
 import assert from 'node:assert/strict';
-const out=process.env.ISLAND_QA_OUTPUT;
-assert(/^evidence\/publication-20261014\/review-round-\d+\/demo-static$/.test(out??''));
-await mkdir(out,{recursive:false});
+const out=createQaOutput('demo-static');
 const port=17327,base=`http://127.0.0.1:${port}`;
 const child=spawn(process.execPath,['server/demo-server.mjs'],{env:{...process.env,ISLAND_DEMO_PORT:String(port)},windowsHide:true,stdio:['ignore','pipe','pipe']});
 const report={pass:false,pid:child.pid,port,pages:[],assets:[]};

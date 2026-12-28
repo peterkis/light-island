@@ -12,7 +12,7 @@ $taskRoot=Split-Path $PSScriptRoot -Parent
 if($IslandOnly -and $WorkbenchOnly){throw 'Choose one launch target'}
 $folder=Join-Path $taskRoot 'dist\desktop'
 if($Legacy -and !$WorkbenchOnly -and !(Test-Path -LiteralPath (Join-Path $folder 'samewave-island-legacy.exe'))){
- throw 'Run npm run desktop:build:legacy to install the optional legacy reference'
+ throw 'Run npm run desktop:build:legacy to build the optional WebView2 reference'
 }
 if(!$Legacy -and !$WorkbenchOnly -and !(Test-Path -LiteralPath (Join-Path $folder 'samewave-business.exe'))){
  Write-Warning 'Run npm run desktop:build:island to enable AI Q&A and report search. Personal tools remain available.'

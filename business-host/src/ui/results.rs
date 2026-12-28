@@ -130,6 +130,7 @@ impl Pane {
             let msg = match s.source {
                 Source::Blocked => "当前无法读取报告",
                 Source::Waiting => "正在加载",
+                Source::Live if s.empty_online_catalog() => "来源目录为空",
                 _ => "没有匹配的报告",
             };
             return col().p(px(20.)).child(label(msg)).into_any_element();
@@ -275,6 +276,8 @@ impl Pane {
                 (s.notice, "选择列表中的报告可发起新的阅读。")
             } else if s.source == Source::Blocked {
                 ("来源不可用", "连接和阅读权限恢复后可重新检索。")
+            } else if s.empty_online_catalog() {
+                ("来源目录为空", "当前没有可供检索的报告。")
             } else if s.visible.is_empty() && s.source != Source::Waiting {
                 ("没有找到相关报告", "试试其他关键词，或重置筛选条件。")
             } else {

@@ -1,58 +1,56 @@
 # 按改动选择验证与证据
 
-命令来源是 [package.json](../../package.json)、[Playwright 配置](../../playwright.config.ts) 及 [原生脚本入口](../../scripts/README.md)。先运行已有检查，避免另造等价测试系统。
+[命令定义](../../package.json) · [工作流](../../.github/workflows/validate.yml) · [脚本入口](../../scripts/README.md) · [阅读边界](architecture.md#每个查看位置都要验证)
 
 ## 选择检查
 
-默认岛用 [Rust 桌面验证](../RUST-ISLAND.md) 的原生检查、逐帧脚本和 `scripts/qa-native-rust.py`。岛不开放 CDP，下文岛 9223、WebView 与旧 QA 脚本仅用于可选历史版本。CI 的 `native-island` 任务检查格式、测试、Clippy 和独立构建。
-
-[混合架构复测](../RUST-HYBRID.md#复测)还包括 `business-host` 的格式、测试、Clippy 与构建，`scripts/qa-hybrid.py` 检查两种业务后端，`scripts/rust-parity/verify-hybrid.mjs` 核对旧版 Rust 动效。保留原版对照和未通过的尝试。
-
-| 改动 | 必要检查 |
+| 改动 | 需要核实什么 |
 | --- | --- |
-| 指令、索引、复盘 | `npm run instructions:check`；改检查器时跑其单测和 typecheck |
-| TS/React/Node 或一般可发布候选 | `npm run check`：输入/导航检查、单测、Node 协议夹具、完整前端 build/typecheck、来源/应用 bundle 边界 |
-| 交互、来源失效、动效、目标隔离 | 构建完成后运行 `npm run test:e2e` 或明确列出的相关用例；记录实际匹配数量 |
-| Rust/协议跨语言行为 | 所涉工程适用的 Cargo test/Clippy；协议改动对照同一 golden fixtures。仅 `test:protocol` 不证明 Rust 已运行 |
-| 原生行为、打包、启动 | `npm run desktop:build` 生成三份 EXE。两款应用分别验证启动、退出、次序、重启、崩溃、端口冲突及协议不兼容，按需助手另验双入口、合并请求、异常退出、保温回收与图形故障 |
-| 性能 | 相同基线/候选/模式与机器条件；按所改热路径追加有限测量，不重复跑无关大矩阵 |
+| 规则、说明、规划或索引 | `npm run instructions:check`。改检查器时加负例测试和类型检查。纯文档无需重建 Rust |
+| TypeScript、React、Node 或综合候选 | `npm run check` 包含文档和设计输入检查、单测、Node 协议夹具、前端构建、类型及资源边界。交互另跑 `npm run test:e2e` 或列出匹配的相关用例 |
+| 原生岛、业务窗口或共享消息 | 运行[两项 Rust 检查和桌面复测](../RUST-HYBRID.md#复测)。主岛硬件测试与逐帧比较器按[原生指南](../RUST-ISLAND.md#复现对比)另跑。共享协议变更同时验证两端 |
+| 工作台或共享 Tauri 代码 | 对应 Cargo 测试和 Clippy。检查 `src-tauri/` 中的共享代码是否也被 Rust 主岛使用。变更协议时对照同一来源夹具，`npm run test:protocol` 只运行 Node 一侧 |
+| 打包、启动和关闭 | `npm run desktop:build` 生成三个 EXE。测试两款应用单独与联合启动、次序、重复启动、正常退出、崩溃、重连、端口占用和协议不兼容。确认业务宿主按需启动并随主岛退出 |
+| 性能 | 使用同机同配置、同一操作与实际后端，限定改动热路径。原版、Rust CPU/GPU 和新版本只比较共有动作。业务窗口单列 |
 
-[validate.yml](../../.github/workflows/validate.yml) 的前端任务运行 `npm run check`、逐帧比较器测试和生成 tokens 差异检查。另有原生岛和业务宿主的独立任务。两项 Tauri 检查、桌面屏幕验收和整包验证需在相应环境另跑。CI 配置文件存在不等于远端已成功执行。
+当前 Windows CI 有三个任务。`check` 运行 `npm run check`、逐帧比较器测试和生成 token 的 Git 差异检查。`native-island`、`business-host` 分别运行格式、测试、Clippy 与 Release 构建。浏览器交互、两项 Tauri 检查、完整打包、真实 GPU 与桌面验收按需另跑。CI 文件存在不证明某次远端运行成功。
+
+工作台与可选 WebView2 参考岛分别使用下面的清单。先构建对应网页资源，按实际影响选择一项或两项。
 
 ```powershell
-cargo test --manifest-path src-tauri/Cargo.toml --lib --release --locked
 cargo test --manifest-path workbench/src-tauri/Cargo.toml --lib --release --locked
-cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets --all-features --locked -- -D warnings -D clippy::perf
 cargo clippy --manifest-path workbench/src-tauri/Cargo.toml --all-targets --all-features --locked -- -D warnings -D clippy::perf
+cargo test --manifest-path src-tauri/Cargo.toml --lib --release --locked
+cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets --all-features --locked -- -D warnings -D clippy::perf
 ```
 
-仅文档修改不重建多 GB Rust 缓存。构建 OOM 时保存失败日志，读取系统提交量和自有任务并发；必要时 `CARGO_BUILD_JOBS=1` 串行重试。资源条件未改变时不要连续重跑，更不要结束无关进程或修改全局系统设置。
+构建内存不足时保存失败日志，检查系统提交量与本次任务并发，必要时用 `CARGO_BUILD_JOBS=1` 串行重试。不要停止无关进程或改全局设置。
 
 ## 浏览器与夹具
 
-- 使用安装的 Chrome 和隔离测试 profile。默认不复用服务器；先核实端口占用，隔离来源/legacy/web 端口用配置中的 `ISLAND_TEST_SOURCE_PORT`、`ISLAND_TEST_LEGACY_PORT`、`ISLAND_TEST_WEB_PORT`。
-- 测试与会写 tokens/源码的构建顺序执行；并行写文件可触发 Vite HMR，污染挂载与时序。
-- 新测试先确认目标状态实际成立：报告用专属 replay/variant，不能用普通 S04 假定生成阅读会话。等待 WS 状态进入页面后再推进虚拟时间。
-- 虚拟 clock 在页面初始化前安装，暂停点留够通信余量；不用固定 sleep 代替状态断言。区分 SETUP_FAILURE、真实 RED 和修复后的 GREEN。
-- npm 参数转发不确定时用 `node node_modules/@playwright/test/cli.js test <file> --grep <pattern>`；先 `--list` 核实匹配，再运行并报告实际数量。
-- 不把多次分段通过拼成“一次全量全绿”；旧的字体/卡片断言要迁移到当前规范，不能静默删除失败项。
+- [Playwright](../../playwright.config.ts)使用安装的 Chrome 与隔离配置，默认不复用服务。用 `ISLAND_TEST_SOURCE_PORT`、`ISLAND_TEST_LEGACY_PORT`、`ISLAND_TEST_WEB_PORT` 隔离测试端口。`ISLAND_E2E_EVIDENCE_DIR` 指向新目录。
+- 测试与会写 token 或源码的构建串行执行，避免 Vite 热重载污染时序。虚拟时钟在初始化前安装，等到连接和场景真正就绪后推进时间。验证短延迟时，用[受控悬停测试](../../tests/hover-regression.spec.ts)的真实鼠标事件和明确时钟边界，避免把跨进程调度时间算作悬停时长。报告场景用专用重播或 variant，普通 S04 未必创建阅读会话。
+- 筛选用例前先用 `node node_modules/@playwright/test/cli.js test --list` 核实匹配。报告实际数量，分段通过和一次全量通过分别记录。保留失败与旧断言的处理依据。
+- 浏览器中模拟出的桌面实验目标只证明协议与隔离。工作台的预览帧回调、网页几何与 Chrome 截图不能代替 Win32 窗口和桌面合成证据。
 
 ## 自有原生 QA
 
-用 `scripts/optimization-qa.ps1` 或拆分 QA 的所有权清单启动/停止。核实 EXE 路径与哈希、PID、启动时间、父子进程及监听端口；允许有限 SendInput/采样，不把测试采样加入应用循环。
+| 被测对象 | 入口与约束 |
+| --- | --- |
+| Rust 主岛 | [qa-native-rust.py](../../scripts/qa-native-rust.py) 用显式 `--qa-native` 数值诊断及自有合成工作台。主岛无 CDP。验证默认 CPU、实际 GPU、同窗回退、焦点、命中、来源窗口可见与计时 |
+| 按需业务宿主 | [qa-hybrid.py](../../scripts/qa-hybrid.py) 先核对主岛与助手哈希。`functional`、`readers`、`expiry`、`latency`、`resources` 可指定 `--backend gpu` 或 `--backend cpu`。`workbench`、`faults` 从 GPU 路径启动 |
+| 原型工作台 | `--qa-control` 才开启 HTTP 测试接口。`--qa-cdp` 仅在需要调试工作台网页时使用 9224。[端口冲突测试](../../scripts/qa-workbench-port-collision.mjs)验证拒绝连接其他本地服务和拒绝错误启动 |
+| 历史参考岛 | 单独构建的旧 WebView2 程序可显式启用 9223。仅在原版对照时使用。[旧脚本](../../scripts/retired/README.md)已归档，不能用来启动或验收当前主岛 |
 
-- 正常启动不开 QA。显式 `--qa-cdp` 仅岛 9223 / 工作台 9224；`--qa-control` 才启用工作台 HTTP 测试接口。二级 WebView 共用 profile 时继承一致浏览器参数。
-- 自动键鼠和桌面画面采样要求当前 Windows 会话已解锁且允许交互。依据[会话状态](https://learn.microsoft.com/en-us/windows/win32/api/wtsapi32/ns-wtsapi32-wtsinfoex_level1_w)与通知状态核对，不尝试解锁。离屏比对可独立执行。工作台启动后若需重新聚焦测试窗口，先校验空闲状态、工作台进程归属与实际点击目标。[准备失败和复测](../../evidence/main-baseline-20261227/README.md#主工作树验收)分别保留。通知测试期间禁止通过重新聚焦掩盖焦点问题。
-- 不连接用户既有浏览器 profile、无关调试端点；不为释放 17322/17321/9223/9224 停止未知进程。受占用的旧 EXE 先核实所有权和正常退出路径。
-- 灰色背景框、两侧亮边、空 S0 hover 高亮各是独立案例；灰框先核实是否残留合成 QA 窗口，再验透明根/底板像素；另外核对窗口样式/AA、hover 计算样式/尺寸。再验真实点击穿透、通知前台焦点、SVG viewport/path 一致及阅读清理。
-- 检查完整动效与 reduced 的实际生效信号。rAF/native IPC/实际屏幕连续性分别记录；有限截图不是 DWM 逐帧呈现证明。
-- 统计整个应用进程树。业务窗口打开和保温时把助手计入主岛，工作台单列。报告工作集、私有提交、实际后端与采样时长，另测快捷键到首字符确实进入输入框。
-- `--hover-diagnostics` 只显式、有限、内存内使用；QA 结束关闭自有进程、合成背景与端点。强制结束不等于正常退出、profile 擦除或内存擦除保证。
+- 先查 EXE 路径和哈希、PID、启动时间、父子关系与端口归属。只操作本次任务的测试窗口、合成背景和隔离配置。端口被占用时停止该项准备或改用允许的空闲端口，不关闭未知程序。
+- 真实键鼠和屏幕取样须在已解锁且空闲的交互桌面上执行，确认[会话状态](https://learn.microsoft.com/en-us/windows/win32/api/wtsapi32/ns-wtsapi32-wtsinfoex_level1_w)与实际前台归属。通知测试中禁止重新聚焦来掩盖问题。离屏对照可独立运行。见[既往准备失败与复测](../../evidence/main-baseline-20261227/README.md#主工作树验收)。
+- 检查灰色底板残留、边缘亮线和空 S0 悬停时，分别核实合成背景、真实窗口样式、抗锯齿余量与命中区域。记录生效动效和实际后端。有限截图不能证明连续呈现。
+- 结束后核实自有程序、助手、背景和监听已释放。强制退出不等于正常清理。首次失败、复测和未运行项分别保留。
 
-## 证据的完成条件
+## 性能与证据
 
-每轮使用新的 `evidence/<task>-<date>/`，汇总环境、源码/产物哈希、命令/退出码、模式、结果、失败与未测项；原日志可在忽略目录保存。历史 JSON、截图、规范与失败文件不重写。
+每轮使用全新 `evidence/<任务>-<日期>/`，记录环境、候选、构建和 EXE 哈希、命令及结果。仅本机的编译缓存、临时配置与大体积中间数据放在该轮 `temp/`。历史输入、截图、日志与失败记录不改写。
 
-PASS 只用于确实执行且符合断言的范围；保留 PARTIAL、RED、SKIP、NOT_RUN、NOT_REPRODUCED_HARDENED。自动审批拒绝只说明未执行，源码检查不能替代运行时通过。按当前环境重新判断权限，不继承历史拒绝为永久阻塞。
-
-Windows 11/96 DPI 的本机观察、浏览器 DPR/文字缩放、算法坐标缩放各有不同意义。Windows 10、物理 125–200%/混合 DPI、触摸、Narrator、多屏热插拔、120Hz/DWM 和真实临床接入在没有新设备证据前继续未验收。
+- 常驻先核实助手尚未启动。按需阶段统计灵动岛及助手进程树，工作台和它的 WebView2 子进程另计。列出采样时长、CPU 时间、工作集、私有提交和实际图形路径。历史可执行文件和原始帧并不随源码检出分发。
+- 区分冷启动、保温期间新开、已有窗口复用及第二扇窗口。首次可输入以首个字符进入编辑框为准，不能用进程启动、创建窗口或获得焦点代替。输出、长列表、关窗和保温结束分别采样。
+- 只将符合断言的已执行项目记为 PASS。区分准备失败、真实失败、修复后通过、部分覆盖、跳过和未运行。单机结果不外推 Windows 10、多屏热插拔、物理混合 DPI、触摸、Narrator、120 Hz 或逐帧 DWM 验收。合成检查不能证明真实临床可用性。

@@ -4,10 +4,11 @@
 # ///
 """Windows-only, finite desktop witness for the native island and synthetic workbench.
 
-Run with a fresh directory after building both executables, on an idle desktop:
+Run with a fresh directory after building the desktop apps, on an idle desktop:
     uv run scripts/qa-native-rust.py --output evidence/native-rust-YYYYMMDD/run-01
 
 Only the new processes are controlled. No browser debugging port is required.
+Use qa-hybrid.py separately to exercise the on-demand business host.
 """
 import argparse
 import base64

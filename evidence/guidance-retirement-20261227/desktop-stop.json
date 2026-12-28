@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "simulatedDevelopmentServer": "Owned Node process, no network",
+  "fixtureExitedNormally": true,
+  "checks": [
+    {
+      "mode": "island",
+      "apps": [
+        "samewave-island"
+      ],
+      "listener": false,
+      "helperStarted": false,
+      "stopped": true,
+      "listenerReleased": true,
+      "developmentAdapterPreserved": true
+    },
+    {
+      "mode": "joint",
+      "apps": [
+        "samewave-island",
+        "samewave-workbench"
+      ],
+      "listener": true,
+      "helperStarted": false,
+      "stopped": true,
+      "listenerReleased": true,
+      "developmentAdapterPreserved": true
+    }
+  ]
+}

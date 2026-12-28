@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "port": 17331,
+  "launches": [
+    {
+      "executable": "D:\\Projects\\island-protype\\dist\\desktop\\samewave-island.exe",
+      "sha256": "2f81ab322b006e9aaf2f51e37b6c470f3af7cdd1c926576d39af2ba7117ecc52",
+      "flags": [
+        "--qa-native",
+        "--business-idle-ms=1000",
+        "--business-renderer=auto"
+      ],
+      "preference": "full",
+      "pid": 2396,
+      "created": 1798398223.7461028,
+      "parent": 10072,
+      "initialRenderer": 2,
+      "initialGpuFrames": 0,
+      "children": [],
+      "beforeShutdown": [],
+      "endRenderer": 2,
+      "gpuFrames": 0,
+      "gpuiBodies": 0,
+      "filterFrames": 0,
+      "gpuFailure": 0,
+      "exitCode": 0,
+      "shutdown": "WM_CLOSE",
+      "survivingChildren": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "CPU island alone",
+      "hwnd": 22545836,
+      "renderer": 2,
+      "hotkeys": 7,
+      "flags": [
+        "--business-idle-ms=1000",
+        "--business-renderer=auto"
+      ]
+    },
+    {
+      "name": "two owned windows on requested backend and 1200 local samples",
+      "backend": "gpu",
+      "renderer": 1,
+      "starts": 1
+    },
+    {
+      "name": "live directory replaces samples",
+      "rows": 1
+    },
+    {
+      "name": "empty live directory stays empty on both reopens"
+    },
+    {
+      "name": "invalidated catalog closes only report window",
+      "event": "delete"
+    },
+    {
+      "name": "invalidated catalog closes only report window",
+      "event": "revision"
+    },
+    {
+      "name": "invalidated catalog closes only report window",
+      "event": "privacy"
+    },
+    {
+      "name": "invalidated catalog closes only report window",
+      "event": "withdraw"
+    },
+    {
+      "name": "invalidated catalog closes only report window",
+      "event": "role"
+    },
+    {
+      "name": "disconnect stays blocked, no sample fallback, timer unchanged"
+    },
+    {
+      "name": "island alone after retirement",
+      "starts": 1
+    }
+  ],
+  "time": "2026-12-28T03:03:43+0800",
+  "windows": 26300,
+  "command": [
+    "D:\\Projects\\island-protype\\evidence\\guidance-retirement-20261227/owned-menu.py",
+    "--backend",
+    "gpu",
+    "--output",
+    "D:\\Projects\\island-protype\\evidence\\guidance-retirement-20261227\\menu-gpu-01"
+  ],
+  "scriptSHA256": "fcf94c99fc9740f4046d56af967641a100969eb99bca7ce1a97c8a68eb3b6e7b",
+  "displayPx": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "preference": "full",
+    "windowsQueryOk": true,
+    "windowsAnimations": true,
+    "media": "N/A for Win32"
+  },
+  "exclusions": [
+    "DWM frame delivery",
+    "other DPI and monitor configurations",
+    "touch",
+    "screen readers",
+    "production sources",
+    "physical input",
+    "foreground and text entry",
+    "screen visibility",
+    "report contents"
+  ],
+  "capture": "None",
+  "renderer": "default",
+  "liquid": false,
+  "probeSHA256": "395dac3287c21a78e17e3005dd8c9a6b323ecfaa31b31bec4b6ca10a946a8d01",
+  "suite": "owned-menu-gpu",
+  "businessSHA256": "043b7f703449d581cfc67367b48cdc326a2c1ab308d8e49447e50aa3ef5be3aa",
+  "helpers": [
+    {
+      "pid": 3484,
+      "created": 1798398225.582791,
+      "parent": 2396,
+      "sha256": "043b7f703449d581cfc67367b48cdc326a2c1ab308d8e49447e50aa3ef5be3aa",
+      "exe": "D:\\Projects\\island-protype\\dist\\desktop\\samewave-business.exe"
+    }
+  ],
+  "latency": [],
+  "resources": {},
+  "initialIdleSeconds": 2659.485,
+  "driverSHA256": "0820140df9f2d89a35523448f5e5c4bd0e43f0bde8f34ee254e2eab03a33966f",
+  "input": "WM_COMMAND only to the verified island and WM_CLOSE to verified owned windows",
+  "fixture": {
+    "sha256": "02552964dccf4edc3e109d20738475b5e486dd65b747aa13e27c215f085e82a0",
+    "pid": 13968,
+    "created": 1798398226.6165273,
+    "exitCode": 0
+  },
+  "remainingApps": [],
+  "remainingListeners": [],
+  "elapsedSeconds": 5.99
+}

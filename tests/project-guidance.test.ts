@@ -17,6 +17,7 @@ function fixture(){
  for(const [path,content] of Object.entries({
   'AGENTS.md':'# Fixture\n[topic](docs/agents/architecture.md)\n',
   'README.md':'# Start\n','GLOSSARY.md':'# Terms\n','docs/RUST-HYBRID.md':'# Windows\n',
+  'docs/ROADMAP.md':'# Scope\n','docs/ARCHIVE.md':'# History\n','scripts/retired/README.md':'# Retired probes\n',
   'docs/RUST-ISLAND.md':'# Island\n','docs/APP-SPLIT-20261014.md':'# Apps\n',
   'CODING_STANDARDS.md':'# Review\n','docs/README.md':'# Index\n','scripts/README.md':'# Scripts\n',
   'docs/agents/architecture.md':'# Architecture\n','package.json':'{"scripts":{}}\n',
@@ -51,6 +52,34 @@ it('checks the desktop guides, glossary and decision links in a fresh checkout',
  expect(checkProjectGuidance(root).issues).toEqual(expect.arrayContaining([
   'docs/adr/0001-test.md: missing local link ../old.md',
   'docs/RUST-HYBRID.md: missing anchor ../GLOSSARY.md#unknown','Empty guidance file: GLOSSARY.md',
+ ]));
+});
+it('keeps historical reports readable without promoting their commands to current instructions',()=>{
+ const root=fixture();
+ writeFileSync(join(root,'docs/old.md'),'# Historical delivery\n`npm run old-command`');
+ writeFileSync(join(root,'docs/ARCHIVE.md'),'# History\n[Old report](old.md)\n');
+ expect(checkProjectGuidance(root).ok).toBe(true);
+ writeFileSync(join(root,'docs/ROADMAP.md'),'[Start here](old.md#historical-delivery)\n');
+ expect(checkProjectGuidance(root).issues).toContain('docs/ROADMAP.md: use the archive index instead of old.md#historical-delivery');
+});
+it('discovers new guides, checks their commands and reports a missing index entry',()=>{
+ const root=fixture();
+ writeFileSync(join(root,'docs/new-topic.md'),'# A new guide\n`npm run removed-script`');
+ expect(checkProjectGuidance(root).issues).toEqual(expect.arrayContaining([
+  'docs/new-topic.md: missing from docs/README.md or docs/ARCHIVE.md',
+  'docs/new-topic.md: unknown npm script removed-script',
+ ]));
+ writeFileSync(join(root,'docs/README.md'),'[New guide](new-topic.md)\n');
+ writeFileSync(join(root,'docs/new-topic.md'),'# A new guide\n');
+ expect(checkProjectGuidance(root).ok).toBe(true);
+});
+it('rejects executable examples pointing at retired or missing scripts',()=>{
+ const root=fixture();
+ writeFileSync(join(root,'scripts/retired/old.py.txt'),'# historical input');
+ writeFileSync(join(root,'docs/ROADMAP.md'),'\n```powershell\nuv run scripts/retired/old.py.txt\nnode scripts/obsolete.mjs\n```\n');
+ expect(checkProjectGuidance(root).issues).toEqual(expect.arrayContaining([
+  'docs/ROADMAP.md: retired script scripts/retired/old.py.txt',
+  'docs/ROADMAP.md: missing script scripts/obsolete.mjs',
  ]));
 });
 it('rejects changed design input bytes even if generated adapters were to be refreshed',()=>{

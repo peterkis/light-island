@@ -1,5 +1,7 @@
 # Windows 原生灵动岛
 
+[快速启动](../README.md) · [应用边界](APP-SPLIT-20261014.md) · [业务宿主](RUST-HYBRID.md) · [演进方向](ROADMAP.md)
+
 ## 运行边界
 
 默认 `samewave-island.exe` 是 `native-island/` 的 Windows Rust 程序。Win32 窗口、GPUI 硬件后端和 CPU 后端使用同一个动效时钟和同一条矢量轮廓。DirectWrite 和 Direct2D 负责字体，tiny-skia 与 Rust 计算图标、字形和路径覆盖率。原项目的 Lucide 0.468.0 图标路径保留在 `icons.json`，授权见 [LUCIDE-LICENSE](../native-island/LUCIDE-LICENSE)。
@@ -14,21 +16,23 @@
 | `--effects=liquid` | 在默认交互上增加内缘高光和紧凑态双层阴影。减弱动效时停用附加光效 |
 | `--effects=classic` | 旧版独立小圆和自动分合，仅用于原版对比或恢复原有操作 |
 
-切换启动参数前先退出已有实例。个人工具、通知、按键、报告清除和应用的动效选项由两种后端共用。图形故障时直接用当前帧的原始图层重试，保持计时截止点与焦点。硬件输出使用三缓冲透明 DirectComposition 交换链。只有测试构建的离屏入口把呈现目标读回内存。独立来源窗口与透明阴影仍走既有 Win32 路径。
+切换启动参数前先退出已有实例。个人工具、通知、按键、报告清除和应用的动效选项由两种后端共用。`auto` 遇到图形故障时用当前帧的原始图层在同一窗口重试，保持计时截止点与焦点。强制 `gpu` 时报告错误。硬件输出使用三缓冲透明 DirectComposition 交换链。只有测试构建的离屏入口把呈现目标读回内存。独立来源窗口与透明阴影仍走既有 Win32 路径。
 
 桌面岛不启动 WebView2，不加载网页，不执行 JavaScript。独立工作台仍使用 Tauri 与 WebView2。浏览器的 `clinical.html` 和工作台独立预览沿用原组件，供对照和既有浏览器回归。历史 `--legacy` 实验由单独的 Tauri 参考程序负责，不加入正常岛的构建依赖。
 
 原型只接受本机合成来源，默认地址为 `ws://127.0.0.1:17322/events`。服务离线时，个人番茄钟仍可使用。来源读取、查看完整对象、跟踪、静音和忽略预览不会写入临床状态。工作台拥有预览和模拟服务，桌面岛拥有桌面计时、偏好与阅读窗口。唯一主动写入的用户设置是应用配置目录内的 `motion-preference.json`。
 
-当前灵动岛压缩包包含 `samewave-island.exe`、按需助手 `samewave-business.exe`、操作说明与许可文件。独立试验台不在迁移范围内。可离线体验问答和合成报告检索，完整通知演示需要本机合成来源。
+当前主岛与按需助手由 `npm run desktop:build:island` 生成。独立工作台保留自己的技术栈。单独启动主岛后可以体验本地问答和本机样例检索，来源通知演示需要本机合成来源。历史压缩包的适用范围见[版本记录](ARCHIVE.md#桌面基线与测量)。
+
+## 历史测量范围
 
 [GPUI 与液态交互验收](../evidence/rust-island-gpu-20261226/README.md)分别列出默认交互、原版圆环、双后端逐帧核对、独立拖动轨迹和三版 Windows 性能实测。只有阅后即焚的 75 帧单列像素要求。新交互引起的轮廓变化仍在默认结果内。
 
-[第 27 轮验收记录](../evidence/rust-island-filter-20261213/RELEASE-27.md)提供滤镜优化前后的逐字节核验、独立程序和同轮原版性能测量。[第 26 轮验收记录](../evidence/rust-island-filter-20261213/README.md)包含模糊取样、边缘覆盖率、缩放中心和对应版本的实机性能测试。[第 25 轮验收记录](../evidence/rust-island-compositor-20261213/README.md)包含计数和小岛分合、字形与颜色、面板转场的逐帧还原及对应的实机性能对照。[第 24 轮验收记录](../evidence/rust-island-raster-20261213/RELEASE-24.md)包含报告动效、逐帧比较和对应发行程序的 Windows 性能实测。[第 23 轮验收记录](../evidence/rust-island-raster-20261213/RELEASE-23.md)包含改进的文字间距、展开滤镜、全量比较和更新后的性能实测。[两次原版复采](../evidence/rust-island-raster-20261213/replica/README.md)单独记录浏览器自身的逐帧变化。[第 22 轮验收记录](../evidence/rust-island-raster-20261213/RELEASE-22.md)单列阅后即焚特效，按更新后的范围核对其余画面。[第 21 轮验收记录](../evidence/rust-island-raster-20261213/README.md)提供 Windows 实机性能对照、离屏逐像素差异和桌面窗口实测。[第 20 轮](../evidence/rust-island-alignment-20261213/README.md)记录了上一版计时器的 CPU 和画面差异。[第 18 轮](../evidence/rust-island-refine-20261213/README.md)和[第 17 轮](../evidence/rust-island-pixel-20261213/RELEASE-17.md)保留原始结果。独立包、并排视频和逐帧回放位于本地 `dist/`。构建桌面应用不会生成或依赖这些对比材料。
+[第 27 轮验收记录](../evidence/rust-island-filter-20261213/RELEASE-27.md)提供滤镜优化前后的逐字节核验、独立程序和同轮原版性能测量。[第 26 轮验收记录](../evidence/rust-island-filter-20261213/README.md)包含模糊取样、边缘覆盖率、缩放中心和对应版本的实机性能测试。[第 25 轮验收记录](../evidence/rust-island-compositor-20261213/README.md)包含计数和小岛分合、字形与颜色、面板转场的逐帧还原及对应的实机性能对照。[第 24 轮验收记录](../evidence/rust-island-raster-20261213/RELEASE-24.md)包含报告动效、逐帧比较和对应发行程序的 Windows 性能实测。[第 23 轮验收记录](../evidence/rust-island-raster-20261213/RELEASE-23.md)包含改进的文字间距、展开滤镜、全量比较和更新后的性能实测。[两次原版复采](../evidence/rust-island-raster-20261213/replica/README.md)单独记录浏览器自身的逐帧变化。[第 22 轮验收记录](../evidence/rust-island-raster-20261213/RELEASE-22.md)单列阅后即焚特效，按更新后的范围核对其余画面。[第 21 轮验收记录](../evidence/rust-island-raster-20261213/README.md)提供 Windows 实机性能对照、离屏逐像素差异和桌面窗口实测。[第 20 轮](../evidence/rust-island-alignment-20261213/README.md)记录了上一版计时器的 CPU 和画面差异。[第 18 轮](../evidence/rust-island-refine-20261213/README.md)和[第 17 轮](../evidence/rust-island-pixel-20261213/RELEASE-17.md)保留原始结果。旧版便携包、对比视频和回放仅属于相应轮次，部分已移入[本地保留档案](../evidence/main-baseline-20261227/README.md#保留范围)。构建桌面应用不会生成或依赖这些对比材料。
 
 ## 构建和操作
 
-使用 Windows MSVC、含 `fxc.exe` 的 Windows SDK 和 Rustup。仅构建桌面岛无需 npm。`native-island/rust-toolchain.toml` 选择单独的 Rust 1.101.0。GPUI 0.3.0 使用 [Rust 1.100 稳定的 DropGuard](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)。项目内固定了 [GPUI D3D11 子包](../native-island/vendor/gpui_renderer_d3d11/README.md)，附带上游许可和本地修改说明。
+使用 Windows MSVC、含 `fxc.exe` 的 Windows SDK 和 Rustup。用下面的 Cargo 命令构建主岛和助手无需 npm。使用默认 Cargo 输出目录时主岛可定位配套开发产物。自定义目录请将两个同版 EXE 放在一起。`native-island/rust-toolchain.toml` 选择单独的 Rust 1.101.0。GPUI 0.3.0 使用 [Rust 1.100 稳定的 DropGuard](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)。项目内固定了 [GPUI D3D11 子包](../native-island/vendor/gpui_renderer_d3d11/README.md)，附带上游许可和本地修改说明。
 
 ```powershell
 rustup toolchain install 1.101.0 --profile minimal --component rustfmt --component clippy
@@ -37,7 +41,7 @@ cargo +1.101.0 build --release --locked --manifest-path native-island/Cargo.toml
 .\native-island\target\release\samewave-island.exe
 ```
 
-打包到统一目录时，使用 `npm ci` 后执行 `npm run desktop:build`。仅构建岛用 `npm run desktop:build:island`。启动用 `start-prototype.cmd` 或 `scripts/start-prototype.ps1 -IslandOnly`。额外构建历史对照程序用 `npm run desktop:build:legacy`，随后使用 `-Legacy`。普通双程序不需要这一步。
+打包到统一目录时，使用 `npm ci` 后执行 `npm run desktop:build`。仅构建岛用 `npm run desktop:build:island`。启动用 `start-prototype.cmd` 或 `scripts/start-prototype.ps1 -IslandOnly`。可选 WebView2 参考程序与旧横向通知实验见[兼容入口](ARCHIVE.md#兼容入口)。常规构建跳过该程序。
 
 - 左键打开，右键进入设置。按 Ctrl+Alt+Space 唤出，按 Esc 返回，托盘菜单或岛获得焦点时按 Ctrl+Q 退出。
 - Ctrl+Alt+Q 打开 AI 问答，Ctrl+Alt+L 打开检验报告检索。中键点击主岛或右键点击托盘图标使用相同入口。复用窗口不续签阅读时长。
@@ -49,12 +53,14 @@ cargo +1.101.0 build --release --locked --manifest-path native-island/Cargo.toml
 
 ## 代码定位
 
+`src-tauri/` 仍包含当前原生代码依赖的[区域计算](../src-tauri/src/clinical_region.rs)、[平台动效查询](../src-tauri/src/platform_motion.rs)、[阴影栅格](../src-tauri/src/shadow_raster.rs)和[图标](../src-tauri/icons/)。主岛通过 Rust 模块和编译期资源复用，不启动旧 Tauri 程序。工作台也复用[动效枚举读写](../src-tauri/src/motion_preferences.rs)。
+
 | 入口 | 责任 |
 | --- | --- |
 | [main.rs](../native-island/src/main.rs)、[input.rs](../native-island/src/input.rs) | 主消息循环接线、偏好、输入识别与按需唤醒 |
 | [motion.rs](../native-island/src/motion.rs)、[scene.rs](../native-island/src/scene.rs) | 弹簧、内容交接、错峰、透明度及单个矢量轮廓的所有权 |
 | [content.rs](../native-island/src/content.rs)、[draw.rs](../native-island/src/draw.rs)、[typeface.rs](../native-island/src/typeface.rs) | 表面与命中布局、图形、文字、分组和局部模糊 |
-| [state.rs](../native-island/src/state.rs)、[network.rs](../native-island/src/network.rs) | 独立业务状态、单调时钟、撤销和 v2 消息处理 |
+| [state.rs](../native-island/src/state.rs)、[network.rs](../native-island/src/network.rs) | 个人截止点、单调阅读预算、撤销和 v2 消息处理 |
 | [window.rs](../native-island/src/window.rs)、[reader_window.rs](../native-island/src/reader_window.rs) | 稳定 HWND、轮廓交接、独立非激活阴影与只读来源窗口 |
 | [silhouette.rs](../native-island/src/silhouette.rs)、[strokes.rs](../native-island/src/strokes.rs)、[arc_length.rs](../native-island/src/strokes/arc_length.rs) | 外壳轮廓的亚像素覆盖率、矢量描边和圆环路径测量 |
 | [glyphs.rs](../native-island/src/typeface/glyphs.rs)、[blur.rs](../native-island/src/blur.rs) | DirectWrite 字形位置、字体平滑和局部高斯滤镜 |
@@ -68,7 +74,7 @@ cargo +1.101.0 build --release --locked --manifest-path native-island/Cargo.toml
 
 ## 时钟与局部绘制
 
-连续动画使用[一次性定时器的唤醒计划](../native-island/src/window/cadence.rs)。同一屏幕刷新周期内，轻微迟到的唤醒沿上一次的目标时刻往后安排，避免每一帧都多等一段调度时间。迟到超过四分之一周期、提前输入、刷新率改变或更早的业务期限都会重新计时。弹簧按实际经过时间计算。静止状态不保留周期性绘制任务，个人计时和阅读时限仍由原有单调时钟负责。
+连续动画使用[一次性定时器的唤醒计划](../native-island/src/window/cadence.rs)。同一屏幕刷新周期内，轻微迟到的唤醒沿上一次的目标时刻往后安排，避免每一帧都多等一段调度时间。迟到超过四分之一周期、提前输入、刷新率改变或更早的业务期限都会重新计时。弹簧按实际经过时间计算。静止状态不保留周期性绘制任务。[主岛时钟](../native-island/src/window.rs)将动画与阅读耗时交给单调时间，用系统时间核对个人计时截止点和来源同步时间。[状态更新](../native-island/src/state.rs)分别处理这两种时间。
 
 原生窗口和 DIB 保持设备像素尺寸不变。无滤镜时只绘制顶部需要的行，包含外壳、离场布局、独立小岛和抗锯齿余量。收起或权限变化后，提交前先清空旧帧占用的尾部行。隐藏时清空完整 DIB。较大的滤镜仍保留完整的取样空间。
 
@@ -167,13 +173,13 @@ node scripts/rust-parity/verify-portable.mjs "$run/compare.html" "$run/portable-
 
 ## 混合架构与性能
 
-[验证命令](RUST-HYBRID.md#复测)和[实测记录](../evidence/rust-hybrid-20261226/README.md)区分原版、保留的第 35 轮 CPU / GPU 与当前默认模式。独立列出业务窗口首次可输入、复用、输出、滚动和回收。下列三版与两版命令用于复跑历史对照方法。
+[验证命令](RUST-HYBRID.md#复测)和[历史测量](../evidence/rust-hybrid-20261226/README.md)区分 WebView2 原版、第 35 轮 CPU / GPU 和混合候选。独立列出业务窗口首次可输入、复用、输出、滚动和回收。下列三版与两版命令用于复跑历史对照方法。
 
 ## 三版实机性能对照
 
 完整交付采样还会检查输入活动、采样覆盖和每次观察器的身份，见[实测命令和统计说明](../evidence/rust-island-gpu-20261226/performance/README.md)。下面是用于直接运行仓库驱动的基本命令。
 
-同一个当前发行文件分别强制 CPU 与硬件，原版使用已核验 SHA-256 的历史 EXE。使用一个未被其他顶层窗口遮挡的主屏，保持键盘和鼠标空闲。观察器需单独构建，并仅用于受控的合成场景。
+同一候选 EXE 分别强制 CPU 与硬件，原版使用已核验 SHA-256 的历史 EXE。下面的三版和两版复测均需额外的本机原版文件，普通源码检出不包含该文件。使用一个未被其他顶层窗口遮挡的主屏，保持键盘和鼠标空闲。观察器需单独构建，并仅用于受控的合成场景。
 
 ```powershell
 cargo +1.101.0 build --manifest-path native-island/Cargo.toml --release --locked --example motion_trace
@@ -195,7 +201,7 @@ node "$dir/check.mjs" $out
 
 ```powershell
 $base = 'evidence/rust-island-alignment-20261213/performance'
-$run = "$base/run-$(Get-Date -Format yyyyMMdd-HHmmss)"
+$run = 'evidence/two-way-' + (Get-Date -Format yyyyMMdd-HHmmss)
 $exe = 'dist/desktop/samewave-island.exe'
 $hash = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
 uv run --offline scripts/compare-island-performance.py --reference "$base/temp/original/samewave-island.exe" --candidate $exe --candidate-sha $hash --output $run
@@ -209,6 +215,7 @@ node "$base/analyze.mjs" $run
 
 ## 实现与参考
 
+- [GPUI](https://github.com/zed-industries/gpui) 的 Direct3D 11 后端用于主岛可选硬件路径。完整 [GPUI Kit](https://github.com/longbridge/gpui-kit) 运行时属于[按需业务宿主](RUST-HYBRID.md#主岛与业务宿主)。[NodeLane Island](https://github.com/Wy2926/nodelane-island) 提供[液态交互](https://island.nodelane.net/#liquid)参照，主岛实际拖放以本地状态和命中实现为准。
 - [Fev991/dynamic](https://github.com/Fev991/dynamic) 和 [Windows Dynamic Notch](https://github.com/nabildzr/windows-dynamic-notch) 提供了 Windows 原生分层绘制和按需调度的对照。本项目保留已有轮廓交接、收敛与独立阴影规则。动画运行期间根据主屏刷新率安排下一次唤醒，积分以实际时间为准。
 - 文字采用 Windows 系统字体。参照 [Skia 的 DirectWrite 字形处理](https://github.com/google/skia/blob/main/src/ports/SkScalerContext_win_dw.cpp) 校准覆盖率。先在进程内的黑底草稿层取得三个子像素的覆盖量，求单通道覆盖率，再按墨色处理 sRGB 和透明混合。普通标签与等宽计数使用不同的数字排版，滚动字形的起点与位移分别对齐到物理像素。
 - [图标生成脚本](../scripts/generate-native-icons.mjs) 从固定版本 Lucide、原版两种圆环的 SVG 几何参数及来源标识的圆角和颜色定义导出透明图标，保存在 [assets](../native-island/assets/) 中。只有重新生成资源时需要离线 Chrome 和 npm 依赖。生成器没有加载应用页面、测试时间轴或截图。Rust 运行时根据实际路径测量判断弧线闭合，部分进度由 Rust 按弦长定位端点，缩放和非预设颜色保留矢量路径。

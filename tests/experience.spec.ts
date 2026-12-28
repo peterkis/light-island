@@ -8,6 +8,8 @@ test.beforeEach(async ({ page, request }) => {
   await expect(page.getByTestId('scenario-critical')).toBeEnabled();
 });
 test('quiet state, background interaction and studio screenshot', async ({ page }) => {
+  await expect(page).toHaveTitle('同频 · 旧版横向通知实验');
+  await expect(page.getByText('历史对照',{exact:true})).toBeVisible();
   await expect(page.getByTestId('island')).toHaveAttribute('data-mode', 'compact');
   await page.getByTestId('background-action').click();
   await expect(page.getByTestId('background-count')).toContainText('1 次');

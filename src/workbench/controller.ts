@@ -33,7 +33,7 @@ export function useWorkbench(){
   if(Object.keys(preferences).length)void run({kind:'preferences',settings:preferences});
  };
  return {...c,target,setTarget,actionError,configureSimulation,controlsSettings:target==='preview'?c.settings:{...defaults,...desktopPreferences,...c.controls.desktop},
-  launchIsland:async()=>{try{if(nativeWorkbench)await invoke('launch_island');else setActionError('浏览器预览不启动桌面程序，请运行灵动岛 EXE。');}catch{setActionError('未找到灵动岛 EXE，请将两个构建产物放在同一目录。');}},
+  launchIsland:async()=>{try{if(nativeWorkbench)await invoke('launch_island');else setActionError('请在 Windows 上启动 samewave-island.exe。浏览器预览和桌面入口相互独立。');}catch{setActionError('启动失败。请检查本机模拟源是否就绪，以及工作台同目录下是否有 samewave-island.exe。');}},
   demo:(scenario:ScenarioId,stage=0,separate=false)=>simulation({type:'clinical:scenario',scenario,stage,separate}),
   labDemo:(variant:'baseline'|'normal'|'extended'='baseline')=>{if(target==='preview'){if(c.lab.stage==='burn')return Promise.resolve(false);c.lab.close();}return simulation({type:'clinical:scenario',scenario:'S04',stage:0,labVariant:variant});},
   show:(scenario:ScenarioId|'S01')=>run({kind:'view',mode:scenario==='S01'?'timer':'open',scenario}),
