@@ -1,5 +1,5 @@
 //! Local help is a replaceable, self-contained answer source. Its only
-//! argument is the user's question. It has no report or workbench handle.
+//! argument is the user's question. It has no report or source handle.
 pub(crate) trait AnswerSource {
     fn search(&self, question: &str) -> Answer;
 }
@@ -18,7 +18,7 @@ const TOPICS: &[Topic] = &[
     Topic {
         title: "液态拖放",
         terms: &["拖", "拖出", "拖动", "拖开", "拖近", "脱离", "合为一体", "悬浮", "停放", "独立圆环", "液桥", "液态", "合并", "归位", "拆分", "drag"],
-        text: "开始计时后收起主岛，按住时间读数向外拖。松手后计时器会停在主屏工作区。\n\n再次拖近主岛，看到液桥后松手即可合并。拖动中按 Esc 可以取消，也可以从托盘菜单选择“悬浮单元归位”。",
+        text: "开始计时后收起主岛，按住时间读数向外拖。松手后计时器会停在主屏工作区。\n\n再次拖近主岛，看到液桥后松手即可合并。减弱动效时没有液桥，拖回主岛松手即可。拖动中按 Esc 可以取消，也可以从托盘菜单选择“悬浮单元归位”。",
     },
     Topic {
         title: "个人番茄钟",
@@ -33,7 +33,7 @@ const TOPICS: &[Topic] = &[
     Topic {
         title: "只读报告检索",
         terms: &["检验","搜索","报告","检索","筛选","lab","异常","编号"],
-        text: "按 Ctrl + Alt + L，输入报告编号、项目名或科室，再选择筛选条件。按回车打开第一条匹配记录，也可以点击列表中的一行。\n\n本地样例与工作台提供的合成报告分开显示。只读详情有时限，重新唤醒窗口不会续期。标记沿用来源，不提供诊疗建议。",
+        text: "按 Ctrl + Alt + L，输入报告编号、标题或院区，按标记筛选。用方向键定位后按回车，也可以直接点击一行。\n\n尚未接入来源时，本机合成样例还支持按检验项目、缩写和日期搜索。接入后只查来源目录，空目录保持零条。只读详情最多显示 60 秒，重新唤醒不会续期。标记沿用来源，不提供诊疗建议。",
     },
     Topic {
         title: "动效设置",

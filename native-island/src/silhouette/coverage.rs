@@ -1,6 +1,6 @@
 //! Half-coverage rounding for short diagonal edges on the reference GPU.
 //! The profile contains no locations or outlines. It enumerates synthetic
-//! triangles in a local quarter-pixel grid. See generate-native-coverage.mjs.
+//! triangles in a local quarter-pixel grid.
 use tiny_skia::Point;
 
 const LIMIT: usize = 16;
@@ -9,7 +9,7 @@ const PROFILE: &[u8; 4096] = include_bytes!("../../assets/triangle-coverage.bin"
 
 // Both triangles must agree which primitive owns a shared ramp. At an
 // exact half-pixel tie D3D11's interpolation precision can decide which
-// of 127 and 128 is written. See generate-native-coverage.mjs --shared.
+// of 127 and 128 is written.
 const REACH: i32 = 20;
 const STRIDE: usize = (2 * REACH + 1) as usize;
 // The 512-byte offset table addresses 248 distinct midpoint locations

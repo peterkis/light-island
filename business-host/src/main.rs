@@ -1,5 +1,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
-//! No standalone launch, public control socket or shared workbench state.
+//! No standalone launch, public control socket or shared simulator state.
 //! The island supplies a private pipe pair and owns the lifetime of the child.
 mod assistant;
 #[path = "../../shared/business_wire.rs"]

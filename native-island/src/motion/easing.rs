@@ -26,7 +26,7 @@ impl Spring {
         self.step(400., 24., elapsed_ms)
     }
 
-    /// Semi-implicit Euler. Keep the exact order of operations in spring.ts,
+    /// Semi-implicit Euler. Keep the exact order of operations of the reference spring,
     /// including ceil at frame boundaries and the per-axis rest test.
     pub fn step(&mut self, k: f64, c: f64, elapsed_ms: f64) -> bool {
         let dt = (elapsed_ms / 1000.).clamp(0., 1. / 30.);
@@ -68,7 +68,7 @@ pub(crate) fn cubic_bezier(progress: f64, x1: f64, y1: f64, x2: f64, y2: f64) ->
 
 // The original content timeline has a subtly different interpolation from CSS.
 // These subdivisions (in 1/64 of cubic parameter t) and uniform x intervals were
-// measured from the two CustomEase curves in contentEases.ts. Compute the table
+// measured from the two CustomEase curves in the reference animation. Compute the table
 // once, using only the authored curves. No JS, animation frames or images ship.
 fn samples<const N: usize>(curve: [f64; 4], spans: &[(usize, usize)]) -> [f64; N] {
     let [x1, y1, x2, y2] = curve;

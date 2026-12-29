@@ -1,0 +1,198 @@
+{
+  "base": "6c8157fa0115729b646d102f75f8383c7230343c",
+  "verificationAt": "2026-12-27T19:12:29.859Z",
+  "scope": "Local Windows synthetic desktop, browser and reference checks. No hospital service or production verification.",
+  "maintenance": {
+    "ok": true,
+    "issues": [],
+    "filesChecked": 22,
+    "linksChecked": 411,
+    "rootBytes": 2801,
+    "rootBudget": 4096,
+    "immutableInputs": 3
+  },
+  "archivedFiles": 115,
+  "archivedBytes": 343125,
+  "web": {
+    "files": 20,
+    "tests": 265,
+    "protocolCases": 95,
+    "comparisonTests": 4,
+    "typecheck": "PASS",
+    "bothWebBundles": "PASS",
+    "pages": 3,
+    "assets": 9
+  },
+  "chrome": {
+    "interrupted": "01: session interrupted after launch; no completion report",
+    "reported": [
+      {
+        "run": "02",
+        "startTime": "2026-12-27T16:16:37.936Z",
+        "duration": 990021.704,
+        "expected": 107,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0,
+        "failed": [
+          "experience.spec.ts:10 quiet state, background interaction and studio screenshot",
+          "hover-regression.spec.ts:57 StrictMode timers: quick leave cancels peek, mode changes cancel peek, unmount cancels both timers"
+        ]
+      },
+      {
+        "run": "03",
+        "startTime": "2026-12-27T16:37:31.292Z",
+        "duration": 35762.157,
+        "expected": 4,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0,
+        "failed": []
+      },
+      {
+        "run": "04",
+        "startTime": "2026-12-27T16:38:26.541Z",
+        "duration": 709028.902,
+        "expected": 109,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0,
+        "failed": []
+      },
+      {
+        "run": "05",
+        "startTime": "2026-12-27T17:19:20.813Z",
+        "duration": 40436.727,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0,
+        "failed": []
+      },
+      {
+        "run": "06",
+        "startTime": "2026-12-27T19:02:37.870Z",
+        "duration": 556384.286,
+        "expected": 110,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0,
+        "failed": []
+      }
+    ]
+  },
+  "rust": {
+    "businessTests": 13,
+    "businessClippy": "PASS",
+    "build": 3
+  },
+  "desktop": {
+    "assistantUtf8Strings": [
+      "搜索报告编号、标题或院区",
+      "当前没有可供检索的报告。",
+      "在线合成来源",
+      "接入后只查来源目录，空目录保持零条。"
+    ],
+    "menuCommands": {
+      "gpu": {
+        "renderer": 1,
+        "passes": 11,
+        "input": "WM_COMMAND only to the verified island and WM_CLOSE to verified owned windows",
+        "staleProcesses": 0,
+        "staleListeners": 0
+      },
+      "cpu": {
+        "renderer": 2,
+        "passes": 11,
+        "input": "WM_COMMAND only to the verified island and WM_CLOSE to verified owned windows",
+        "staleProcesses": 0,
+        "staleListeners": 0
+      }
+    },
+    "workbench": {
+      "launch": "启动／连接灵动岛",
+      "reader": "检验报告阅读 · 限时快览",
+      "scope": "仅合成数据",
+      "toolbar": {
+        "labelLines": 1,
+        "overflow": 0,
+        "buttonWidth": 122
+      }
+    },
+    "unrelatedConnections": 0,
+    "portsReleased": true,
+    "stopScenarios": 2
+  },
+  "earlierFailures": {
+    "guidance": "3 expected red cases in original checker",
+    "output": "test timeout in initial multi-process fixture",
+    "compilation": "first parallel clippy and release attempts hit memory allocation failures",
+    "physicalSetup": "Cannot establish an owned input target"
+  },
+  "localLogDigests": [
+    {
+      "log": "guidance-red.log",
+      "sha256": "97b75a39b71d068e994e6f13471ee6e4b5e44dfb1cd280df4454a75b7fb0586f"
+    },
+    {
+      "log": "guidance-first.log",
+      "sha256": "fd4e9d7e4c1c2d78def174b7c8f60502696106e2ac45928905a55f9a5a3a8f7e"
+    },
+    {
+      "log": "guidance-second.log",
+      "sha256": "e962867c9001487ebfb154349c169cdf69476772cd1ce6e06570b8e1f857a28a"
+    },
+    {
+      "log": "check-02.log",
+      "sha256": "22abe7e843a9b0b1261cfd2c430669ab34199fa63306d5e1f47dab9cf5b77d59"
+    },
+    {
+      "log": "parity-test-02.log",
+      "sha256": "c389a3ae377ddaf5a173c3b71aa50a3d757bcb34a7312c35f5d8606c7498f58b"
+    },
+    {
+      "log": "browser-01.log",
+      "sha256": "1567c4d7f6e1a4531739f2296230e3ce94504950eedf169e662b8e332b520b2e"
+    },
+    {
+      "log": "browser-02.log",
+      "sha256": "06880bf48edbbff5df25d9e97d0adc376402cbaa5c3f81481258a6322f6f469f"
+    },
+    {
+      "log": "browser-03.log",
+      "sha256": "af2cb30e128cb3f56d442a092cc7f11f0d8467ceb49c0f7a8f27fab3799913b1"
+    },
+    {
+      "log": "browser-04.log",
+      "sha256": "666dac12c786febe1bd6c2652e2e6bd15b4dc0412cc923795b786f59bce47202"
+    },
+    {
+      "log": "browser-05.log",
+      "sha256": "eef69533955c49b7728ae4e62c5ac6c68eda59203925220723c14aa5d1dceb21"
+    },
+    {
+      "log": "browser-06.log",
+      "sha256": "58aaaf74a969d4ec5acf55f5c52ad185771ebaf45e14b47608f230e85a6eefe9"
+    },
+    {
+      "log": "business-test.log",
+      "sha256": "79a64998509974882a6f19854fd904ee30c91c2c7ef726df0a62c4c820d21287"
+    },
+    {
+      "log": "business-clippy.log",
+      "sha256": "7c0ae5d7c1429c472bde222393b539bdf693c85315e43e0c1fbdb3ff3fa25c88"
+    },
+    {
+      "log": "business-release.log",
+      "sha256": "16cee8ec66954ec7833257a807ff0e00bff2068a35a949d336f58c27d5a29e13"
+    },
+    {
+      "log": "business-clippy-02.log",
+      "sha256": "0e45e585ddf02a2849115812a72357826978be901d0c62eb35bcd88997d9e061"
+    },
+    {
+      "log": "desktop-02.log",
+      "sha256": "269a2f48b9662b75367da9178430e503c782d793d35459bdb471d9019bbcf145"
+    }
+  ]
+}

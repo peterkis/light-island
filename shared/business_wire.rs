@@ -1,5 +1,5 @@
 //! Private, versioned messages between the two parts of the island app.
-//! No addresses, file names, free-form actions or workbench credentials.
+//! No addresses, file names, free-form actions or source credentials.
 use serde::{de::DeserializeOwned, Deserialize, Serialize};
 use std::io::{self, BufRead, Read, Write};
 

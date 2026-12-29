@@ -1,0 +1,223 @@
+{
+  "base": "6c8157fa0115729b646d102f75f8383c7230343c",
+  "trackedEvidence": "bc14ee904e703a082050b5520f89fdbd9a1e0a83",
+  "documents": {
+    "ok": true,
+    "issues": [],
+    "filesChecked": 22,
+    "linksChecked": 411,
+    "rootBytes": 2801,
+    "rootBudget": 4096,
+    "immutableInputs": 3
+  },
+  "checkedProjectLinks": 440,
+  "missingInCleanCheckout": [],
+  "retainedHistoricalDocs": [
+    "docs/01-research.md",
+    "docs/02-validation.md",
+    "docs/CLICK-FLICKER-FIX.md",
+    "docs/CLINICAL-IMPLEMENTATION.md",
+    "docs/CLINICAL-MOTION-RESTORE.md",
+    "docs/Dynamic-Island-UI-Spec.md",
+    "docs/HOVER-STABILITY-FIX.md",
+    "docs/LAB-READER-IMPLEMENTATION.md",
+    "docs/MOTION-RESTORE-20261013.md",
+    "docs/NOTCH-MOTION-UPDATE.md",
+    "docs/PR1-REVIEW-20261011.md",
+    "docs/RUST-PERFORMANCE-OPTIMIZATION.md",
+    "docs/TYPESCRIPT-REACT-OPTIMIZATION.md",
+    "docs/UIUX-REFINEMENT-20261013.md",
+    "docs/UIUX-V1-CONTINUATION.md",
+    "docs/UIUX-V1-IMPLEMENTATION.md",
+    "docs/prd/Clinical-Island-Free-Plan-Continuation-20261002.md",
+    "docs/prd/Clinical-Island-Global-Research-20261002.md",
+    "docs/prd/Clinical-Island-Scenarios.md"
+  ],
+  "oldFilesVerified": 115,
+  "oldBytes": 343125,
+  "oldHashesVerified": true,
+  "staleReferences": [],
+  "maintainedFilesScanned": 281,
+  "changed": [
+    {
+      "file": ".github/workflows/validate.yml",
+      "sha256": "BD383C69044F9D67DA21DF7A0787B3DDC60A5213433BF023CB7D8F5F346C6F87"
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "41ED4329F2531BE264BFBAD615901790DE62BFD4D3082CBD3E946551658F30A9"
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "5343462298A3222757F489C105FCEC8D7AD6541827EA528CF97827AA94F9B5CF"
+    },
+    {
+      "file": "CODING_STANDARDS.md",
+      "sha256": "84EC2A1069707D0C1BB1C8BA79A27789701E1F075D64BF959A39B4C397882015"
+    },
+    {
+      "file": "GLOSSARY.md",
+      "sha256": "366D5F65379D49453EBB82A76EFBD738412865EB2048E9B3FB184B47CE307C8C"
+    },
+    {
+      "file": "README.md",
+      "sha256": "B27071C5F9FDB79B6BB559CA260E1B9632F153DCFDA37CF1D512D3A9CD2F9FBD"
+    },
+    {
+      "file": "business-host/src/assistant.rs",
+      "sha256": "FD3586F20394D36CD7D2C9DD9F2918F0EE7024EC1E358910188DAB7EB14E6D54"
+    },
+    {
+      "file": "business-host/src/reports.rs",
+      "sha256": "7A719064C4BB70B6324551DEC63A87AC8D48A9CE3F5766DAED375C96688FAE7C"
+    },
+    {
+      "file": "business-host/src/software/controls.rs",
+      "sha256": "76AB21BA8C6BD3A6974209BE4FE9D308EBBD31AC08B8ED95BE2E3B43FE7B1638"
+    },
+    {
+      "file": "business-host/src/ui/pane.rs",
+      "sha256": "F27184F5BA56C1A6330B7C280299321A1549402ED30983F2640E7B26240347EE"
+    },
+    {
+      "file": "business-host/src/ui/results.rs",
+      "sha256": "64B5414654015BD5DAC825B0D11B3BD96A33D8F8592F448D5F774452C18487B9"
+    },
+    {
+      "file": "clinical.html",
+      "sha256": "49C60473707741170321E22FEA1EDCA9403B84648CDB7FBCBD8F853B15C73C25"
+    },
+    {
+      "file": "docs/APP-SPLIT-20261014.md",
+      "sha256": "CC0C2210135803B2C7F5498E07C19D8E98D2599BBE065EE446AD7CFD7EE2977B"
+    },
+    {
+      "file": "docs/ARCHIVE.md",
+      "sha256": "7F607AACDE82BFE760B52AF757FA66B139D220A1099ADB9DE9509EC6AE339AC7"
+    },
+    {
+      "file": "docs/README.md",
+      "sha256": "F9F3FC59E0BDDE20C50852BBBC08A1D43734479641313E57FFC37A8D56E7C1AD"
+    },
+    {
+      "file": "docs/ROADMAP.md",
+      "sha256": "70B94E05B4F52BC46D81872FBEB9EDECC73D46882840C70848AA6256AA9CF1C9"
+    },
+    {
+      "file": "docs/RUST-HYBRID.md",
+      "sha256": "17B18926B74441BBF4E6147346D46CDCF1C7F25087825C31F0362D3CF10C9B2E"
+    },
+    {
+      "file": "docs/RUST-ISLAND.md",
+      "sha256": "0EE3365AC164097EEC0320640AC71B8D0C4C3215213116C6F10AA7406B6340A4"
+    },
+    {
+      "file": "docs/agents/architecture.md",
+      "sha256": "5DCE9EA9BA27531AAA810D45FE552E8FED53994D1FF0FEBD5408E44C422D4816"
+    },
+    {
+      "file": "docs/agents/guidance.md",
+      "sha256": "B240DA2012C17C14E3735EC2CFF8A586E003CB206D737C1C7CE49F3E914AF550"
+    },
+    {
+      "file": "docs/agents/publication-cleanup.md",
+      "sha256": "57A8402D102A7F63E750C11910CB2BE3B18D74BA6420306E84F205BC53736BAE"
+    },
+    {
+      "file": "docs/agents/ui-native.md",
+      "sha256": "7B22DAFE486EED9F1AF37C9528DEF0D8CED0C8B9A550302E23C6593C8777827B"
+    },
+    {
+      "file": "docs/agents/validation.md",
+      "sha256": "181B20B3DA3C71DD072B7EEC7AE7296F35B8EF922900A0803CB748CE489964C8"
+    },
+    {
+      "file": "docs/retrospectives/README.md",
+      "sha256": "0948C0A92EFEF238290BFA2E57461F8566C118B894191A5323D24F30C4E757B7"
+    },
+    {
+      "file": "index.html",
+      "sha256": "295F0655E74750F04ED9E34DA22A2D4DA8952B6870D67AB43AE3941AAE2FE907"
+    },
+    {
+      "file": "package.json",
+      "sha256": "190065EF246FD49466F1AFB840D1E0F90F3D9D30F595DC20329ACA4913B3188E"
+    },
+    {
+      "file": "scripts/README.md",
+      "sha256": "C7D8AE21852FE81DAF05E437A16E89E4CB22AA5FB80ADE3C4E4C568A727A6431"
+    },
+    {
+      "file": "scripts/check-project-guidance.mjs",
+      "sha256": "28D748D7A6AD2BEA26F66F8625868AA676ECEE4BC0F9B9A52545CF60673376E9"
+    },
+    {
+      "file": "scripts/desktop-app.mjs",
+      "sha256": "EFFA4C83DCB9949B942727AECD78204E207C077A4EAF2390589F50283C86C395"
+    },
+    {
+      "file": "scripts/qa-demo-frontend.mjs",
+      "sha256": "7803DC938E686869AD4DD7D4587834A9A955D6F7CF4C3090AA8C60647772FD29"
+    },
+    {
+      "file": "scripts/qa-native-rust.py",
+      "sha256": "FCF94C99FC9740F4046D56AF967641A100969EB99BCA7CE1A97C8A68EB3B6E7B"
+    },
+    {
+      "file": "scripts/qa-output.mjs",
+      "sha256": "D50C9497A5C053F408BF2A6A3A4D6EF6B729CE314DBEC45D1255FC11FF740FBF"
+    },
+    {
+      "file": "scripts/qa-workbench-port-collision.mjs",
+      "sha256": "CB11CD0A695657A31A1003E429DBE4F896E3549DBB5CAF825CE1155F95199577"
+    },
+    {
+      "file": "scripts/retired/README.md",
+      "sha256": "E9EE3E02EE4D142681A967759E8DE14075909842F847A0E6D55DFA7E727A9607"
+    },
+    {
+      "file": "scripts/start-prototype.ps1",
+      "sha256": "F96B9EBFE39F3F50069E3AA3129F328345D665B64F95AFF168F5D947EE718378"
+    },
+    {
+      "file": "scripts/stop-prototype.ps1",
+      "sha256": "BE38F9B1604B9542F76000A00C9AE39867160841301B849103572A6897DB5BF7"
+    },
+    {
+      "file": "src/clinical/ClinicalStudio.tsx",
+      "sha256": "ED56FE3805E6218B698268943C09E59FA93048665271572147249520FCCFD75A"
+    },
+    {
+      "file": "src/clinical/clinical.css",
+      "sha256": "D19F22246443766E2FE30C4F1E7EA5556E46BCA63469D494ED402A133BE3DF3F"
+    },
+    {
+      "file": "src/components/Studio.tsx",
+      "sha256": "5E0B6F3BEB34FFE29A9D3F75F97447B3994ABE2ED9C4680F8ABDD4D9474C23A4"
+    },
+    {
+      "file": "src/workbench/controller.ts",
+      "sha256": "82FB1F9AED94FB95E493E63D881EBF53D9C906663A7F52AE3A370E0FE075E8D0"
+    },
+    {
+      "file": "tests/app-split.spec.ts",
+      "sha256": "1F73B22F03594F3F9A377C88588D33777EB333B367F05B2727360ABE33982B59"
+    },
+    {
+      "file": "tests/experience.spec.ts",
+      "sha256": "3CDAD0AC501DB7E76029611D959E36B629C8DAC2A77D31405255D948517637A4"
+    },
+    {
+      "file": "tests/hover-regression.spec.ts",
+      "sha256": "8721AD71F2C5C54AE2630E63750611AFB7B2A8166E6AF4F53C9122A38CA3173A"
+    },
+    {
+      "file": "tests/project-guidance.test.ts",
+      "sha256": "5E0524AC2EF4FFC22FF6F67FFB94B91A93A9E086670BDC6EC35FCBF5834817D3"
+    },
+    {
+      "file": "tests/qa-output.test.ts",
+      "sha256": "E3CF9B3006D38235AAE91A02A3506E78CFCE4A11FE06E16B89D1DB121E6E3562"
+    }
+  ]
+}

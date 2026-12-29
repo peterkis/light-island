@@ -142,7 +142,7 @@ impl Controls {
             let hint = if tool == Tool::Ask {
                 "输入关于灵动岛的问题"
             } else {
-                "搜索编号、检验项目或科室"
+                crate::reports::SEARCH_HINT
             };
             SendMessageW(input, EM_SETCUEBANNER, 1, wide(hint).as_ptr() as isize);
             control(
@@ -693,6 +693,8 @@ fn hint(s: &Search) -> &'static str {
         s.notice
     } else if s.source == Source::Blocked {
         "来源不可用。连接和阅读权限恢复后可重新检索。"
+    } else if s.empty_online_catalog() {
+        "来源目录为空。当前没有可供检索的报告。"
     } else if s.visible.is_empty() {
         "没有匹配的报告"
     } else {

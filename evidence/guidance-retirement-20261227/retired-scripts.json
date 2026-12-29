@@ -1,0 +1,807 @@
+[
+  {
+    "path": "scripts/app-split-qa.ps1",
+    "archived": "scripts/retired/app-split-qa.ps1.txt",
+    "gitBlob": "310f577aa0478064d95719a6f4d1574a31cb1749",
+    "bytes": 4661,
+    "sha256": "3EF9F7BA31B59AC558718FEEFF6BB7B2C2DBDE7D95F6E786E1722BCA21343F1A"
+  },
+  {
+    "path": "scripts/apply-clinical-patch.py",
+    "archived": "scripts/retired/apply-clinical-patch.py.txt",
+    "gitBlob": "d4803033ad9d4562b7865222b271348cdcbfd512",
+    "bytes": 5219,
+    "sha256": "89A84CBF4E651FD1D04F14C5A9757686170F24A8856767D34EF4DD6D33DF24FD"
+  },
+  {
+    "path": "scripts/audit-hover-evidence.py",
+    "archived": "scripts/retired/audit-hover-evidence.py.txt",
+    "gitBlob": "39f33dfd3f6f3030df7686108cc2ec92059a9b0c",
+    "bytes": 2359,
+    "sha256": "CAD250B0C553E40524944D68465715AF86CCE83D0B6AE6BFBCA23A9F8EDFED2C"
+  },
+  {
+    "path": "scripts/capture-click-surface.py",
+    "archived": "scripts/retired/capture-click-surface.py.txt",
+    "gitBlob": "7f38cc2aad1b5291b0fc1e429201a7a76f188bae",
+    "bytes": 2323,
+    "sha256": "8AC5591031FB2FA2DD5F68B4A3848A69D34EF9B518BB8C03E550580FF9CD4F09"
+  },
+  {
+    "path": "scripts/capture-clinical-motion-preview.mjs",
+    "archived": "scripts/retired/capture-clinical-motion-preview.mjs.txt",
+    "gitBlob": "6442ded1def80b33ec0f5404ead238ccd9bdc729",
+    "bytes": 1490,
+    "sha256": "17390693D4514B5E7AD7D43AF07CCA5EA1569F544A642ED79F0C47B73E6F58DF"
+  },
+  {
+    "path": "scripts/capture-clinical-source.py",
+    "archived": "scripts/retired/capture-clinical-source.py.txt",
+    "gitBlob": "2d6ceb8218da49f9a4e21a6fc80e67233d566e93",
+    "bytes": 1985,
+    "sha256": "B4A43EDAFAC09AEA589095972B9BE1486A19571F501C5EB3865252F30B9A2212"
+  },
+  {
+    "path": "scripts/clinical-motion-postflight.py",
+    "archived": "scripts/retired/clinical-motion-postflight.py.txt",
+    "gitBlob": "b0d286a0dbe0008f45661de193f396c3b719915b",
+    "bytes": 3600,
+    "sha256": "9A9FA8054A2A9C30AC8472EFF1074A6D89EFDD6A1EE032C3010F8911184F8466"
+  },
+  {
+    "path": "scripts/fix-clinical-native-redraw.py",
+    "archived": "scripts/retired/fix-clinical-native-redraw.py.txt",
+    "gitBlob": "95b0741dd62fe5ab62c984af26b04211a8900bf7",
+    "bytes": 650,
+    "sha256": "526588E78DD3E5E2E645991F8EDA0437750AD401EBCDFAE6270741BADB4F78CA"
+  },
+  {
+    "path": "scripts/fix-clinical-preview-height.py",
+    "archived": "scripts/retired/fix-clinical-preview-height.py.txt",
+    "gitBlob": "e5446af3abf76d9f74db5e4abd01f6be96580ff4",
+    "bytes": 562,
+    "sha256": "BB4E421C22707FF8CD1BAA7F095AE80D396C23765D6D923D877925695ABAF4DD"
+  },
+  {
+    "path": "scripts/fix-clinical-rim-seam.py",
+    "archived": "scripts/retired/fix-clinical-rim-seam.py.txt",
+    "gitBlob": "f347fcc633e0f064e0f69811be19b788b9e348be",
+    "bytes": 1024,
+    "sha256": "23D30E67C7F774559D2135C2CC30D33225B3D3CDE615A86F6AEA5A451317B7E4"
+  },
+  {
+    "path": "scripts/fix-clinical-source-window.py",
+    "archived": "scripts/retired/fix-clinical-source-window.py.txt",
+    "gitBlob": "cb849b40c0af1f27f281c2aa262d2b76fee8f2cc",
+    "bytes": 1902,
+    "sha256": "9605C62DDF9D4434E693346BB7856ACE4D6533E13BFA135046DC781D8311EFD1"
+  },
+  {
+    "path": "scripts/fix-clinical-witness.py",
+    "archived": "scripts/retired/fix-clinical-witness.py.txt",
+    "gitBlob": "3de9a6f9455c58ca2f6f578ba385cade47a03ba4",
+    "bytes": 1284,
+    "sha256": "41FE12C61BCFDD463C9A9BE6097B2AC2D5F0DE023CBAD1583952092A0874CEB1"
+  },
+  {
+    "path": "scripts/hover-win32-probe.py",
+    "archived": "scripts/retired/hover-win32-probe.py.txt",
+    "gitBlob": "8c4a3faa78caf295dbf26cf520c49e753ef3c088",
+    "bytes": 2294,
+    "sha256": "BD34BF45B7F825830975AAD23F54BC88A6D36BAB3AA094627B8E6033D3167CC9"
+  },
+  {
+    "path": "scripts/inspect-optimization-window.py",
+    "archived": "scripts/retired/inspect-optimization-window.py.txt",
+    "gitBlob": "e0693afe3e309e9b18a5dbfe46436d54a102e266",
+    "bytes": 2019,
+    "sha256": "1DC2800FDA09169647144D46CB27AC0D56483180608DB53658BD852F91739A95"
+  },
+  {
+    "path": "scripts/inspect-uiux-native.py",
+    "archived": "scripts/retired/inspect-uiux-native.py.txt",
+    "gitBlob": "328a3caa8dfa354a69836ef6489618f22759026b",
+    "bytes": 2271,
+    "sha256": "9FF1AAFF78D84C53AA5F4E54820A551D307345B4C95B203A267621B53418311A"
+  },
+  {
+    "path": "scripts/instrument-clinical-capture.py",
+    "archived": "scripts/retired/instrument-clinical-capture.py.txt",
+    "gitBlob": "b643e24784b94e2f1805203cefb133f27f544717",
+    "bytes": 693,
+    "sha256": "5657A34B70C5C96B51908040361FBC8C81AE36B517C923D808E25C706B7D6439"
+  },
+  {
+    "path": "scripts/measure-clinical-process.ps1",
+    "archived": "scripts/retired/measure-clinical-process.ps1.txt",
+    "gitBlob": "076f90d3c3cb2470c5ef24b4115844cc6056b65b",
+    "bytes": 1908,
+    "sha256": "59EC6E38868121D8D3C623CBE52791A0B404038425B7CAF3CA3638BB14225E8A"
+  },
+  {
+    "path": "scripts/measure-lab-reader.ps1",
+    "archived": "scripts/retired/measure-lab-reader.ps1.txt",
+    "gitBlob": "ed0ddbf48f002d6bedbb011b0a874aa492b09d2a",
+    "bytes": 5564,
+    "sha256": "9C859BA1C69C55C54BC0F306BBB951CBF0474ED10322100F4F1E2F854EB3F1A8"
+  },
+  {
+    "path": "scripts/measure-notch-process-tree.ps1",
+    "archived": "scripts/retired/measure-notch-process-tree.ps1.txt",
+    "gitBlob": "dbb681e15f2d089b8d3dab18d35d3fc465872f8c",
+    "bytes": 2122,
+    "sha256": "E7B349A811564477AD5F6AE395AF6381EE97FE8DD76E0D764618008894838ABA"
+  },
+  {
+    "path": "scripts/measure-process-tree.ps1",
+    "archived": "scripts/retired/measure-process-tree.ps1.txt",
+    "gitBlob": "0365c78938217f5424f48ab20489bdf1ac1b9fc1",
+    "bytes": 1871,
+    "sha256": "E3F91A207648750E3D00BC46ADAE03A8B486B00A63C42ADCD410AAF8FD27A6B0"
+  },
+  {
+    "path": "scripts/measure-uiux-continuation.ps1",
+    "archived": "scripts/retired/measure-uiux-continuation.ps1.txt",
+    "gitBlob": "b98dc7844798a4f33dd46b521aeb21bde0821af8",
+    "bytes": 2720,
+    "sha256": "A7A6B87E26F0F06D7FC7A8F6F177F4CE57B403B923F9DE414EE43D883FEA13AC"
+  },
+  {
+    "path": "scripts/measure-uiux-process.ps1",
+    "archived": "scripts/retired/measure-uiux-process.ps1.txt",
+    "gitBlob": "80b319e7984a9ef652041f3697ae0700faa5e21e",
+    "bytes": 1925,
+    "sha256": "B2692908AC825031DC2388F857ADCE0D22D3A416DC99DF31D89020C049CCCE86"
+  },
+  {
+    "path": "scripts/motion-fixture-correction.py",
+    "archived": "scripts/retired/motion-fixture-correction.py.txt",
+    "gitBlob": "e75f5bf17b61e02d8fb2280f961434eb4182b42d",
+    "bytes": 619,
+    "sha256": "47FB7491C66D2DC94F25BDA7C6341912BB3B0707DB972FCA9D92CC87F473B4D0"
+  },
+  {
+    "path": "scripts/motion-native-focus-probe-fix.py",
+    "archived": "scripts/retired/motion-native-focus-probe-fix.py.txt",
+    "gitBlob": "9b61c18676c4deee178502605b56cdc9d99a93bb",
+    "bytes": 1160,
+    "sha256": "E2824923BEC5B0C9BD43C9851AABD18864810BAC43725E29092EA1D9E846D5AE"
+  },
+  {
+    "path": "scripts/motion-native-harness-rounding.py",
+    "archived": "scripts/retired/motion-native-harness-rounding.py.txt",
+    "gitBlob": "b1c24454cc77c264aefc62c4857b5df890cbb46a",
+    "bytes": 712,
+    "sha256": "F340B02C962D8A0BCBD278E40A5C5138AF76F8701DBEBFAA87B677C08D922308"
+  },
+  {
+    "path": "scripts/motion-native-preference-patch.py",
+    "archived": "scripts/retired/motion-native-preference-patch.py.txt",
+    "gitBlob": "ead905da1d6179d10219a44d07d721b79af1f813",
+    "bytes": 2798,
+    "sha256": "75509283A9924A6B910BD3D3F506BE9C2C724ED737F8BAC19FA13530042DA81E"
+  },
+  {
+    "path": "scripts/motion-restore-baseline.py",
+    "archived": "scripts/retired/motion-restore-baseline.py.txt",
+    "gitBlob": "8af3c7617612a2c47c668081f43859ab643efc8d",
+    "bytes": 1536,
+    "sha256": "F8F43D05289CCD594843F387B57899F93F3F069070A510142C428A365F98A4D9"
+  },
+  {
+    "path": "scripts/motion-stagger-cleanup-fix.py",
+    "archived": "scripts/retired/motion-stagger-cleanup-fix.py.txt",
+    "gitBlob": "22fbf2de59524b1e566ededef99ccae949e9ce06",
+    "bytes": 1238,
+    "sha256": "65FBF2A2F866FEAB4C5EAE8BAEB9E7218ABED8A95180D83514D5029BC3B02B0C"
+  },
+  {
+    "path": "scripts/motion-test-selector-fix.py",
+    "archived": "scripts/retired/motion-test-selector-fix.py.txt",
+    "gitBlob": "5bbcd72dea65c570befbf75bd0b7ec96a3aecff6",
+    "bytes": 435,
+    "sha256": "D53F122DABDD6405591E3779ED4A140D3145276D667032533DCCD4AC7FEA113B"
+  },
+  {
+    "path": "scripts/note-clinical-readme.py",
+    "archived": "scripts/retired/note-clinical-readme.py.txt",
+    "gitBlob": "1a14bab82c5ec363c34e9d424da3363f0f832656",
+    "bytes": 1181,
+    "sha256": "1AF57ECAEF0D7632C5C237679C1701B6521F4AEF448AD1DFF6A47F4F7DF5AFB2"
+  },
+  {
+    "path": "scripts/optimization-qa.ps1",
+    "archived": "scripts/retired/optimization-qa.ps1.txt",
+    "gitBlob": "6cbabea363c682759dee3d29361fbc5c2271944b",
+    "bytes": 10061,
+    "sha256": "14BC2530B64AAA30AB27A025D21B050CE3C1D32CE539221C5717AA487AE39664"
+  },
+  {
+    "path": "scripts/prepare-motion-witness.py",
+    "archived": "scripts/retired/prepare-motion-witness.py.txt",
+    "gitBlob": "c07b2c5ca9483c35dc6760391b110c1feeb58db5",
+    "bytes": 838,
+    "sha256": "58B9D4AF902B7CC068294D22DF26B62BA217BA2BB3C90E9D85153E0D8E36BA17"
+  },
+  {
+    "path": "scripts/probe-horizontal-region.py",
+    "archived": "scripts/retired/probe-horizontal-region.py.txt",
+    "gitBlob": "45b8d1ac9da57aed2afd3d24c99120c9ed600918",
+    "bytes": 1806,
+    "sha256": "6ED79F40012AC992F33E5939B239ADAEF5FD8F072AE9B702557EF840D2FB5A2D"
+  },
+  {
+    "path": "scripts/qa-app-split-compat.mjs",
+    "archived": "scripts/retired/qa-app-split-compat.mjs.txt",
+    "gitBlob": "ca6f0ef923f5cfa9c805a197c19e7842c67a21f4",
+    "bytes": 2496,
+    "sha256": "73A0C89D9F88BC4FAFCEF7990BF93887995C179D27B709CBF9A6755D7B40AF97"
+  },
+  {
+    "path": "scripts/qa-app-split-legacy.mjs",
+    "archived": "scripts/retired/qa-app-split-legacy.mjs.txt",
+    "gitBlob": "a638a5125841103e5d24a325cbb002cfadb6adba",
+    "bytes": 2189,
+    "sha256": "49D066F55305D61B0DD00FFB9E9B287BF1F941E0568BA7089AF1686A06FB10E3"
+  },
+  {
+    "path": "scripts/qa-app-split-lifecycle.mjs",
+    "archived": "scripts/retired/qa-app-split-lifecycle.mjs.txt",
+    "gitBlob": "b0c19cf4546740cc1205c3beeca8b9fd75c8cbd7",
+    "bytes": 5918,
+    "sha256": "0B43A75E55F17C0E14535A84E01E86BF2E6E2DCB102810C475429D7FF5DD8219"
+  },
+  {
+    "path": "scripts/qa-app-split-native.mjs",
+    "archived": "scripts/retired/qa-app-split-native.mjs.txt",
+    "gitBlob": "e348534d4766073ff79cdbd2ea774f4b1d71c37c",
+    "bytes": 9677,
+    "sha256": "3471BA2BE632E475078DC391040E18FE2A281CAD9213CD54AB1DFCFA0968D5E5"
+  },
+  {
+    "path": "scripts/qa-app-split-screen.py",
+    "archived": "scripts/retired/qa-app-split-screen.py.txt",
+    "gitBlob": "7b0a9ebafc37bc0586dffb6902f5d89065526b4c",
+    "bytes": 1712,
+    "sha256": "5E70C788AF23CC993E4C0507F10278D3D7ED0D1EDC113AACD921796A6811EDD8"
+  },
+  {
+    "path": "scripts/qa-app-split-startup.mjs",
+    "archived": "scripts/retired/qa-app-split-startup.mjs.txt",
+    "gitBlob": "c54225851f0405a881bbaa3dfc8adbfe6bdb6f41",
+    "bytes": 7671,
+    "sha256": "03CA33559B593E130A1040FDD4EDF408C058124B1863910926519E778A24B52A"
+  },
+  {
+    "path": "scripts/qa-click-compat.mjs",
+    "archived": "scripts/retired/qa-click-compat.mjs.txt",
+    "gitBlob": "7c9acb3423bc8fba46cd6a89584e9533ee06867e",
+    "bytes": 5753,
+    "sha256": "3928356EEBC2B452F591DCCCE33539705584B78653FBFEE7ED2F8A862835A0F7"
+  },
+  {
+    "path": "scripts/qa-click-native.mjs",
+    "archived": "scripts/retired/qa-click-native.mjs.txt",
+    "gitBlob": "afd388cee40389c5cba1ec37b4e563a76fe50d8c",
+    "bytes": 5609,
+    "sha256": "029199CF272B22F46C878DB481C8AE96CD64B774A09DE542877D3DE456DB5C4A"
+  },
+  {
+    "path": "scripts/qa-click-render.mjs",
+    "archived": "scripts/retired/qa-click-render.mjs.txt",
+    "gitBlob": "d3ee4debe510b831fa15cc87a31fca51fd227360",
+    "bytes": 3262,
+    "sha256": "01C764AF6F85C2E22012178EDF5E723F9589353F9D63E579ED627DA4EF04E367"
+  },
+  {
+    "path": "scripts/qa-clinical-boundaries.mjs",
+    "archived": "scripts/retired/qa-clinical-boundaries.mjs.txt",
+    "gitBlob": "3548a8b97e5f1915b9a2b4de210cc3c24e67a865",
+    "bytes": 2572,
+    "sha256": "385459E3C0E843F1ABD9F6C1F9CF5EE4CE016A0E29034FC064ECB9625381FD1D"
+  },
+  {
+    "path": "scripts/qa-clinical-browser.mjs",
+    "archived": "scripts/retired/qa-clinical-browser.mjs.txt",
+    "gitBlob": "b5e4a9d0ba4eb11dc6a8184da490329c17008c49",
+    "bytes": 1264,
+    "sha256": "CCA789AFDD80F5FF3C47063979B09D1BCD587FDC0B3821CA6A9F409F92AA049A"
+  },
+  {
+    "path": "scripts/qa-clinical-motion.mjs",
+    "archived": "scripts/retired/qa-clinical-motion.mjs.txt",
+    "gitBlob": "6420406a15426b8dcf01694496a3b0a7fc788260",
+    "bytes": 6180,
+    "sha256": "A9F772EC66E25773DA3F8EF18DFD101326070ECB20BC411EEE9530D94824B12A"
+  },
+  {
+    "path": "scripts/qa-clinical-native.mjs",
+    "archived": "scripts/retired/qa-clinical-native.mjs.txt",
+    "gitBlob": "d16085e2a2e80ff96e6195ff509fdf8d767efd88",
+    "bytes": 5822,
+    "sha256": "D109F37ACE7071735F8BCE4A21B73D5373361E08B0BE3184DFB644B7E83CE023"
+  },
+  {
+    "path": "scripts/qa-clinical-source.mjs",
+    "archived": "scripts/retired/qa-clinical-source.mjs.txt",
+    "gitBlob": "828f93e7d2386643cff2128bf6c3564df016e03d",
+    "bytes": 934,
+    "sha256": "BFE36003C168E7E6DC11E67F2C9BA0896D40E60BCA02C43036D901B9370E5EBC"
+  },
+  {
+    "path": "scripts/qa-clinical-windows.py",
+    "archived": "scripts/retired/qa-clinical-windows.py.txt",
+    "gitBlob": "0c31032a614f42b0be2262655d49796ce9aee6a0",
+    "bytes": 6294,
+    "sha256": "53E7AB16C8811F3BDBA1FD0C2482615BFDB36DC89EF60536A9F305FE867B3A67"
+  },
+  {
+    "path": "scripts/qa-horizontal-native.mjs",
+    "archived": "scripts/retired/qa-horizontal-native.mjs.txt",
+    "gitBlob": "e0df280b7e14e68e132f4fc3372f2e970ad0a5de",
+    "bytes": 3733,
+    "sha256": "F97A67C2FA2AFB83F23FFA5354CF2DC9F4100126595F6AEDA3A0416D799F072E"
+  },
+  {
+    "path": "scripts/qa-horizontal-windows.py",
+    "archived": "scripts/retired/qa-horizontal-windows.py.txt",
+    "gitBlob": "5c1e24db6303822a6e2bcf328497426b9f79248f",
+    "bytes": 4855,
+    "sha256": "E4B059A2A82DC1939BEBA9D95B9C6D143A6E8D47E54532283F3AFD2D8D9B223B"
+  },
+  {
+    "path": "scripts/qa-hover-epochs.mjs",
+    "archived": "scripts/retired/qa-hover-epochs.mjs.txt",
+    "gitBlob": "d2202d57d834b17b219ab551389a4dc34847ce86",
+    "bytes": 4529,
+    "sha256": "59022172C575D828764B23ACEE4A1966A22E4A5346B889F9515BE9ED972195BE"
+  },
+  {
+    "path": "scripts/qa-hover-native.mjs",
+    "archived": "scripts/retired/qa-hover-native.mjs.txt",
+    "gitBlob": "51b39150ed76bd07a63789c09cc224d1d1c54dd0",
+    "bytes": 5240,
+    "sha256": "1A84171CF6277193D721FE98111FAE1A0192CBCD5965916A9CB52772D7E5BA80"
+  },
+  {
+    "path": "scripts/qa-motion-restored-native.mjs",
+    "archived": "scripts/retired/qa-motion-restored-native.mjs.txt",
+    "gitBlob": "454f344ecee1f47b27026895e7a6becb6efc8190",
+    "bytes": 9557,
+    "sha256": "2197CF2EE4E1CB412042C7CE244C81E8B879BE04385B4D80B3A6BE25A42607FA"
+  },
+  {
+    "path": "scripts/qa-motion-restored-reader.mjs",
+    "archived": "scripts/retired/qa-motion-restored-reader.mjs.txt",
+    "gitBlob": "738141545dc04fdf2d6f3426879d1bc796fd9147",
+    "bytes": 4239,
+    "sha256": "B1354E0F9B867369DAA28ED8F70D25B0EAA2F8B95BB79AC7B31FFE6D6700E10C"
+  },
+  {
+    "path": "scripts/qa-motion-witness.py",
+    "archived": "scripts/retired/qa-motion-witness.py.txt",
+    "gitBlob": "2c28b3520bb63af9b4e1909a211038ab3a2e50ba",
+    "bytes": 6522,
+    "sha256": "4416DD6478F97C35AFBC73BDD0E7481393A03E4F6461CE2638A60534EEA2CBAD"
+  },
+  {
+    "path": "scripts/qa-native.mjs",
+    "archived": "scripts/retired/qa-native.mjs.txt",
+    "gitBlob": "1270e43682255541c18f021881be1fbbf855bc89",
+    "bytes": 2856,
+    "sha256": "0529CCD08E9FB5546B7B1FB622089B23163A76881A1BB70643B4F8E9EB3A1D71"
+  },
+  {
+    "path": "scripts/qa-notch-native.mjs",
+    "archived": "scripts/retired/qa-notch-native.mjs.txt",
+    "gitBlob": "cabc6fd6a2b5120b7101d91ff8ce64977b102e34",
+    "bytes": 5156,
+    "sha256": "D30B98193638C2C99238D1C39161A7BD4B038FA65B570EC71CF5CD875DC89CED"
+  },
+  {
+    "path": "scripts/qa-notch-windows.py",
+    "archived": "scripts/retired/qa-notch-windows.py.txt",
+    "gitBlob": "394746985ebeac0b31c376718a540468628c002f",
+    "bytes": 5019,
+    "sha256": "45A69BF03124E4550ADF6664C790F41568F75533C1508B560C111C6598B2BFEC"
+  },
+  {
+    "path": "scripts/qa-optimization-native-latency.mjs",
+    "archived": "scripts/retired/qa-optimization-native-latency.mjs.txt",
+    "gitBlob": "4a17b3c4c191d201325572881ceaf8be3127d9db",
+    "bytes": 2751,
+    "sha256": "1AB3EF9FB35F1D0C5D931457D8CD100567A864CE7C402B991107B5B3F4DD91AE"
+  },
+  {
+    "path": "scripts/qa-optimization-native.mjs",
+    "archived": "scripts/retired/qa-optimization-native.mjs.txt",
+    "gitBlob": "db04ca7e7db44136bb02165617a92808da7c6017",
+    "bytes": 7750,
+    "sha256": "157BFCAD21750C725C6803ADBCDB7133D5E63E572196487616F2437F7E09584B"
+  },
+  {
+    "path": "scripts/qa-reader-focus.mjs",
+    "archived": "scripts/retired/qa-reader-focus.mjs.txt",
+    "gitBlob": "db0a611393ce89e7034d1daa9cc8f7184640891c",
+    "bytes": 1758,
+    "sha256": "DD437DD57AEE19ABCBC0FEF12A863B6152515BC73B0E7FD8C4EF653E5BADCC14"
+  },
+  {
+    "path": "scripts/qa-reader-focus.ps1",
+    "archived": "scripts/retired/qa-reader-focus.ps1.txt",
+    "gitBlob": "bc28a9b790dea1e8018ca1e7b7ce707e632ad477",
+    "bytes": 2397,
+    "sha256": "4AEC7D1B66707974C3F072B2A245B2587C3C80C7AA000363CEA9AA8FD40709B5"
+  },
+  {
+    "path": "scripts/qa-rust-native-cost.mjs",
+    "archived": "scripts/retired/qa-rust-native-cost.mjs.txt",
+    "gitBlob": "c6d0d5b1f028349ae35e0c451f00b6719029642f",
+    "bytes": 5672,
+    "sha256": "9D191C69CEF786D56C7BD293C85FE50F101F3BC3E902682D4767BF47671DA365"
+  },
+  {
+    "path": "scripts/qa-uiux-continuation.mjs",
+    "archived": "scripts/retired/qa-uiux-continuation.mjs.txt",
+    "gitBlob": "7106c0a356c8e356385502f887f9756852555ecf",
+    "bytes": 2741,
+    "sha256": "048BB5F29C9251B160746E1BE61E07229B0F5C8095F7BA9365F4CC8D2076CA06"
+  },
+  {
+    "path": "scripts/qa-uiux-final-native.mjs",
+    "archived": "scripts/retired/qa-uiux-final-native.mjs.txt",
+    "gitBlob": "9fd005208f03313e212fdc4084a82481a801f603",
+    "bytes": 5874,
+    "sha256": "D2811654C37AC2373CAB9FB66159A5467010DB64D1BF4DD635F3B9A62F455C10"
+  },
+  {
+    "path": "scripts/qa-uiux-final-preview.mjs",
+    "archived": "scripts/retired/qa-uiux-final-preview.mjs.txt",
+    "gitBlob": "258cdf1f4f359d96c3d2ead98eb9110d7c5cfeb4",
+    "bytes": 2326,
+    "sha256": "478A1028693F71B8DFFC97222264AB219BFAEE84D5265E8D9D7A8011248373BC"
+  },
+  {
+    "path": "scripts/qa-uiux-luminance-cost.mjs",
+    "archived": "scripts/retired/qa-uiux-luminance-cost.mjs.txt",
+    "gitBlob": "e334f00a49919b95373f3eb9bf537e8865ffa4fe",
+    "bytes": 744,
+    "sha256": "0C9AA7287B6E76468D5704DEFB97214FC9D4575F53D6C14E4F3496537B6DCFE6"
+  },
+  {
+    "path": "scripts/qa-uiux-native-cost.mjs",
+    "archived": "scripts/retired/qa-uiux-native-cost.mjs.txt",
+    "gitBlob": "01f97458e64a744eafdfc8100b56a954d4a86527",
+    "bytes": 1781,
+    "sha256": "0CECD092ED0B4BEF61B35E991F20182BA1CB6DA048D1CE81421D999EB418BCE9"
+  },
+  {
+    "path": "scripts/qa-uiux-observe.py",
+    "archived": "scripts/retired/qa-uiux-observe.py.txt",
+    "gitBlob": "e23b79951ceff66378cde4399848fea72f11f6de",
+    "bytes": 2252,
+    "sha256": "5F3E4E07350F560485947CA9ECD8EADD8B3F01977CE4AAD705DF92F0D354AB94"
+  },
+  {
+    "path": "scripts/qa-uiux-paint-cadence.mjs",
+    "archived": "scripts/retired/qa-uiux-paint-cadence.mjs.txt",
+    "gitBlob": "cf792414ed0d7caf95be5cd5f4fbfd43a57064ac",
+    "bytes": 2229,
+    "sha256": "4EC1BA954DFEFD649118023C738E5F71BDC318BC65089706AB52AAFC3D2DD9AD"
+  },
+  {
+    "path": "scripts/qa-uiux-preview.mjs",
+    "archived": "scripts/retired/qa-uiux-preview.mjs.txt",
+    "gitBlob": "40456c781c4913ccec1c9ac7baf31c58a53fc0fa",
+    "bytes": 2197,
+    "sha256": "FA4078FF6A9077EB6250A2D63355B47BF700B79508DD83FFD7301CD0A6EC16CF"
+  },
+  {
+    "path": "scripts/qa-uiux-refinement-screen.py",
+    "archived": "scripts/retired/qa-uiux-refinement-screen.py.txt",
+    "gitBlob": "69f07dfd70c0adaa884923079648eef20adf4cc5",
+    "bytes": 2287,
+    "sha256": "5C1ED3CCFD2969A0AD90CBB72064A50C3C2603801BEC42175ECCC392FF8430AC"
+  },
+  {
+    "path": "scripts/qa-uiux-shadow-windows.py",
+    "archived": "scripts/retired/qa-uiux-shadow-windows.py.txt",
+    "gitBlob": "d641ae381dd880d74efe974b26fdafeb4d092fb9",
+    "bytes": 6324,
+    "sha256": "91192C76564A9E52F51700BB87712855BEF9988B35ED86841BFD3908C95ED01D"
+  },
+  {
+    "path": "scripts/qa-uiux-transparency-probe.py",
+    "archived": "scripts/retired/qa-uiux-transparency-probe.py.txt",
+    "gitBlob": "163b65d6d0d7dbdf77c0d429abc1f0abfc1bb751",
+    "bytes": 2682,
+    "sha256": "CAAE1C226C6A253921B59D3AFBBF11FC371978FA8EC6F93ECC155E7ABED2014C"
+  },
+  {
+    "path": "scripts/qa-uiux-visual-native.mjs",
+    "archived": "scripts/retired/qa-uiux-visual-native.mjs.txt",
+    "gitBlob": "158449961e5dda95245c772899f133e316b9b412",
+    "bytes": 3489,
+    "sha256": "A6B6E0013DEEC626BD18181D024200316D7C793F0CE17271B600BECD6EEA674F"
+  },
+  {
+    "path": "scripts/qa-uiux-witness.py",
+    "archived": "scripts/retired/qa-uiux-witness.py.txt",
+    "gitBlob": "badd40c1c8196315c28a64ed451aba07ed312ab7",
+    "bytes": 911,
+    "sha256": "8A30FF6A0CAFE9037D15B3597334E116C08F62C8390D73E09D4F032B0CA6B7BF"
+  },
+  {
+    "path": "scripts/qa-windows.py",
+    "archived": "scripts/retired/qa-windows.py.txt",
+    "gitBlob": "572cf2383aa22f029bac1ee53362ad9df3a2fc54",
+    "bytes": 4271,
+    "sha256": "34F91D379589B8CC00E51C93A46D80BCC5D1F6F87F64F774D5A935506BF319B6"
+  },
+  {
+    "path": "scripts/refine-clinical-coexistence.py",
+    "archived": "scripts/retired/refine-clinical-coexistence.py.txt",
+    "gitBlob": "69f8b0ea9f0ee1278a884d70072649425d3d576a",
+    "bytes": 1089,
+    "sha256": "AB8B4415422D698654243E9B71304C0AE9E49DE8170D281CE136D33BBC55C4AB"
+  },
+  {
+    "path": "scripts/refine-clinical.py",
+    "archived": "scripts/retired/refine-clinical.py.txt",
+    "gitBlob": "04b7949bf5901e37c0f4bffa6453cc28660a2c33",
+    "bytes": 1476,
+    "sha256": "165904D09A578BD78CA2C92AD093EC44DBEBB0D397B6217D616AE79D0B16CC97"
+  },
+  {
+    "path": "scripts/report-uiux-continuation.py",
+    "archived": "scripts/retired/report-uiux-continuation.py.txt",
+    "gitBlob": "ee805948c11f973119c697538cb988667f6f2e3b",
+    "bytes": 4597,
+    "sha256": "A599DDB2ED83C3AAF952EAD8AFD8575213798ED481687E619917DB9D4404FE5B"
+  },
+  {
+    "path": "scripts/report-uiux-refinement.py",
+    "archived": "scripts/retired/report-uiux-refinement.py.txt",
+    "gitBlob": "6798b082e10298b8d5028c69a0ed4c2fc5ab5bd2",
+    "bytes": 6138,
+    "sha256": "1BCB5D38A6EF4D67E43A1403EA502AB7D9596A0291996A2ED6E85987A369BC75"
+  },
+  {
+    "path": "scripts/restore-clinical-motion.py",
+    "archived": "scripts/retired/restore-clinical-motion.py.txt",
+    "gitBlob": "90f4287e60ec551a0696419c4a07a84ae212b8ac",
+    "bytes": 4037,
+    "sha256": "8BDCBBDDB8974B1D14A8EA3562A0578BF3A570A4C5D9EF9586A95F240C0E6591"
+  },
+  {
+    "path": "scripts/restore-spec-motion.py",
+    "archived": "scripts/retired/restore-spec-motion.py.txt",
+    "gitBlob": "2a5b9b43a88c327cba5907f4172f51562451c3dd",
+    "bytes": 6041,
+    "sha256": "51CB02884C769C015E7BDA2C1EE79E7EC9B0A6B164BA116199045A5C20526787"
+  },
+  {
+    "path": "scripts/run-clinical-native-final.py",
+    "archived": "scripts/retired/run-clinical-native-final.py.txt",
+    "gitBlob": "2d72fdda155f3ca6c8ce7a21fea35f9a072fb014",
+    "bytes": 1100,
+    "sha256": "17A50DBE9D0D890A95B92A350AF02A896F79C162C99A3FA053BEBD64AF075FCE"
+  },
+  {
+    "path": "scripts/run-motion-e2e.py",
+    "archived": "scripts/retired/run-motion-e2e.py.txt",
+    "gitBlob": "6dd96f278d94db224b30306a23cd1808e5dc211d",
+    "bytes": 744,
+    "sha256": "4ED3A7A6163F7F548C7CC365C5A2CB2ABF4C367445602F87766DDA947CD9A980"
+  },
+  {
+    "path": "scripts/start-uiux-review.ps1",
+    "archived": "scripts/retired/start-uiux-review.ps1.txt",
+    "gitBlob": "c59a4f618da63e650dcdf6ad9cc833b8cf96adea",
+    "bytes": 2805,
+    "sha256": "C043BE4E6FEF077E7D4264836F0966DA9C18CA098CD448706B69731D6E35950A"
+  },
+  {
+    "path": "scripts/summarize-clinical-motion.py",
+    "archived": "scripts/retired/summarize-clinical-motion.py.txt",
+    "gitBlob": "e2ee63450dfcc4ce81524ea0f30636f7205cc9b3",
+    "bytes": 2815,
+    "sha256": "565DA06F194C9D5AAE52A6C23A260FE1E64854C8DAF25C3F3F1D359837A28574"
+  },
+  {
+    "path": "scripts/summarize-clinical-validation.py",
+    "archived": "scripts/retired/summarize-clinical-validation.py.txt",
+    "gitBlob": "186660e46b3359f3274756af10ad44e3fba4d610",
+    "bytes": 4052,
+    "sha256": "2C03B4BE035F5198F4CCF011897C71F41784D2282E4235109596778CDE5C372C"
+  },
+  {
+    "path": "scripts/uiux-baseline.py",
+    "archived": "scripts/retired/uiux-baseline.py.txt",
+    "gitBlob": "ce28d471ae9ce0fe882d7d4bcf816f31254e277d",
+    "bytes": 1451,
+    "sha256": "C5641C9600B73667DA648E451FF31A5CC9C2C916EC3B1B7427199A93B0D3B50B"
+  },
+  {
+    "path": "scripts/uiux-behavior-complete.py",
+    "archived": "scripts/retired/uiux-behavior-complete.py.txt",
+    "gitBlob": "48761e1c82a468d16da2c3b955cdae6bbc7cc7c4",
+    "bytes": 3597,
+    "sha256": "B3773EDA1006D40EB033684CACCF366773F1A54540773F2B37120459ED1CF6C1"
+  },
+  {
+    "path": "scripts/uiux-build-fixes.py",
+    "archived": "scripts/retired/uiux-build-fixes.py.txt",
+    "gitBlob": "30af63b4e5d073051df7285e631bb66ced9877d2",
+    "bytes": 728,
+    "sha256": "41BA42D4D44FBF365ED8CF1C3367965DC5FA3470F743DD92BEE741A343F543DC"
+  },
+  {
+    "path": "scripts/uiux-click-interruption.py",
+    "archived": "scripts/retired/uiux-click-interruption.py.txt",
+    "gitBlob": "e35701b869ce1398126026c3dd495575c5b48586",
+    "bytes": 525,
+    "sha256": "2A5679532672C88940936EA9C1D96FE665D64AC03DA48E05616D297F79E6A7EC"
+  },
+  {
+    "path": "scripts/uiux-complete.py",
+    "archived": "scripts/retired/uiux-complete.py.txt",
+    "gitBlob": "9402d64de4b0b01053bbb0215627e2cbc41abbb0",
+    "bytes": 4505,
+    "sha256": "35F29108DB6811FB6C9E910299D89EEB6E1D47D050FAC0538D097445619874FF"
+  },
+  {
+    "path": "scripts/uiux-controller-patch.py",
+    "archived": "scripts/retired/uiux-controller-patch.py.txt",
+    "gitBlob": "f77dc59648a15396a1470da836deb25efe71e1c3",
+    "bytes": 1799,
+    "sha256": "0984FE9A1106C33C396EC300E3F22D926B432E084B7B549A42EEB54B9033F7E4"
+  },
+  {
+    "path": "scripts/uiux-document-authority.py",
+    "archived": "scripts/retired/uiux-document-authority.py.txt",
+    "gitBlob": "f44dda427afc08d7ef665129748936736d83f73d",
+    "bytes": 2676,
+    "sha256": "4678FF1F5440EE70238728A5B7837FFB672405117D2BF0537CCD98483563A557"
+  },
+  {
+    "path": "scripts/uiux-final-commands.py",
+    "archived": "scripts/retired/uiux-final-commands.py.txt",
+    "gitBlob": "c6e199b54b7d52e52b1fe3e469e8e674c4a104fe",
+    "bytes": 1394,
+    "sha256": "1B73F10266C226D008A1537FC7F1FF8CEB938C65FDB4CBBC572790F0C4C2600E"
+  },
+  {
+    "path": "scripts/uiux-final-e2e.py",
+    "archived": "scripts/retired/uiux-final-e2e.py.txt",
+    "gitBlob": "f3effaad95493301524025d9b15beb4e04cc00b9",
+    "bytes": 1592,
+    "sha256": "2567C75B1E6E553432373CCF878C19DA435B6570E9CCC83097617C6397AE8F81"
+  },
+  {
+    "path": "scripts/uiux-final-report.py",
+    "archived": "scripts/retired/uiux-final-report.py.txt",
+    "gitBlob": "150c4260d741849b6f9d8b14a98f632d9d82c8ae",
+    "bytes": 6615,
+    "sha256": "FF823A43D95E253C8E25D7C2E539CF5B2C95350761E87CB1C0B66C6B67D71E93"
+  },
+  {
+    "path": "scripts/uiux-finish-behavior.py",
+    "archived": "scripts/retired/uiux-finish-behavior.py.txt",
+    "gitBlob": "48de2057f68af2c3d71e1acb40330da2908e5a42",
+    "bytes": 1488,
+    "sha256": "8A01DC3CDD7B44672A336660512B6E2146D09D3D9E5152025EDC2EC9C8547F18"
+  },
+  {
+    "path": "scripts/uiux-input-connect.py",
+    "archived": "scripts/retired/uiux-input-connect.py.txt",
+    "gitBlob": "2bdf4daf2e169e6a160555905ef8c35678507bb0",
+    "bytes": 1837,
+    "sha256": "EFAD8487E459B8B1C75984EEDA6888FC90B01BB0D6500B1EB1A9CF7A9F5B1241"
+  },
+  {
+    "path": "scripts/uiux-model-patch.py",
+    "archived": "scripts/retired/uiux-model-patch.py.txt",
+    "gitBlob": "8e580f2008006cad5e9fd0866608f318242fe683",
+    "bytes": 1402,
+    "sha256": "0683B02AA5AAF01E3332B0DFB24E10DDCBE06774ADA67B03294653503269F5C7"
+  },
+  {
+    "path": "scripts/uiux-native-patch.py",
+    "archived": "scripts/retired/uiux-native-patch.py.txt",
+    "gitBlob": "66ce56e583a356869c8c452450e4e174ac6e29de",
+    "bytes": 3312,
+    "sha256": "661F78ED8395CFDE88A688951391EBBD9F77103D6F57C3703414986B9A5E7791"
+  },
+  {
+    "path": "scripts/uiux-native-performance.py",
+    "archived": "scripts/retired/uiux-native-performance.py.txt",
+    "gitBlob": "ef252bec6baf1ab708d130902d235971a1223228",
+    "bytes": 3121,
+    "sha256": "9C476524EA0AAD7F395491C4C656E5A4BA9840C563F353C3C44CD8E38F3F3588"
+  },
+  {
+    "path": "scripts/uiux-normal-delivery.ps1",
+    "archived": "scripts/retired/uiux-normal-delivery.ps1.txt",
+    "gitBlob": "31e5a9fce450543df57afb12f2054a51c958ddb4",
+    "bytes": 1693,
+    "sha256": "64EDFA44F35EAC5D0A2AC68D6D523CF50497517B6DCC9970972080C9FF143570"
+  },
+  {
+    "path": "scripts/uiux-postflight-format.py",
+    "archived": "scripts/retired/uiux-postflight-format.py.txt",
+    "gitBlob": "23928b2320d2ddebaaa9fa03988144f1fcd21c8f",
+    "bytes": 1117,
+    "sha256": "EFD65ADEFA3CD073E8DE8D6290A48A748E1948CFA61C2E087C4B7B2ABFEFD05E"
+  },
+  {
+    "path": "scripts/uiux-preferences-patch.py",
+    "archived": "scripts/retired/uiux-preferences-patch.py.txt",
+    "gitBlob": "145397aa9e123a6250cf6ca844b7e571ba3a1035",
+    "bytes": 1665,
+    "sha256": "3317299AF5C250D73EBEA23C38172EB489E00966E5310BE1F416B6337EFE5BB7"
+  },
+  {
+    "path": "scripts/uiux-prepare-qa.py",
+    "archived": "scripts/retired/uiux-prepare-qa.py.txt",
+    "gitBlob": "a408f62de1bbc8e65abc5d6b4e54e425566d8c21",
+    "bytes": 1656,
+    "sha256": "8B4D19B2A073AE7B0292739DC2BD652DA2EC473F974E875FFA024D001AA2472B"
+  },
+  {
+    "path": "scripts/uiux-resume-baseline.py",
+    "archived": "scripts/retired/uiux-resume-baseline.py.txt",
+    "gitBlob": "b985a8fec72888b707c97757466737441c6dbdad",
+    "bytes": 1139,
+    "sha256": "C23E3A46C2614D713BEFE95CBF823DFDBD81529FA1F0352932D1CBAF9233432A"
+  },
+  {
+    "path": "scripts/uiux-shadow-witness-copy.py",
+    "archived": "scripts/retired/uiux-shadow-witness-copy.py.txt",
+    "gitBlob": "820aa86d505b27f698e9067be83e0c289e95ea8b",
+    "bytes": 669,
+    "sha256": "33AEF485C8B5FC3711151A4DB930C10799B997514603A836C7786CDF6A72ED43"
+  },
+  {
+    "path": "scripts/uiux-test-adapt.py",
+    "archived": "scripts/retired/uiux-test-adapt.py.txt",
+    "gitBlob": "18bcc12e24a0bb8700761263f9808d3b44c89a06",
+    "bytes": 1364,
+    "sha256": "FE131C6A7D51EDFD816AAD94E24F717DD81CB71EEC5AA31F0CCE0BFEFEBAB28F"
+  },
+  {
+    "path": "scripts/uiux-transition-fixes.py",
+    "archived": "scripts/retired/uiux-transition-fixes.py.txt",
+    "gitBlob": "00640e2ad32e527530f075d73c1deea893523b43",
+    "bytes": 2178,
+    "sha256": "5FFB992559DDA0845F340AFA02460AD8D3963C70E3C0F817EC749FF4B7EAC72E"
+  },
+  {
+    "path": "scripts/validate-clinical-build.py",
+    "archived": "scripts/retired/validate-clinical-build.py.txt",
+    "gitBlob": "0408c84a49f85e284cfb7573cf1f7eda0f8bbd32",
+    "bytes": 1488,
+    "sha256": "1B4FD159EB9E603493018379DE6DEF702FAACCEF27B6062CF2FD2D7FE4284D05"
+  },
+  {
+    "path": "scripts/validate-motion-restore.py",
+    "archived": "scripts/retired/validate-motion-restore.py.txt",
+    "gitBlob": "bede4724cd189bde8f33078f8f5469efb796545d",
+    "bytes": 1755,
+    "sha256": "FC2DF38AF4B3417B89EE09EDD5D4458B46589514CB63285DDE3BCE0D9A6EC7F6"
+  },
+  {
+    "path": "scripts/validate-uiux-continuation.py",
+    "archived": "scripts/retired/validate-uiux-continuation.py.txt",
+    "gitBlob": "8d65b9ee1667fdcc6c77eb1c77ad88297b6d8106",
+    "bytes": 2771,
+    "sha256": "A6CCF68D8B53761D428096CAD5A131C68D55C6CC56FA5D141B6CEB36A837A850"
+  },
+  {
+    "path": "scripts/verify-clinical-motion.py",
+    "archived": "scripts/retired/verify-clinical-motion.py.txt",
+    "gitBlob": "e3f33fae6bacc9c16dcc77b28b5d0fe3ecfdbb5b",
+    "bytes": 2369,
+    "sha256": "941209CD2B894A2651F95D22247F94FD47BAD3B661DAE15A34B54DB874EEA6E0"
+  }
+]

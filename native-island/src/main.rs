@@ -34,7 +34,6 @@ use std::{
     env, fs,
     io::{self, Write},
     path::PathBuf,
-    process::Command,
 };
 use window::{Client, Env, Event, Wake};
 
@@ -387,31 +386,7 @@ impl Client for Island {
     }
 }
 
-fn launch(name: &str, development: &str) -> Result<(), Box<dyn std::error::Error>> {
-    let sibling = env::current_exe()?.with_file_name(name);
-    let exe = if sibling.is_file() {
-        sibling
-    } else {
-        PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(development)
-    };
-    Command::new(exe)
-        .args(env::args_os().skip(1).filter(|arg| arg != "--studio"))
-        .spawn()?;
-    Ok(())
-}
 fn main() -> Result<(), Box<dyn std::error::Error>> {
-    if env::args().any(|a| a == "--studio") {
-        return launch(
-            "samewave-workbench.exe",
-            "../workbench/src-tauri/target/release/samewave-workbench.exe",
-        );
-    }
-    if env::args().any(|a| a == "--legacy") {
-        return launch(
-            "samewave-island-legacy.exe",
-            "../src-tauri/target/release/samewave-island.exe",
-        );
-    }
     let _graphics = typeface::initialize()?;
     #[cfg(feature = "qa")]
     if env::args().nth(1).as_deref() == Some("--render-parity") {

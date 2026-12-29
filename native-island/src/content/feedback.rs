@@ -156,7 +156,7 @@ pub(super) fn ease_out(p: f64) -> f64 {
 }
 
 // Start, pause and resume are actions of the same physical button. Keep its
-// release spring through the glyph swap, as React does for the mounted node.
+// release spring through the glyph swap, even while a new glyph is visible.
 fn same_button(a: &Action, b: &Action) -> bool {
     let timer = |v: &Action| matches!(v, Action::Personal("start" | "pause" | "resume"));
     a == b || (timer(a) && timer(b))

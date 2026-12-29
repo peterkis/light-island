@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["native-island", "business-host", "mock-source", "xtask"]
+default-members = ["native-island", "business-host"]
+exclude = ["vendor/gpui_renderer_d3d11"]
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+strip = true
+panic = "abort"

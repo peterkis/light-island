@@ -214,7 +214,7 @@ impl Window {
             for (slot, unit) in tip.iter_mut().zip("同频 Island · 模拟原型".encode_utf16()) {
                 *slot = unit;
             }
-            let png = include_bytes!("../../../src-tauri/icons/32x32.png");
+            let png = include_bytes!("../../assets/32x32.png");
             let icon = NOTIFYICONDATAW {
                 cbSize: size_of::<NOTIFYICONDATAW>() as _,
                 hWnd: h,

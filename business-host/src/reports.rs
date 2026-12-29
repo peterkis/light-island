@@ -4,6 +4,7 @@ use crate::business_wire::{Card, Catalog, Detail, Finding, Signal, READ_MS};
 use serde_json::Value;
 
 pub const SAMPLE_COUNT: usize = 1200;
+pub const SEARCH_HINT: &str = "搜索报告编号、标题或院区";
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Filter {
     #[default]
@@ -183,9 +184,12 @@ impl Search {
         match self.source {
             Source::Waiting => "正在连接主岛",
             Source::Demo => "本机合成样例",
-            Source::Live => "工作台合成来源",
+            Source::Live => "在线合成来源",
             Source::Blocked => "来源不可用",
         }
+    }
+    pub fn empty_online_catalog(&self) -> bool {
+        self.source == Source::Live && self.rows.is_empty()
     }
     pub fn scope(&mut self, generation: u64, catalog: Catalog) {
         if generation <= self.generation {
@@ -250,7 +254,8 @@ impl Search {
             .collect();
         signal
     }
-    // A click starts a fresh session. A duplicate wake never calls this method.
+    // An explicit selection starts a read or reveals the same unexpired one.
+    // A duplicate wake never calls this method.
     pub fn select(&mut self, window: u64, index: usize, now: u64) -> Vec<Signal> {
         let Some(&slot) = self.visible.get(index) else {
             return vec![];
@@ -366,6 +371,20 @@ mod tests {
         m.scope(1, Catalog::Local);
         assert_eq!(m.source, Source::Live);
         assert!(m.rows.is_empty() && !m.loading && m.report.is_none());
+    }
+
+    #[test]
+    fn an_empty_source_is_distinct_from_a_filter_miss_and_a_blocked_source() {
+        let mut m = Search::default();
+        m.scope(1, Catalog::Online(vec![]));
+        assert!(m.empty_online_catalog());
+        m.scope(2, Catalog::Online(vec![card()]));
+        m.filter(1, "WBC", Filter::All);
+        assert!(m.visible.is_empty() && !m.empty_online_catalog());
+        m.filter(1, "L-77 检验 甲", Filter::All);
+        assert_eq!(m.visible, vec![0]);
+        m.scope(3, Catalog::Blocked);
+        assert!(!m.empty_online_catalog());
     }
 
     #[test]

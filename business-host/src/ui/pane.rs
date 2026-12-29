@@ -70,7 +70,7 @@ impl Pane {
     pub(super) fn new(session: Session, window: &mut Window, cx: &mut Context<Self>) -> Self {
         let placeholder = match session.tool() {
             Tool::Ask => "输入关于灵动岛的问题",
-            Tool::Reports => "搜索编号、检验项目或科室",
+            Tool::Reports => crate::reports::SEARCH_HINT,
         };
         let limit = session.input_limit();
         let input = cx.new(|cx| {

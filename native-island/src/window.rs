@@ -20,14 +20,10 @@ use windows_sys::{
     },
 };
 
-#[path = "../../src-tauri/src/clinical_region.rs"]
 mod clinical_region;
 #[cfg(test)]
-#[path = "../../scripts/rust-performance-reference.rs"]
 pub(crate) mod performance_reference;
-#[path = "../../src-tauri/src/platform_motion.rs"]
 mod platform_motion;
-#[path = "../../src-tauri/src/shadow_raster.rs"]
 pub(crate) mod shadow_raster;
 
 use crate::business_wire::Tool;

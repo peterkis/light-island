@@ -28,9 +28,8 @@ pub(crate) fn pill_plan(scale: f64, mut shadow: Shadow) -> ((i32, i32), (i32, i3
 }
 
 fn plan(width: i32, top: i32, available_height: f64, scale: f64) -> Result<Plan, String> {
-    let tokens: serde_json::Value =
-        serde_json::from_str(include_str!("../../../src/clinical/tokens.json"))
-            .map_err(|e| e.to_string())?;
+    let tokens: serde_json::Value = serde_json::from_str(include_str!("../../assets/tokens.json"))
+        .map_err(|e| e.to_string())?;
     let n = |path| {
         tokens
             .pointer(path)

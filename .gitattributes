@@ -37,10 +37,16 @@ native-island/Cargo.toml text eol=crlf
 native-island/icon.rc text eol=crlf
 business-host/** text=auto eol=lf
 shared/business_wire.rs text eol=lf
-scripts/desktop-app.mjs text eol=lf
-scripts/hybrid-qa/** text eol=lf
-scripts/qa-hybrid.py text eol=lf
-scripts/qa-native-rust.py text eol=lf
-scripts/island_gpu_counters.py text eol=lf
-scripts/rust-parity/** text=auto eol=lf
-src-tauri/src/shadow_raster.rs text eol=lf
+mock-source/** text=auto eol=lf
+xtask/** text=auto eol=lf
+Cargo.lock text eol=lf
+evidence/pure-rust-20261228/** -text whitespace=cr-at-eol
+vendor/** text=auto eol=lf
+native-island/tests/timelines/*.gz -text
+native-island/assets/*.json text eol=lf
+native-island/assets/*.bin -text
+native-island/assets/*.ico -text
+native-island/assets/*.png -text
+shared/*.json text eol=lf
+mock-source/catalogue.json text eol=lf
+evidence/pure-rust-frames-20261228/** -text whitespace=cr-at-eol

@@ -88,19 +88,7 @@ fn executable() -> io::Result<PathBuf> {
     if sibling.is_file() {
         return Ok(sibling);
     }
-    // A deployed binary must never search PATH or a developer's source tree.
-    let base = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
-    for profile in ["release", "debug"] {
-        if island.parent() == Some(base.join("target").join(profile).as_path()) {
-            let path = base
-                .join("../business-host/target")
-                .join(profile)
-                .join("samewave-business.exe");
-            if path.is_file() {
-                return Ok(path);
-            }
-        }
-    }
+    // A missing sibling must never trigger a search of PATH or the source tree.
     Err(io::ErrorKind::NotFound.into())
 }
 
