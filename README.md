@@ -1,44 +1,37 @@
-# 同频 · Samewave Island
+# 同频灵动岛
 
-Windows 合成数据原型，包含**灵动岛**和**原型工作台**两款应用。灵动岛用 Rust / Win32 常驻，默认由 CPU 绘制。第一次打开 AI 问答或检验报告检索时，灵动岛才启动共享的 GPUI Kit 业务宿主。工作台用 Tauri 2、React 和 TypeScript 独立运行，提供合成来源与预览。
+同频是一款 Windows x64 桌面原型。常驻主岛负责计时和通知，第一次打开 AI 问答或检验报告检索时才启动业务宿主。两个业务窗口可以同时使用。所有场景使用虚构资料，问答是本地检索演示。
 
-只用虚构资料。当前问答仅检索内置说明，未连接模型。报告只读，无医院接入、接收确认或诊疗功能。
+## 运行
 
-[操作与故障处理](docs/RUST-HYBRID.md) · [开发文档](docs/README.md) · [演进方向](docs/ROADMAP.md) · [术语](GLOSSARY.md) · [架构决策](docs/adr/0001-resident-island-on-demand-windows.md)
-
-## 从源码启动
-
-仓库提供源码和验证记录。Windows 构建需要 Node.js、npm、Rustup、MSVC 和 Windows SDK，具体版本见[构建说明](docs/RUST-HYBRID.md#运行和构建)。已有同目录发行文件时可跳过构建。
+使用便携包时，完整解压后双击 `samewave-island.exe`，保持 `samewave-business.exe` 在同一目录。使用源码时，在 Windows 安装 Rustup、MSVC C++ 构建工具和 Windows SDK，进入仓库根目录运行以下命令。
 
 ```powershell
-npm ci
-npm run desktop:build
-.\start-prototype.cmd
+cargo xtask start
 ```
 
-| 使用方式 | 怎么启动 | 需要的文件 |
-| --- | --- | --- |
-| 只用灵动岛 | 双击 `dist/desktop/samewave-island.exe` 或运行 `.\scripts\start-prototype.ps1 -IslandOnly` | 让同版 `samewave-business.exe` 与主岛同目录，助手由主岛按需启动 |
-| 只用原型工作台 | 运行 `.\scripts\start-prototype.ps1 -WorkbenchOnly` | `dist/desktop/samewave-workbench.exe` 和 WebView2 |
-| 联合演示 | 启动两款应用，在工作台将“实验目标”从“工作台独立预览”切换到“桌面灵动岛” | 三个 EXE 放在 `dist/desktop/`，默认合成来源使用回环端口 17322 |
-
-只编译岛和助手可用 `npm run desktop:build:island`。直接运行 EXE 无需 Node。主岛可从托盘退出，工作台单独关闭。`.\stop-prototype.cmd` 请求本目录的两款应用正常退出，助手随主岛回收。`dist/desktop/` 是当前构建输出，历史便携包与性能页见[版本记录](docs/ARCHIVE.md)。
-
-## 第一次体验
-
-| 操作 | 预期结果 |
+| 操作 | 结果 |
 | --- | --- |
-| Ctrl+Alt+Space | 打开主岛，开始个人计时。收起后拖出计时器停放，拖近出现液桥时松手归并。减弱动效时可直接拖回 |
-| Ctrl+Alt+Q | 打开 AI 问答，可试问“如何拖出计时器”，按 Esc 停止输出 |
-| Ctrl+Alt+L | 打开检验报告检索。单独启动且尚未连接来源时可搜“血常规”。连接工作台后，在工作台选中桌面目标，重播“收到检验报告” |
-| 中键点击主岛或右键点击托盘图标 | 打开同一组工具入口，查看快捷键冲突和实际渲染状态 |
+| Ctrl+Alt+Space | 打开消息中心 |
+| Ctrl+Alt+Q | 打开 AI 问答，试问“如何拖出计时器” |
+| Ctrl+Alt+L | 打开检验报告检索，试搜“血常规”或“DEMO-1200” |
+| 中键点击主岛或右键点击托盘图标 | 打开菜单，快捷键冲突时仍可从菜单进入 |
+| 在紧凑状态拖动计时器 | 拖离后停放，再靠近主岛，看到液桥时松手归并 |
+| 托盘菜单中的“退出同频” | 退出主岛和它启动的业务宿主 |
 
-**已连接但列表为空时**，检查实验目标、模拟岗位、来源状态和筛选条件。来源目录为空时不会切换为本机样例。关闭工作台会断开该来源并使相关阅读失效，个人计时继续。
+主岛默认用 CPU。运行 `cargo xtask start --renderer=auto` 可在下一次启动时优先使用 GPU。业务窗口独立选择 GPU 或 Win32 兼容后端。完整操作和参数见[便携使用指南](docs/PORTABLE.md)。
 
-业务窗口优先使用 GPU，无法使用时可回退到 Win32 兼容控件。关窗即结束对应会话，最后一扇业务窗口关闭后助手默认保温 30 秒。可用 `-BusinessIdleMs 0` 关闭保温。主岛的 `-Renderer` 和业务窗口的 `-BusinessRenderer` 分别配置。
+## 开发
 
-## 开发与验证
+| 命令 | 用途 |
+| --- | --- |
+| `cargo build --locked --release` | 构建主岛和按需宿主 |
+| `cargo xtask stop` | 只退出当前工作区 Release 路径下的主岛 |
+| `cargo run --locked -p samewave-mock` | 显式启动[无界面模拟服务](docs/MOCK-SOURCE.md)，不随产品启动或分发 |
+| `cargo test --locked --workspace --all-features` | 验证四个工作区成员 |
+| `cargo xtask verify` | 核对 Windows 依赖、文档入口、设计输入和回放夹具 |
+| `cargo xtask package` | 在 `dist/` 生成带校验清单和许可说明的便携目录与 ZIP |
 
-- [脚本入口](scripts/README.md)区分原生开发、工作台和网页对照。`npm run build` 只生成前端资源。`npm run desktop:build` 才生成桌面发行文件。
-- [验证指南](docs/agents/validation.md)列出 `npm run check`、隔离 Chrome、Cargo 和原生交互各自覆盖的范围。桌面动效实现与逐帧复测见[原生岛](docs/RUST-ISLAND.md)。
-- [第 37 轮动效](evidence/rust-hybrid-20261226/README.md)和[同机性能对照](evidence/rust-hybrid-20261226/performance/README.md)只描述当时的候选。与前一版 Rust 一致的画面仍可能与 WebView2 有像素差异。
+根目录固定 Rust 1.101.0。首次构建需要获取锁定的依赖，内存紧张时可先执行 `$env:CARGO_BUILD_JOBS='1'`。运行便携包无需安装开发工具，需要 Windows 系统组件和 Visual C++ x64 运行库。仓库中的原始设计文件和历史证据不参与产品构建。
+
+[文档索引](docs/README.md) · [规划](docs/ROADMAP.md) · [术语](GLOSSARY.md) · [验证](docs/agents/validation.md) · [迁移记录](docs/ARCHIVE.md)

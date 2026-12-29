@@ -1,4 +1,4 @@
-//! Desktop counterpart of useClinicalLayout. One synchronous, finite timeline
+//! One synchronous, finite timeline
 //! owns the shell, input contour, content handoff and child reveals. Its only
 //! content identifier is an opaque revision. No source or report data is held.
 mod easing;

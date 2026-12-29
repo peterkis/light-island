@@ -148,7 +148,7 @@ impl Layout {
 
 type Point = [f64; 2];
 
-// Quantize the original SVG control points exactly where geometry.ts uses
+// Quantize the original SVG control points exactly where the reference uses
 // toFixed(4). Region tessellation keeps the unrounded double coordinates.
 fn svg([x, y]: Point) -> [f32; 2] {
     [x, y].map(|n| ((n * 10000.).round() / 10000.) as f32)

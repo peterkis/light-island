@@ -1,0 +1,54 @@
+[
+  {
+    "test": "source-export",
+    "reference": "5d02b3e9cc87daa3de369c922c3c97fb75ce16fe688addd893cd34debb94c28f",
+    "candidate": "306313d70dbfc92bd63b0cd5f810c5edd4cfe8188e884fd459186e896b9bded9",
+    "renderer": "cpu",
+    "scenarios": 23,
+    "frames": 6556.0,
+    "identicalPNGs": 6556.0,
+    "geometryMismatches": 0,
+    "differentPixels": 0,
+    "adapter": null,
+    "rawSHA256": "EA7E0DC811745EF5D2B4E55D94B66B904F622B41222EF4A9DA5E76BFF5455965"
+  },
+  {
+    "test": "source-export",
+    "reference": "5d02b3e9cc87daa3de369c922c3c97fb75ce16fe688addd893cd34debb94c28f",
+    "candidate": "306313d70dbfc92bd63b0cd5f810c5edd4cfe8188e884fd459186e896b9bded9",
+    "renderer": "gpu",
+    "scenarios": 23,
+    "frames": 6556.0,
+    "identicalPNGs": 6556.0,
+    "geometryMismatches": 0,
+    "differentPixels": 0,
+    "adapter": "Intel(R) Iris(R) Xe Graphics",
+    "rawSHA256": "EA7E0DC811745EF5D2B4E55D94B66B904F622B41222EF4A9DA5E76BFF5455965"
+  },
+  {
+    "test": "main",
+    "reference": "5d02b3e9cc87daa3de369c922c3c97fb75ce16fe688addd893cd34debb94c28f",
+    "candidate": "5f20d2a0a8402496bd372dabdbaca97a1188518043586407dc08ada17a9d1d0a",
+    "renderer": "cpu",
+    "scenarios": 23,
+    "frames": 6556.0,
+    "identicalPNGs": 6556.0,
+    "geometryMismatches": 0,
+    "differentPixels": 0,
+    "adapter": null,
+    "rawSHA256": "326B3ED281DEAB31320F0828E50E13D7D03D4DFE77EDE5F6E44FCFA479B2F799"
+  },
+  {
+    "test": "main",
+    "reference": "5d02b3e9cc87daa3de369c922c3c97fb75ce16fe688addd893cd34debb94c28f",
+    "candidate": "5f20d2a0a8402496bd372dabdbaca97a1188518043586407dc08ada17a9d1d0a",
+    "renderer": "gpu",
+    "scenarios": 23,
+    "frames": 6556.0,
+    "identicalPNGs": 6556.0,
+    "geometryMismatches": 0,
+    "differentPixels": 0,
+    "adapter": "Intel(R) Iris(R) Xe Graphics",
+    "rawSHA256": "326B3ED281DEAB31320F0828E50E13D7D03D4DFE77EDE5F6E44FCFA479B2F799"
+  }
+]

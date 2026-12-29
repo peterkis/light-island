@@ -1,4 +1,4 @@
-//! Process-owned v2 client for the synthetic workbench. The UI never waits for
+//! Process-owned v2 client for the synthetic source. The UI never waits for
 //! the socket. A disconnect discards queued private data before waking the HWND.
 
 use futures_util::{SinkExt, StreamExt};
@@ -29,11 +29,11 @@ const REQUEST_TTL: Duration = Duration::from_secs(10);
 type Socket = WebSocketStream<MaybeTlsStream<TcpStream>>;
 
 /// Ignore host resolution entirely. A malformed explicit endpoint disables
-/// the connection instead of accidentally selecting a different workbench.
+/// the connection instead of accidentally selecting a different source.
 pub fn source_port() -> u16 {
     match env::var_os("ISLAND_DEMO_URL") {
         Some(url) => url.to_str().and_then(loopback_port).unwrap_or_default(),
-        None => env::var_os("ISLAND_DEMO_PORT").map_or(17322, |value| {
+        None => env::var_os("ISLAND_DEMO_PORT").map_or(0, |value| {
             value
                 .to_str()
                 .and_then(|p| p.parse().ok())
@@ -152,7 +152,7 @@ impl Inbox {
     fn pop(&mut self) -> Option<Event> {
         let event = self.events.pop_front()?;
         // A UI still processing the previous socket cannot use a new writer,
-        // even when reconnecting to the same workbench session.
+        // even when reconnecting to the same source session.
         if event == Event::Connection("online") {
             self.session.as_mut()?.online = true;
         }
@@ -321,8 +321,6 @@ async fn handshake(socket: &mut Socket, client: &str) -> Option<String> {
                     .await
                     .ok()?;
             }
-            // The Node development source also greets historical viewers.
-            Some("hello") if session.is_some() => continue,
             Some("transport:ready")
                 if session.is_some()
                     && value["sourceSessionId"].as_str() == session.as_deref()

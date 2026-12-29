@@ -1,6 +1,6 @@
 //! Static, transparent variants of the project's Lucide SVGs. The source
 //! paths remain authoritative for animation, new colors and unlisted sizes.
-//! See scripts/generate-native-icons.mjs and LUCIDE-LICENSE.
+//! See LUCIDE-LICENSE and the checked-in assets directory.
 use std::{collections::HashMap, sync::OnceLock};
 use tiny_skia::{IntRect, Pixmap};
 

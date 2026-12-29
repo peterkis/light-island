@@ -1,0 +1,93 @@
+[
+  {
+    "name": "verified",
+    "sha256": "8759F718C652B8C36DAD8D3FC61D3C5CC8F827FF3EEC2AFFD06A27D59DC2E43E",
+    "tail": [
+      "    Finished `dev` profile [unoptimized] target(s) in 15.07s",
+      "Verified 40 immutable inputs, 19 guides and the Windows dependency graph"
+    ]
+  },
+  {
+    "name": "workspace05",
+    "sha256": "DE566CB233CCE9E1ECC55744E0E2FE1E63FF5429B47C65238232C8F0AA42F2C0",
+    "tail": "    Finished `test` profile [unoptimized] target(s) in 21.43s"
+  },
+  {
+    "name": "hardware05",
+    "sha256": "C726070CC03B9340354493C1B9D6293D624CF16302A7EFCD578C8EDD13DFF980",
+    "tail": "    Finished `test` profile [unoptimized] target(s) in 1.25s"
+  },
+  {
+    "name": "clippy05",
+    "sha256": "35B840FBB7E4953FFB9485509F79E68EA4FAE3B9F57556AC4D21E8CDBB86126A",
+    "tail": "    Finished `dev` profile [unoptimized] target(s) in 12.42s"
+  },
+  {
+    "name": "product",
+    "sha256": "E4ED99B3896008864C397998D9C0FB80CCDF34FA96D896183EFC4846DC148166",
+    "tail": "    Finished `release` profile [optimized] target(s) in 35m 36s"
+  },
+  {
+    "name": "candidate",
+    "sha256": "352D55D69BD186736233B35DFCBA6AC897ED52D8381DDEB1D17DBC1E5C88C6C5",
+    "tail": "    Finished `release` profile [optimized] target(s) in 10m 34s"
+  },
+  {
+    "name": "baseline",
+    "sha256": "877E7E882B940D957DA72069DBDDDDA539CAD9967541618E08E66C7BEEDCBA4E",
+    "tail": "    Finished `release` profile [optimized] target(s) in 24m 25s"
+  },
+  {
+    "name": "parity",
+    "sha256": "3BF22F2610595A005E6CADBDF5A75E0AE1D3AAD0A1C64FF80C45DB28DB8282D0",
+    "tail": [
+      "    Finished `release` profile [optimized] target(s) in 34.68s",
+      "gpu standard tether-solo2: 13112 frames, 0 differences"
+    ]
+  },
+  {
+    "name": "parity-pair",
+    "sha256": "BBADF2F3F8300FFFB5432DEF924A6406B981A9E1995A8A2B39D47D62C51BC376",
+    "tail": [
+      "    Finished `dev` profile [unoptimized] target(s) in 4.91s",
+      "gpu standard tether-solo2: 13112 frames, 0 differences"
+    ]
+  },
+  {
+    "name": "package02",
+    "sha256": "A7968B0FF32BEA3D9897674CEA09FBA18FE2FCF910F404535DED5409D24C47E0",
+    "tail": [
+      "    Finished `dev` profile [unoptimized] target(s) in 19.73s",
+      "    Finished `release` profile [optimized] target(s) in 1m 18s",
+      "7308d767c60cff4061a994b97a2c463f2537047f4424bdac805b71a6c0840f15  dist\\samewave-windows-x64-01dd5f45fb09.zip"
+    ]
+  },
+  {
+    "name": "repackage",
+    "sha256": "BA0BAC9DAEB65FF1A36D5C328C17746E7DD4DC5904B37155CFAD8288472496D6",
+    "tail": [
+      "    Finished `dev` profile [unoptimized] target(s) in 0.51s",
+      "    Finished `release` profile [optimized] target(s) in 1.38s",
+      "7308d767c60cff4061a994b97a2c463f2537047f4424bdac805b71a6c0840f15  dist\\samewave-windows-x64-01dd5f45fb09.zip"
+    ]
+  },
+  {
+    "name": "launch03",
+    "sha256": "CBD73B1C5652DBD865CB127693B2B2825B4AFE6A8B942B394CBE2344FA5A5F2E",
+    "tail": [
+      "    Finished `dev` profile [unoptimized] target(s) in 1.95s",
+      "    Finished `release` profile [optimized] target(s) in 4.94s",
+      "Island launch requested (PID 10772)"
+    ]
+  },
+  {
+    "name": "stop03",
+    "sha256": "4FEFE3A86DE2861582638030A4CF6E72DB8C33E234FB524B1857FA856A297FBD",
+    "tail": "    Finished `dev` profile [unoptimized] target(s) in 1.05s"
+  },
+  {
+    "name": "wrong-root",
+    "sha256": "73D089CB7EAE906D270AE1B48D4EB25185F2C3606DE5CEB592C3D98C0F9ACC5A",
+    "tail": "Error: run cargo xtask in the checkout that built this driver"
+  }
+]

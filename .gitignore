@@ -1,28 +1,13 @@
-node_modules/
-dist/
-src-tauri/target/
-.firecrawl/
+/target/
+/dist/
 *.log
-*.tsbuildinfo
 .env
 .env.local
 .env.*
 !.env.example
 *.pid
-.prototype-transfer.b64
-.horizontal-transfer.b64
-.clinical-transfer.b64
-.horizontal-patch-stage/
 evidence/backups/
 evidence/**/temp/
-# Windows device name. Byte-for-byte tracked copy in main-baseline-20261227.
+# Reserved Windows device name, preserved in main-baseline-20261227.
 /evidence/rust-island-gpu-20261226/tether/com1.json
-playwright-report/
-test-results/
-# Python bytecode from desktop QA scripts.
-/scripts/**/__pycache__/
-
-workbench/src-tauri/target/
-
-native-island/target/
-business-host/target/
+evidence/**/test-results/

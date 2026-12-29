@@ -19,9 +19,9 @@ fn close(actual: f64, expected: f64) {
 fn resting_sizes_match_the_generated_clinical_and_reader_tokens() {
     use Surface::*;
     let ui: serde_json::Value =
-        serde_json::from_str(include_str!("../../../src/clinical/tokens.json")).unwrap();
+        serde_json::from_str(include_str!("../../assets/tokens.json")).unwrap();
     let lab: serde_json::Value =
-        serde_json::from_str(include_str!("../../../src/clinical/lab-reader/tokens.json")).unwrap();
+        serde_json::from_str(include_str!("../../assets/lab-tokens.json")).unwrap();
     for (surface, w, h, radius) in [
         (Idle, "idle/width", "idle/height", "idle/bottomRadius"),
         (
@@ -88,7 +88,7 @@ fn accessibility_limits_and_short_screens_use_reader_specific_geometry() {
 
 #[test]
 fn trajectory_matches_spring_ts_at_60_and_120_hz() {
-    // Values captured from spring.ts + geometry.ts, including a post-peak
+    // Values captured from the reference spring and geometry, including a post-peak
     // frame. Use exactly i*1000/hz to retain the original dt/substep rounding.
     for (hz, last, w, h, vx, vy, r) in [
         (
@@ -148,7 +148,7 @@ fn hit_region_and_composite_share_the_same_curves_and_neck() {
     assert_eq!(paths.body.bounds().left(), -10.);
     assert_eq!(paths.body.bounds().right(), 279.7345);
     assert_eq!(paths.rim.points()[0].x, 279.7345);
-    // geometry.ts shapePolygons sums before horizontal canvas placement.
+    // The reference polygon builder sums before horizontal canvas placement.
     assert_eq!(paths.polygons.len(), 3);
     for (points, (len, x, y)) in paths.polygons.iter().zip([
         (101, 13476.726170000004, 2379.7247498920306),

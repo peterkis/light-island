@@ -46,6 +46,7 @@ fn bytes(blob: &ID3DBlob) -> &[u8] {
 
 fn main() {
     println!("cargo:rerun-if-changed=icon.rc");
+    println!("cargo:rerun-if-changed=assets/icon.ico");
     embed_resource::compile("icon.rc", embed_resource::NONE)
         .manifest_required()
         .expect("compile island icon");

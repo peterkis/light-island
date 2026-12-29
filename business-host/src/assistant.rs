@@ -1,5 +1,5 @@
 //! Local help is a replaceable, self-contained answer source. Its only
-//! argument is the user's question. It has no report or workbench handle.
+//! argument is the user's question. It has no report or source handle.
 pub(crate) trait AnswerSource {
     fn search(&self, question: &str) -> Answer;
 }

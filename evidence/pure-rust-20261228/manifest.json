@@ -1,0 +1,601 @@
+{
+  "preMigrationCommit": "6b740d39b130cafe7babd09c9e75b8888cd57a1c",
+  "productsAndInputsMatchingCheckedExport": 127,
+  "workspaceWindowsPackages": 425,
+  "runtimeModulesInspected": true,
+  "core": "Finished `dev` profile [unoptimized] target(s) in 12.42s",
+  "artifactFiles": [
+    {
+      "file": ".cargo/config.toml",
+      "sha256": "37A4A1141F5A88DF1E9B1D7C13D78279AAB7B144B9FDBE31C59D16C33636BDC8"
+    },
+    {
+      "file": ".github/workflows/validate.yml",
+      "sha256": "9779559A1CE12CC40A09D25596E0CFA09E9DF12EFFE3070342EDA6E590D3A9E1"
+    },
+    {
+      "file": "Cargo.lock",
+      "sha256": "BC62894194E8A7CDD3A80B09DE18603D98FC4471962F4415304C46241B570EF1"
+    },
+    {
+      "file": "Cargo.toml",
+      "sha256": "C7912C5D5DCA09DB945FEBFB37B9286C501E7201337D078850FDD548CA2FC551"
+    },
+    {
+      "file": "business-host/Cargo.toml",
+      "sha256": "67531B034FA88CAE084ED676C08E9A61ACC2B8E47E2A6125CCD8A25AA0CC24AB"
+    },
+    {
+      "file": "business-host/src/assistant.rs",
+      "sha256": "4F5F5F6A2AFF3C6BFB8B07AD2B3519CCDB99DA51DCB13B9D93B30029F1554C76"
+    },
+    {
+      "file": "business-host/src/main.rs",
+      "sha256": "6B20CD6BF334689941AB61FFBCABC4018FDFD6B8DD776B91AE87769DFF61FE8C"
+    },
+    {
+      "file": "business-host/src/model.rs",
+      "sha256": "DAD5FE358F8B6FA2498A6C5B6D642C3FAAE0D50A9357E85CAAA42B93B1F19527"
+    },
+    {
+      "file": "business-host/src/native.rs",
+      "sha256": "4FDFEE851925CDC2B7075CB8B5697574E8AB45721F5E79752E0846F1A4D1B8B5"
+    },
+    {
+      "file": "business-host/src/reports.rs",
+      "sha256": "7A719064C4BB70B6324551DEC63A87AC8D48A9CE3F5766DAED375C96688FAE7C"
+    },
+    {
+      "file": "business-host/src/software.rs",
+      "sha256": "A7692E6532B720E045C5987F93469E0B6BEFB6C806580EB98C62FF66FEE4F6A3"
+    },
+    {
+      "file": "business-host/src/software/controls.rs",
+      "sha256": "76AB21BA8C6BD3A6974209BE4FE9D308EBBD31AC08B8ED95BE2E3B43FE7B1638"
+    },
+    {
+      "file": "business-host/src/ui.rs",
+      "sha256": "75826CEAFFF260BA03722C3C3ABA83E0ED8C61473CC43F5299EEFB7633B05EB6"
+    },
+    {
+      "file": "business-host/src/ui/ask.rs",
+      "sha256": "DDDD32419C1D49B16F4CB3DAFC1C90E6830C57C08888E4EE64195E1B6E536C42"
+    },
+    {
+      "file": "business-host/src/ui/pane.rs",
+      "sha256": "F27184F5BA56C1A6330B7C280299321A1549402ED30983F2640E7B26240347EE"
+    },
+    {
+      "file": "business-host/src/ui/results.rs",
+      "sha256": "64B5414654015BD5DAC825B0D11B3BD96A33D8F8592F448D5F774452C18487B9"
+    },
+    {
+      "file": "business-host/src/ui/standby.rs",
+      "sha256": "95937CC756BC49E7C52F80AD50D41ED0D80A92E4EBB129C339429E907BF564B9"
+    },
+    {
+      "file": "mock-source/Cargo.toml",
+      "sha256": "81444C114F5D5571A1363A0C12DFDC83E7150F21108EE0D4AD74A202B3EED090"
+    },
+    {
+      "file": "mock-source/catalogue.json",
+      "sha256": "2468BEB0B94A3190E7F5965184B39A048EA676020E4B9368849E9CFE50391BE9"
+    },
+    {
+      "file": "mock-source/src/engine.rs",
+      "sha256": "2FB0D8C6956C84C069DE53DC4E8DA36B11141870BB85C305AE123180439F7C76"
+    },
+    {
+      "file": "mock-source/src/main.rs",
+      "sha256": "594337BA8FCBC565B6F2B42BB5A2ECDE174A2EB6C044C9168F1E1E33B67BEF43"
+    },
+    {
+      "file": "mock-source/src/service.rs",
+      "sha256": "0DA807557F414A5945942550C66CC07962E43DFB13B3AAC821C41E2637BDA16E"
+    },
+    {
+      "file": "mock-source/tests/lifecycle.rs",
+      "sha256": "CE380202712123127FB3A2F5E9CD7455D8BB9EA47AD7201787219B907048F01B"
+    },
+    {
+      "file": "native-island/Cargo.toml",
+      "sha256": "F28E68723CD76885406A40B12606114094D872A41FE8F95485037AB8ACE6DAC6"
+    },
+    {
+      "file": "native-island/LUCIDE-LICENSE",
+      "sha256": "1E7290B35280A048667BBF0EBABAC1C7FD52A75300E8B2946AC165715997F2BC"
+    },
+    {
+      "file": "native-island/assets/32x32.png",
+      "sha256": "41E0DC59C15EA95EE21C70B728D717AAA3F429A073B523BB805AE8794F5C99DB"
+    },
+    {
+      "file": "native-island/assets/countdown-ring-36.png",
+      "sha256": "286F458885E7731945465497FB5461101289D3B4A464E03606A788F3718FC2F5"
+    },
+    {
+      "file": "native-island/assets/icon.ico",
+      "sha256": "6EFBBB09FC854CC835C7BB7F3D946FBF0F162158AD5979350CFB1BE0EB3637DA"
+    },
+    {
+      "file": "native-island/assets/lab-mark.png",
+      "sha256": "B9E1F6C39E85061B355A568BC85D9D4118C2383CDA39E21D2B54ED3BCBEAA376"
+    },
+    {
+      "file": "native-island/assets/lab-tokens.json",
+      "sha256": "0D96C6EC722563581076A5297D93E50D56F93A543A71280A60ECB6F27B55E728"
+    },
+    {
+      "file": "native-island/assets/lucide.json",
+      "sha256": "410EC1B2F629E0F6B88465C7294BE4B6D74E07210837EFDEC60CFC406C98338A"
+    },
+    {
+      "file": "native-island/assets/lucide.png",
+      "sha256": "46F30ED78186B89914CD2D87DBA0035B3AFB3BDC8D23E8A957C1C77CB644614C"
+    },
+    {
+      "file": "native-island/assets/menu-arrow.png",
+      "sha256": "4A34B3F41BAC927B5AE4D27A301F069839577669EDAC616496DE2D0A8740CCB9"
+    },
+    {
+      "file": "native-island/assets/settled.json",
+      "sha256": "C3E3EB157BADD9FBC0AF1C01FA95A9216C09139D89B069CE17B4132E1A9B1DAE"
+    },
+    {
+      "file": "native-island/assets/settled.png",
+      "sha256": "397EDFAA9142642FBD801BD94242D80AA8A9F0570D9C35001C52A364846DBA3F"
+    },
+    {
+      "file": "native-island/assets/shared-coverage.bin",
+      "sha256": "E37758C86F83BF381D4A1346A6DA551C8541066AA06A10A14D7E086BE737F3D0"
+    },
+    {
+      "file": "native-island/assets/source-marks.json",
+      "sha256": "0AF9EF326A0DF7F94BBD8899673FE02BC49E6890F1A7D23F0112EF81C0B81774"
+    },
+    {
+      "file": "native-island/assets/source-marks.png",
+      "sha256": "E5FCE6E01C2ED416E12D7B0093CF9436ADDB48AFFEB3073DFC8BDA3F7082C734"
+    },
+    {
+      "file": "native-island/assets/timer-ring-24.png",
+      "sha256": "037480893F2CB0FD437315A96F6028CDBF279026595317F40CB25AD8886ABAE8"
+    },
+    {
+      "file": "native-island/assets/timer-ring-52.png",
+      "sha256": "E4650FF76831BD6BBBF36F232625205448D76F3F834295A48D773D09DBFF8EC3"
+    },
+    {
+      "file": "native-island/assets/tokens.json",
+      "sha256": "3312F4B7C4DB40C027A536B41FFE777C2CDC6A8B59E9E9CD3D4CCE12344512EC"
+    },
+    {
+      "file": "native-island/assets/triangle-coverage.bin",
+      "sha256": "F2130A91ABB10B74EDF39EBCCE0AC8363C73808D6F3A19D416235D9126DA41C9"
+    },
+    {
+      "file": "native-island/assets/warning-ring-36.png",
+      "sha256": "A0F4EF83BE9C48B829E6E15609CAA1B79862179BF9375172F50FC7ED897C48DC"
+    },
+    {
+      "file": "native-island/build.rs",
+      "sha256": "8D84A0D56A6A1A485BBF4850BE03AF30694D078308FD941E7BF34C3DA796CCD9"
+    },
+    {
+      "file": "native-island/examples/motion_trace.rs",
+      "sha256": "4424ACDF11D85BC412E571677B976510DD6478D2B7D6B52E837528ACC0854E09"
+    },
+    {
+      "file": "native-island/examples/raster_bench.rs",
+      "sha256": "2ECABCE77D3236B227E9BF89BE4812994AAF15E4B96947657DC5DBFBBEF2717C"
+    },
+    {
+      "file": "native-island/icon.rc",
+      "sha256": "7A59B319F4185227872620F5AD19D80EE913133475721E2A58B5A52B178975AF"
+    },
+    {
+      "file": "native-island/src/blur.rs",
+      "sha256": "68D6BEE0A851ED5E79EABE6F63369E51075F69AA1304DB97971ABA620D76CD65"
+    },
+    {
+      "file": "native-island/src/business.rs",
+      "sha256": "AC007C6874C8C5C60E70D3D02CE2663BBCA589075BE40D5AA59CEBDBAC451BC3"
+    },
+    {
+      "file": "native-island/src/business/process.rs",
+      "sha256": "8C3CE35D4C7620352C683C6F7F0307FD0287445C8C25B26D0EE35406AB25114A"
+    },
+    {
+      "file": "native-island/src/business/tests.rs",
+      "sha256": "98FA3507FB552CA2065218782D268316F1C60CF4EC4366DBA5FE3227C355C0A3"
+    },
+    {
+      "file": "native-island/src/content.rs",
+      "sha256": "6E824AA54CBF3B38D46A68ADFEB4DF73BFBBCF3E5F266A0FEFF1FF95A26CC8CB"
+    },
+    {
+      "file": "native-island/src/content/feedback.rs",
+      "sha256": "9C88B4A03BF92063B6498534FA41A347680031ED9F6FAFC12E8F085330E69F43"
+    },
+    {
+      "file": "native-island/src/content/island.rs",
+      "sha256": "18FE1D6020C336CBE9B9FF4A8EBECFDAA376B641DFF963978C8ADFBE8A181CCC"
+    },
+    {
+      "file": "native-island/src/content/lab.rs",
+      "sha256": "1B138C3F65A3DA54887FC61F3B92916856FCF403FD35F705934984459228BDA2"
+    },
+    {
+      "file": "native-island/src/content/panels.rs",
+      "sha256": "123E6CD41FA4482AFFC7BDE869A873234B9537E63C7FD83743B9B7D14B3E349D"
+    },
+    {
+      "file": "native-island/src/content/source.rs",
+      "sha256": "CDBB8F256E80C02C6A72E7B3894D81B4253A24FF4BC39F1D718AAF595CDA05C8"
+    },
+    {
+      "file": "native-island/src/draw.rs",
+      "sha256": "ED3264F013F5AF8C4627FEA9D31D140A93E0ACF05D20F913CA519262CF4DDE94"
+    },
+    {
+      "file": "native-island/src/gpu.rs",
+      "sha256": "C41E20288FB3FFF66C0EA055DDD6862F4B9ADC3CB1E5EC64AB826B4B08C51563"
+    },
+    {
+      "file": "native-island/src/gpu/filter.rs",
+      "sha256": "1FD9F2688CFC1B862BC80D241ADAC1A314CA57DC7F3ADD8908AD59EBA8B83B05"
+    },
+    {
+      "file": "native-island/src/gpu/island.hlsl",
+      "sha256": "27F41C3767B559B1BE40A1211F8F841A73C5BA9428A94FD139F7EBED725DE6BD"
+    },
+    {
+      "file": "native-island/src/gpu/present.rs",
+      "sha256": "9FBCCCE731CF231C36CDF4005AE108DD0225BAC8624147F4E5B5868741F8E062"
+    },
+    {
+      "file": "native-island/src/gpu/readback.rs",
+      "sha256": "C8C5E7C5DAF138F0081E49F877089D82E0E8FDA56AF9E492EE596DF9CC2F7BF5"
+    },
+    {
+      "file": "native-island/src/gpu/tests.rs",
+      "sha256": "A7139AEC2A6DDD11324BC4B3AA7A2E8BC8630DCCFCE2EB82652253DC415136E5"
+    },
+    {
+      "file": "native-island/src/gpu/texture.rs",
+      "sha256": "493EB28D16F435D97FB0E4B6DDA0E92B119CD9BD8DE5E6864D2644AE206B841B"
+    },
+    {
+      "file": "native-island/src/icon_atlas.rs",
+      "sha256": "11F0F210F712DD46C6C734EB3A5FA7966C83A002928469BACEAC412607446ED8"
+    },
+    {
+      "file": "native-island/src/icons.json",
+      "sha256": "5484185FDBD8340D86D42FF2B8673001925F1F410A374D7AB7044E800BF96677"
+    },
+    {
+      "file": "native-island/src/input.rs",
+      "sha256": "D04DAA452C4374CD002A1F0157EAE9022B526D1C8A86906A1032F3F9CE14D670"
+    },
+    {
+      "file": "native-island/src/lighting.rs",
+      "sha256": "45C36FE9D2BB1FA1D2FDCC689FCAF8426B096DA961484E496A887A0909D6FBDA"
+    },
+    {
+      "file": "native-island/src/main.rs",
+      "sha256": "001CEB959FA3DBC420790F5AFB081DD50ABC8F4943193F27E304E0FEA4F8A414"
+    },
+    {
+      "file": "native-island/src/motion.rs",
+      "sha256": "90F2806BF5D85D1B3E36388F2831F78F09A52B588053F76E2BFE582EC142054A"
+    },
+    {
+      "file": "native-island/src/motion/easing.rs",
+      "sha256": "7D32A13E1CC7CCCF8AE1F9F720C3780B3DB0302226BADBFF5A65DF625153840F"
+    },
+    {
+      "file": "native-island/src/motion/geometry.rs",
+      "sha256": "3BF437487472D0EF846023D4033EAD902FC3FD11DF253DCC217505D7F0F5CC4B"
+    },
+    {
+      "file": "native-island/src/motion/tests.rs",
+      "sha256": "57127589DA709EB81D5032894C5BB2D835BC8F689FB2B6D89DE1129BDBDBDB5D"
+    },
+    {
+      "file": "native-island/src/network.rs",
+      "sha256": "5CC9D2AE1BBAE279F00E657CCBB4ECBB828179F6D0600ED16B9F922D4C67C41D"
+    },
+    {
+      "file": "native-island/src/network/tests.rs",
+      "sha256": "F446CB5552E6565BD9DEE310A04900722A6A36C6CD9738CAF1AAE74D1448D1C7"
+    },
+    {
+      "file": "native-island/src/parity.rs",
+      "sha256": "0E5C2CFB71BA08E9A929B7918D28C039A2158EB3F5FFB2A03BF964CE2EF017F8"
+    },
+    {
+      "file": "native-island/src/reader_window.rs",
+      "sha256": "E0D0386B98605A01E80C37759CCFDB68C725A34ACCACDE97E7ADF6222188CC18"
+    },
+    {
+      "file": "native-island/src/scene.rs",
+      "sha256": "540CC2A35F97540520B7750D1BA4552DF7523C473E5890FA7A1E52C724123D4E"
+    },
+    {
+      "file": "native-island/src/silhouette.rs",
+      "sha256": "DD2371104B3B155268D5D37FA1B06CE942C7DC7D07DEC776C39034F171E22010"
+    },
+    {
+      "file": "native-island/src/silhouette/coverage.rs",
+      "sha256": "AAEAD2CA6CC535148B6F8ABEDE2FA2F7D49DC0CAB7AC71480700AD3A8DABF543"
+    },
+    {
+      "file": "native-island/src/state.rs",
+      "sha256": "B1BFC5B7A1FBBC1EB20D46009DF405B979CA13B9F1ABCF1BC365E2154B0B9BA4"
+    },
+    {
+      "file": "native-island/src/state/catalog.rs",
+      "sha256": "1E5E38632CAD1FA1EC1E0466175A0EFD601CF72565686760A3F434D0657EC8B2"
+    },
+    {
+      "file": "native-island/src/state/contract.rs",
+      "sha256": "EA342DDE66113D71BDCE21C03C028173DD62218469AB12E03DB69C8B8C20AAF5"
+    },
+    {
+      "file": "native-island/src/state/events.rs",
+      "sha256": "D4CA213E9609B29B6F8620B49248881E0F989B976715DFFC4B50E3A9476B0311"
+    },
+    {
+      "file": "native-island/src/state/fixture.rs",
+      "sha256": "29EEC081A40669B95FC4A94285D6EC822869DD0106F2B1C890E74569ABEB8992"
+    },
+    {
+      "file": "native-island/src/state/reader.rs",
+      "sha256": "265FC3E659E032B2A3C454E4B88118D926DCCD2597F3CE87D56AF5F9132E242A"
+    },
+    {
+      "file": "native-island/src/state/tests.rs",
+      "sha256": "C0966A1CFE002DD50667D20FAE20B26C526EB9E9084F2CD8872AB51B30F5D630"
+    },
+    {
+      "file": "native-island/src/strokes.rs",
+      "sha256": "F9E2AF5DDE0D7C8573B8D1B17C01ED78F06EFBF80C4524B1603A4105A19066EE"
+    },
+    {
+      "file": "native-island/src/strokes/arc_length.rs",
+      "sha256": "0075F5FC56FD662D6514BF18D08E8D39063FF720663D231FE8EE78B7D7217BFC"
+    },
+    {
+      "file": "native-island/src/strokes/curves.rs",
+      "sha256": "168435827491EE70564AF231C6111BBE16D06D1A506AF8FF17F41D03251A01F6"
+    },
+    {
+      "file": "native-island/src/strokes/integrate.rs",
+      "sha256": "036F84EFE25C8A9235BFDF02C02D82390DF17AEB42DAB12339567C277BFEFAC7"
+    },
+    {
+      "file": "native-island/src/tether.rs",
+      "sha256": "BA21191A996007B5DA16A9EE8B73EF1C7DC05B146DD2678E4E156EC78904AB6C"
+    },
+    {
+      "file": "native-island/src/tether/bridge.rs",
+      "sha256": "7B2AE8A077DCD0AAF8643C10477770862A28115F541D8E225DE8899FF994565A"
+    },
+    {
+      "file": "native-island/src/tether/paint.rs",
+      "sha256": "CBBD7332EBC1628FE68D6A09659A4A1C142D584BC8C50B092B5F37EBD3B9A904"
+    },
+    {
+      "file": "native-island/src/tether/tests.rs",
+      "sha256": "655A2AC2C593EC64EA89C608265E2957E54D2CD0CE097D3FB48FCE2D4A87F016"
+    },
+    {
+      "file": "native-island/src/typeface.rs",
+      "sha256": "B0EEF90DFF8C8002182AC414F97942C43FD252DE8E8F6967234FF283D243D012"
+    },
+    {
+      "file": "native-island/src/typeface/coverage.rs",
+      "sha256": "CB09C3CA722291732D0E3E81B849125F798A2D029738BEB9C2E6EFBECF4EF359"
+    },
+    {
+      "file": "native-island/src/typeface/glyphs.rs",
+      "sha256": "9FAE142F76BFB9108BE2A3184C9D6031D3F8AF0200F4AD678799A22AE06D13F8"
+    },
+    {
+      "file": "native-island/src/window.rs",
+      "sha256": "E57D9F2FDB509D239DBA585D3CCA6F6460E379EEEA1BE7B072B4A8AF898237DF"
+    },
+    {
+      "file": "native-island/src/window/cadence.rs",
+      "sha256": "8186974EC6FCCBDEC7029D11FAAB3A7E284F9847AFB7CCEA241DD9E7CF2DF122"
+    },
+    {
+      "file": "native-island/src/window/clinical_region.rs",
+      "sha256": "38D068B83C8DDD7CE20D7182778415099492FBD6E628320776167075455666DE"
+    },
+    {
+      "file": "native-island/src/window/desktop.rs",
+      "sha256": "96BBE513DEA7567A1C11F993964DA956F54B69E135C7734A707D7BC25AF64B61"
+    },
+    {
+      "file": "native-island/src/window/performance_reference.rs",
+      "sha256": "6199ADDA54ED8B9CCC0D2385AE2860366764283EA7CC9640310F8E0A680E22D3"
+    },
+    {
+      "file": "native-island/src/window/platform_motion.rs",
+      "sha256": "FD0BB85EF83364DE896A2667E163E0AD797FF6D68C096BE6071B0A5A1F4EBFE0"
+    },
+    {
+      "file": "native-island/src/window/shadow_raster.rs",
+      "sha256": "0065CDF56240FD8CF9EC0FCB90C33592F2BB89DAA8CA051A17E07A59B42703EA"
+    },
+    {
+      "file": "native-island/src/window/surface.rs",
+      "sha256": "EA8597127406AD61509F7959F740B7CAC0CC22380CA637CEDDD5DCFDE9D2454A"
+    },
+    {
+      "file": "native-island/src/window/surface/companion.rs",
+      "sha256": "776CA960753E383854FDC5B4E8B95999AF8B1C2BD4807642AD6BB1A5250EC128"
+    },
+    {
+      "file": "native-island/tests/exit.rs",
+      "sha256": "3F17AFF9C71CB4DB3022E6C996FE85AF4717C1A97F6D1F38F12F01BD7880A262"
+    },
+    {
+      "file": "native-island/tests/timelines/activity.json.gz",
+      "sha256": "1FD0B4D6F091E40D10A994D2E862AA1D4884B8EA73E860201463BE77024D81FE"
+    },
+    {
+      "file": "native-island/tests/timelines/dock.json.gz",
+      "sha256": "A7D96BE485BC01C3660B322E252735ED8693373AEBCB697CBDB24D96F3898419"
+    },
+    {
+      "file": "native-island/tests/timelines/lab.json.gz",
+      "sha256": "449B158FEDBEE6E87525DB17BB142091A8C25C2BF269175BC37126885E1DB4D6"
+    },
+    {
+      "file": "native-island/tests/timelines/reduced.json.gz",
+      "sha256": "E25F8EB1CF3A1FCAE3808ACC4D3A333414B2F82AFD8BB7F08BB1FE5518740FE2"
+    },
+    {
+      "file": "native-island/tests/timelines/reverse.json.gz",
+      "sha256": "04DA6B047385ED1FDDE13AF8235DBD3B03883B14C2F7535FE1047C78B72E09DE"
+    },
+    {
+      "file": "native-island/tests/timelines/stack.json.gz",
+      "sha256": "856025CF4BF09A1B7DD5AB53EFDF5E3D10CFF8BC865D597AAE240AB5BED0E5D1"
+    },
+    {
+      "file": "native-island/tests/timelines/swipe.json.gz",
+      "sha256": "08BE13E8D2F6B9B430111C55216BF800B65F019A99C5981469EB2842BA954DEC"
+    },
+    {
+      "file": "native-island/tests/timelines/tether-activity.json.gz",
+      "sha256": "1FB5FEB068BF9E4BFEDCCBA16A48D17FC7EF73726EE83EA62F2AF3C5CF44ACB8"
+    },
+    {
+      "file": "native-island/tests/timelines/tether-drag.json.gz",
+      "sha256": "C3F10996949397E581AE51489806A0EACCF5CC4B7EFA391C80A89168EED7F76D"
+    },
+    {
+      "file": "native-island/tests/timelines/tether-light.json.gz",
+      "sha256": "44353F8173CD03DF686601D8A2B80ABA432DB056DB0A430738021BD6E8371A86"
+    },
+    {
+      "file": "native-island/tests/timelines/tether-pair2.json.gz",
+      "sha256": "4EBAB53F06DD084FF60AB87EE8060A2BBE7ABFC8C327DE8770DF59E6B1B2831F"
+    },
+    {
+      "file": "native-island/tests/timelines/tether-reduced.json.gz",
+      "sha256": "1F75E22B0BAD0B2D4D14DAE3AD4AE84B4B85C4CFF301FA5F658AAA4DA3466E1B"
+    },
+    {
+      "file": "native-island/tests/timelines/tether-solo.json.gz",
+      "sha256": "CADC0143DBC3B2C6C9437A87A20F654CEDB02FD9AFC2C8E66DE258C2ED2FB2F6"
+    },
+    {
+      "file": "native-island/tests/timelines/tether-solo2.json.gz",
+      "sha256": "621A13233701509DD627D062DFF07C52691C7C4E15689ACFA1BA5F9AD820EB2E"
+    },
+    {
+      "file": "native-island/tests/timelines/timer.json.gz",
+      "sha256": "623A5C9B32A9B65AC3E6565A77C3D020B0D9364B6CADD01638C292B78F4855D8"
+    },
+    {
+      "file": "rust-toolchain.toml",
+      "sha256": "B545D237CDD9D3FD1DD2DC3BBE514A9BD5E380A46028235A93CFE3694B50DB15"
+    },
+    {
+      "file": "shared/business_wire.rs",
+      "sha256": "509BCC93FA7D004C490951213EA775762D1771649D5CE71CC1BF658818A0C19D"
+    },
+    {
+      "file": "shared/lab-fixtures.json",
+      "sha256": "7724383CC106746A9E549190E14BD115336B1E0B39F8DEA360A6AA2FD638ADEF"
+    },
+    {
+      "file": "shared/source-contract.json",
+      "sha256": "A4B2DC18B1E6543EB0CA24CC3C9B230918743C4F5613713CFD67EEF2CEA40D1A"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/Cargo.toml",
+      "sha256": "037AE4483B415884F8BF6B72F26E358EF23F812A88ECB378A07CC0EBF13284B0"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/LICENSE-APACHE",
+      "sha256": "752DAF2FB234CA4A1FA372C073FE127F44B7B90FD2529AE44273A64F9D53DA7A"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/README.md",
+      "sha256": "E0A98C0D45BBACD4865A82F880822B50ECBA89FFF804D6B5C0C40304AC80A7C7"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/build.rs",
+      "sha256": "9D81AC264619EC43745814060D735DDF5BDE8B4576EE5B869655E5B20418EDE2"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/src/directx_atlas.rs",
+      "sha256": "F606F24076FEAAC3003F2FB812DFDB3438DFCFD9085512A61286E2C807290AF0"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/src/directx_devices.rs",
+      "sha256": "2ED83406B93CFA9AF95F72A8A82F975E0CF5941C12E18BBF0A17B39F59D0257D"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/src/directx_renderer.rs",
+      "sha256": "4AA34B4DEBA5A98D4AF20080A1A6823DA1FD50A4975FFAB87F1FC905F7375B99"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/src/directx_renderer/interop.rs",
+      "sha256": "C435CC6E344FA2F1753537613C910C8269E2950EA2697E22E0064FD42A481234"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/src/gpui_renderer_d3d11.rs",
+      "sha256": "B6FC38DE127B7C8C4361FC38B57D23B6D684BA700AE8E1D07433BB4F28B0D800"
+    },
+    {
+      "file": "vendor/gpui_renderer_d3d11/src/shaders.hlsl",
+      "sha256": "2AD091DC17A94084F160656F1BEDD7FB76DBE0691E6A2908BD952CD94695B8E2"
+    },
+    {
+      "file": "xtask/Cargo.toml",
+      "sha256": "960BCCDF79493D9E19AE4E38D89B4252F3C7832E72AF67BD6E92E57C206A1717"
+    },
+    {
+      "file": "xtask/inputs.sha256",
+      "sha256": "7276A31AA1DA00B3850B527321C94CE5CF12BE65F9946F2706612F6AE23655AF"
+    },
+    {
+      "file": "xtask/src/desktop.rs",
+      "sha256": "47486A02DD721716F10B5B4573A3BA529A1A6656E53530FD8B54CC3B69552F03"
+    },
+    {
+      "file": "xtask/src/desktop/input.rs",
+      "sha256": "1BC6569405774BA116DCD81E7D71EE94091DC7C855F53C394890D7B427BAA537"
+    },
+    {
+      "file": "xtask/src/main.rs",
+      "sha256": "3E77C7BD3566102A5D6947504B2E3DDC29A0AF3FEB4F33F4602509A0A6FBE5DD"
+    },
+    {
+      "file": "xtask/src/notices.rs",
+      "sha256": "38289CED49CBE8FA30598BF929820E8B647F25959515FAAF33622C3B3420C116"
+    },
+    {
+      "file": "xtask/src/package.rs",
+      "sha256": "1F6F76D16B6BD3F46D30EB7B3D77D8CEAC2CB6B3B4BB595F3A981BDECC80D4B3"
+    },
+    {
+      "file": "xtask/src/parity.rs",
+      "sha256": "1C7CF4A7ED491701329F5142DAD748685A7217402FC2A8FD102BF52015AFEAEE"
+    },
+    {
+      "file": "xtask/src/verify.rs",
+      "sha256": "E3C8A85C6C895BABF1A4A9DD57692C9BC6A9D10A1AEEBE5C9E043BBF7EA333BB"
+    },
+    {
+      "file": "xtask/taffy.txt",
+      "sha256": "F97DAF1A0124413DCCF399A4E6626B4B74ACD05282F80B6D64AC82225650B77A"
+    }
+  ]
+}
